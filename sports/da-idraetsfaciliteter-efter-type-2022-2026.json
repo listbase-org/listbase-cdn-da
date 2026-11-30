@@ -1,0 +1,256 @@
+{
+  "id": "da-idraetsfaciliteter-efter-type-2022-2026",
+  "name": "Idrætsfaciliteter i Danmark efter type (2022–2026)",
+  "title": "Idrætsfaciliteter i Danmark efter type (2022–2026)",
+  "description": "Antal idrætsfaciliteter i hele landet efter facilitetstype, fx fodboldanlæg, svømmehaller og idrætshaller, 2022–2026. Kilde: Danmarks Statistik (IDRFAC01). Tomme felter betyder, at typen ikke blev opgjort det år.",
+  "category": "sports",
+  "source": "https://www.statistikbanken.dk/IDRFAC01",
+  "source_url": "https://www.statistikbanken.dk/IDRFAC01",
+  "updated": "2026-11",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "facility_type",
+      "label": "Facility Type",
+      "type": "string"
+    },
+    {
+      "key": "y2022",
+      "label": "Y2022",
+      "type": "number"
+    },
+    {
+      "key": "y2023",
+      "label": "Y2023",
+      "type": "number"
+    },
+    {
+      "key": "y2024",
+      "label": "Y2024",
+      "type": "number"
+    },
+    {
+      "key": "y2025",
+      "label": "Y2025",
+      "type": "number"
+    },
+    {
+      "key": "y2026",
+      "label": "Y2026",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "facility_type": "Idrætslokaler/sale (under 300 m2)",
+      "y2022": 2345,
+      "y2023": 2341,
+      "y2024": 2350,
+      "y2025": 2354,
+      "y2026": 2355
+    },
+    {
+      "facility_type": "Fodboldanlæg",
+      "y2022": 1859,
+      "y2023": 1819,
+      "y2024": 1820,
+      "y2025": 1796,
+      "y2026": 1798
+    },
+    {
+      "facility_type": "Store idrætshaller 800 m2 og derover",
+      "y2022": 1661,
+      "y2023": 1668,
+      "y2024": 1675,
+      "y2025": 1694,
+      "y2026": 1699
+    },
+    {
+      "facility_type": "Fitnesscentre",
+      "y2022": 1518,
+      "y2023": 1508,
+      "y2024": 1519,
+      "y2025": 1605,
+      "y2026": 1636
+    },
+    {
+      "facility_type": "Skydeanlæg",
+      "y2022": 770,
+      "y2023": 770,
+      "y2024": 767,
+      "y2025": 766,
+      "y2026": 766
+    },
+    {
+      "facility_type": "Tennisanlæg",
+      "y2022": 633,
+      "y2023": 709,
+      "y2024": 710,
+      "y2025": 704,
+      "y2026": 697
+    },
+    {
+      "facility_type": "Små idrætshaller (300-799 m2)",
+      "y2022": 666,
+      "y2023": 662,
+      "y2024": 667,
+      "y2025": 678,
+      "y2026": 676
+    },
+    {
+      "facility_type": "Rideanlæg",
+      "y2022": 549,
+      "y2023": 550,
+      "y2024": 551,
+      "y2025": 536,
+      "y2026": 530
+    },
+    {
+      "facility_type": "Padelanlæg",
+      "y2022": 199,
+      "y2023": 282,
+      "y2024": 359,
+      "y2025": 442,
+      "y2026": 444
+    },
+    {
+      "facility_type": "Svømmeanlæg",
+      "y2022": 390,
+      "y2023": 388,
+      "y2024": 388,
+      "y2025": 378,
+      "y2026": 380
+    },
+    {
+      "facility_type": "MTB-spor og cykelanlæg",
+      "y2022": "",
+      "y2023": "",
+      "y2024": "",
+      "y2025": 371,
+      "y2026": 372
+    },
+    {
+      "facility_type": "Atletikanlæg",
+      "y2022": 321,
+      "y2023": 328,
+      "y2024": 326,
+      "y2025": 327,
+      "y2026": 327
+    },
+    {
+      "facility_type": "Orienteringsbaner",
+      "y2022": 240,
+      "y2023": 239,
+      "y2024": 239,
+      "y2025": 239,
+      "y2026": 250
+    },
+    {
+      "facility_type": "Golfanlæg",
+      "y2022": 191,
+      "y2023": 190,
+      "y2024": 190,
+      "y2025": 190,
+      "y2026": 189
+    },
+    {
+      "facility_type": "Skatefaciliteter",
+      "y2022": 186,
+      "y2023": 187,
+      "y2024": 183,
+      "y2025": 186,
+      "y2026": 185
+    },
+    {
+      "facility_type": "Motorsportsanlæg",
+      "y2022": "",
+      "y2023": "",
+      "y2024": "",
+      "y2025": 129,
+      "y2026": 129
+    },
+    {
+      "facility_type": "Parkouranlæg",
+      "y2022": 109,
+      "y2023": 108,
+      "y2024": 109,
+      "y2025": 108,
+      "y2026": 108
+    },
+    {
+      "facility_type": "Klatreanlæg",
+      "y2022": "",
+      "y2023": "",
+      "y2024": "",
+      "y2025": 76,
+      "y2026": 88
+    },
+    {
+      "facility_type": "Bowlingcentre",
+      "y2022": 82,
+      "y2023": 82,
+      "y2024": 82,
+      "y2025": 82,
+      "y2026": 82
+    },
+    {
+      "facility_type": "Squashcentre",
+      "y2022": 64,
+      "y2023": 65,
+      "y2024": 64,
+      "y2025": 64,
+      "y2026": 64
+    },
+    {
+      "facility_type": "Badmintonhaller",
+      "y2022": 62,
+      "y2023": 61,
+      "y2024": 61,
+      "y2025": 61,
+      "y2026": 61
+    },
+    {
+      "facility_type": "Is- og skøjteanlæg",
+      "y2022": 33,
+      "y2023": 33,
+      "y2024": 33,
+      "y2025": 33,
+      "y2026": 33
+    },
+    {
+      "facility_type": "Kabelbaner",
+      "y2022": 7,
+      "y2023": 9,
+      "y2024": 10,
+      "y2025": 10,
+      "y2026": 12
+    },
+    {
+      "facility_type": "Alpine skianlæg",
+      "y2022": 7,
+      "y2023": 7,
+      "y2024": 6,
+      "y2025": 6,
+      "y2026": 8
+    },
+    {
+      "facility_type": "Ro- og kajakanlæg",
+      "y2022": 7,
+      "y2023": 7,
+      "y2024": 7,
+      "y2025": 7,
+      "y2026": 7
+    }
+  ],
+  "meta": {
+    "title": "Idrætsfaciliteter i Danmark efter type (2022–2026) - Free Download",
+    "description": "Antal idrætsfaciliteter i hele landet efter facilitetstype, fx fodboldanlæg, svømmehaller og idrætshaller, 2022–2026. Kilde: Danmarks Statistik (IDRFAC01). Tomme felter betyder, at typen ikke blev opgjort det år. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Idrætsfaciliteter i Danmark efter type (2022–2026) | ListBase",
+    "seo_description": "Download Idrætsfaciliteter i Danmark efter type (2022–2026) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/IDRFAC01"
+    ]
+  }
+}

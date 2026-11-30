@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-11-30T02:11:18.058Z",
-  "total_datasets": 538,
-  "total_records": 247895,
+  "generated": "2026-11-30T02:11:27.519Z",
+  "total_datasets": 539,
+  "total_records": 247920,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -13383,6 +13383,33 @@
         "xlsx": {
           "name": "da-dm-ishockey-medaljevindere_DA.xlsx",
           "size": 9037
+        }
+      }
+    },
+    {
+      "id": "da-idraetsfaciliteter-efter-type-2022-2026",
+      "name": "Idrætsfaciliteter i Danmark efter type (2022–2026)",
+      "category": "sports",
+      "record_count": 25,
+      "columns": [
+        "facility_type",
+        "y2022",
+        "y2023",
+        "y2024",
+        "y2025",
+        "y2026"
+      ],
+      "source": "https://www.statistikbanken.dk/IDRFAC01",
+      "updated": "2026-11",
+      "size": 5840,
+      "files": {
+        "csv": {
+          "name": "da-idraetsfaciliteter-efter-type-2022-2026_DA.csv",
+          "size": 1237
+        },
+        "xlsx": {
+          "name": "da-idraetsfaciliteter-efter-type-2022-2026_DA.xlsx",
+          "size": 7737
         }
       }
     },
