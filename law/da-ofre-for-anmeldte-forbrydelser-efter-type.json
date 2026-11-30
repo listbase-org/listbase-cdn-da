@@ -1,0 +1,248 @@
+{
+  "id": "da-ofre-for-anmeldte-forbrydelser-efter-type",
+  "name": "Ofre for anmeldte forbrydelser efter type (2015, 2020, 2025)",
+  "title": "Ofre for anmeldte forbrydelser efter type (2015, 2020, 2025)",
+  "description": "Antal ofre for anmeldte forbrydelser i Danmark efter forbrydelsestype, med fordeling på køn i 2025 og sammenligning med 2015 og 2020. Kilde: Danmarks Statistik (STRAF5).",
+  "category": "law",
+  "source": "https://www.statistikbanken.dk/STRAF5",
+  "source_url": "https://www.statistikbanken.dk/STRAF5",
+  "updated": "2026-11",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "offence",
+      "label": "Offence",
+      "type": "string"
+    },
+    {
+      "key": "total_2025",
+      "label": "Total 2025",
+      "type": "number"
+    },
+    {
+      "key": "men_2025",
+      "label": "Men 2025",
+      "type": "number"
+    },
+    {
+      "key": "women_2025",
+      "label": "Women 2025",
+      "type": "number"
+    },
+    {
+      "key": "total_2020",
+      "label": "Total 2020",
+      "type": "number"
+    },
+    {
+      "key": "total_2015",
+      "label": "Total 2015",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "offence": "OFRE I ALT",
+      "total_2025": 68623,
+      "men_2025": 28670,
+      "women_2025": 37343,
+      "total_2020": 60689,
+      "total_2015": 65626
+    },
+    {
+      "offence": "OFRE FOR SEKSUALFORBRYDELSER I ALT",
+      "total_2025": 5776,
+      "men_2025": 653,
+      "women_2025": 5100,
+      "total_2020": 4793,
+      "total_2015": 2407
+    },
+    {
+      "offence": "Blodskam mv. i alt",
+      "total_2025": 145,
+      "men_2025": 23,
+      "women_2025": 122,
+      "total_2020": 40,
+      "total_2015": 57
+    },
+    {
+      "offence": "Voldtægt mv. i alt",
+      "total_2025": 1757,
+      "men_2025": 82,
+      "women_2025": 1674,
+      "total_2020": 1098,
+      "total_2015": 453
+    },
+    {
+      "offence": "Seksualforbrydelse mod barn under 12 år, i alt (Ny fra 2013)",
+      "total_2025": 248,
+      "men_2025": 50,
+      "women_2025": 198,
+      "total_2020": 255,
+      "total_2015": 171
+    },
+    {
+      "offence": "Seksualforbrydelse mod barn under 15 år, i alt (Ny fra 2013)",
+      "total_2025": 324,
+      "men_2025": 15,
+      "women_2025": 309,
+      "total_2020": 249,
+      "total_2015": 201
+    },
+    {
+      "offence": "Seksualforbrydelse i øvrigt, i alt (Ny fra 2013)",
+      "total_2025": 40,
+      "men_2025": 9,
+      "women_2025": 31,
+      "total_2020": 257,
+      "total_2015": 102
+    },
+    {
+      "offence": "Blufærdighedskrænkelse i alt",
+      "total_2025": 3085,
+      "men_2025": 441,
+      "women_2025": 2622,
+      "total_2020": 2894,
+      "total_2015": 1423
+    },
+    {
+      "offence": "OFRE FOR VOLDSFORBRYDELSER I ALT",
+      "total_2025": 32536,
+      "men_2025": 15841,
+      "women_2025": 14637,
+      "total_2020": 28179,
+      "total_2015": 18233
+    },
+    {
+      "offence": "Vold og lignende mod offentlig myndighed i alt",
+      "total_2025": 7587,
+      "men_2025": 2325,
+      "women_2025": 3444,
+      "total_2020": 6436,
+      "total_2015": 3842
+    },
+    {
+      "offence": "Manddrab og forsøg på manddrab i alt",
+      "total_2025": 167,
+      "men_2025": 108,
+      "women_2025": 50,
+      "total_2020": 247,
+      "total_2015": 234
+    },
+    {
+      "offence": "Psykisk vold mv. i alt",
+      "total_2025": 1317,
+      "men_2025": 283,
+      "women_2025": 1022,
+      "total_2020": 421,
+      "total_2015": ""
+    },
+    {
+      "offence": "Alvorligere vold i alt",
+      "total_2025": 2392,
+      "men_2025": 1652,
+      "women_2025": 719,
+      "total_2020": 1917,
+      "total_2015": 1561
+    },
+    {
+      "offence": "Særlig alvorlig vold i alt",
+      "total_2025": 5,
+      "men_2025": 2,
+      "women_2025": 3,
+      "total_2020": 9,
+      "total_2015": 12
+    },
+    {
+      "offence": "Forbrydelse mod liv og legeme i alt",
+      "total_2025": 681,
+      "men_2025": 379,
+      "women_2025": 229,
+      "total_2020": 844,
+      "total_2015": 286
+    },
+    {
+      "offence": "Forbrydelse mod den personlige frihed i alt",
+      "total_2025": 707,
+      "men_2025": 268,
+      "women_2025": 439,
+      "total_2020": 666,
+      "total_2015": 221
+    },
+    {
+      "offence": "Trusler i alt",
+      "total_2025": 6662,
+      "men_2025": 3397,
+      "women_2025": 3152,
+      "total_2020": 6578,
+      "total_2015": 3431
+    },
+    {
+      "offence": "OFRE FOR EJENDOMSFORBRYDELSER I ALT",
+      "total_2025": 22690,
+      "men_2025": 10629,
+      "women_2025": 11834,
+      "total_2020": 21607,
+      "total_2015": 43839
+    },
+    {
+      "offence": "Tyverier fra person i alt",
+      "total_2025": 17895,
+      "men_2025": 6885,
+      "women_2025": 10865,
+      "total_2020": 16308,
+      "total_2015": 41890
+    },
+    {
+      "offence": "Afpresning og åger i alt",
+      "total_2025": 3744,
+      "men_2025": 2912,
+      "women_2025": 777,
+      "total_2020": 3878,
+      "total_2015": 363
+    },
+    {
+      "offence": "Røveri i alt",
+      "total_2025": 1051,
+      "men_2025": 832,
+      "women_2025": 192,
+      "total_2020": 1421,
+      "total_2015": 1586
+    },
+    {
+      "offence": "OFRE FOR ANDRE FORBRYDELSER I ALT",
+      "total_2025": 7621,
+      "men_2025": 1547,
+      "women_2025": 5772,
+      "total_2020": 6110,
+      "total_2015": 1147
+    },
+    {
+      "offence": "Freds- og æreskrænkelser i alt",
+      "total_2025": 923,
+      "men_2025": 449,
+      "women_2025": 433,
+      "total_2020": 311,
+      "total_2015": 18
+    },
+    {
+      "offence": "Lov om tilhold, opholdsforbud og bortvisning i alt (Ny fra 2012)",
+      "total_2025": 6698,
+      "men_2025": 1098,
+      "women_2025": 5339,
+      "total_2020": 5799,
+      "total_2015": 1129
+    }
+  ],
+  "meta": {
+    "title": "Ofre for anmeldte forbrydelser efter type (2015, 2020, 2025) - Free Download",
+    "description": "Antal ofre for anmeldte forbrydelser i Danmark efter forbrydelsestype, med fordeling på køn i 2025 og sammenligning med 2015 og 2020. Kilde: Danmarks Statistik (STRAF5). Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ofre for anmeldte forbrydelser efter type (2015, 2020, 2025) | ListBase",
+    "seo_description": "Download Ofre for anmeldte forbrydelser efter type (2015, 2020, 2025) — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/STRAF5"
+    ]
+  }
+}

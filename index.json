@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-11-30T02:11:27.519Z",
-  "total_datasets": 539,
-  "total_records": 247920,
+  "generated": "2026-11-30T02:11:36.334Z",
+  "total_datasets": 540,
+  "total_records": 247944,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -5071,6 +5071,33 @@
         "xlsx": {
           "name": "da-livstidsdomte_DA.xlsx",
           "size": 11189
+        }
+      }
+    },
+    {
+      "id": "da-ofre-for-anmeldte-forbrydelser-efter-type",
+      "name": "Ofre for anmeldte forbrydelser efter type (2015, 2020, 2025)",
+      "category": "law",
+      "record_count": 24,
+      "columns": [
+        "offence",
+        "total_2025",
+        "men_2025",
+        "women_2025",
+        "total_2020",
+        "total_2015"
+      ],
+      "source": "https://www.statistikbanken.dk/STRAF5",
+      "updated": "2026-11",
+      "size": 6550,
+      "files": {
+        "csv": {
+          "name": "da-ofre-for-anmeldte-forbrydelser-efter-type_DA.csv",
+          "size": 1712
+        },
+        "xlsx": {
+          "name": "da-ofre-for-anmeldte-forbrydelser-efter-type_DA.xlsx",
+          "size": 8011
         }
       }
     },
