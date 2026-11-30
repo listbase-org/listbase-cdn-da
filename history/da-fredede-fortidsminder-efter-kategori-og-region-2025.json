@@ -1,0 +1,133 @@
+{
+  "id": "da-fredede-fortidsminder-efter-kategori-og-region-2025",
+  "name": "Fredede fortidsminder efter kategori og region (2025)",
+  "title": "Fredede fortidsminder efter kategori og region (2025)",
+  "description": "Antal fredede fortidsminder i Danmark i 2025 fordelt på anlægskategori (fx begravelse, forsvar, bebyggelse) og region. Kilde: Danmarks Statistik (KFRED2).",
+  "category": "history",
+  "source": "https://www.statistikbanken.dk/KFRED2",
+  "source_url": "https://www.statistikbanken.dk/KFRED2",
+  "updated": "2026-11",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    },
+    {
+      "key": "hele_landet",
+      "label": "Hele Landet",
+      "type": "number"
+    },
+    {
+      "key": "nordjylland",
+      "label": "Nordjylland",
+      "type": "number"
+    },
+    {
+      "key": "midtjylland",
+      "label": "Midtjylland",
+      "type": "number"
+    },
+    {
+      "key": "syddanmark",
+      "label": "Syddanmark",
+      "type": "number"
+    },
+    {
+      "key": "hovedstaden",
+      "label": "Hovedstaden",
+      "type": "number"
+    },
+    {
+      "key": "sjaelland",
+      "label": "Sjaelland",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "category": "Erhverv og produktion",
+      "hele_landet": 1085,
+      "nordjylland": 657,
+      "midtjylland": 110,
+      "syddanmark": 93,
+      "hovedstaden": 180,
+      "sjaelland": 45
+    },
+    {
+      "category": "Transport",
+      "hele_landet": 698,
+      "nordjylland": 62,
+      "midtjylland": 178,
+      "syddanmark": 221,
+      "hovedstaden": 120,
+      "sjaelland": 117
+    },
+    {
+      "category": "Tro og tradition",
+      "hele_landet": 761,
+      "nordjylland": 84,
+      "midtjylland": 96,
+      "syddanmark": 111,
+      "hovedstaden": 269,
+      "sjaelland": 201
+    },
+    {
+      "category": "Bebyggelse",
+      "hele_landet": 227,
+      "nordjylland": 42,
+      "midtjylland": 51,
+      "syddanmark": 60,
+      "hovedstaden": 34,
+      "sjaelland": 40
+    },
+    {
+      "category": "Begravelse",
+      "hele_landet": 28287,
+      "nordjylland": 6554,
+      "midtjylland": 8999,
+      "syddanmark": 5239,
+      "hovedstaden": 2419,
+      "sjaelland": 5076
+    },
+    {
+      "category": "Forsvar",
+      "hele_landet": 1110,
+      "nordjylland": 75,
+      "midtjylland": 163,
+      "syddanmark": 423,
+      "hovedstaden": 254,
+      "sjaelland": 195
+    },
+    {
+      "category": "Mærkesten",
+      "hele_landet": 2699,
+      "nordjylland": 141,
+      "midtjylland": 524,
+      "syddanmark": 859,
+      "hovedstaden": 685,
+      "sjaelland": 490
+    },
+    {
+      "category": "Social og samfund",
+      "hele_landet": 292,
+      "nordjylland": 31,
+      "midtjylland": 19,
+      "syddanmark": 69,
+      "hovedstaden": 83,
+      "sjaelland": 90
+    }
+  ],
+  "meta": {
+    "title": "Fredede fortidsminder efter kategori og region (2025) - Free Download",
+    "description": "Antal fredede fortidsminder i Danmark i 2025 fordelt på anlægskategori (fx begravelse, forsvar, bebyggelse) og region. Kilde: Danmarks Statistik (KFRED2). Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Fredede fortidsminder efter kategori og region (2025) | ListBase",
+    "seo_description": "Download Fredede fortidsminder efter kategori og region (2025) — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/KFRED2"
+    ]
+  }
+}

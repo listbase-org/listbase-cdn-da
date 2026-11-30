@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-11-28T02:17:30.258Z",
-  "total_datasets": 537,
-  "total_records": 247887,
+  "generated": "2026-11-30T02:11:18.058Z",
+  "total_datasets": 538,
+  "total_records": 247895,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -4285,6 +4285,34 @@
         "xlsx": {
           "name": "da-befolkningen-ved-folketaellinger-1769-2026_DA.xlsx",
           "size": 12170
+        }
+      }
+    },
+    {
+      "id": "da-fredede-fortidsminder-efter-kategori-og-region-2025",
+      "name": "Fredede fortidsminder efter kategori og region (2025)",
+      "category": "history",
+      "record_count": 8,
+      "columns": [
+        "category",
+        "hele_landet",
+        "nordjylland",
+        "midtjylland",
+        "syddanmark",
+        "hovedstaden",
+        "sjaelland"
+      ],
+      "source": "https://www.statistikbanken.dk/KFRED2",
+      "updated": "2026-11",
+      "size": 3598,
+      "files": {
+        "csv": {
+          "name": "da-fredede-fortidsminder-efter-kategori-og-region-2025_DA.csv",
+          "size": 500
+        },
+        "xlsx": {
+          "name": "da-fredede-fortidsminder-efter-kategori-og-region-2025_DA.xlsx",
+          "size": 7171
         }
       }
     },
