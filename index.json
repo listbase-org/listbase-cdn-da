@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-01T02:08:26.156Z",
-  "total_datasets": 542,
-  "total_records": 247973,
+  "generated": "2026-12-01T02:08:34.264Z",
+  "total_datasets": 543,
+  "total_records": 247984,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "units",
@@ -15637,6 +15637,40 @@
         "xlsx": {
           "name": "da-sjaelland-lufthavne_DA.xlsx",
           "size": 7713
+        }
+      }
+    },
+    {
+      "id": "da-soeulykker-med-danske-skibe-efter-type",
+      "name": "Søulykker med danske skibe efter ulykkestype (2014–2025)",
+      "category": "transport",
+      "record_count": 11,
+      "columns": [
+        "ulykkestype",
+        "y2014",
+        "y2015",
+        "y2016",
+        "y2017",
+        "y2018",
+        "y2019",
+        "y2020",
+        "y2021",
+        "y2022",
+        "y2023",
+        "y2024",
+        "y2025"
+      ],
+      "source": "https://www.statistikbanken.dk/SKIB95",
+      "updated": "2026-12",
+      "size": 5621,
+      "files": {
+        "csv": {
+          "name": "da-soeulykker-med-danske-skibe-efter-type_DA.csv",
+          "size": 947
+        },
+        "xlsx": {
+          "name": "da-soeulykker-med-danske-skibe-efter-type_DA.xlsx",
+          "size": 7522
         }
       }
     },

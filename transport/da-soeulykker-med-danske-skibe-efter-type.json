@@ -1,0 +1,256 @@
+{
+  "id": "da-soeulykker-med-danske-skibe-efter-type",
+  "name": "Søulykker med danske skibe efter ulykkestype (2014–2025)",
+  "title": "Søulykker med danske skibe efter ulykkestype (2014–2025)",
+  "description": "Antal registrerede søulykker med danske skibe pr. år fordelt på ulykkestype (fx kollision, grundstødning, brand), summeret over alle skibstyper og alvorlighedsgrader. Kilde: Danmarks Statistik (SKIB95).",
+  "category": "transport",
+  "source": "https://www.statistikbanken.dk/SKIB95",
+  "source_url": "https://www.statistikbanken.dk/SKIB95",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "ulykkestype",
+      "label": "Ulykkestype",
+      "type": "string"
+    },
+    {
+      "key": "y2014",
+      "label": "Y2014",
+      "type": "number"
+    },
+    {
+      "key": "y2015",
+      "label": "Y2015",
+      "type": "number"
+    },
+    {
+      "key": "y2016",
+      "label": "Y2016",
+      "type": "number"
+    },
+    {
+      "key": "y2017",
+      "label": "Y2017",
+      "type": "number"
+    },
+    {
+      "key": "y2018",
+      "label": "Y2018",
+      "type": "number"
+    },
+    {
+      "key": "y2019",
+      "label": "Y2019",
+      "type": "number"
+    },
+    {
+      "key": "y2020",
+      "label": "Y2020",
+      "type": "number"
+    },
+    {
+      "key": "y2021",
+      "label": "Y2021",
+      "type": "number"
+    },
+    {
+      "key": "y2022",
+      "label": "Y2022",
+      "type": "number"
+    },
+    {
+      "key": "y2023",
+      "label": "Y2023",
+      "type": "number"
+    },
+    {
+      "key": "y2024",
+      "label": "Y2024",
+      "type": "number"
+    },
+    {
+      "key": "y2025",
+      "label": "Y2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ulykkestype": "SØULYKKER I ALT",
+      "y2014": 105,
+      "y2015": 107,
+      "y2016": 70,
+      "y2017": 93,
+      "y2018": 94,
+      "y2019": 111,
+      "y2020": 91,
+      "y2021": 122,
+      "y2022": 113,
+      "y2023": 117,
+      "y2024": 122,
+      "y2025": 100
+    },
+    {
+      "ulykkestype": "Kæntring/slagside",
+      "y2014": 2,
+      "y2015": 2,
+      "y2016": 2,
+      "y2017": 1,
+      "y2018": 5,
+      "y2019": 0,
+      "y2020": 2,
+      "y2021": 3,
+      "y2022": 1,
+      "y2023": 2,
+      "y2024": 1,
+      "y2025": 1
+    },
+    {
+      "ulykkestype": "Kollision",
+      "y2014": 18,
+      "y2015": 18,
+      "y2016": 17,
+      "y2017": 14,
+      "y2018": 23,
+      "y2019": 26,
+      "y2020": 13,
+      "y2021": 18,
+      "y2022": 12,
+      "y2023": 22,
+      "y2024": 15,
+      "y2025": 20
+    },
+    {
+      "ulykkestype": "Brand eller eksplosion",
+      "y2014": 22,
+      "y2015": 13,
+      "y2016": 8,
+      "y2017": 12,
+      "y2018": 12,
+      "y2019": 11,
+      "y2020": 15,
+      "y2021": 15,
+      "y2022": 15,
+      "y2023": 17,
+      "y2024": 19,
+      "y2025": 18
+    },
+    {
+      "ulykkestype": "Kontakt",
+      "y2014": 13,
+      "y2015": 23,
+      "y2016": 16,
+      "y2017": 19,
+      "y2018": 18,
+      "y2019": 20,
+      "y2020": 14,
+      "y2021": 28,
+      "y2022": 30,
+      "y2023": 26,
+      "y2024": 30,
+      "y2025": 20
+    },
+    {
+      "ulykkestype": "Skade på skib eller udstyr",
+      "y2014": 7,
+      "y2015": 3,
+      "y2016": 4,
+      "y2017": 9,
+      "y2018": 3,
+      "y2019": 7,
+      "y2020": 10,
+      "y2021": 8,
+      "y2022": 7,
+      "y2023": 4,
+      "y2024": 4,
+      "y2025": 4
+    },
+    {
+      "ulykkestype": "Vandindtrængen (inkl. forlis)",
+      "y2014": 4,
+      "y2015": 9,
+      "y2016": 4,
+      "y2017": 7,
+      "y2018": 2,
+      "y2019": 7,
+      "y2020": 3,
+      "y2021": 5,
+      "y2022": 3,
+      "y2023": 3,
+      "y2024": 5,
+      "y2025": 2
+    },
+    {
+      "ulykkestype": "Grundstødning/stranding",
+      "y2014": 20,
+      "y2015": 25,
+      "y2016": 12,
+      "y2017": 20,
+      "y2018": 19,
+      "y2019": 20,
+      "y2020": 9,
+      "y2021": 27,
+      "y2022": 21,
+      "y2023": 21,
+      "y2024": 28,
+      "y2025": 21
+    },
+    {
+      "ulykkestype": "Kontrolsvigt",
+      "y2014": 18,
+      "y2015": 14,
+      "y2016": 6,
+      "y2017": 10,
+      "y2018": 11,
+      "y2019": 19,
+      "y2020": 22,
+      "y2021": 18,
+      "y2022": 21,
+      "y2023": 20,
+      "y2024": 17,
+      "y2025": 12
+    },
+    {
+      "ulykkestype": "Hændelse uden ulykke",
+      "y2014": 1,
+      "y2015": 0,
+      "y2016": 0,
+      "y2017": 1,
+      "y2018": 0,
+      "y2019": 1,
+      "y2020": 3,
+      "y2021": 0,
+      "y2022": 3,
+      "y2023": 2,
+      "y2024": 2,
+      "y2025": 1
+    },
+    {
+      "ulykkestype": "Skrogskade",
+      "y2014": 0,
+      "y2015": 0,
+      "y2016": 1,
+      "y2017": 0,
+      "y2018": 1,
+      "y2019": 0,
+      "y2020": 0,
+      "y2021": 0,
+      "y2022": 0,
+      "y2023": 0,
+      "y2024": 1,
+      "y2025": 1
+    }
+  ],
+  "meta": {
+    "title": "Søulykker med danske skibe efter ulykkestype (2014–2025) - Free Download",
+    "description": "Antal registrerede søulykker med danske skibe pr. år fordelt på ulykkestype (fx kollision, grundstødning, brand), summeret over alle skibstyper og alvorlighedsgrader. Kilde: Danmarks Statistik (SKIB95). Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Søulykker med danske skibe efter ulykkestype (2014–2025) | ListBase",
+    "seo_description": "Download Søulykker med danske skibe efter ulykkestype (2014–2025) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 13 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/SKIB95"
+    ]
+  }
+}
