@@ -1,0 +1,135 @@
+{
+  "id": "da-ejerskab-af-landbrugsjord-efter-ejerland",
+  "name": "Ejerskab af dansk landbrugsjord efter ejerens land (2020 og 2025)",
+  "title": "Ejerskab af dansk landbrugsjord efter ejerens land (2020 og 2025)",
+  "description": "Antal ejerskaber og areal (ha) af landbrugsjord i Danmark fordelt på ejerens hjemland, fx Danmark, Tyskland, Nederlandene og øvrige EU, 2020 og 2025. Kilde: Danmarks Statistik (EJJORD1). \"Uoplyst\" var stor i 2020, før ejerregistreringen blev forbedret.",
+  "category": "agriculture",
+  "source": "https://www.statistikbanken.dk/EJJORD1",
+  "source_url": "https://www.statistikbanken.dk/EJJORD1",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "ejerland",
+      "label": "Ejerland",
+      "type": "string"
+    },
+    {
+      "key": "antal_2025",
+      "label": "Antal 2025",
+      "type": "number"
+    },
+    {
+      "key": "areal_ha_2025",
+      "label": "Areal Ha 2025",
+      "type": "number"
+    },
+    {
+      "key": "antal_2020",
+      "label": "Antal 2020",
+      "type": "number"
+    },
+    {
+      "key": "areal_ha_2020",
+      "label": "Areal Ha 2020",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ejerland": "Lande i alt",
+      "antal_2025": 172237,
+      "areal_ha_2025": 2646875,
+      "antal_2020": 170805,
+      "areal_ha_2020": 2655776
+    },
+    {
+      "ejerland": "Udlandet i alt",
+      "antal_2025": 4460,
+      "areal_ha_2025": 82234,
+      "antal_2020": 2988,
+      "areal_ha_2020": 61746
+    },
+    {
+      "ejerland": "EU",
+      "antal_2025": 171137,
+      "areal_ha_2025": 2632668,
+      "antal_2020": 152444,
+      "areal_ha_2020": 2346129
+    },
+    {
+      "ejerland": "Danmark",
+      "antal_2025": 167706,
+      "areal_ha_2025": 2562781,
+      "antal_2020": 150397,
+      "areal_ha_2020": 2301403
+    },
+    {
+      "ejerland": "Tyskland",
+      "antal_2025": 1067,
+      "areal_ha_2025": 18698,
+      "antal_2020": 575,
+      "areal_ha_2020": 10096
+    },
+    {
+      "ejerland": "Nederlandene",
+      "antal_2025": 1622,
+      "areal_ha_2025": 46420,
+      "antal_2020": 1076,
+      "areal_ha_2020": 32157
+    },
+    {
+      "ejerland": "Europa uden for EU",
+      "antal_2025": 767,
+      "areal_ha_2025": 9145,
+      "antal_2020": 610,
+      "areal_ha_2020": 10108
+    },
+    {
+      "ejerland": "Verden udenfor Europa",
+      "antal_2025": 262,
+      "areal_ha_2025": 3202,
+      "antal_2020": 331,
+      "areal_ha_2020": 6911
+    },
+    {
+      "ejerland": "Asien",
+      "antal_2025": 95,
+      "areal_ha_2025": 667,
+      "antal_2020": 157,
+      "areal_ha_2020": 3835
+    },
+    {
+      "ejerland": "Amerika",
+      "antal_2025": 138,
+      "areal_ha_2025": 2440,
+      "antal_2020": 149,
+      "areal_ha_2020": 2871
+    },
+    {
+      "ejerland": "Afrika og Oceanien",
+      "antal_2025": 29,
+      "areal_ha_2025": 95,
+      "antal_2020": 25,
+      "areal_ha_2020": 206
+    },
+    {
+      "ejerland": "Uoplyst",
+      "antal_2025": 71,
+      "areal_ha_2025": 1859,
+      "antal_2020": 17420,
+      "areal_ha_2020": 292627
+    }
+  ],
+  "meta": {
+    "title": "Ejerskab af dansk landbrugsjord efter ejerens land (2020 og 2025) - Free Download",
+    "description": "Antal ejerskaber og areal (ha) af landbrugsjord i Danmark fordelt på ejerens hjemland, fx Danmark, Tyskland, Nederlandene og øvrige EU, 2020 og 2025. Kilde: Danmarks Statistik (EJJORD1). \"Uoplyst\" var stor i 2020, før ejerregistreringen blev forbedret. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ejerskab af dansk landbrugsjord efter ejerens land (2020 og 2025) | ListBase",
+    "seo_description": "Download Ejerskab af dansk landbrugsjord efter ejerens land (2020 og 2025) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/EJJORD1"
+    ]
+  }
+}

@@ -1,12 +1,12 @@
 {
   "lang": "da",
-  "generated": "2026-12-01T02:08:17.392Z",
-  "total_datasets": 541,
-  "total_records": 247961,
+  "generated": "2026-12-01T02:08:26.156Z",
+  "total_datasets": 542,
+  "total_records": 247973,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -124,6 +124,32 @@
         "xlsx": {
           "name": "da-animalske-landbrugsprodukter_DA.xlsx",
           "size": 7481
+        }
+      }
+    },
+    {
+      "id": "da-ejerskab-af-landbrugsjord-efter-ejerland",
+      "name": "Ejerskab af dansk landbrugsjord efter ejerens land (2020 og 2025)",
+      "category": "agriculture",
+      "record_count": 12,
+      "columns": [
+        "ejerland",
+        "antal_2025",
+        "areal_ha_2025",
+        "antal_2020",
+        "areal_ha_2020"
+      ],
+      "source": "https://www.statistikbanken.dk/EJJORD1",
+      "updated": "2026-12",
+      "size": 3970,
+      "files": {
+        "csv": {
+          "name": "da-ejerskab-af-landbrugsjord-efter-ejerland_DA.csv",
+          "size": 593
+        },
+        "xlsx": {
+          "name": "da-ejerskab-af-landbrugsjord-efter-ejerland_DA.xlsx",
+          "size": 7249
         }
       }
     },
