@@ -1,0 +1,214 @@
+{
+  "id": "da-aktivitet-paa-danske-museer-aarlig",
+  "name": "Aktivitet på danske museer (2009–2025)",
+  "title": "Aktivitet på danske museer (2009–2025)",
+  "description": "Årlige nøgletal for alle danske museer: antal museer, besøg i udstillingerne, åbningstimer, frivillige, frivilligtimer og samlede entréindtægter (kr.). Kilde: Danmarks Statistik (MUS1). Frivillige, frivilligtimer og entréindtægter opgøres først fra 2022 (tomme felter før).",
+  "category": "culture",
+  "source": "https://www.statistikbanken.dk/MUS1",
+  "source_url": "https://www.statistikbanken.dk/MUS1",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "museer",
+      "label": "Museer",
+      "type": "number"
+    },
+    {
+      "key": "besoeg_i_udstillinger",
+      "label": "Besoeg I Udstillinger",
+      "type": "number"
+    },
+    {
+      "key": "aarlige_aabningstimer",
+      "label": "Aarlige Aabningstimer",
+      "type": "number"
+    },
+    {
+      "key": "frivillige",
+      "label": "Frivillige",
+      "type": "number"
+    },
+    {
+      "key": "frivilligtimer",
+      "label": "Frivilligtimer",
+      "type": "number"
+    },
+    {
+      "key": "entreindtaegter_kr",
+      "label": "Entreindtaegter Kr",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 2009,
+      "museer": 249,
+      "besoeg_i_udstillinger": 10879816,
+      "aarlige_aabningstimer": 357073,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2010,
+      "museer": 267,
+      "besoeg_i_udstillinger": 12030411,
+      "aarlige_aabningstimer": 374173,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2011,
+      "museer": 281,
+      "besoeg_i_udstillinger": 13257073,
+      "aarlige_aabningstimer": 387179,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2012,
+      "museer": 274,
+      "besoeg_i_udstillinger": 13285740,
+      "aarlige_aabningstimer": 374571,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2013,
+      "museer": 258,
+      "besoeg_i_udstillinger": 13351843,
+      "aarlige_aabningstimer": 362904,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2014,
+      "museer": 255,
+      "besoeg_i_udstillinger": 14608839,
+      "aarlige_aabningstimer": 358956,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2015,
+      "museer": 254,
+      "besoeg_i_udstillinger": 16185412,
+      "aarlige_aabningstimer": 380924,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2016,
+      "museer": 227,
+      "besoeg_i_udstillinger": 15036345,
+      "aarlige_aabningstimer": 515467,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2017,
+      "museer": 210,
+      "besoeg_i_udstillinger": 15351846,
+      "aarlige_aabningstimer": 506638,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2018,
+      "museer": 216,
+      "besoeg_i_udstillinger": 15131999,
+      "aarlige_aabningstimer": 519332,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2019,
+      "museer": 214,
+      "besoeg_i_udstillinger": 15627205,
+      "aarlige_aabningstimer": 506011,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2020,
+      "museer": 216,
+      "besoeg_i_udstillinger": 10306293,
+      "aarlige_aabningstimer": 384404,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2021,
+      "museer": 217,
+      "besoeg_i_udstillinger": 9766386,
+      "aarlige_aabningstimer": 398961,
+      "frivillige": "",
+      "frivilligtimer": "",
+      "entreindtaegter_kr": ""
+    },
+    {
+      "aar": 2022,
+      "museer": 223,
+      "besoeg_i_udstillinger": 15591433,
+      "aarlige_aabningstimer": 524144,
+      "frivillige": 12944,
+      "frivilligtimer": 667332,
+      "entreindtaegter_kr": 866649317
+    },
+    {
+      "aar": 2023,
+      "museer": 235,
+      "besoeg_i_udstillinger": 17354578,
+      "aarlige_aabningstimer": 553114,
+      "frivillige": 19306,
+      "frivilligtimer": 840424,
+      "entreindtaegter_kr": 1041465244
+    },
+    {
+      "aar": 2024,
+      "museer": 237,
+      "besoeg_i_udstillinger": 17490651,
+      "aarlige_aabningstimer": 561990,
+      "frivillige": 18482,
+      "frivilligtimer": 824613,
+      "entreindtaegter_kr": 1118274689
+    },
+    {
+      "aar": 2025,
+      "museer": 244,
+      "besoeg_i_udstillinger": 17584644,
+      "aarlige_aabningstimer": 558262,
+      "frivillige": 19805,
+      "frivilligtimer": 919104,
+      "entreindtaegter_kr": 1185077592
+    }
+  ],
+  "meta": {
+    "title": "Aktivitet på danske museer (2009–2025) - Free Download",
+    "description": "Årlige nøgletal for alle danske museer: antal museer, besøg i udstillingerne, åbningstimer, frivillige, frivilligtimer og samlede entréindtægter (kr.). Kilde: Danmarks Statistik (MUS1). Frivillige, frivilligtimer og entréindtægter opgøres først fra 2022 (tomme felter før). Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Aktivitet på danske museer (2009–2025) | ListBase",
+    "seo_description": "Download Aktivitet på danske museer (2009–2025) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/MUS1"
+    ]
+  }
+}
