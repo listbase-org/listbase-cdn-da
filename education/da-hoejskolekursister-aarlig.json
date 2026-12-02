@@ -1,0 +1,142 @@
+{
+  "id": "da-hoejskolekursister-aarlig",
+  "name": "Højskolekursister i Danmark (2016–2024)",
+  "title": "Højskolekursister i Danmark (2016–2024)",
+  "description": "Antal kursister på danske folkehøjskoler pr. kalenderår fordelt på korte, mellemlange og lange kurser samt antal årselever. Kilde: Danmarks Statistik (FOHOJ01).",
+  "category": "education",
+  "source": "https://www.statistikbanken.dk/FOHOJ01",
+  "source_url": "https://www.statistikbanken.dk/FOHOJ01",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "kursister_i_alt",
+      "label": "Kursister I Alt",
+      "type": "number"
+    },
+    {
+      "key": "kursister_korte_kurser",
+      "label": "Kursister Korte Kurser",
+      "type": "number"
+    },
+    {
+      "key": "kursister_mellemlange_kurser",
+      "label": "Kursister Mellemlange Kurser",
+      "type": "number"
+    },
+    {
+      "key": "kursister_lange_kurser",
+      "label": "Kursister Lange Kurser",
+      "type": "number"
+    },
+    {
+      "key": "aarselever_i_alt",
+      "label": "Aarselever I Alt",
+      "type": "number"
+    },
+    {
+      "key": "aarselever_lange_kurser",
+      "label": "Aarselever Lange Kurser",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 2016,
+      "kursister_i_alt": 43602,
+      "kursister_korte_kurser": 33251,
+      "kursister_mellemlange_kurser": 1629,
+      "kursister_lange_kurser": 8722,
+      "aarselever_i_alt": 5651,
+      "aarselever_lange_kurser": 4478
+    },
+    {
+      "aar": 2017,
+      "kursister_i_alt": 42886,
+      "kursister_korte_kurser": 32483,
+      "kursister_mellemlange_kurser": 1571,
+      "kursister_lange_kurser": 8832,
+      "aarselever_i_alt": 5663,
+      "aarselever_lange_kurser": 4560
+    },
+    {
+      "aar": 2018,
+      "kursister_i_alt": 42605,
+      "kursister_korte_kurser": 32266,
+      "kursister_mellemlange_kurser": 1305,
+      "kursister_lange_kurser": 9034,
+      "aarselever_i_alt": 5673,
+      "aarselever_lange_kurser": 4596
+    },
+    {
+      "aar": 2019,
+      "kursister_i_alt": 45164,
+      "kursister_korte_kurser": 34119,
+      "kursister_mellemlange_kurser": 1424,
+      "kursister_lange_kurser": 9621,
+      "aarselever_i_alt": 5993,
+      "aarselever_lange_kurser": 4820
+    },
+    {
+      "aar": 2020,
+      "kursister_i_alt": 38808,
+      "kursister_korte_kurser": 27118,
+      "kursister_mellemlange_kurser": 1527,
+      "kursister_lange_kurser": 10163,
+      "aarselever_i_alt": 6175,
+      "aarselever_lange_kurser": 5156
+    },
+    {
+      "aar": 2021,
+      "kursister_i_alt": 46350,
+      "kursister_korte_kurser": 33773,
+      "kursister_mellemlange_kurser": 1877,
+      "kursister_lange_kurser": 10700,
+      "aarselever_i_alt": 6437,
+      "aarselever_lange_kurser": 5189
+    },
+    {
+      "aar": 2022,
+      "kursister_i_alt": 48266,
+      "kursister_korte_kurser": 36918,
+      "kursister_mellemlange_kurser": 936,
+      "kursister_lange_kurser": 10412,
+      "aarselever_i_alt": 6516,
+      "aarselever_lange_kurser": 5374
+    },
+    {
+      "aar": 2023,
+      "kursister_i_alt": 49067,
+      "kursister_korte_kurser": 38308,
+      "kursister_mellemlange_kurser": 918,
+      "kursister_lange_kurser": 9841,
+      "aarselever_i_alt": 6324,
+      "aarselever_lange_kurser": 5153
+    },
+    {
+      "aar": 2024,
+      "kursister_i_alt": 50724,
+      "kursister_korte_kurser": 40788,
+      "kursister_mellemlange_kurser": 795,
+      "kursister_lange_kurser": 9141,
+      "aarselever_i_alt": 6035,
+      "aarselever_lange_kurser": 4833
+    }
+  ],
+  "meta": {
+    "title": "Højskolekursister i Danmark (2016–2024) - Free Download",
+    "description": "Antal kursister på danske folkehøjskoler pr. kalenderår fordelt på korte, mellemlange og lange kurser samt antal årselever. Kilde: Danmarks Statistik (FOHOJ01). Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Højskolekursister i Danmark (2016–2024) | ListBase",
+    "seo_description": "Download Højskolekursister i Danmark (2016–2024) — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/FOHOJ01"
+    ]
+  }
+}

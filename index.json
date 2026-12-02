@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-01T02:08:34.264Z",
-  "total_datasets": 543,
-  "total_records": 247984,
+  "generated": "2026-12-02T02:16:29.453Z",
+  "total_datasets": 544,
+  "total_records": 247993,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1994,6 +1994,34 @@
         "xlsx": {
           "name": "da-gymnasier_DA.xlsx",
           "size": 39363
+        }
+      }
+    },
+    {
+      "id": "da-hoejskolekursister-aarlig",
+      "name": "Højskolekursister i Danmark (2016–2024)",
+      "category": "education",
+      "record_count": 9,
+      "columns": [
+        "aar",
+        "kursister_i_alt",
+        "kursister_korte_kurser",
+        "kursister_mellemlange_kurser",
+        "kursister_lange_kurser",
+        "aarselever_i_alt",
+        "aarselever_lange_kurser"
+      ],
+      "source": "https://www.statistikbanken.dk/FOHOJ01",
+      "updated": "2026-12",
+      "size": 4361,
+      "files": {
+        "csv": {
+          "name": "da-hoejskolekursister-aarlig_DA.csv",
+          "size": 611
+        },
+        "xlsx": {
+          "name": "da-hoejskolekursister-aarlig_DA.xlsx",
+          "size": 7202
         }
       }
     },
