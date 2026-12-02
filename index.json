@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-02T02:16:29.453Z",
-  "total_datasets": 544,
-  "total_records": 247993,
+  "generated": "2026-12-02T02:16:38.703Z",
+  "total_datasets": 545,
+  "total_records": 248178,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -4892,6 +4892,30 @@
         "xlsx": {
           "name": "da-laaneord-efter-sprog_DA.xlsx",
           "size": 9014
+        }
+      }
+    },
+    {
+      "id": "da-latinske-ord-og-vendinger",
+      "name": "Latinske ord og vendinger i dansk",
+      "category": "language",
+      "record_count": 185,
+      "columns": [
+        "udtryk",
+        "betydning",
+        "forbogstav"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Latinske_ord_og_vendinger",
+      "updated": "2026-12",
+      "size": 23670,
+      "files": {
+        "csv": {
+          "name": "da-latinske-ord-og-vendinger_DA.csv",
+          "size": 9175
+        },
+        "xlsx": {
+          "name": "da-latinske-ord-og-vendinger_DA.xlsx",
+          "size": 13813
         }
       }
     },
