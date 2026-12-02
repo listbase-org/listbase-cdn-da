@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-02T02:16:38.703Z",
-  "total_datasets": 545,
-  "total_records": 248178,
+  "generated": "2026-12-02T02:16:47.423Z",
+  "total_datasets": 546,
+  "total_records": 248197,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -4941,6 +4941,30 @@
         "xlsx": {
           "name": "da-nato-stavealfabet_DA.xlsx",
           "size": 8117
+        }
+      }
+    },
+    {
+      "id": "da-skibstypeforkortelser",
+      "name": "Danske skibstypeforkortelser",
+      "category": "language",
+      "record_count": 19,
+      "columns": [
+        "forkortelse",
+        "betegnelse",
+        "forklaring"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Skibstypeforkortelse",
+      "updated": "2026-12",
+      "size": 5758,
+      "files": {
+        "csv": {
+          "name": "da-skibstypeforkortelser_DA.csv",
+          "size": 2771
+        },
+        "xlsx": {
+          "name": "da-skibstypeforkortelser_DA.xlsx",
+          "size": 8286
         }
       }
     },

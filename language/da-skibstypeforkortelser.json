@@ -1,0 +1,136 @@
+{
+  "id": "da-skibstypeforkortelser",
+  "name": "Danske skibstypeforkortelser",
+  "title": "Danske skibstypeforkortelser",
+  "description": "Forkortelser for skibstyper brugt i danske skibsregistre og søfartslitteratur (fx Bk. = bark, M/S = motorskib) med betegnelse, forklaring og ordets oprindelse. Kilde: dansk Wikipedia.",
+  "category": "language",
+  "source": "https://da.wikipedia.org/wiki/Skibstypeforkortelse",
+  "source_url": "https://da.wikipedia.org/wiki/Skibstypeforkortelse",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "forkortelse",
+      "label": "Forkortelse",
+      "type": "string"
+    },
+    {
+      "key": "betegnelse",
+      "label": "Betegnelse",
+      "type": "string"
+    },
+    {
+      "key": "forklaring",
+      "label": "Forklaring",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "forkortelse": "Bk.",
+      "betegnelse": "Bark",
+      "forklaring": "sejlskib med én skonnertrigget mast agter og mindst to fuldriggede master foran OPRINDELSE: oldnordisk börkr, tysk Borke"
+    },
+    {
+      "forkortelse": "Bg.",
+      "betegnelse": "Brig",
+      "forklaring": "sejlskib med to fuldriggede master OPRINDELSE: fra engelsk brig, afkortning af brigantine"
+    },
+    {
+      "forkortelse": "Brg.",
+      "betegnelse": "Brigantine",
+      "forklaring": "sejlskib med én fuldrigget mast forrest og én skonnertrigget mast bagved OPRINDELSE: fra fransk brigantine fra italiensk brigantino 'sørøverskib'"
+    },
+    {
+      "forkortelse": "Ev.",
+      "betegnelse": "Evert",
+      "forklaring": "lille fladbundet sejlskib der tidligere var udbredt i kystområder ved Nordsøen i Nederlandene, Tyskland og Sønderjylland OPRINDELSE: fra middelnedertysk ever, vist oprindelig 'enmandsbåd'"
+    },
+    {
+      "forkortelse": "F.",
+      "betegnelse": "Fyrskib",
+      "forklaring": "Forankret skib der fungerer som fyr ved et rev el.lign."
+    },
+    {
+      "forkortelse": "Ff.",
+      "betegnelse": "Fiskerfartøj",
+      "forklaring": "fartøj der er indrettet til erhvervsfiskeri, fx en trawler eller fiskekutter"
+    },
+    {
+      "forkortelse": "Gl",
+      "betegnelse": "Galease",
+      "forklaring": "mindre, tomastet sejlskib der er gaffelrigget og har den laveste mast placeret bagest en krydsning mellem galeonen og galejen OPRINDELSE: fra fransk galéace fra italiensk galeazza; 'stor galej '"
+    },
+    {
+      "forkortelse": "Hf",
+      "betegnelse": "Hurtigfærge",
+      "forklaring": "færge der er bygget til at sejle væsentlig hurtigere end en almindelig færge OPRINDELSE: kendt fra 1962; typisk katamaranfærger"
+    },
+    {
+      "forkortelse": "Jt.",
+      "betegnelse": "Jagt",
+      "forklaring": "mindre, enmastet sejlskib med bred agterende, storsejl og to eller tre forsejl OPRINDELSE: fra nederlandsk jacht."
+    },
+    {
+      "forkortelse": "K.",
+      "betegnelse": "Kobberforhude",
+      "forklaring": "forsyne et træskib med en beskyttende beklædning af kobberplader under vandlinjen"
+    },
+    {
+      "forkortelse": "Kf.",
+      "betegnelse": "Kuf",
+      "forklaring": "mindre, tomastet sejlskib med fladbundet skrog og runde, fyldige stævne, især brugt til flodsejlads i Nederlandene og Tyskland OPRINDELSE: fra nedertysk kof, kuf, afkortning af koffardi af middelnedertysk kopvart, dannet af kop 'køb' og vart 'færd'"
+    },
+    {
+      "forkortelse": "Kt.",
+      "betegnelse": "Kutter",
+      "forklaring": "mindre, enmastet gaffel - eller bermudarigget sejlbåd eller -skib med mindst to forsejl OPRINDELSE: fra engelsk cutter, af cut 'skære' (gennem bølgerne)"
+    },
+    {
+      "forkortelse": "Lgt.",
+      "betegnelse": "Lægter",
+      "forklaring": "pram der transporterer sit gods oven på dækket, og som evt. er forsynet med en kran OPRINDELSE: fra nedertysk lichter, af lichten 'løfte, hæve' (et skib fri af en grund)"
+    },
+    {
+      "forkortelse": "M/F",
+      "betegnelse": "MotorFærge",
+      "forklaring": "færge med forbrændingsmotor(er) som fremdrivningsmiddel"
+    },
+    {
+      "forkortelse": "M/S",
+      "betegnelse": "MotorSkib",
+      "forklaring": "(større) skib der drives frem ved motorkraft (fremdrivningsmotor)"
+    },
+    {
+      "forkortelse": "Sk",
+      "betegnelse": "Skonnert",
+      "forklaring": "sejlskib med mindst to skonnertriggede master, hvoraf den højeste er placeret næstforrest OPRINDELSE: fra engelsk schooner, i dansk med tilføjet -t, vist af engelsk dialekt scoon 'glide frem over vandfladen'"
+    },
+    {
+      "forkortelse": "Skt",
+      "betegnelse": "Skûtsje",
+      "forklaring": "frisisk sejlskib af typen Tjalk"
+    },
+    {
+      "forkortelse": "Tj",
+      "betegnelse": "Tjalk",
+      "forklaring": "mindre, enmastet sejlskib med fyldigt, fladbundet skrog og sværd (som køl) på siden OPRINDELSE: fra frisisk tjalk, måske beslægtet med oldnordisk kjóll 'fartøj'"
+    },
+    {
+      "forkortelse": "M/tr",
+      "betegnelse": "Trawler",
+      "forklaring": "skib der bruges til erhvervsfiskeri med trawl"
+    }
+  ],
+  "meta": {
+    "title": "Danske skibstypeforkortelser - Free Download",
+    "description": "Forkortelser for skibstyper brugt i danske skibsregistre og søfartslitteratur (fx Bk. = bark, M/S = motorskib) med betegnelse, forklaring og ordets oprindelse. Kilde: dansk Wikipedia. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske skibstypeforkortelser | ListBase",
+    "seo_description": "Download Danske skibstypeforkortelser — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Skibstypeforkortelse"
+    ]
+  }
+}
