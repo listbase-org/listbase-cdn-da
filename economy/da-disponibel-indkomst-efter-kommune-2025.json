@@ -1,0 +1,634 @@
+{
+  "id": "da-disponibel-indkomst-efter-kommune-2025",
+  "name": "Gennemsnitlig disponibel indkomst efter kommune (2025)",
+  "title": "Gennemsnitlig disponibel indkomst efter kommune (2025)",
+  "description": "Gennemsnitlig disponibel indkomst pr. person (15 år og derover) i kroner i hver dansk kommune i 2025 sammenlignet med 2015, inkl. procentvis ændring (nominelt). Kilde: Danmarks Statistik, tabel LABY06.",
+  "category": "economy",
+  "source": "https://www.statistikbanken.dk/LABY06",
+  "source_url": "https://www.statistikbanken.dk/LABY06",
+  "updated": "2026-12",
+  "record_count": 98,
+  "columns": [
+    {
+      "key": "kommune",
+      "label": "Kommune",
+      "type": "string"
+    },
+    {
+      "key": "disponibel_indkomst_2025_kr",
+      "label": "Disponibel Indkomst 2025 Kr",
+      "type": "number"
+    },
+    {
+      "key": "disponibel_indkomst_2015_kr",
+      "label": "Disponibel Indkomst 2015 Kr",
+      "type": "number"
+    },
+    {
+      "key": "aendring_2015_2025_pct",
+      "label": "Aendring 2015 2025 Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kommune": "Gentofte",
+      "disponibel_indkomst_2025_kr": 579220,
+      "disponibel_indkomst_2015_kr": 425302,
+      "aendring_2015_2025_pct": 36.2
+    },
+    {
+      "kommune": "Rudersdal",
+      "disponibel_indkomst_2025_kr": 531418,
+      "disponibel_indkomst_2015_kr": 379354,
+      "aendring_2015_2025_pct": 40.1
+    },
+    {
+      "kommune": "Hørsholm",
+      "disponibel_indkomst_2025_kr": 464859,
+      "disponibel_indkomst_2015_kr": 354864,
+      "aendring_2015_2025_pct": 31
+    },
+    {
+      "kommune": "Lyngby-Taarbæk",
+      "disponibel_indkomst_2025_kr": 415128,
+      "disponibel_indkomst_2015_kr": 321890,
+      "aendring_2015_2025_pct": 29
+    },
+    {
+      "kommune": "Dragør",
+      "disponibel_indkomst_2025_kr": 400436,
+      "disponibel_indkomst_2015_kr": 289465,
+      "aendring_2015_2025_pct": 38.3
+    },
+    {
+      "kommune": "Furesø",
+      "disponibel_indkomst_2025_kr": 391606,
+      "disponibel_indkomst_2015_kr": 285128,
+      "aendring_2015_2025_pct": 37.3
+    },
+    {
+      "kommune": "Allerød",
+      "disponibel_indkomst_2025_kr": 379626,
+      "disponibel_indkomst_2015_kr": 288485,
+      "aendring_2015_2025_pct": 31.6
+    },
+    {
+      "kommune": "Vejen",
+      "disponibel_indkomst_2025_kr": 369959,
+      "disponibel_indkomst_2015_kr": 203630,
+      "aendring_2015_2025_pct": 81.7
+    },
+    {
+      "kommune": "Kerteminde",
+      "disponibel_indkomst_2025_kr": 366867,
+      "disponibel_indkomst_2015_kr": 208480,
+      "aendring_2015_2025_pct": 76
+    },
+    {
+      "kommune": "Frederiksberg",
+      "disponibel_indkomst_2025_kr": 355651,
+      "disponibel_indkomst_2015_kr": 252988,
+      "aendring_2015_2025_pct": 40.6
+    },
+    {
+      "kommune": "Solrød",
+      "disponibel_indkomst_2025_kr": 353651,
+      "disponibel_indkomst_2015_kr": 263333,
+      "aendring_2015_2025_pct": 34.3
+    },
+    {
+      "kommune": "Fredensborg",
+      "disponibel_indkomst_2025_kr": 350106,
+      "disponibel_indkomst_2015_kr": 268065,
+      "aendring_2015_2025_pct": 30.6
+    },
+    {
+      "kommune": "Egedal",
+      "disponibel_indkomst_2025_kr": 335425,
+      "disponibel_indkomst_2015_kr": 256199,
+      "aendring_2015_2025_pct": 30.9
+    },
+    {
+      "kommune": "Roskilde",
+      "disponibel_indkomst_2025_kr": 335331,
+      "disponibel_indkomst_2015_kr": 242144,
+      "aendring_2015_2025_pct": 38.5
+    },
+    {
+      "kommune": "Hillerød",
+      "disponibel_indkomst_2025_kr": 332738,
+      "disponibel_indkomst_2015_kr": 251272,
+      "aendring_2015_2025_pct": 32.4
+    },
+    {
+      "kommune": "Helsingør",
+      "disponibel_indkomst_2025_kr": 325935,
+      "disponibel_indkomst_2015_kr": 239974,
+      "aendring_2015_2025_pct": 35.8
+    },
+    {
+      "kommune": "Gladsaxe",
+      "disponibel_indkomst_2025_kr": 323649,
+      "disponibel_indkomst_2015_kr": 235249,
+      "aendring_2015_2025_pct": 37.6
+    },
+    {
+      "kommune": "Skanderborg",
+      "disponibel_indkomst_2025_kr": 322211,
+      "disponibel_indkomst_2015_kr": 241806,
+      "aendring_2015_2025_pct": 33.3
+    },
+    {
+      "kommune": "Greve",
+      "disponibel_indkomst_2025_kr": 322055,
+      "disponibel_indkomst_2015_kr": 242508,
+      "aendring_2015_2025_pct": 32.8
+    },
+    {
+      "kommune": "Lejre",
+      "disponibel_indkomst_2025_kr": 317242,
+      "disponibel_indkomst_2015_kr": 238443,
+      "aendring_2015_2025_pct": 33
+    },
+    {
+      "kommune": "Tårnby",
+      "disponibel_indkomst_2025_kr": 315790,
+      "disponibel_indkomst_2015_kr": 227877,
+      "aendring_2015_2025_pct": 38.6
+    },
+    {
+      "kommune": "København",
+      "disponibel_indkomst_2025_kr": 309506,
+      "disponibel_indkomst_2015_kr": 209991,
+      "aendring_2015_2025_pct": 47.4
+    },
+    {
+      "kommune": "Vallensbæk",
+      "disponibel_indkomst_2025_kr": 308898,
+      "disponibel_indkomst_2015_kr": 246651,
+      "aendring_2015_2025_pct": 25.2
+    },
+    {
+      "kommune": "Rebild",
+      "disponibel_indkomst_2025_kr": 308823,
+      "disponibel_indkomst_2015_kr": 218859,
+      "aendring_2015_2025_pct": 41.1
+    },
+    {
+      "kommune": "Gribskov",
+      "disponibel_indkomst_2025_kr": 305128,
+      "disponibel_indkomst_2015_kr": 232054,
+      "aendring_2015_2025_pct": 31.5
+    },
+    {
+      "kommune": "Vejle",
+      "disponibel_indkomst_2025_kr": 304757,
+      "disponibel_indkomst_2015_kr": 223679,
+      "aendring_2015_2025_pct": 36.2
+    },
+    {
+      "kommune": "Silkeborg",
+      "disponibel_indkomst_2025_kr": 304691,
+      "disponibel_indkomst_2015_kr": 223506,
+      "aendring_2015_2025_pct": 36.3
+    },
+    {
+      "kommune": "Køge",
+      "disponibel_indkomst_2025_kr": 303764,
+      "disponibel_indkomst_2015_kr": 221728,
+      "aendring_2015_2025_pct": 37
+    },
+    {
+      "kommune": "Favrskov",
+      "disponibel_indkomst_2025_kr": 299039,
+      "disponibel_indkomst_2015_kr": 224587,
+      "aendring_2015_2025_pct": 33.2
+    },
+    {
+      "kommune": "Ballerup",
+      "disponibel_indkomst_2025_kr": 298870,
+      "disponibel_indkomst_2015_kr": 223323,
+      "aendring_2015_2025_pct": 33.8
+    },
+    {
+      "kommune": "Billund",
+      "disponibel_indkomst_2025_kr": 298386,
+      "disponibel_indkomst_2015_kr": 212304,
+      "aendring_2015_2025_pct": 40.5
+    },
+    {
+      "kommune": "Herlev",
+      "disponibel_indkomst_2025_kr": 298141,
+      "disponibel_indkomst_2015_kr": 220790,
+      "aendring_2015_2025_pct": 35
+    },
+    {
+      "kommune": "Hvidovre",
+      "disponibel_indkomst_2025_kr": 297383,
+      "disponibel_indkomst_2015_kr": 213854,
+      "aendring_2015_2025_pct": 39.1
+    },
+    {
+      "kommune": "Middelfart",
+      "disponibel_indkomst_2025_kr": 295916,
+      "disponibel_indkomst_2015_kr": 221205,
+      "aendring_2015_2025_pct": 33.8
+    },
+    {
+      "kommune": "Rødovre",
+      "disponibel_indkomst_2025_kr": 294665,
+      "disponibel_indkomst_2015_kr": 216505,
+      "aendring_2015_2025_pct": 36.1
+    },
+    {
+      "kommune": "Frederikssund",
+      "disponibel_indkomst_2025_kr": 293230,
+      "disponibel_indkomst_2015_kr": 227244,
+      "aendring_2015_2025_pct": 29
+    },
+    {
+      "kommune": "Aarhus",
+      "disponibel_indkomst_2025_kr": 292650,
+      "disponibel_indkomst_2015_kr": 220011,
+      "aendring_2015_2025_pct": 33
+    },
+    {
+      "kommune": "Glostrup",
+      "disponibel_indkomst_2025_kr": 291567,
+      "disponibel_indkomst_2015_kr": 219926,
+      "aendring_2015_2025_pct": 32.6
+    },
+    {
+      "kommune": "Stevns",
+      "disponibel_indkomst_2025_kr": 289735,
+      "disponibel_indkomst_2015_kr": 217194,
+      "aendring_2015_2025_pct": 33.4
+    },
+    {
+      "kommune": "Hedensted",
+      "disponibel_indkomst_2025_kr": 289353,
+      "disponibel_indkomst_2015_kr": 218083,
+      "aendring_2015_2025_pct": 32.7
+    },
+    {
+      "kommune": "Holbæk",
+      "disponibel_indkomst_2025_kr": 289250,
+      "disponibel_indkomst_2015_kr": 217027,
+      "aendring_2015_2025_pct": 33.3
+    },
+    {
+      "kommune": "Kolding",
+      "disponibel_indkomst_2025_kr": 288404,
+      "disponibel_indkomst_2015_kr": 216806,
+      "aendring_2015_2025_pct": 33
+    },
+    {
+      "kommune": "Sorø",
+      "disponibel_indkomst_2025_kr": 287751,
+      "disponibel_indkomst_2015_kr": 216561,
+      "aendring_2015_2025_pct": 32.9
+    },
+    {
+      "kommune": "Kalundborg",
+      "disponibel_indkomst_2025_kr": 287548,
+      "disponibel_indkomst_2015_kr": 211370,
+      "aendring_2015_2025_pct": 36
+    },
+    {
+      "kommune": "Odder",
+      "disponibel_indkomst_2025_kr": 286838,
+      "disponibel_indkomst_2015_kr": 222963,
+      "aendring_2015_2025_pct": 28.6
+    },
+    {
+      "kommune": "Herning",
+      "disponibel_indkomst_2025_kr": 286531,
+      "disponibel_indkomst_2015_kr": 211934,
+      "aendring_2015_2025_pct": 35.2
+    },
+    {
+      "kommune": "Ringsted",
+      "disponibel_indkomst_2025_kr": 284970,
+      "disponibel_indkomst_2015_kr": 214485,
+      "aendring_2015_2025_pct": 32.9
+    },
+    {
+      "kommune": "Esbjerg",
+      "disponibel_indkomst_2025_kr": 283816,
+      "disponibel_indkomst_2015_kr": 210319,
+      "aendring_2015_2025_pct": 34.9
+    },
+    {
+      "kommune": "Ringkøbing-Skjern",
+      "disponibel_indkomst_2025_kr": 283528,
+      "disponibel_indkomst_2015_kr": 207635,
+      "aendring_2015_2025_pct": 36.6
+    },
+    {
+      "kommune": "Syddjurs",
+      "disponibel_indkomst_2025_kr": 283525,
+      "disponibel_indkomst_2015_kr": 216081,
+      "aendring_2015_2025_pct": 31.2
+    },
+    {
+      "kommune": "Fanø",
+      "disponibel_indkomst_2025_kr": 283409,
+      "disponibel_indkomst_2015_kr": 233539,
+      "aendring_2015_2025_pct": 21.4
+    },
+    {
+      "kommune": "Horsens",
+      "disponibel_indkomst_2025_kr": 281979,
+      "disponibel_indkomst_2015_kr": 212286,
+      "aendring_2015_2025_pct": 32.8
+    },
+    {
+      "kommune": "Høje-Taastrup",
+      "disponibel_indkomst_2025_kr": 281671,
+      "disponibel_indkomst_2015_kr": 212484,
+      "aendring_2015_2025_pct": 32.6
+    },
+    {
+      "kommune": "Viborg",
+      "disponibel_indkomst_2025_kr": 281556,
+      "disponibel_indkomst_2015_kr": 212065,
+      "aendring_2015_2025_pct": 32.8
+    },
+    {
+      "kommune": "Varde",
+      "disponibel_indkomst_2025_kr": 280529,
+      "disponibel_indkomst_2015_kr": 205141,
+      "aendring_2015_2025_pct": 36.7
+    },
+    {
+      "kommune": "Halsnæs",
+      "disponibel_indkomst_2025_kr": 279935,
+      "disponibel_indkomst_2015_kr": 210450,
+      "aendring_2015_2025_pct": 33
+    },
+    {
+      "kommune": "Lemvig",
+      "disponibel_indkomst_2025_kr": 279375,
+      "disponibel_indkomst_2015_kr": 208170,
+      "aendring_2015_2025_pct": 34.2
+    },
+    {
+      "kommune": "Holstebro",
+      "disponibel_indkomst_2025_kr": 279086,
+      "disponibel_indkomst_2015_kr": 212478,
+      "aendring_2015_2025_pct": 31.3
+    },
+    {
+      "kommune": "Aalborg",
+      "disponibel_indkomst_2025_kr": 278478,
+      "disponibel_indkomst_2015_kr": 203080,
+      "aendring_2015_2025_pct": 37.1
+    },
+    {
+      "kommune": "Fredericia",
+      "disponibel_indkomst_2025_kr": 277821,
+      "disponibel_indkomst_2015_kr": 209082,
+      "aendring_2015_2025_pct": 32.9
+    },
+    {
+      "kommune": "Svendborg",
+      "disponibel_indkomst_2025_kr": 276725,
+      "disponibel_indkomst_2015_kr": 207099,
+      "aendring_2015_2025_pct": 33.6
+    },
+    {
+      "kommune": "Ikast-Brande",
+      "disponibel_indkomst_2025_kr": 276606,
+      "disponibel_indkomst_2015_kr": 207661,
+      "aendring_2015_2025_pct": 33.2
+    },
+    {
+      "kommune": "Mariagerfjord",
+      "disponibel_indkomst_2025_kr": 276487,
+      "disponibel_indkomst_2015_kr": 200465,
+      "aendring_2015_2025_pct": 37.9
+    },
+    {
+      "kommune": "Næstved",
+      "disponibel_indkomst_2025_kr": 275165,
+      "disponibel_indkomst_2015_kr": 210156,
+      "aendring_2015_2025_pct": 30.9
+    },
+    {
+      "kommune": "Vesthimmerlands",
+      "disponibel_indkomst_2025_kr": 274524,
+      "disponibel_indkomst_2015_kr": 192756,
+      "aendring_2015_2025_pct": 42.4
+    },
+    {
+      "kommune": "Skive",
+      "disponibel_indkomst_2025_kr": 273646,
+      "disponibel_indkomst_2015_kr": 200114,
+      "aendring_2015_2025_pct": 36.7
+    },
+    {
+      "kommune": "Faxe",
+      "disponibel_indkomst_2025_kr": 272248,
+      "disponibel_indkomst_2015_kr": 207107,
+      "aendring_2015_2025_pct": 31.5
+    },
+    {
+      "kommune": "Brønderslev",
+      "disponibel_indkomst_2025_kr": 270460,
+      "disponibel_indkomst_2015_kr": 198125,
+      "aendring_2015_2025_pct": 36.5
+    },
+    {
+      "kommune": "Aabenraa",
+      "disponibel_indkomst_2025_kr": 269751,
+      "disponibel_indkomst_2015_kr": 198437,
+      "aendring_2015_2025_pct": 35.9
+    },
+    {
+      "kommune": "Nyborg",
+      "disponibel_indkomst_2025_kr": 269296,
+      "disponibel_indkomst_2015_kr": 200214,
+      "aendring_2015_2025_pct": 34.5
+    },
+    {
+      "kommune": "Odense",
+      "disponibel_indkomst_2025_kr": 268989,
+      "disponibel_indkomst_2015_kr": 201180,
+      "aendring_2015_2025_pct": 33.7
+    },
+    {
+      "kommune": "Hjørring",
+      "disponibel_indkomst_2025_kr": 268317,
+      "disponibel_indkomst_2015_kr": 201501,
+      "aendring_2015_2025_pct": 33.2
+    },
+    {
+      "kommune": "Jammerbugt",
+      "disponibel_indkomst_2025_kr": 268045,
+      "disponibel_indkomst_2015_kr": 200225,
+      "aendring_2015_2025_pct": 33.9
+    },
+    {
+      "kommune": "Slagelse",
+      "disponibel_indkomst_2025_kr": 267883,
+      "disponibel_indkomst_2015_kr": 202831,
+      "aendring_2015_2025_pct": 32.1
+    },
+    {
+      "kommune": "Samsø",
+      "disponibel_indkomst_2025_kr": 267729,
+      "disponibel_indkomst_2015_kr": 201209,
+      "aendring_2015_2025_pct": 33.1
+    },
+    {
+      "kommune": "Randers",
+      "disponibel_indkomst_2025_kr": 267139,
+      "disponibel_indkomst_2015_kr": 201261,
+      "aendring_2015_2025_pct": 32.7
+    },
+    {
+      "kommune": "Struer",
+      "disponibel_indkomst_2025_kr": 266877,
+      "disponibel_indkomst_2015_kr": 200626,
+      "aendring_2015_2025_pct": 33
+    },
+    {
+      "kommune": "Thisted",
+      "disponibel_indkomst_2025_kr": 266822,
+      "disponibel_indkomst_2015_kr": 199175,
+      "aendring_2015_2025_pct": 34
+    },
+    {
+      "kommune": "Tønder",
+      "disponibel_indkomst_2025_kr": 266593,
+      "disponibel_indkomst_2015_kr": 189550,
+      "aendring_2015_2025_pct": 40.6
+    },
+    {
+      "kommune": "Faaborg-Midtfyn",
+      "disponibel_indkomst_2025_kr": 266311,
+      "disponibel_indkomst_2015_kr": 201163,
+      "aendring_2015_2025_pct": 32.4
+    },
+    {
+      "kommune": "Frederikshavn",
+      "disponibel_indkomst_2025_kr": 266026,
+      "disponibel_indkomst_2015_kr": 201863,
+      "aendring_2015_2025_pct": 31.8
+    },
+    {
+      "kommune": "Nordfyns",
+      "disponibel_indkomst_2025_kr": 265507,
+      "disponibel_indkomst_2015_kr": 199840,
+      "aendring_2015_2025_pct": 32.9
+    },
+    {
+      "kommune": "Sønderborg",
+      "disponibel_indkomst_2025_kr": 265149,
+      "disponibel_indkomst_2015_kr": 199900,
+      "aendring_2015_2025_pct": 32.6
+    },
+    {
+      "kommune": "Haderslev",
+      "disponibel_indkomst_2025_kr": 263490,
+      "disponibel_indkomst_2015_kr": 198173,
+      "aendring_2015_2025_pct": 33
+    },
+    {
+      "kommune": "Vordingborg",
+      "disponibel_indkomst_2025_kr": 263025,
+      "disponibel_indkomst_2015_kr": 200998,
+      "aendring_2015_2025_pct": 30.9
+    },
+    {
+      "kommune": "Brøndby",
+      "disponibel_indkomst_2025_kr": 262979,
+      "disponibel_indkomst_2015_kr": 197052,
+      "aendring_2015_2025_pct": 33.5
+    },
+    {
+      "kommune": "Odsherred",
+      "disponibel_indkomst_2025_kr": 262268,
+      "disponibel_indkomst_2015_kr": 198086,
+      "aendring_2015_2025_pct": 32.4
+    },
+    {
+      "kommune": "Assens",
+      "disponibel_indkomst_2025_kr": 262121,
+      "disponibel_indkomst_2015_kr": 199676,
+      "aendring_2015_2025_pct": 31.3
+    },
+    {
+      "kommune": "Morsø",
+      "disponibel_indkomst_2025_kr": 261913,
+      "disponibel_indkomst_2015_kr": 190725,
+      "aendring_2015_2025_pct": 37.3
+    },
+    {
+      "kommune": "Norddjurs",
+      "disponibel_indkomst_2025_kr": 261734,
+      "disponibel_indkomst_2015_kr": 195317,
+      "aendring_2015_2025_pct": 34
+    },
+    {
+      "kommune": "Albertslund",
+      "disponibel_indkomst_2025_kr": 258936,
+      "disponibel_indkomst_2015_kr": 196771,
+      "aendring_2015_2025_pct": 31.6
+    },
+    {
+      "kommune": "Ishøj",
+      "disponibel_indkomst_2025_kr": 257845,
+      "disponibel_indkomst_2015_kr": 193760,
+      "aendring_2015_2025_pct": 33.1
+    },
+    {
+      "kommune": "Bornholm",
+      "disponibel_indkomst_2025_kr": 257289,
+      "disponibel_indkomst_2015_kr": 189477,
+      "aendring_2015_2025_pct": 35.8
+    },
+    {
+      "kommune": "Guldborgsund",
+      "disponibel_indkomst_2025_kr": 256173,
+      "disponibel_indkomst_2015_kr": 193790,
+      "aendring_2015_2025_pct": 32.2
+    },
+    {
+      "kommune": "Læsø",
+      "disponibel_indkomst_2025_kr": 251654,
+      "disponibel_indkomst_2015_kr": 188907,
+      "aendring_2015_2025_pct": 33.2
+    },
+    {
+      "kommune": "Lolland",
+      "disponibel_indkomst_2025_kr": 245518,
+      "disponibel_indkomst_2015_kr": 184575,
+      "aendring_2015_2025_pct": 33
+    },
+    {
+      "kommune": "Ærø",
+      "disponibel_indkomst_2025_kr": 245030,
+      "disponibel_indkomst_2015_kr": 188887,
+      "aendring_2015_2025_pct": 29.7
+    },
+    {
+      "kommune": "Langeland",
+      "disponibel_indkomst_2025_kr": 239684,
+      "disponibel_indkomst_2015_kr": 179988,
+      "aendring_2015_2025_pct": 33.2
+    }
+  ],
+  "meta": {
+    "title": "Gennemsnitlig disponibel indkomst efter kommune (2025) - Free Download",
+    "description": "Gennemsnitlig disponibel indkomst pr. person (15 år og derover) i kroner i hver dansk kommune i 2025 sammenlignet med 2015, inkl. procentvis ændring (nominelt). Kilde: Danmarks Statistik, tabel LABY06. Contains 98 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gennemsnitlig disponibel indkomst efter kommune (2025) | ListBase",
+    "seo_description": "Download Gennemsnitlig disponibel indkomst efter kommune (2025) — 98 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 98 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/LABY06"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-02T02:16:47.423Z",
-  "total_datasets": 546,
-  "total_records": 248197,
+  "generated": "2026-12-03T02:14:59.019Z",
+  "total_datasets": 547,
+  "total_records": 248295,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -1642,6 +1642,31 @@
         "xlsx": {
           "name": "da-bnp-og-oekonomisk-vaekst_DA.xlsx",
           "size": 8580
+        }
+      }
+    },
+    {
+      "id": "da-disponibel-indkomst-efter-kommune-2025",
+      "name": "Gennemsnitlig disponibel indkomst efter kommune (2025)",
+      "category": "economy",
+      "record_count": 98,
+      "columns": [
+        "kommune",
+        "disponibel_indkomst_2025_kr",
+        "disponibel_indkomst_2015_kr",
+        "aendring_2015_2025_pct"
+      ],
+      "source": "https://www.statistikbanken.dk/LABY06",
+      "updated": "2026-12",
+      "size": 18467,
+      "files": {
+        "csv": {
+          "name": "da-disponibel-indkomst-efter-kommune-2025_DA.csv",
+          "size": 3624
+        },
+        "xlsx": {
+          "name": "da-disponibel-indkomst-efter-kommune-2025_DA.xlsx",
+          "size": 10065
         }
       }
     },
