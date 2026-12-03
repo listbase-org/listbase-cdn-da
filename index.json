@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-03T02:14:59.019Z",
-  "total_datasets": 547,
-  "total_records": 248295,
+  "generated": "2026-12-03T02:15:07.662Z",
+  "total_datasets": 548,
+  "total_records": 248389,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -4288,6 +4288,31 @@
         "xlsx": {
           "name": "da-materialister_DA.xlsx",
           "size": 17228
+        }
+      }
+    },
+    {
+      "id": "da-middellevetid-efter-kommune-2021-2025",
+      "name": "Middellevetid efter kommune (2021–2025)",
+      "category": "health",
+      "record_count": 94,
+      "columns": [
+        "kommune",
+        "middellevetid_i_alt",
+        "middellevetid_maend",
+        "middellevetid_kvinder"
+      ],
+      "source": "https://www.statistikbanken.dk/HISBK",
+      "updated": "2026-12",
+      "size": 15757,
+      "files": {
+        "csv": {
+          "name": "da-middellevetid-efter-kommune-2021-2025_DA.csv",
+          "size": 3081
+        },
+        "xlsx": {
+          "name": "da-middellevetid-efter-kommune-2021-2025_DA.xlsx",
+          "size": 9290
         }
       }
     },

@@ -1,0 +1,610 @@
+{
+  "id": "da-middellevetid-efter-kommune-2021-2025",
+  "name": "Middellevetid efter kommune (2021–2025)",
+  "title": "Middellevetid efter kommune (2021–2025)",
+  "description": "Forventet middellevetid for 0-årige i hver af Danmarks kommuner for perioden 2021–2025, i alt og fordelt på mænd og kvinder (år). Små økommuner uden offentliggjorte tal er udeladt. Kilde: Danmarks Statistik, tabel HISBK.",
+  "category": "health",
+  "source": "https://www.statistikbanken.dk/HISBK",
+  "source_url": "https://www.statistikbanken.dk/HISBK",
+  "updated": "2026-12",
+  "record_count": 94,
+  "columns": [
+    {
+      "key": "kommune",
+      "label": "Kommune",
+      "type": "string"
+    },
+    {
+      "key": "middellevetid_i_alt",
+      "label": "Middellevetid I Alt",
+      "type": "number"
+    },
+    {
+      "key": "middellevetid_maend",
+      "label": "Middellevetid Maend",
+      "type": "number"
+    },
+    {
+      "key": "middellevetid_kvinder",
+      "label": "Middellevetid Kvinder",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kommune": "Gentofte",
+      "middellevetid_i_alt": 84.1,
+      "middellevetid_maend": 82.1,
+      "middellevetid_kvinder": 85.7
+    },
+    {
+      "kommune": "Lyngby-Taarbæk",
+      "middellevetid_i_alt": 84.1,
+      "middellevetid_maend": 82.1,
+      "middellevetid_kvinder": 85.8
+    },
+    {
+      "kommune": "Allerød",
+      "middellevetid_i_alt": 83.9,
+      "middellevetid_maend": 82.8,
+      "middellevetid_kvinder": 84.9
+    },
+    {
+      "kommune": "Rudersdal",
+      "middellevetid_i_alt": 83.9,
+      "middellevetid_maend": 82.2,
+      "middellevetid_kvinder": 85.5
+    },
+    {
+      "kommune": "Hørsholm",
+      "middellevetid_i_alt": 83.6,
+      "middellevetid_maend": 81.4,
+      "middellevetid_kvinder": 85.6
+    },
+    {
+      "kommune": "Dragør",
+      "middellevetid_i_alt": 83.5,
+      "middellevetid_maend": 81.8,
+      "middellevetid_kvinder": 85.1
+    },
+    {
+      "kommune": "Odder",
+      "middellevetid_i_alt": 83.5,
+      "middellevetid_maend": 81.9,
+      "middellevetid_kvinder": 85
+    },
+    {
+      "kommune": "Solrød",
+      "middellevetid_i_alt": 83.3,
+      "middellevetid_maend": 81.5,
+      "middellevetid_kvinder": 85.2
+    },
+    {
+      "kommune": "Furesø",
+      "middellevetid_i_alt": 83.2,
+      "middellevetid_maend": 81.6,
+      "middellevetid_kvinder": 84.8
+    },
+    {
+      "kommune": "Vallensbæk",
+      "middellevetid_i_alt": 83.1,
+      "middellevetid_maend": 81.2,
+      "middellevetid_kvinder": 85
+    },
+    {
+      "kommune": "Lejre",
+      "middellevetid_i_alt": 83.1,
+      "middellevetid_maend": 82,
+      "middellevetid_kvinder": 84.1
+    },
+    {
+      "kommune": "Egedal",
+      "middellevetid_i_alt": 83,
+      "middellevetid_maend": 81.5,
+      "middellevetid_kvinder": 84.5
+    },
+    {
+      "kommune": "Skanderborg",
+      "middellevetid_i_alt": 83,
+      "middellevetid_maend": 81.5,
+      "middellevetid_kvinder": 84.6
+    },
+    {
+      "kommune": "Frederiksberg",
+      "middellevetid_i_alt": 82.6,
+      "middellevetid_maend": 80.7,
+      "middellevetid_kvinder": 84.1
+    },
+    {
+      "kommune": "Kerteminde",
+      "middellevetid_i_alt": 82.6,
+      "middellevetid_maend": 80.7,
+      "middellevetid_kvinder": 84.5
+    },
+    {
+      "kommune": "Favrskov",
+      "middellevetid_i_alt": 82.6,
+      "middellevetid_maend": 81.2,
+      "middellevetid_kvinder": 84.1
+    },
+    {
+      "kommune": "Silkeborg",
+      "middellevetid_i_alt": 82.6,
+      "middellevetid_maend": 81,
+      "middellevetid_kvinder": 84.3
+    },
+    {
+      "kommune": "Hillerød",
+      "middellevetid_i_alt": 82.5,
+      "middellevetid_maend": 80.6,
+      "middellevetid_kvinder": 84.3
+    },
+    {
+      "kommune": "Aarhus",
+      "middellevetid_i_alt": 82.4,
+      "middellevetid_maend": 80.5,
+      "middellevetid_kvinder": 84.2
+    },
+    {
+      "kommune": "Greve",
+      "middellevetid_i_alt": 82.2,
+      "middellevetid_maend": 80.7,
+      "middellevetid_kvinder": 83.8
+    },
+    {
+      "kommune": "Roskilde",
+      "middellevetid_i_alt": 82.2,
+      "middellevetid_maend": 80.6,
+      "middellevetid_kvinder": 83.7
+    },
+    {
+      "kommune": "Billund",
+      "middellevetid_i_alt": 82.2,
+      "middellevetid_maend": 80,
+      "middellevetid_kvinder": 84.6
+    },
+    {
+      "kommune": "Varde",
+      "middellevetid_i_alt": 82.2,
+      "middellevetid_maend": 80.6,
+      "middellevetid_kvinder": 84
+    },
+    {
+      "kommune": "Hedensted",
+      "middellevetid_i_alt": 82.2,
+      "middellevetid_maend": 80.4,
+      "middellevetid_kvinder": 84.1
+    },
+    {
+      "kommune": "Syddjurs",
+      "middellevetid_i_alt": 82.2,
+      "middellevetid_maend": 80.6,
+      "middellevetid_kvinder": 83.9
+    },
+    {
+      "kommune": "Fredensborg",
+      "middellevetid_i_alt": 82.1,
+      "middellevetid_maend": 80.5,
+      "middellevetid_kvinder": 83.6
+    },
+    {
+      "kommune": "Kolding",
+      "middellevetid_i_alt": 82,
+      "middellevetid_maend": 79.9,
+      "middellevetid_kvinder": 84.2
+    },
+    {
+      "kommune": "Vejle",
+      "middellevetid_i_alt": 82,
+      "middellevetid_maend": 80.3,
+      "middellevetid_kvinder": 83.7
+    },
+    {
+      "kommune": "Ringkøbing-Skjern",
+      "middellevetid_i_alt": 82,
+      "middellevetid_maend": 80.2,
+      "middellevetid_kvinder": 83.8
+    },
+    {
+      "kommune": "Viborg",
+      "middellevetid_i_alt": 82,
+      "middellevetid_maend": 80.3,
+      "middellevetid_kvinder": 83.8
+    },
+    {
+      "kommune": "Rebild",
+      "middellevetid_i_alt": 81.9,
+      "middellevetid_maend": 80.4,
+      "middellevetid_kvinder": 83.6
+    },
+    {
+      "kommune": "Gribskov",
+      "middellevetid_i_alt": 81.8,
+      "middellevetid_maend": 80.3,
+      "middellevetid_kvinder": 83.4
+    },
+    {
+      "kommune": "Middelfart",
+      "middellevetid_i_alt": 81.8,
+      "middellevetid_maend": 79.7,
+      "middellevetid_kvinder": 84.1
+    },
+    {
+      "kommune": "Vejen",
+      "middellevetid_i_alt": 81.8,
+      "middellevetid_maend": 80,
+      "middellevetid_kvinder": 83.6
+    },
+    {
+      "kommune": "Herning",
+      "middellevetid_i_alt": 81.8,
+      "middellevetid_maend": 79.8,
+      "middellevetid_kvinder": 83.9
+    },
+    {
+      "kommune": "Høje-Taastrup",
+      "middellevetid_i_alt": 81.7,
+      "middellevetid_maend": 79.7,
+      "middellevetid_kvinder": 83.6
+    },
+    {
+      "kommune": "Sønderborg",
+      "middellevetid_i_alt": 81.7,
+      "middellevetid_maend": 79.9,
+      "middellevetid_kvinder": 83.4
+    },
+    {
+      "kommune": "Holstebro",
+      "middellevetid_i_alt": 81.7,
+      "middellevetid_maend": 79.8,
+      "middellevetid_kvinder": 83.6
+    },
+    {
+      "kommune": "Ikast-Brande",
+      "middellevetid_i_alt": 81.7,
+      "middellevetid_maend": 79.9,
+      "middellevetid_kvinder": 83.5
+    },
+    {
+      "kommune": "Gladsaxe",
+      "middellevetid_i_alt": 81.6,
+      "middellevetid_maend": 79.7,
+      "middellevetid_kvinder": 83.4
+    },
+    {
+      "kommune": "Faaborg-Midtfyn",
+      "middellevetid_i_alt": 81.6,
+      "middellevetid_maend": 79.4,
+      "middellevetid_kvinder": 83.9
+    },
+    {
+      "kommune": "Haderslev",
+      "middellevetid_i_alt": 81.6,
+      "middellevetid_maend": 79.5,
+      "middellevetid_kvinder": 83.9
+    },
+    {
+      "kommune": "Albertslund",
+      "middellevetid_i_alt": 81.5,
+      "middellevetid_maend": 79.7,
+      "middellevetid_kvinder": 83.1
+    },
+    {
+      "kommune": "Odense",
+      "middellevetid_i_alt": 81.5,
+      "middellevetid_maend": 79.3,
+      "middellevetid_kvinder": 83.6
+    },
+    {
+      "kommune": "Aabenraa",
+      "middellevetid_i_alt": 81.5,
+      "middellevetid_maend": 79.7,
+      "middellevetid_kvinder": 83.4
+    },
+    {
+      "kommune": "Horsens",
+      "middellevetid_i_alt": 81.5,
+      "middellevetid_maend": 79.4,
+      "middellevetid_kvinder": 83.7
+    },
+    {
+      "kommune": "Skive",
+      "middellevetid_i_alt": 81.5,
+      "middellevetid_maend": 80.1,
+      "middellevetid_kvinder": 82.9
+    },
+    {
+      "kommune": "Frederikssund",
+      "middellevetid_i_alt": 81.4,
+      "middellevetid_maend": 79.7,
+      "middellevetid_kvinder": 83.1
+    },
+    {
+      "kommune": "Helsingør",
+      "middellevetid_i_alt": 81.4,
+      "middellevetid_maend": 78.9,
+      "middellevetid_kvinder": 83.9
+    },
+    {
+      "kommune": "Ringsted",
+      "middellevetid_i_alt": 81.4,
+      "middellevetid_maend": 79.3,
+      "middellevetid_kvinder": 83.5
+    },
+    {
+      "kommune": "Lemvig",
+      "middellevetid_i_alt": 81.4,
+      "middellevetid_maend": 79.2,
+      "middellevetid_kvinder": 83.9
+    },
+    {
+      "kommune": "Mariagerfjord",
+      "middellevetid_i_alt": 81.4,
+      "middellevetid_maend": 79.3,
+      "middellevetid_kvinder": 83.8
+    },
+    {
+      "kommune": "Rødovre",
+      "middellevetid_i_alt": 81.3,
+      "middellevetid_maend": 79.3,
+      "middellevetid_kvinder": 83.1
+    },
+    {
+      "kommune": "Nyborg",
+      "middellevetid_i_alt": 81.3,
+      "middellevetid_maend": 79.8,
+      "middellevetid_kvinder": 82.8
+    },
+    {
+      "kommune": "Svendborg",
+      "middellevetid_i_alt": 81.3,
+      "middellevetid_maend": 79,
+      "middellevetid_kvinder": 83.7
+    },
+    {
+      "kommune": "Hjørring",
+      "middellevetid_i_alt": 81.3,
+      "middellevetid_maend": 79.3,
+      "middellevetid_kvinder": 83.3
+    },
+    {
+      "kommune": "Jammerbugt",
+      "middellevetid_i_alt": 81.3,
+      "middellevetid_maend": 79.5,
+      "middellevetid_kvinder": 83.2
+    },
+    {
+      "kommune": "Tårnby",
+      "middellevetid_i_alt": 81.2,
+      "middellevetid_maend": 79.3,
+      "middellevetid_kvinder": 83.1
+    },
+    {
+      "kommune": "Ballerup",
+      "middellevetid_i_alt": 81.2,
+      "middellevetid_maend": 79.2,
+      "middellevetid_kvinder": 82.9
+    },
+    {
+      "kommune": "Hvidovre",
+      "middellevetid_i_alt": 81.2,
+      "middellevetid_maend": 79.5,
+      "middellevetid_kvinder": 82.8
+    },
+    {
+      "kommune": "Holbæk",
+      "middellevetid_i_alt": 81.2,
+      "middellevetid_maend": 79,
+      "middellevetid_kvinder": 83.4
+    },
+    {
+      "kommune": "Stevns",
+      "middellevetid_i_alt": 81.2,
+      "middellevetid_maend": 79.3,
+      "middellevetid_kvinder": 83.3
+    },
+    {
+      "kommune": "Nordfyns",
+      "middellevetid_i_alt": 81.2,
+      "middellevetid_maend": 79.5,
+      "middellevetid_kvinder": 82.9
+    },
+    {
+      "kommune": "Fredericia",
+      "middellevetid_i_alt": 81.2,
+      "middellevetid_maend": 79.3,
+      "middellevetid_kvinder": 83.2
+    },
+    {
+      "kommune": "Glostrup",
+      "middellevetid_i_alt": 81.1,
+      "middellevetid_maend": 79,
+      "middellevetid_kvinder": 83
+    },
+    {
+      "kommune": "Køge",
+      "middellevetid_i_alt": 81.1,
+      "middellevetid_maend": 78.9,
+      "middellevetid_kvinder": 83.2
+    },
+    {
+      "kommune": "Faxe",
+      "middellevetid_i_alt": 81.1,
+      "middellevetid_maend": 79.1,
+      "middellevetid_kvinder": 83.1
+    },
+    {
+      "kommune": "Aalborg",
+      "middellevetid_i_alt": 81.1,
+      "middellevetid_maend": 79.3,
+      "middellevetid_kvinder": 82.9
+    },
+    {
+      "kommune": "Langeland",
+      "middellevetid_i_alt": 81,
+      "middellevetid_maend": 79.4,
+      "middellevetid_kvinder": 82.7
+    },
+    {
+      "kommune": "Struer",
+      "middellevetid_i_alt": 81,
+      "middellevetid_maend": 78.8,
+      "middellevetid_kvinder": 83.5
+    },
+    {
+      "kommune": "København",
+      "middellevetid_i_alt": 80.9,
+      "middellevetid_maend": 78.7,
+      "middellevetid_kvinder": 83.1
+    },
+    {
+      "kommune": "Bornholm",
+      "middellevetid_i_alt": 80.9,
+      "middellevetid_maend": 78.6,
+      "middellevetid_kvinder": 83.2
+    },
+    {
+      "kommune": "Norddjurs",
+      "middellevetid_i_alt": 80.9,
+      "middellevetid_maend": 79,
+      "middellevetid_kvinder": 82.9
+    },
+    {
+      "kommune": "Brønderslev",
+      "middellevetid_i_alt": 80.9,
+      "middellevetid_maend": 79.8,
+      "middellevetid_kvinder": 81.9
+    },
+    {
+      "kommune": "Vesthimmerlands",
+      "middellevetid_i_alt": 80.9,
+      "middellevetid_maend": 79.2,
+      "middellevetid_kvinder": 82.8
+    },
+    {
+      "kommune": "Sorø",
+      "middellevetid_i_alt": 80.8,
+      "middellevetid_maend": 78.8,
+      "middellevetid_kvinder": 83
+    },
+    {
+      "kommune": "Assens",
+      "middellevetid_i_alt": 80.8,
+      "middellevetid_maend": 79.4,
+      "middellevetid_kvinder": 82.2
+    },
+    {
+      "kommune": "Esbjerg",
+      "middellevetid_i_alt": 80.8,
+      "middellevetid_maend": 79.1,
+      "middellevetid_kvinder": 82.6
+    },
+    {
+      "kommune": "Randers",
+      "middellevetid_i_alt": 80.8,
+      "middellevetid_maend": 78.5,
+      "middellevetid_kvinder": 83.1
+    },
+    {
+      "kommune": "Næstved",
+      "middellevetid_i_alt": 80.7,
+      "middellevetid_maend": 78.9,
+      "middellevetid_kvinder": 82.5
+    },
+    {
+      "kommune": "Frederikshavn",
+      "middellevetid_i_alt": 80.7,
+      "middellevetid_maend": 78.8,
+      "middellevetid_kvinder": 82.7
+    },
+    {
+      "kommune": "Thisted",
+      "middellevetid_i_alt": 80.7,
+      "middellevetid_maend": 78.7,
+      "middellevetid_kvinder": 82.8
+    },
+    {
+      "kommune": "Halsnæs",
+      "middellevetid_i_alt": 80.6,
+      "middellevetid_maend": 78.7,
+      "middellevetid_kvinder": 82.7
+    },
+    {
+      "kommune": "Tønder",
+      "middellevetid_i_alt": 80.6,
+      "middellevetid_maend": 78.6,
+      "middellevetid_kvinder": 82.6
+    },
+    {
+      "kommune": "Morsø",
+      "middellevetid_i_alt": 80.6,
+      "middellevetid_maend": 79,
+      "middellevetid_kvinder": 82.4
+    },
+    {
+      "kommune": "Herlev",
+      "middellevetid_i_alt": 80.5,
+      "middellevetid_maend": 78.8,
+      "middellevetid_kvinder": 82.1
+    },
+    {
+      "kommune": "Slagelse",
+      "middellevetid_i_alt": 80.5,
+      "middellevetid_maend": 78.5,
+      "middellevetid_kvinder": 82.6
+    },
+    {
+      "kommune": "Brøndby",
+      "middellevetid_i_alt": 80.4,
+      "middellevetid_maend": 79.4,
+      "middellevetid_kvinder": 81.4
+    },
+    {
+      "kommune": "Odsherred",
+      "middellevetid_i_alt": 80.4,
+      "middellevetid_maend": 78.3,
+      "middellevetid_kvinder": 82.6
+    },
+    {
+      "kommune": "Kalundborg",
+      "middellevetid_i_alt": 80.3,
+      "middellevetid_maend": 78.6,
+      "middellevetid_kvinder": 82.1
+    },
+    {
+      "kommune": "Vordingborg",
+      "middellevetid_i_alt": 79.9,
+      "middellevetid_maend": 77.9,
+      "middellevetid_kvinder": 82.2
+    },
+    {
+      "kommune": "Ishøj",
+      "middellevetid_i_alt": 79.7,
+      "middellevetid_maend": 78,
+      "middellevetid_kvinder": 81.4
+    },
+    {
+      "kommune": "Guldborgsund",
+      "middellevetid_i_alt": 79.4,
+      "middellevetid_maend": 77.2,
+      "middellevetid_kvinder": 81.7
+    },
+    {
+      "kommune": "Lolland",
+      "middellevetid_i_alt": 78.6,
+      "middellevetid_maend": 76,
+      "middellevetid_kvinder": 81.5
+    }
+  ],
+  "meta": {
+    "title": "Middellevetid efter kommune (2021–2025) - Free Download",
+    "description": "Forventet middellevetid for 0-årige i hver af Danmarks kommuner for perioden 2021–2025, i alt og fordelt på mænd og kvinder (år). Små økommuner uden offentliggjorte tal er udeladt. Kilde: Danmarks Statistik, tabel HISBK. Contains 94 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Middellevetid efter kommune (2021–2025) | ListBase",
+    "seo_description": "Download Middellevetid efter kommune (2021–2025) — 94 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 94 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/HISBK"
+    ]
+  }
+}
