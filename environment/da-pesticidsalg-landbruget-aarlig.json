@@ -1,0 +1,457 @@
+{
+  "id": "da-pesticidsalg-landbruget-aarlig",
+  "name": "Salg af pesticider til landbruget i Danmark (1981–2024)",
+  "title": "Salg af pesticider til landbruget i Danmark (1981–2024)",
+  "description": "Årligt salg af pesticider til landbrugets planteavl i Danmark opgjort i tons virksomt stof efter pesticidgruppe (herbicider, fungicider, insekticider, vækstregulatorer) samt den samlede behandlingshyppighed. Kilde: Danmarks Statistik, tabel PEST1.",
+  "category": "environment",
+  "source": "https://www.statistikbanken.dk/PEST1",
+  "source_url": "https://www.statistikbanken.dk/PEST1",
+  "updated": "2026-12",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "herbicider_tons",
+      "label": "Herbicider Tons",
+      "type": "number"
+    },
+    {
+      "key": "fungicider_tons",
+      "label": "Fungicider Tons",
+      "type": "number"
+    },
+    {
+      "key": "insekticider_tons",
+      "label": "Insekticider Tons",
+      "type": "number"
+    },
+    {
+      "key": "vaekstregulatorer_tons",
+      "label": "Vaekstregulatorer Tons",
+      "type": "number"
+    },
+    {
+      "key": "i_alt_tons",
+      "label": "I Alt Tons",
+      "type": "number"
+    },
+    {
+      "key": "behandlingshyppighed",
+      "label": "Behandlingshyppighed",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 1981,
+      "herbicider_tons": 4671,
+      "fungicider_tons": 1094,
+      "insekticider_tons": 253,
+      "vaekstregulatorer_tons": 97,
+      "i_alt_tons": 6115,
+      "behandlingshyppighed": 1.64
+    },
+    {
+      "aar": 1982,
+      "herbicider_tons": 4979,
+      "fungicider_tons": 1449,
+      "insekticider_tons": 354,
+      "vaekstregulatorer_tons": 132,
+      "i_alt_tons": 6914,
+      "behandlingshyppighed": 2.2
+    },
+    {
+      "aar": 1983,
+      "herbicider_tons": 4953,
+      "fungicider_tons": 1897,
+      "insekticider_tons": 375,
+      "vaekstregulatorer_tons": 240,
+      "i_alt_tons": 7465,
+      "behandlingshyppighed": 2.98
+    },
+    {
+      "aar": 1984,
+      "herbicider_tons": 4496,
+      "fungicider_tons": 2257,
+      "insekticider_tons": 350,
+      "vaekstregulatorer_tons": 397,
+      "i_alt_tons": 7500,
+      "behandlingshyppighed": 3.46
+    },
+    {
+      "aar": 1985,
+      "herbicider_tons": 4079,
+      "fungicider_tons": 2199,
+      "insekticider_tons": 262,
+      "vaekstregulatorer_tons": 323,
+      "i_alt_tons": 6863,
+      "behandlingshyppighed": 3.07
+    },
+    {
+      "aar": 1986,
+      "herbicider_tons": 3810,
+      "fungicider_tons": 1682,
+      "insekticider_tons": 233,
+      "vaekstregulatorer_tons": 360,
+      "i_alt_tons": 6085,
+      "behandlingshyppighed": 2.65
+    },
+    {
+      "aar": 1987,
+      "herbicider_tons": 3900,
+      "fungicider_tons": 1124,
+      "insekticider_tons": 158,
+      "vaekstregulatorer_tons": 303,
+      "i_alt_tons": 5485,
+      "behandlingshyppighed": 2.51
+    },
+    {
+      "aar": 1988,
+      "herbicider_tons": 3762,
+      "fungicider_tons": 1082,
+      "insekticider_tons": 150,
+      "vaekstregulatorer_tons": 259,
+      "i_alt_tons": 5253,
+      "behandlingshyppighed": 2.59
+    },
+    {
+      "aar": 1989,
+      "herbicider_tons": 3969,
+      "fungicider_tons": 1270,
+      "insekticider_tons": 226,
+      "vaekstregulatorer_tons": 330,
+      "i_alt_tons": 5795,
+      "behandlingshyppighed": 3.26
+    },
+    {
+      "aar": 1990,
+      "herbicider_tons": 3128,
+      "fungicider_tons": 1396,
+      "insekticider_tons": 259,
+      "vaekstregulatorer_tons": 867,
+      "i_alt_tons": 5650,
+      "behandlingshyppighed": 3.56
+    },
+    {
+      "aar": 1991,
+      "herbicider_tons": 2867,
+      "fungicider_tons": 1426,
+      "insekticider_tons": 146,
+      "vaekstregulatorer_tons": 189,
+      "i_alt_tons": 4628,
+      "behandlingshyppighed": 2.93
+    },
+    {
+      "aar": 1992,
+      "herbicider_tons": 2824,
+      "fungicider_tons": 1333,
+      "insekticider_tons": 128,
+      "vaekstregulatorer_tons": 281,
+      "i_alt_tons": 4566,
+      "behandlingshyppighed": 2.73
+    },
+    {
+      "aar": 1993,
+      "herbicider_tons": 2632,
+      "fungicider_tons": 1033,
+      "insekticider_tons": 107,
+      "vaekstregulatorer_tons": 331,
+      "i_alt_tons": 4103,
+      "behandlingshyppighed": 2.57
+    },
+    {
+      "aar": 1994,
+      "herbicider_tons": 2685,
+      "fungicider_tons": 892,
+      "insekticider_tons": 95,
+      "vaekstregulatorer_tons": 247,
+      "i_alt_tons": 3919,
+      "behandlingshyppighed": 2.51
+    },
+    {
+      "aar": 1995,
+      "herbicider_tons": 3281,
+      "fungicider_tons": 1055,
+      "insekticider_tons": 163,
+      "vaekstregulatorer_tons": 310,
+      "i_alt_tons": 4809,
+      "behandlingshyppighed": 3.49
+    },
+    {
+      "aar": 1996,
+      "herbicider_tons": 2915,
+      "fungicider_tons": 631,
+      "insekticider_tons": 36,
+      "vaekstregulatorer_tons": 87,
+      "i_alt_tons": 3669,
+      "behandlingshyppighed": 1.92
+    },
+    {
+      "aar": 1997,
+      "herbicider_tons": 2726,
+      "fungicider_tons": 794,
+      "insekticider_tons": 51,
+      "vaekstregulatorer_tons": 104,
+      "i_alt_tons": 3675,
+      "behandlingshyppighed": 2.63
+    },
+    {
+      "aar": 1998,
+      "herbicider_tons": 2619,
+      "fungicider_tons": 770,
+      "insekticider_tons": 55,
+      "vaekstregulatorer_tons": 175,
+      "i_alt_tons": 3619,
+      "behandlingshyppighed": 2.4
+    },
+    {
+      "aar": 1999,
+      "herbicider_tons": 1892,
+      "fungicider_tons": 715,
+      "insekticider_tons": 46,
+      "vaekstregulatorer_tons": 221,
+      "i_alt_tons": 2874,
+      "behandlingshyppighed": 2.45
+    },
+    {
+      "aar": 2000,
+      "herbicider_tons": 1982,
+      "fungicider_tons": 614,
+      "insekticider_tons": 41,
+      "vaekstregulatorer_tons": 204,
+      "i_alt_tons": 2841,
+      "behandlingshyppighed": 2.07
+    },
+    {
+      "aar": 2001,
+      "herbicider_tons": 2164,
+      "fungicider_tons": 561,
+      "insekticider_tons": 49,
+      "vaekstregulatorer_tons": 309,
+      "i_alt_tons": 3083,
+      "behandlingshyppighed": 2.19
+    },
+    {
+      "aar": 2002,
+      "herbicider_tons": 2105,
+      "fungicider_tons": 574,
+      "insekticider_tons": 43,
+      "vaekstregulatorer_tons": 146,
+      "i_alt_tons": 2868,
+      "behandlingshyppighed": 2.1
+    },
+    {
+      "aar": 2003,
+      "herbicider_tons": 2205,
+      "fungicider_tons": 547,
+      "insekticider_tons": 46,
+      "vaekstregulatorer_tons": 156,
+      "i_alt_tons": 2954,
+      "behandlingshyppighed": 2.33
+    },
+    {
+      "aar": 2004,
+      "herbicider_tons": 2087,
+      "fungicider_tons": 604,
+      "insekticider_tons": 22,
+      "vaekstregulatorer_tons": 186,
+      "i_alt_tons": 2899,
+      "behandlingshyppighed": 2.39
+    },
+    {
+      "aar": 2005,
+      "herbicider_tons": 2308,
+      "fungicider_tons": 693,
+      "insekticider_tons": 36,
+      "vaekstregulatorer_tons": 209,
+      "i_alt_tons": 3246,
+      "behandlingshyppighed": 2.49
+    },
+    {
+      "aar": 2006,
+      "herbicider_tons": 2479,
+      "fungicider_tons": 536,
+      "insekticider_tons": 57,
+      "vaekstregulatorer_tons": 140,
+      "i_alt_tons": 3212,
+      "behandlingshyppighed": 2.52
+    },
+    {
+      "aar": 2007,
+      "herbicider_tons": 2685,
+      "fungicider_tons": 569,
+      "insekticider_tons": 29,
+      "vaekstregulatorer_tons": 156,
+      "i_alt_tons": 3439,
+      "behandlingshyppighed": 2.56
+    },
+    {
+      "aar": 2008,
+      "herbicider_tons": 3222,
+      "fungicider_tons": 869,
+      "insekticider_tons": 38,
+      "vaekstregulatorer_tons": 311,
+      "i_alt_tons": 4440,
+      "behandlingshyppighed": 3.27
+    },
+    {
+      "aar": 2009,
+      "herbicider_tons": 2036,
+      "fungicider_tons": 504,
+      "insekticider_tons": 40,
+      "vaekstregulatorer_tons": 280,
+      "i_alt_tons": 2860,
+      "behandlingshyppighed": 2.6
+    },
+    {
+      "aar": 2010,
+      "herbicider_tons": 3182,
+      "fungicider_tons": 494,
+      "insekticider_tons": 33,
+      "vaekstregulatorer_tons": 195,
+      "i_alt_tons": 3904,
+      "behandlingshyppighed": 2.85
+    },
+    {
+      "aar": 2011,
+      "herbicider_tons": 3589,
+      "fungicider_tons": 549,
+      "insekticider_tons": 29.91,
+      "vaekstregulatorer_tons": 158.2,
+      "i_alt_tons": 4326.11,
+      "behandlingshyppighed": 3.22
+    },
+    {
+      "aar": 2012,
+      "herbicider_tons": 4471,
+      "fungicider_tons": 809,
+      "insekticider_tons": 70,
+      "vaekstregulatorer_tons": 366,
+      "i_alt_tons": 5716,
+      "behandlingshyppighed": 3.96
+    },
+    {
+      "aar": 2013,
+      "herbicider_tons": 2832,
+      "fungicider_tons": 881,
+      "insekticider_tons": 56,
+      "vaekstregulatorer_tons": 262,
+      "i_alt_tons": 4031,
+      "behandlingshyppighed": 3.76
+    },
+    {
+      "aar": 2014,
+      "herbicider_tons": 1205,
+      "fungicider_tons": 412,
+      "insekticider_tons": 18.89,
+      "vaekstregulatorer_tons": 144,
+      "i_alt_tons": 1779.89,
+      "behandlingshyppighed": 2.73
+    },
+    {
+      "aar": 2015,
+      "herbicider_tons": 1903,
+      "fungicider_tons": 499,
+      "insekticider_tons": 67.78,
+      "vaekstregulatorer_tons": 124,
+      "i_alt_tons": 2593.78,
+      "behandlingshyppighed": 2.91
+    },
+    {
+      "aar": 2016,
+      "herbicider_tons": 1915,
+      "fungicider_tons": 401,
+      "insekticider_tons": 54.96,
+      "vaekstregulatorer_tons": 188,
+      "i_alt_tons": 2558.96,
+      "behandlingshyppighed": 2.94
+    },
+    {
+      "aar": 2017,
+      "herbicider_tons": 1953.04,
+      "fungicider_tons": 479.81,
+      "insekticider_tons": 42.62,
+      "vaekstregulatorer_tons": 203.34,
+      "i_alt_tons": 2678.82,
+      "behandlingshyppighed": 3.35
+    },
+    {
+      "aar": 2018,
+      "herbicider_tons": 2011.36,
+      "fungicider_tons": 436.51,
+      "insekticider_tons": 53.9,
+      "vaekstregulatorer_tons": 134.8,
+      "i_alt_tons": 2636.57,
+      "behandlingshyppighed": 3.3
+    },
+    {
+      "aar": 2019,
+      "herbicider_tons": 2025.55,
+      "fungicider_tons": 436.29,
+      "insekticider_tons": 66.84,
+      "vaekstregulatorer_tons": 132.28,
+      "i_alt_tons": 2660.95,
+      "behandlingshyppighed": 3.49
+    },
+    {
+      "aar": 2020,
+      "herbicider_tons": 2453.59,
+      "fungicider_tons": 502.29,
+      "insekticider_tons": 33.66,
+      "vaekstregulatorer_tons": 168.56,
+      "i_alt_tons": 3158.11,
+      "behandlingshyppighed": 4.01
+    },
+    {
+      "aar": 2021,
+      "herbicider_tons": 2253.89,
+      "fungicider_tons": 498.78,
+      "insekticider_tons": 43.94,
+      "vaekstregulatorer_tons": 153.78,
+      "i_alt_tons": 2950.39,
+      "behandlingshyppighed": 4.24
+    },
+    {
+      "aar": 2022,
+      "herbicider_tons": 2403.87,
+      "fungicider_tons": 524.5,
+      "insekticider_tons": 48.14,
+      "vaekstregulatorer_tons": 254.63,
+      "i_alt_tons": 3231.15,
+      "behandlingshyppighed": 5.37
+    },
+    {
+      "aar": 2023,
+      "herbicider_tons": 2565.82,
+      "fungicider_tons": 542.65,
+      "insekticider_tons": 48.32,
+      "vaekstregulatorer_tons": 149.16,
+      "i_alt_tons": 3305.94,
+      "behandlingshyppighed": 4.27
+    },
+    {
+      "aar": 2024,
+      "herbicider_tons": 2579.32,
+      "fungicider_tons": 605.39,
+      "insekticider_tons": 74.13,
+      "vaekstregulatorer_tons": 121.34,
+      "i_alt_tons": 3380.18,
+      "behandlingshyppighed": 4.11
+    }
+  ],
+  "meta": {
+    "title": "Salg af pesticider til landbruget i Danmark (1981–2024) - Free Download",
+    "description": "Årligt salg af pesticider til landbrugets planteavl i Danmark opgjort i tons virksomt stof efter pesticidgruppe (herbicider, fungicider, insekticider, vækstregulatorer) samt den samlede behandlingshyppighed. Kilde: Danmarks Statistik, tabel PEST1. Contains 44 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Salg af pesticider til landbruget i Danmark (1981–2024) | ListBase",
+    "seo_description": "Download Salg af pesticider til landbruget i Danmark (1981–2024) — 44 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 44 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/PEST1"
+    ]
+  }
+}

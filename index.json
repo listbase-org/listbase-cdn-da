@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-03T02:15:07.662Z",
-  "total_datasets": 548,
-  "total_records": 248389,
+  "generated": "2026-12-03T02:15:16.327Z",
+  "total_datasets": 549,
+  "total_records": 248433,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -2765,6 +2765,34 @@
         "xlsx": {
           "name": "da-maaleenheder-temperature_DA.xlsx",
           "size": 7071
+        }
+      }
+    },
+    {
+      "id": "da-pesticidsalg-landbruget-aarlig",
+      "name": "Salg af pesticider til landbruget i Danmark (1981–2024)",
+      "category": "environment",
+      "record_count": 44,
+      "columns": [
+        "aar",
+        "herbicider_tons",
+        "fungicider_tons",
+        "insekticider_tons",
+        "vaekstregulatorer_tons",
+        "i_alt_tons",
+        "behandlingshyppighed"
+      ],
+      "source": "https://www.statistikbanken.dk/PEST1",
+      "updated": "2026-12",
+      "size": 12192,
+      "files": {
+        "csv": {
+          "name": "da-pesticidsalg-landbruget-aarlig_DA.csv",
+          "size": 2269
+        },
+        "xlsx": {
+          "name": "da-pesticidsalg-landbruget-aarlig_DA.xlsx",
+          "size": 8639
         }
       }
     },
