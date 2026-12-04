@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-04T02:10:21.919Z",
-  "total_datasets": 550,
-  "total_records": 248513,
+  "generated": "2026-12-04T02:10:31.717Z",
+  "total_datasets": 551,
+  "total_records": 248538,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -5630,6 +5630,30 @@
         "xlsx": {
           "name": "da-regionale-spillesteder_DA.xlsx",
           "size": 7884
+        }
+      }
+    },
+    {
+      "id": "da-registrerede-musikvaerker-aarlig",
+      "name": "Registrerede musikværker i Danmark (2001–2025)",
+      "category": "music",
+      "record_count": 25,
+      "columns": [
+        "aar",
+        "registrerede_vaerker_i_alt_1000",
+        "nye_vaerker_1000"
+      ],
+      "source": "https://www.statistikbanken.dk/MUSIK5",
+      "updated": "2026-12",
+      "size": 4319,
+      "files": {
+        "csv": {
+          "name": "da-registrerede-musikvaerker-aarlig_DA.csv",
+          "size": 524
+        },
+        "xlsx": {
+          "name": "da-registrerede-musikvaerker-aarlig_DA.xlsx",
+          "size": 7190
         }
       }
     },

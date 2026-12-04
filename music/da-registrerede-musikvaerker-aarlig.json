@@ -1,0 +1,166 @@
+{
+  "id": "da-registrerede-musikvaerker-aarlig",
+  "name": "Registrerede musikværker i Danmark (2001–2025)",
+  "title": "Registrerede musikværker i Danmark (2001–2025)",
+  "description": "Samlet antal registrerede musikværker og antal nye musikværker registreret pr. år, opgjort i 1.000 værker. Kilde: Danmarks Statistik, tabel MUSIK5.",
+  "category": "music",
+  "source": "https://www.statistikbanken.dk/MUSIK5",
+  "source_url": "https://www.statistikbanken.dk/MUSIK5",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "registrerede_vaerker_i_alt_1000",
+      "label": "Registrerede Vaerker I Alt 1000",
+      "type": "number"
+    },
+    {
+      "key": "nye_vaerker_1000",
+      "label": "Nye Vaerker 1000",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 2001,
+      "registrerede_vaerker_i_alt_1000": 520,
+      "nye_vaerker_1000": 27
+    },
+    {
+      "aar": 2002,
+      "registrerede_vaerker_i_alt_1000": 541,
+      "nye_vaerker_1000": 21
+    },
+    {
+      "aar": 2003,
+      "registrerede_vaerker_i_alt_1000": 571,
+      "nye_vaerker_1000": 30
+    },
+    {
+      "aar": 2004,
+      "registrerede_vaerker_i_alt_1000": 604,
+      "nye_vaerker_1000": 33
+    },
+    {
+      "aar": 2005,
+      "registrerede_vaerker_i_alt_1000": 667,
+      "nye_vaerker_1000": 63
+    },
+    {
+      "aar": 2006,
+      "registrerede_vaerker_i_alt_1000": 705,
+      "nye_vaerker_1000": 38
+    },
+    {
+      "aar": 2007,
+      "registrerede_vaerker_i_alt_1000": 741,
+      "nye_vaerker_1000": 36
+    },
+    {
+      "aar": 2008,
+      "registrerede_vaerker_i_alt_1000": 779,
+      "nye_vaerker_1000": 38
+    },
+    {
+      "aar": 2009,
+      "registrerede_vaerker_i_alt_1000": 816,
+      "nye_vaerker_1000": 37
+    },
+    {
+      "aar": 2010,
+      "registrerede_vaerker_i_alt_1000": 859,
+      "nye_vaerker_1000": 43
+    },
+    {
+      "aar": 2011,
+      "registrerede_vaerker_i_alt_1000": 904,
+      "nye_vaerker_1000": 45
+    },
+    {
+      "aar": 2012,
+      "registrerede_vaerker_i_alt_1000": 947,
+      "nye_vaerker_1000": 43
+    },
+    {
+      "aar": 2013,
+      "registrerede_vaerker_i_alt_1000": 991,
+      "nye_vaerker_1000": 45
+    },
+    {
+      "aar": 2014,
+      "registrerede_vaerker_i_alt_1000": 1034,
+      "nye_vaerker_1000": 42
+    },
+    {
+      "aar": 2015,
+      "registrerede_vaerker_i_alt_1000": 1084,
+      "nye_vaerker_1000": 51
+    },
+    {
+      "aar": 2016,
+      "registrerede_vaerker_i_alt_1000": 1138,
+      "nye_vaerker_1000": 54
+    },
+    {
+      "aar": 2017,
+      "registrerede_vaerker_i_alt_1000": 1204,
+      "nye_vaerker_1000": 66
+    },
+    {
+      "aar": 2018,
+      "registrerede_vaerker_i_alt_1000": 1313,
+      "nye_vaerker_1000": 109
+    },
+    {
+      "aar": 2019,
+      "registrerede_vaerker_i_alt_1000": 1408,
+      "nye_vaerker_1000": 95
+    },
+    {
+      "aar": 2020,
+      "registrerede_vaerker_i_alt_1000": 1488,
+      "nye_vaerker_1000": 80
+    },
+    {
+      "aar": 2021,
+      "registrerede_vaerker_i_alt_1000": 1560,
+      "nye_vaerker_1000": 71
+    },
+    {
+      "aar": 2022,
+      "registrerede_vaerker_i_alt_1000": 1637,
+      "nye_vaerker_1000": 77
+    },
+    {
+      "aar": 2023,
+      "registrerede_vaerker_i_alt_1000": 1616,
+      "nye_vaerker_1000": 56
+    },
+    {
+      "aar": 2024,
+      "registrerede_vaerker_i_alt_1000": 1704,
+      "nye_vaerker_1000": 88
+    },
+    {
+      "aar": 2025,
+      "registrerede_vaerker_i_alt_1000": 1718,
+      "nye_vaerker_1000": 57
+    }
+  ],
+  "meta": {
+    "title": "Registrerede musikværker i Danmark (2001–2025) - Free Download",
+    "description": "Samlet antal registrerede musikværker og antal nye musikværker registreret pr. år, opgjort i 1.000 værker. Kilde: Danmarks Statistik, tabel MUSIK5. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Registrerede musikværker i Danmark (2001–2025) | ListBase",
+    "seo_description": "Download Registrerede musikværker i Danmark (2001–2025) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/MUSIK5"
+    ]
+  }
+}
