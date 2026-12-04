@@ -1,0 +1,696 @@
+{
+  "id": "da-danmarks-regeringer-1848-2026",
+  "name": "Danmarks regeringer siden 1848",
+  "title": "Danmarks regeringer siden 1848",
+  "description": "Liste over alle danske regeringer fra Martsministeriet i 1848 til i dag med nummer, regeringens navn, tiltrædelses- og fratrædelsesdato, varighed og regeringspartier. Kilde: dansk Wikipedia, \"Danmarks regeringer\".",
+  "category": "politics",
+  "source": "https://da.wikipedia.org/wiki/Danmarks_regeringer",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer",
+  "updated": "2026-12",
+  "record_count": 80,
+  "columns": [
+    {
+      "key": "nr",
+      "label": "Nr",
+      "type": "number"
+    },
+    {
+      "key": "regering",
+      "label": "Regering",
+      "type": "string"
+    },
+    {
+      "key": "fra",
+      "label": "Fra",
+      "type": "string"
+    },
+    {
+      "key": "til",
+      "label": "Til",
+      "type": "string"
+    },
+    {
+      "key": "varighed",
+      "label": "Varighed",
+      "type": "string"
+    },
+    {
+      "key": "partier",
+      "label": "Partier",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nr": 1,
+      "regering": "Regeringen Moltke I",
+      "fra": "22. marts 1848",
+      "til": "16. november 1848",
+      "varighed": "0 år og 239 dage",
+      "partier": "Konservativ - nationalliberal"
+    },
+    {
+      "nr": 2,
+      "regering": "Regeringen Moltke II",
+      "fra": "16. november 1848",
+      "til": "13. juli 1851",
+      "varighed": "2 år og 239 dage",
+      "partier": "Konservativ"
+    },
+    {
+      "nr": 3,
+      "regering": "Regeringen Moltke III",
+      "fra": "13. juli 1851",
+      "til": "18. oktober 1851",
+      "varighed": "0 år og 97 dage",
+      "partier": "Konservativ"
+    },
+    {
+      "nr": 4,
+      "regering": "Regeringen Moltke IV",
+      "fra": "18. oktober 1851",
+      "til": "27. januar 1852",
+      "varighed": "0 år og 101 dage",
+      "partier": "Konservativ"
+    },
+    {
+      "nr": 5,
+      "regering": "Regeringen Bluhme I",
+      "fra": "27. januar 1852",
+      "til": "21. april 1853",
+      "varighed": "1 år og 84 dage",
+      "partier": ""
+    },
+    {
+      "nr": 6,
+      "regering": "Regeringen Ørsted",
+      "fra": "21. april 1853",
+      "til": "12. december 1854",
+      "varighed": "1 år og 235 dage",
+      "partier": "Konservativ"
+    },
+    {
+      "nr": 7,
+      "regering": "Regeringen Bang",
+      "fra": "12. december 1854",
+      "til": "18. oktober 1856",
+      "varighed": "1 år og 311 dage",
+      "partier": "Nationalliberal"
+    },
+    {
+      "nr": 8,
+      "regering": "Regeringen Andræ",
+      "fra": "18. oktober 1856",
+      "til": "13. maj 1857",
+      "varighed": "0 år og 207 dage",
+      "partier": "Konservativ - nationalliberal"
+    },
+    {
+      "nr": 9,
+      "regering": "Regeringen Hall I",
+      "fra": "13. maj 1857",
+      "til": "2. december 1859",
+      "varighed": "2 år og 203 dage",
+      "partier": "nationalliberal"
+    },
+    {
+      "nr": 10,
+      "regering": "Regeringen Rotwitt",
+      "fra": "2. december 1859",
+      "til": "24. februar 1860",
+      "varighed": "0 år og 84 dage",
+      "partier": "bondevenner"
+    },
+    {
+      "nr": 11,
+      "regering": "Regeringen Hall II",
+      "fra": "24. februar 1860",
+      "til": "31. december 1863",
+      "varighed": "3 år og 310 dage",
+      "partier": "nationalliberal"
+    },
+    {
+      "nr": 12,
+      "regering": "Regeringen Monrad",
+      "fra": "31. december 1863",
+      "til": "11. juli 1864",
+      "varighed": "0 år og 193 dage",
+      "partier": ""
+    },
+    {
+      "nr": 13,
+      "regering": "Regeringen Bluhme II",
+      "fra": "11. juli 1864",
+      "til": "6. november 1865",
+      "varighed": "1 år og 118 dage",
+      "partier": "Konservativ"
+    },
+    {
+      "nr": 14,
+      "regering": "Regeringen Frijs",
+      "fra": "6. november 1865",
+      "til": "28. maj 1870",
+      "varighed": "4 år og 203 dage",
+      "partier": ""
+    },
+    {
+      "nr": 15,
+      "regering": "Regeringen Holstein-Holsteinborg",
+      "fra": "28. maj 1870",
+      "til": "14. juli 1874",
+      "varighed": "4 år og 47 dage",
+      "partier": "Nationale Godsejere og nationalliberale"
+    },
+    {
+      "nr": 16,
+      "regering": "Regeringen Fonnesbech",
+      "fra": "14. juli 1874",
+      "til": "11. juni 1875",
+      "varighed": "0 år og 332 dage",
+      "partier": "Nationale Godsejere og nationalliberale"
+    },
+    {
+      "nr": 17,
+      "regering": "Regeringen Estrup",
+      "fra": "11. juni 1875",
+      "til": "7. august 1894",
+      "varighed": "19 år og 57 dage",
+      "partier": "Højre"
+    },
+    {
+      "nr": 18,
+      "regering": "Regeringen Reedtz-Thott",
+      "fra": "7. august 1894",
+      "til": "23. maj 1897",
+      "varighed": "2 år og 289 dage",
+      "partier": "Højre"
+    },
+    {
+      "nr": 19,
+      "regering": "Regeringen Hørring",
+      "fra": "23. maj 1897",
+      "til": "27. april 1900",
+      "varighed": "2 år og 339 dage",
+      "partier": "Højre"
+    },
+    {
+      "nr": 20,
+      "regering": "Regeringen Sehested",
+      "fra": "27. april 1900",
+      "til": "24. juli 1901",
+      "varighed": "1 år og 88 dage",
+      "partier": "Højre"
+    },
+    {
+      "nr": 21,
+      "regering": "Regeringen Deuntzer",
+      "fra": "24. juli 1901",
+      "til": "14. januar 1905",
+      "varighed": "3 år og 174 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 22,
+      "regering": "Regeringen Christensen l",
+      "fra": "14. januar 1905",
+      "til": "24. juli 1908",
+      "varighed": "3 år og 192 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 23,
+      "regering": "Regeringen Christensen ll",
+      "fra": "24. juli 1908",
+      "til": "12. oktober 1908",
+      "varighed": "0 år og 80 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 24,
+      "regering": "Regeringen Neergaard I",
+      "fra": "12. oktober 1908",
+      "til": "16. august 1909",
+      "varighed": "0 år og 308 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 25,
+      "regering": "Regeringen Holstein-Ledreborg",
+      "fra": "16. august 1909",
+      "til": "28. oktober 1909",
+      "varighed": "0 år og 73 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 26,
+      "regering": "Regeringen Zahle I",
+      "fra": "28. oktober 1909",
+      "til": "5. juli 1910",
+      "varighed": "0 år og 250 dage",
+      "partier": "Det Radikale Venstre"
+    },
+    {
+      "nr": 27,
+      "regering": "Regeringen Klaus Berntsen",
+      "fra": "5. juli 1910",
+      "til": "21. juni 1913",
+      "varighed": "2 år og 351 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 28,
+      "regering": "Regeringen Zahle II",
+      "fra": "21. juni 1913",
+      "til": "30. marts 1920",
+      "varighed": "6 år og 283 dage",
+      "partier": "Det Radikale Venstre"
+    },
+    {
+      "nr": 29,
+      "regering": "Regeringen Otto Liebe",
+      "fra": "30. marts 1920",
+      "til": "5. april 1920",
+      "varighed": "0 år og 6 dage",
+      "partier": "forretningsministerium"
+    },
+    {
+      "nr": 30,
+      "regering": "Regeringen M.P. Friis",
+      "fra": "5. april 1920",
+      "til": "5. maj 1920",
+      "varighed": "0 år og 30 dage",
+      "partier": "forretningsministerium"
+    },
+    {
+      "nr": 31,
+      "regering": "Regeringen Neergaard II",
+      "fra": "5. maj 1920",
+      "til": "9. oktober 1922",
+      "varighed": "2 år og 157 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 32,
+      "regering": "Regeringen Neergaard III",
+      "fra": "9. oktober 1922",
+      "til": "23. april 1924",
+      "varighed": "1 år og 197 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 33,
+      "regering": "Regeringen Thorvald Stauning I",
+      "fra": "23. april 1924",
+      "til": "14. december 1926",
+      "varighed": "2 år og 235 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 34,
+      "regering": "Regeringen Madsen-Mygdal",
+      "fra": "14. december 1926",
+      "til": "30. april 1929",
+      "varighed": "2 år og 137 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 35,
+      "regering": "Regeringen Thorvald Stauning II",
+      "fra": "30. april 1929",
+      "til": "4. november 1935",
+      "varighed": "6 år og 188 dage",
+      "partier": "Socialdemokratiet og Det Radikale Venstre"
+    },
+    {
+      "nr": 36,
+      "regering": "Regeringen Thorvald Stauning III",
+      "fra": "4. november 1935",
+      "til": "15. september 1939",
+      "varighed": "3 år og 315 dage",
+      "partier": "Socialdemokratiet og Det Radikale Venstre"
+    },
+    {
+      "nr": 37,
+      "regering": "Regeringen Thorvald Stauning IV",
+      "fra": "15. september 1939",
+      "til": "10. april 1940",
+      "varighed": "0 år og 208 dage",
+      "partier": "Socialdemokratiet og Det Radikale Venstre"
+    },
+    {
+      "nr": 38,
+      "regering": "Regeringen Thorvald Stauning V",
+      "fra": "10. april 1940",
+      "til": "8. juli 1940",
+      "varighed": "0 år og 89 dage",
+      "partier": "Samlingsregering: Socialdemokratiet, Venstre, Det Konservative Folkeparti og Det Radikale Venstre"
+    },
+    {
+      "nr": 39,
+      "regering": "Regeringen Thorvald Stauning VI",
+      "fra": "8. juli 1940",
+      "til": "4. maj 1942",
+      "varighed": "1 år og 300 dage",
+      "partier": "Samlingsregering: Socialdemokratiet, Venstre, Det Konservative Folkeparti og Det Radikale Venstre"
+    },
+    {
+      "nr": 40,
+      "regering": "Regeringen Vilhelm Buhl I",
+      "fra": "4. maj 1942",
+      "til": "9. november 1942",
+      "varighed": "0 år og 189 dage",
+      "partier": "Samlingsregering: Socialdemokratiet, Venstre, Det Konservative Folkeparti og Det Radikale Venstre"
+    },
+    {
+      "nr": 41,
+      "regering": "Regeringen Scavenius",
+      "fra": "9. november 1942",
+      "til": "5. maj 1945",
+      "varighed": "2 år og 177 dage",
+      "partier": "Samlingsregering: Socialdemokratiet, Venstre, Det Konservative Folkeparti og Det Radikale Venstre (indgav sin afskedsbegæring 29. august 1943 - herefter Departementschefstyret)"
+    },
+    {
+      "nr": 42,
+      "regering": "Regeringen Vilhelm Buhl II",
+      "fra": "5. maj 1945",
+      "til": "7. november 1945",
+      "varighed": "0 år og 186 dage",
+      "partier": "Samlingsregering: Socialdemokratiet, Venstre, Det Konservative Folkeparti, og Det Radikale Venstre samt modstandsgrupperne: Ringen, de Frie Danske (i udlandet), Danmarks Kommunistiske Parti, Dansk Samling og Frit Danmark."
+    },
+    {
+      "nr": 43,
+      "regering": "Regeringen Knud Kristensen",
+      "fra": "7. november 1945",
+      "til": "13. november 1947",
+      "varighed": "2 år og 6 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 44,
+      "regering": "Regeringen Hans Hedtoft I",
+      "fra": "13. november 1947",
+      "til": "16. september 1950",
+      "varighed": "2 år og 307 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 45,
+      "regering": "Regeringen Hans Hedtoft II",
+      "fra": "16. september 1950",
+      "til": "30. oktober 1950",
+      "varighed": "0 år og 44 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 46,
+      "regering": "Regeringen Erik Eriksen",
+      "fra": "30. oktober 1950",
+      "til": "30. september 1953",
+      "varighed": "2 år og 335 dage",
+      "partier": "Venstre, Det Konservative Folkeparti"
+    },
+    {
+      "nr": 47,
+      "regering": "Regeringen Hans Hedtoft III",
+      "fra": "30. september 1953",
+      "til": "1. februar 1955",
+      "varighed": "1 år og 124 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 48,
+      "regering": "Regeringen H.C. Hansen I",
+      "fra": "1. februar 1955",
+      "til": "28. maj 1957",
+      "varighed": "2 år og 116 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 49,
+      "regering": "Regeringen H.C. Hansen II",
+      "fra": "28. maj 1957",
+      "til": "21. februar 1960",
+      "varighed": "2 år og 269 dage",
+      "partier": "Socialdemokratiet, Det Radikale Venstre, Danmarks Retsforbund"
+    },
+    {
+      "nr": 50,
+      "regering": "Regeringen Viggo Kampmann I",
+      "fra": "21. februar 1960",
+      "til": "18. november 1960",
+      "varighed": "0 år og 271 dage",
+      "partier": "Socialdemokratiet, Det Radikale Venstre, Danmarks Retsforbund"
+    },
+    {
+      "nr": 51,
+      "regering": "Regeringen Viggo Kampmann II",
+      "fra": "18. november 1960",
+      "til": "3. september 1962",
+      "varighed": "1 år og 289 dage",
+      "partier": "Socialdemokratiet, Det Radikale Venstre"
+    },
+    {
+      "nr": 52,
+      "regering": "Regeringen Jens Otto Krag I",
+      "fra": "3. september 1962",
+      "til": "29. juni 1964",
+      "varighed": "1 år og 300 dage",
+      "partier": "Socialdemokratiet, Det Radikale Venstre"
+    },
+    {
+      "nr": 53,
+      "regering": "Regeringen Jens Otto Krag II",
+      "fra": "29. september 1964",
+      "til": "2. februar 1968",
+      "varighed": "3 år og 218 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 54,
+      "regering": "Regeringen Hilmar Baunsgaard",
+      "fra": "2. februar 1968",
+      "til": "11. oktober 1971",
+      "varighed": "3 år og 251 dage",
+      "partier": "Det Radikale Venstre, Det Konservative Folkeparti, Venstre"
+    },
+    {
+      "nr": 55,
+      "regering": "Regeringen Jens Otto Krag III",
+      "fra": "11. oktober 1971",
+      "til": "5. oktober 1972",
+      "varighed": "0 år og 360 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 56,
+      "regering": "Regeringen Anker Jørgensen I",
+      "fra": "5. oktober 1972",
+      "til": "19. december 1973",
+      "varighed": "1 år og 75 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 57,
+      "regering": "Regeringen Poul Hartling",
+      "fra": "19. december 1973",
+      "til": "13. februar 1975",
+      "varighed": "1 år og 56 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 58,
+      "regering": "Regeringen Anker Jørgensen II",
+      "fra": "13. februar 1975",
+      "til": "30. august 1978",
+      "varighed": "3 år og 198 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 59,
+      "regering": "Regeringen Anker Jørgensen III",
+      "fra": "30. august 1978",
+      "til": "26. oktober 1979",
+      "varighed": "1 år og 57 dage",
+      "partier": "Socialdemokratiet, Venstre"
+    },
+    {
+      "nr": 60,
+      "regering": "Regeringen Anker Jørgensen IV",
+      "fra": "26. oktober 1979",
+      "til": "30. december 1981",
+      "varighed": "2 år og 65 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 61,
+      "regering": "Regeringen Anker Jørgensen V",
+      "fra": "30. december 1981",
+      "til": "10. september 1982",
+      "varighed": "0 år og 254 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 62,
+      "regering": "Regeringen Poul Schlüter I",
+      "fra": "10. september 1982",
+      "til": "10. september 1987",
+      "varighed": "5 år og 0 dage",
+      "partier": "Det Konservative Folkeparti, Venstre, Centrum-Demokraterne, Kristeligt Folkeparti"
+    },
+    {
+      "nr": 63,
+      "regering": "Regeringen Poul Schlüter II",
+      "fra": "10. september 1987",
+      "til": "3. juni 1988",
+      "varighed": "0 år og 267 dage",
+      "partier": "Det Konservative Folkeparti, Venstre, Centrum-Demokraterne, Kristeligt Folkeparti"
+    },
+    {
+      "nr": 64,
+      "regering": "Regeringen Poul Schlüter III",
+      "fra": "3. juni 1988",
+      "til": "18. december 1990",
+      "varighed": "2 år og 198 dage",
+      "partier": "Det Konservative Folkeparti, Venstre, Det Radikale Venstre"
+    },
+    {
+      "nr": 65,
+      "regering": "Regeringen Poul Schlüter IV",
+      "fra": "18. december 1990",
+      "til": "25. januar 1993",
+      "varighed": "2 år og 38 dage",
+      "partier": "Det Konservative Folkeparti, Venstre"
+    },
+    {
+      "nr": 66,
+      "regering": "Regeringen Poul Nyrup Rasmussen I",
+      "fra": "25. januar 1993",
+      "til": "27. september 1994",
+      "varighed": "1 år og 245 dage",
+      "partier": "Socialdemokratiet, Centrum-Demokraterne, Det Radikale Venstre, Kristeligt Folkeparti"
+    },
+    {
+      "nr": 67,
+      "regering": "Regeringen Poul Nyrup Rasmussen II",
+      "fra": "27. september 1994",
+      "til": "30. december 1996",
+      "varighed": "2 år og 94 dage",
+      "partier": "Socialdemokratiet, Det Radikale Venstre, Centrum-Demokraterne"
+    },
+    {
+      "nr": 68,
+      "regering": "Regeringen Poul Nyrup Rasmussen III",
+      "fra": "30. december 1996",
+      "til": "23. marts 1998",
+      "varighed": "1 år og 83 dage",
+      "partier": "Socialdemokratiet, Det Radikale Venstre"
+    },
+    {
+      "nr": 69,
+      "regering": "Regeringen Poul Nyrup Rasmussen IV",
+      "fra": "23. marts 1998",
+      "til": "27. november 2001",
+      "varighed": "3 år og 249 dage",
+      "partier": "Socialdemokratiet, Det Radikale Venstre"
+    },
+    {
+      "nr": 70,
+      "regering": "Regeringen Anders Fogh Rasmussen I",
+      "fra": "27. november 2001",
+      "til": "18. februar 2005",
+      "varighed": "3 år og 83 dage",
+      "partier": "Venstre, Det Konservative Folkeparti"
+    },
+    {
+      "nr": 71,
+      "regering": "Regeringen Anders Fogh Rasmussen II",
+      "fra": "18. februar 2005",
+      "til": "23. november 2007",
+      "varighed": "2 år og 278 dage",
+      "partier": "Venstre, Det Konservative Folkeparti"
+    },
+    {
+      "nr": 72,
+      "regering": "Regeringen Anders Fogh Rasmussen III",
+      "fra": "23. november 2007",
+      "til": "5. april 2009",
+      "varighed": "1 år og 133 dage",
+      "partier": "Venstre, Det Konservative Folkeparti"
+    },
+    {
+      "nr": 73,
+      "regering": "Regeringen Lars Løkke Rasmussen I",
+      "fra": "5. april 2009",
+      "til": "3. oktober 2011",
+      "varighed": "2 år og 181 dage",
+      "partier": "Venstre, Det Konservative Folkeparti"
+    },
+    {
+      "nr": 74,
+      "regering": "Regeringen Helle Thorning-Schmidt I",
+      "fra": "3. oktober 2011",
+      "til": "3. februar 2014",
+      "varighed": "2 år og 123 dage",
+      "partier": "Socialdemokratiet, Det Radikale Venstre, Socialistisk Folkeparti"
+    },
+    {
+      "nr": 75,
+      "regering": "Regeringen Helle Thorning-Schmidt II",
+      "fra": "3. februar 2014",
+      "til": "28. juni 2015",
+      "varighed": "1 år og 145 dage",
+      "partier": "Socialdemokratiet, Det Radikale Venstre"
+    },
+    {
+      "nr": 76,
+      "regering": "Regeringen Lars Løkke Rasmussen II",
+      "fra": "28. juni 2015",
+      "til": "28. november 2016",
+      "varighed": "1 år og 153 dage",
+      "partier": "Venstre"
+    },
+    {
+      "nr": 77,
+      "regering": "Regeringen Lars Løkke Rasmussen III",
+      "fra": "28. november 2016",
+      "til": "27. juni 2019",
+      "varighed": "2 år og 201 dage",
+      "partier": "Venstre, Liberal Alliance, Det Konservative Folkeparti"
+    },
+    {
+      "nr": 78,
+      "regering": "Regeringen Mette Frederiksen I",
+      "fra": "27. juni 2019",
+      "til": "15. december 2022",
+      "varighed": "3 år og 171 dage",
+      "partier": "Socialdemokratiet"
+    },
+    {
+      "nr": 79,
+      "regering": "Regeringen Mette Frederiksen II",
+      "fra": "15. december 2022",
+      "til": "3. juni 2026",
+      "varighed": "3 år og 170 dage",
+      "partier": "Socialdemokratiet, Venstre, Moderaterne"
+    },
+    {
+      "nr": 80,
+      "regering": "Regeringen Mette Frederiksen III",
+      "fra": "3. juni 2026",
+      "til": "Nuværende",
+      "varighed": "siddende regering",
+      "partier": "Socialdemokratiet, Socialistisk Folkeparti, Moderaterne, Radikale Venstre"
+    }
+  ],
+  "meta": {
+    "title": "Danmarks regeringer siden 1848 - Free Download",
+    "description": "Liste over alle danske regeringer fra Martsministeriet i 1848 til i dag med nummer, regeringens navn, tiltrædelses- og fratrædelsesdato, varighed og regeringspartier. Kilde: dansk Wikipedia, \"Danmarks regeringer\". Contains 80 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danmarks regeringer siden 1848 | ListBase",
+    "seo_description": "Download Danmarks regeringer siden 1848 — 80 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 80 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Danmarks_regeringer"
+    ]
+  }
+}

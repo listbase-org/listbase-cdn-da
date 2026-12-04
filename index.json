@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-03T02:15:16.327Z",
-  "total_datasets": 549,
-  "total_records": 248433,
+  "generated": "2026-12-04T02:10:21.919Z",
+  "total_datasets": 550,
+  "total_records": 248513,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -5664,6 +5664,33 @@
         "xlsx": {
           "name": "da-salg-af-indspillet-musik_DA.xlsx",
           "size": 7916
+        }
+      }
+    },
+    {
+      "id": "da-danmarks-regeringer-1848-2026",
+      "name": "Danmarks regeringer siden 1848",
+      "category": "politics",
+      "record_count": 80,
+      "columns": [
+        "nr",
+        "regering",
+        "fra",
+        "til",
+        "varighed",
+        "partier"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Danmarks_regeringer",
+      "updated": "2026-12",
+      "size": 20501,
+      "files": {
+        "csv": {
+          "name": "da-danmarks-regeringer-1848-2026_DA.csv",
+          "size": 10110
+        },
+        "xlsx": {
+          "name": "da-danmarks-regeringer-1848-2026_DA.xlsx",
+          "size": 11003
         }
       }
     },
