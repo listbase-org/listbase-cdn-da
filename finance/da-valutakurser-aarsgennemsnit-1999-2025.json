@@ -1,0 +1,336 @@
+{
+  "id": "da-valutakurser-aarsgennemsnit-1999-2025",
+  "name": "Valutakurser over for danske kroner – årsgennemsnit (1999–2025)",
+  "title": "Valutakurser over for danske kroner – årsgennemsnit (1999–2025)",
+  "description": "Årsgennemsnit af Nationalbankens officielle valutakurser for euro, amerikanske dollar, britiske pund, svenske og norske kroner, schweiziske franc og japanske yen, angivet i DKK pr. 100 enheder valuta. Kilde: Danmarks Nationalbank via Danmarks Statistik, tabel DNVALA.",
+  "category": "finance",
+  "source": "https://www.statistikbanken.dk/DNVALA",
+  "source_url": "https://www.statistikbanken.dk/DNVALA",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "eur_dkk_pr_100",
+      "label": "Eur Dkk Pr 100",
+      "type": "number"
+    },
+    {
+      "key": "usd_dkk_pr_100",
+      "label": "Usd Dkk Pr 100",
+      "type": "number"
+    },
+    {
+      "key": "gbp_dkk_pr_100",
+      "label": "Gbp Dkk Pr 100",
+      "type": "number"
+    },
+    {
+      "key": "sek_dkk_pr_100",
+      "label": "Sek Dkk Pr 100",
+      "type": "number"
+    },
+    {
+      "key": "nok_dkk_pr_100",
+      "label": "Nok Dkk Pr 100",
+      "type": "number"
+    },
+    {
+      "key": "chf_dkk_pr_100",
+      "label": "Chf Dkk Pr 100",
+      "type": "number"
+    },
+    {
+      "key": "jpy_dkk_pr_100",
+      "label": "Jpy Dkk Pr 100",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 1999,
+      "eur_dkk_pr_100": 743.5634,
+      "usd_dkk_pr_100": 698.3384,
+      "gbp_dkk_pr_100": 1129.49,
+      "sek_dkk_pr_100": 84.457,
+      "nok_dkk_pr_100": 89.4703,
+      "chf_dkk_pr_100": 464.6281,
+      "jpy_dkk_pr_100": 6.1755
+    },
+    {
+      "aar": 2000,
+      "eur_dkk_pr_100": 745.3665,
+      "usd_dkk_pr_100": 809.0294,
+      "gbp_dkk_pr_100": 1223.325,
+      "sek_dkk_pr_100": 88.2581,
+      "nok_dkk_pr_100": 91.8859,
+      "chf_dkk_pr_100": 478.6842,
+      "jpy_dkk_pr_100": 7.5081
+    },
+    {
+      "aar": 2001,
+      "eur_dkk_pr_100": 745.2085,
+      "usd_dkk_pr_100": 831.8834,
+      "gbp_dkk_pr_100": 1197.735,
+      "sek_dkk_pr_100": 80.5833,
+      "nok_dkk_pr_100": 92.6002,
+      "chf_dkk_pr_100": 493.4685,
+      "jpy_dkk_pr_100": 6.8522
+    },
+    {
+      "aar": 2002,
+      "eur_dkk_pr_100": 743.0439,
+      "usd_dkk_pr_100": 788.1192,
+      "gbp_dkk_pr_100": 1182.102,
+      "sek_dkk_pr_100": 81.1158,
+      "nok_dkk_pr_100": 99.0266,
+      "chf_dkk_pr_100": 506.474,
+      "jpy_dkk_pr_100": 6.2969
+    },
+    {
+      "aar": 2003,
+      "eur_dkk_pr_100": 743.0686,
+      "usd_dkk_pr_100": 658.9874,
+      "gbp_dkk_pr_100": 1074.988,
+      "sek_dkk_pr_100": 81.4488,
+      "nok_dkk_pr_100": 93.03,
+      "chf_dkk_pr_100": 488.8832,
+      "jpy_dkk_pr_100": 5.684
+    },
+    {
+      "aar": 2004,
+      "eur_dkk_pr_100": 743.9837,
+      "usd_dkk_pr_100": 598.9296,
+      "gbp_dkk_pr_100": 1096.691,
+      "sek_dkk_pr_100": 81.536,
+      "nok_dkk_pr_100": 88.8998,
+      "chf_dkk_pr_100": 481.9632,
+      "jpy_dkk_pr_100": 5.5366
+    },
+    {
+      "aar": 2005,
+      "eur_dkk_pr_100": 745.1927,
+      "usd_dkk_pr_100": 600.3365,
+      "gbp_dkk_pr_100": 1090.02,
+      "sek_dkk_pr_100": 80.2902,
+      "nok_dkk_pr_100": 93.1118,
+      "chf_dkk_pr_100": 481.3037,
+      "jpy_dkk_pr_100": 5.4473
+    },
+    {
+      "aar": 2006,
+      "eur_dkk_pr_100": 745.91,
+      "usd_dkk_pr_100": 594.6975,
+      "gbp_dkk_pr_100": 1094.315,
+      "sek_dkk_pr_100": 80.6164,
+      "nok_dkk_pr_100": 92.7079,
+      "chf_dkk_pr_100": 474.2245,
+      "jpy_dkk_pr_100": 5.1123
+    },
+    {
+      "aar": 2007,
+      "eur_dkk_pr_100": 745.0551,
+      "usd_dkk_pr_100": 544.5551,
+      "gbp_dkk_pr_100": 1089.808,
+      "sek_dkk_pr_100": 80.5708,
+      "nok_dkk_pr_100": 92.9943,
+      "chf_dkk_pr_100": 453.6623,
+      "jpy_dkk_pr_100": 4.6247
+    },
+    {
+      "aar": 2008,
+      "eur_dkk_pr_100": 745.5974,
+      "usd_dkk_pr_100": 509.8641,
+      "gbp_dkk_pr_100": 939.7271,
+      "sek_dkk_pr_100": 77.7312,
+      "nok_dkk_pr_100": 91.0198,
+      "chf_dkk_pr_100": 469.8971,
+      "jpy_dkk_pr_100": 4.9494
+    },
+    {
+      "aar": 2009,
+      "eur_dkk_pr_100": 744.6251,
+      "usd_dkk_pr_100": 535.5082,
+      "gbp_dkk_pr_100": 836.2569,
+      "sek_dkk_pr_100": 70.1821,
+      "nok_dkk_pr_100": 85.3862,
+      "chf_dkk_pr_100": 493.1724,
+      "jpy_dkk_pr_100": 5.7296
+    },
+    {
+      "aar": 2010,
+      "eur_dkk_pr_100": 744.7367,
+      "usd_dkk_pr_100": 562.567,
+      "gbp_dkk_pr_100": 869.018,
+      "sek_dkk_pr_100": 78.1525,
+      "nok_dkk_pr_100": 93.0159,
+      "chf_dkk_pr_100": 540.6019,
+      "jpy_dkk_pr_100": 6.4299
+    },
+    {
+      "aar": 2011,
+      "eur_dkk_pr_100": 745.0529,
+      "usd_dkk_pr_100": 536.2177,
+      "gbp_dkk_pr_100": 859.0544,
+      "sek_dkk_pr_100": 82.5205,
+      "nok_dkk_pr_100": 95.6115,
+      "chf_dkk_pr_100": 605.7381,
+      "jpy_dkk_pr_100": 6.7378
+    },
+    {
+      "aar": 2012,
+      "eur_dkk_pr_100": 744.3751,
+      "usd_dkk_pr_100": 579.7216,
+      "gbp_dkk_pr_100": 918.3718,
+      "sek_dkk_pr_100": 85.6229,
+      "nok_dkk_pr_100": 99.6208,
+      "chf_dkk_pr_100": 617.5734,
+      "jpy_dkk_pr_100": 7.2793
+    },
+    {
+      "aar": 2013,
+      "eur_dkk_pr_100": 745.7982,
+      "usd_dkk_pr_100": 561.6029,
+      "gbp_dkk_pr_100": 878.1393,
+      "sek_dkk_pr_100": 86.2374,
+      "nok_dkk_pr_100": 95.6912,
+      "chf_dkk_pr_100": 605.8706,
+      "jpy_dkk_pr_100": 5.7685
+    },
+    {
+      "aar": 2014,
+      "eur_dkk_pr_100": 745.4741,
+      "usd_dkk_pr_100": 561.9046,
+      "gbp_dkk_pr_100": 925.1069,
+      "sek_dkk_pr_100": 81.9867,
+      "nok_dkk_pr_100": 89.3077,
+      "chf_dkk_pr_100": 613.78,
+      "jpy_dkk_pr_100": 5.3166
+    },
+    {
+      "aar": 2015,
+      "eur_dkk_pr_100": 745.8572,
+      "usd_dkk_pr_100": 672.6867,
+      "gbp_dkk_pr_100": 1028.2418,
+      "sek_dkk_pr_100": 79.7392,
+      "nok_dkk_pr_100": 83.4323,
+      "chf_dkk_pr_100": 698.8796,
+      "jpy_dkk_pr_100": 5.5559
+    },
+    {
+      "aar": 2016,
+      "eur_dkk_pr_100": 744.5238,
+      "usd_dkk_pr_100": 673.2704,
+      "gbp_dkk_pr_100": 910.565,
+      "sek_dkk_pr_100": 78.63,
+      "nok_dkk_pr_100": 80.1769,
+      "chf_dkk_pr_100": 683.1313,
+      "jpy_dkk_pr_100": 6.2104
+    },
+    {
+      "aar": 2017,
+      "eur_dkk_pr_100": 743.8602,
+      "usd_dkk_pr_100": 659.5303,
+      "gbp_dkk_pr_100": 848.6347,
+      "sek_dkk_pr_100": 77.2288,
+      "nok_dkk_pr_100": 79.8175,
+      "chf_dkk_pr_100": 669.6314,
+      "jpy_dkk_pr_100": 5.8774
+    },
+    {
+      "aar": 2018,
+      "eur_dkk_pr_100": 745.3166,
+      "usd_dkk_pr_100": 631.7425,
+      "gbp_dkk_pr_100": 842.4419,
+      "sek_dkk_pr_100": 72.6963,
+      "nok_dkk_pr_100": 77.6877,
+      "chf_dkk_pr_100": 645.744,
+      "jpy_dkk_pr_100": 5.7164
+    },
+    {
+      "aar": 2019,
+      "eur_dkk_pr_100": 746.5978,
+      "usd_dkk_pr_100": 667.0252,
+      "gbp_dkk_pr_100": 850.934,
+      "sek_dkk_pr_100": 70.5211,
+      "nok_dkk_pr_100": 75.7966,
+      "chf_dkk_pr_100": 671.3686,
+      "jpy_dkk_pr_100": 6.1232
+    },
+    {
+      "aar": 2020,
+      "eur_dkk_pr_100": 745.4226,
+      "usd_dkk_pr_100": 653.4273,
+      "gbp_dkk_pr_100": 838.5289,
+      "sek_dkk_pr_100": 71.1197,
+      "nok_dkk_pr_100": 69.6551,
+      "chf_dkk_pr_100": 696.3451,
+      "jpy_dkk_pr_100": 6.12
+    },
+    {
+      "aar": 2021,
+      "eur_dkk_pr_100": 743.7043,
+      "usd_dkk_pr_100": 629.1752,
+      "gbp_dkk_pr_100": 865.2536,
+      "sek_dkk_pr_100": 73.3154,
+      "nok_dkk_pr_100": 73.1786,
+      "chf_dkk_pr_100": 688.1077,
+      "jpy_dkk_pr_100": 5.7293
+    },
+    {
+      "aar": 2022,
+      "eur_dkk_pr_100": 743.9559,
+      "usd_dkk_pr_100": 708.3019,
+      "gbp_dkk_pr_100": 872.5898,
+      "sek_dkk_pr_100": 70.003,
+      "nok_dkk_pr_100": 73.6883,
+      "chf_dkk_pr_100": 741.4585,
+      "jpy_dkk_pr_100": 5.3975
+    },
+    {
+      "aar": 2023,
+      "eur_dkk_pr_100": 745.0981,
+      "usd_dkk_pr_100": 689.2786,
+      "gbp_dkk_pr_100": 856.776,
+      "sek_dkk_pr_100": 64.9382,
+      "nok_dkk_pr_100": 65.3143,
+      "chf_dkk_pr_100": 767.0474,
+      "jpy_dkk_pr_100": 4.9107
+    },
+    {
+      "aar": 2024,
+      "eur_dkk_pr_100": 745.8895,
+      "usd_dkk_pr_100": 689.0554,
+      "gbp_dkk_pr_100": 881.2092,
+      "sek_dkk_pr_100": 65.2728,
+      "nok_dkk_pr_100": 64.1671,
+      "chf_dkk_pr_100": 783.5605,
+      "jpy_dkk_pr_100": 4.5572
+    },
+    {
+      "aar": 2025,
+      "eur_dkk_pr_100": 746.3397,
+      "usd_dkk_pr_100": 662.0958,
+      "gbp_dkk_pr_100": 871.2713,
+      "sek_dkk_pr_100": 67.4319,
+      "nok_dkk_pr_100": 63.6981,
+      "chf_dkk_pr_100": 796.4514,
+      "jpy_dkk_pr_100": 4.4241
+    }
+  ],
+  "meta": {
+    "title": "Valutakurser over for danske kroner – årsgennemsnit (1999–2025) - Free Download",
+    "description": "Årsgennemsnit af Nationalbankens officielle valutakurser for euro, amerikanske dollar, britiske pund, svenske og norske kroner, schweiziske franc og japanske yen, angivet i DKK pr. 100 enheder valuta. Kilde: Danmarks Nationalbank via Danmarks Statistik, tabel DNVALA. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Valutakurser over for danske kroner – årsgennemsnit (1999–2025) | ListBase",
+    "seo_description": "Download Valutakurser over for danske kroner – årsgennemsnit (1999–2025) — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/DNVALA"
+    ]
+  }
+}
