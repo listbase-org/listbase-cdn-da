@@ -1,0 +1,556 @@
+{
+  "id": "da-anholdelser-efter-overtraedelsens-art-2025",
+  "name": "Anholdelser efter overtrædelsens art (2025)",
+  "title": "Anholdelser efter overtrædelsens art (2025)",
+  "description": "Antal anholdelser i Danmark i 2025 fordelt på overtrædelsens art, køn og afslutningsmåde (løsladt eller varetægtsfængslet) samt sammenligningstal for 2015. Kilde: Danmarks Statistik, tabel STRAF70.",
+  "category": "law",
+  "source": "https://www.statistikbanken.dk/STRAF70",
+  "source_url": "https://www.statistikbanken.dk/STRAF70",
+  "updated": "2026-12",
+  "record_count": 55,
+  "columns": [
+    {
+      "key": "overtraedelse",
+      "label": "Overtraedelse",
+      "type": "string"
+    },
+    {
+      "key": "anholdelser_2025",
+      "label": "Anholdelser 2025",
+      "type": "number"
+    },
+    {
+      "key": "maend",
+      "label": "Maend",
+      "type": "number"
+    },
+    {
+      "key": "kvinder",
+      "label": "Kvinder",
+      "type": "number"
+    },
+    {
+      "key": "loesladt",
+      "label": "Loesladt",
+      "type": "number"
+    },
+    {
+      "key": "varetaegtsfaengslet",
+      "label": "Varetaegtsfaengslet",
+      "type": "number"
+    },
+    {
+      "key": "anholdelser_2015",
+      "label": "Anholdelser 2015",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "overtraedelse": "Overtrædelsens art i alt",
+      "anholdelser_2025": 30639,
+      "maend": 27140,
+      "kvinder": 3499,
+      "loesladt": 27357,
+      "varetaegtsfaengslet": 3267,
+      "anholdelser_2015": 35190
+    },
+    {
+      "overtraedelse": "Straffelov i alt",
+      "anholdelser_2025": 13855,
+      "maend": 12176,
+      "kvinder": 1679,
+      "loesladt": 11083,
+      "varetaegtsfaengslet": 2760,
+      "anholdelser_2015": 15570
+    },
+    {
+      "overtraedelse": "Seksualforbrydelser i alt",
+      "anholdelser_2025": 775,
+      "maend": 764,
+      "kvinder": 11,
+      "loesladt": 643,
+      "varetaegtsfaengslet": 132,
+      "anholdelser_2015": 423
+    },
+    {
+      "overtraedelse": "Blodskam, voldtægt, seksualforbrydelser i øvrigt og utugt",
+      "anholdelser_2025": 584,
+      "maend": 574,
+      "kvinder": 10,
+      "loesladt": 458,
+      "varetaegtsfaengslet": 126,
+      "anholdelser_2015": 302
+    },
+    {
+      "overtraedelse": "Blufærdighedskrænkelse",
+      "anholdelser_2025": 191,
+      "maend": 190,
+      "kvinder": 1,
+      "loesladt": 185,
+      "varetaegtsfaengslet": 6,
+      "anholdelser_2015": 121
+    },
+    {
+      "overtraedelse": "Voldsforbrydelser i alt",
+      "anholdelser_2025": 4891,
+      "maend": 4366,
+      "kvinder": 525,
+      "loesladt": 4160,
+      "varetaegtsfaengslet": 727,
+      "anholdelser_2015": 3971
+    },
+    {
+      "overtraedelse": "Vold o.l. mod offentlig myndighed og opløb, forstyrrelse af offentlig orden",
+      "anholdelser_2025": 710,
+      "maend": 582,
+      "kvinder": 128,
+      "loesladt": 661,
+      "varetaegtsfaengslet": 49,
+      "anholdelser_2015": 744
+    },
+    {
+      "overtraedelse": "Manddrab",
+      "anholdelser_2025": 101,
+      "maend": 93,
+      "kvinder": 8,
+      "loesladt": 52,
+      "varetaegtsfaengslet": 49,
+      "anholdelser_2015": 47
+    },
+    {
+      "overtraedelse": "Forsøg på manddrab",
+      "anholdelser_2025": 189,
+      "maend": 172,
+      "kvinder": 17,
+      "loesladt": 72,
+      "varetaegtsfaengslet": 116,
+      "anholdelser_2015": 227
+    },
+    {
+      "overtraedelse": "Psykisk vold mv.",
+      "anholdelser_2025": 48,
+      "maend": 44,
+      "kvinder": 4,
+      "loesladt": 35,
+      "varetaegtsfaengslet": 12,
+      "anholdelser_2015": ""
+    },
+    {
+      "overtraedelse": "Simpel vold",
+      "anholdelser_2025": 1908,
+      "maend": 1709,
+      "kvinder": 199,
+      "loesladt": 1821,
+      "varetaegtsfaengslet": 86,
+      "anholdelser_2015": 1365
+    },
+    {
+      "overtraedelse": "Alvorligere vold",
+      "anholdelser_2025": 1082,
+      "maend": 966,
+      "kvinder": 116,
+      "loesladt": 798,
+      "varetaegtsfaengslet": 283,
+      "anholdelser_2015": 825
+    },
+    {
+      "overtraedelse": "Særlig alvorlig vold",
+      "anholdelser_2025": 9,
+      "maend": 7,
+      "kvinder": 2,
+      "loesladt": 2,
+      "varetaegtsfaengslet": 7,
+      "anholdelser_2015": 18
+    },
+    {
+      "overtraedelse": "Uagtsomt manddrab, legemsbeskadigelse og forbrydelser mod liv og legeme",
+      "anholdelser_2025": 118,
+      "maend": 110,
+      "kvinder": 8,
+      "loesladt": 103,
+      "varetaegtsfaengslet": 15,
+      "anholdelser_2015": 62
+    },
+    {
+      "overtraedelse": "Forbrydelse mod den personlige frihed",
+      "anholdelser_2025": 90,
+      "maend": 82,
+      "kvinder": 8,
+      "loesladt": 54,
+      "varetaegtsfaengslet": 36,
+      "anholdelser_2015": 138
+    },
+    {
+      "overtraedelse": "Trusler",
+      "anholdelser_2025": 636,
+      "maend": 601,
+      "kvinder": 35,
+      "loesladt": 562,
+      "varetaegtsfaengslet": 74,
+      "anholdelser_2015": 545
+    },
+    {
+      "overtraedelse": "Ejendomsforbrydelser i alt",
+      "anholdelser_2025": 6338,
+      "maend": 5456,
+      "kvinder": 882,
+      "loesladt": 5160,
+      "varetaegtsfaengslet": 1174,
+      "anholdelser_2015": 9265
+    },
+    {
+      "overtraedelse": "Underslæb, mandatsvig, afpresning og åger, skyldnersvig",
+      "anholdelser_2025": 82,
+      "maend": 73,
+      "kvinder": 9,
+      "loesladt": 61,
+      "varetaegtsfaengslet": 21,
+      "anholdelser_2015": 75
+    },
+    {
+      "overtraedelse": "Dokumentfalsk",
+      "anholdelser_2025": 134,
+      "maend": 112,
+      "kvinder": 22,
+      "loesladt": 93,
+      "varetaegtsfaengslet": 39,
+      "anholdelser_2015": 330
+    },
+    {
+      "overtraedelse": "Brandstiftelse",
+      "anholdelser_2025": 149,
+      "maend": 129,
+      "kvinder": 20,
+      "loesladt": 102,
+      "varetaegtsfaengslet": 47,
+      "anholdelser_2015": 150
+    },
+    {
+      "overtraedelse": "Indbrud i forretning, virksomhed mv.",
+      "anholdelser_2025": 415,
+      "maend": 393,
+      "kvinder": 22,
+      "loesladt": 319,
+      "varetaegtsfaengslet": 96,
+      "anholdelser_2015": 918
+    },
+    {
+      "overtraedelse": "Indbrud i beboelser",
+      "anholdelser_2025": 447,
+      "maend": 410,
+      "kvinder": 37,
+      "loesladt": 327,
+      "varetaegtsfaengslet": 120,
+      "anholdelser_2015": 878
+    },
+    {
+      "overtraedelse": "Indbrud i ubeboede bebyggelser",
+      "anholdelser_2025": 131,
+      "maend": 118,
+      "kvinder": 13,
+      "loesladt": 106,
+      "varetaegtsfaengslet": 24,
+      "anholdelser_2015": 153
+    },
+    {
+      "overtraedelse": "Tyveri fra bil, båd mv.",
+      "anholdelser_2025": 107,
+      "maend": 101,
+      "kvinder": 6,
+      "loesladt": 83,
+      "varetaegtsfaengslet": 24,
+      "anholdelser_2015": 173
+    },
+    {
+      "overtraedelse": "Butikstyverier mv.",
+      "anholdelser_2025": 1903,
+      "maend": 1526,
+      "kvinder": 377,
+      "loesladt": 1667,
+      "varetaegtsfaengslet": 235,
+      "anholdelser_2015": 2248
+    },
+    {
+      "overtraedelse": "Andre tyverier",
+      "anholdelser_2025": 677,
+      "maend": 584,
+      "kvinder": 93,
+      "loesladt": 512,
+      "varetaegtsfaengslet": 165,
+      "anholdelser_2015": 1598
+    },
+    {
+      "overtraedelse": "Brugstyveri af køretøj",
+      "anholdelser_2025": 328,
+      "maend": 303,
+      "kvinder": 25,
+      "loesladt": 308,
+      "varetaegtsfaengslet": 20,
+      "anholdelser_2015": 634
+    },
+    {
+      "overtraedelse": "Tyveri/brugstyveri af cykel",
+      "anholdelser_2025": 110,
+      "maend": 101,
+      "kvinder": 9,
+      "loesladt": 97,
+      "varetaegtsfaengslet": 13,
+      "anholdelser_2015": 75
+    },
+    {
+      "overtraedelse": "Tyveri/brugstyveri af andet",
+      "anholdelser_2025": 63,
+      "maend": 61,
+      "kvinder": 2,
+      "loesladt": 55,
+      "varetaegtsfaengslet": 8,
+      "anholdelser_2015": 119
+    },
+    {
+      "overtraedelse": "Ulovlig omgang med hittegods",
+      "anholdelser_2025": 8,
+      "maend": 7,
+      "kvinder": 1,
+      "loesladt": 8,
+      "varetaegtsfaengslet": 0,
+      "anholdelser_2015": 27
+    },
+    {
+      "overtraedelse": "Bedrageri og checkbedrageri",
+      "anholdelser_2025": 463,
+      "maend": 380,
+      "kvinder": 83,
+      "loesladt": 350,
+      "varetaegtsfaengslet": 113,
+      "anholdelser_2015": 369
+    },
+    {
+      "overtraedelse": "Hæleri",
+      "anholdelser_2025": 193,
+      "maend": 158,
+      "kvinder": 35,
+      "loesladt": 156,
+      "varetaegtsfaengslet": 37,
+      "anholdelser_2015": 106
+    },
+    {
+      "overtraedelse": "Røveri",
+      "anholdelser_2025": 690,
+      "maend": 614,
+      "kvinder": 76,
+      "loesladt": 491,
+      "varetaegtsfaengslet": 199,
+      "anholdelser_2015": 864
+    },
+    {
+      "overtraedelse": "Grov skattesvig mv.",
+      "anholdelser_2025": 30,
+      "maend": 23,
+      "kvinder": 7,
+      "loesladt": 20,
+      "varetaegtsfaengslet": 10,
+      "anholdelser_2015": 49
+    },
+    {
+      "overtraedelse": "Hærværk",
+      "anholdelser_2025": 382,
+      "maend": 338,
+      "kvinder": 44,
+      "loesladt": 380,
+      "varetaegtsfaengslet": 2,
+      "anholdelser_2015": 458
+    },
+    {
+      "overtraedelse": "Berigelsesforbrydelse og formuekrænkelse",
+      "anholdelser_2025": 26,
+      "maend": 25,
+      "kvinder": 1,
+      "loesladt": 25,
+      "varetaegtsfaengslet": 1,
+      "anholdelser_2015": 41
+    },
+    {
+      "overtraedelse": "Andre straffelovsforbrydelser i alt",
+      "anholdelser_2025": 1851,
+      "maend": 1590,
+      "kvinder": 261,
+      "loesladt": 1120,
+      "varetaegtsfaengslet": 727,
+      "anholdelser_2015": 1911
+    },
+    {
+      "overtraedelse": "Andre forbrydelser i øvrigt",
+      "anholdelser_2025": 46,
+      "maend": 35,
+      "kvinder": 11,
+      "loesladt": 33,
+      "varetaegtsfaengslet": 13,
+      "anholdelser_2015": 65
+    },
+    {
+      "overtraedelse": "Forbrydelse mod offentlig myndighed mv.",
+      "anholdelser_2025": 173,
+      "maend": 154,
+      "kvinder": 19,
+      "loesladt": 156,
+      "varetaegtsfaengslet": 17,
+      "anholdelser_2015": 285
+    },
+    {
+      "overtraedelse": "Falsk forklaring",
+      "anholdelser_2025": 48,
+      "maend": 45,
+      "kvinder": 3,
+      "loesladt": 44,
+      "varetaegtsfaengslet": 4,
+      "anholdelser_2015": 105
+    },
+    {
+      "overtraedelse": "Forbrydelse vedrørende penge og bevismateriale",
+      "anholdelser_2025": 85,
+      "maend": 72,
+      "kvinder": 13,
+      "loesladt": 51,
+      "varetaegtsfaengslet": 32,
+      "anholdelser_2015": 197
+    },
+    {
+      "overtraedelse": "Salg af narkotika mv.",
+      "anholdelser_2025": 1044,
+      "maend": 885,
+      "kvinder": 159,
+      "loesladt": 578,
+      "varetaegtsfaengslet": 464,
+      "anholdelser_2015": 867
+    },
+    {
+      "overtraedelse": "Smugling mv. af narkotika",
+      "anholdelser_2025": 111,
+      "maend": 90,
+      "kvinder": 21,
+      "loesladt": 38,
+      "varetaegtsfaengslet": 73,
+      "anholdelser_2015": 92
+    },
+    {
+      "overtraedelse": "Almenskadelige forbrydelser mv.",
+      "anholdelser_2025": 223,
+      "maend": 203,
+      "kvinder": 20,
+      "loesladt": 103,
+      "varetaegtsfaengslet": 120,
+      "anholdelser_2015": 177
+    },
+    {
+      "overtraedelse": "Freds- og ærekrænkelser",
+      "anholdelser_2025": 121,
+      "maend": 106,
+      "kvinder": 15,
+      "loesladt": 117,
+      "varetaegtsfaengslet": 4,
+      "anholdelser_2015": 123
+    },
+    {
+      "overtraedelse": "Færdselslov i alt",
+      "anholdelser_2025": 11752,
+      "maend": 10606,
+      "kvinder": 1146,
+      "loesladt": 11739,
+      "varetaegtsfaengslet": 12,
+      "anholdelser_2015": 11033
+    },
+    {
+      "overtraedelse": "Færdselslov i øvrigt",
+      "anholdelser_2025": 192,
+      "maend": 183,
+      "kvinder": 9,
+      "loesladt": 191,
+      "varetaegtsfaengslet": 1,
+      "anholdelser_2015": 224
+    },
+    {
+      "overtraedelse": "Færdselsuheld med spiritus",
+      "anholdelser_2025": 1088,
+      "maend": 899,
+      "kvinder": 189,
+      "loesladt": 1085,
+      "varetaegtsfaengslet": 3,
+      "anholdelser_2015": 1008
+    },
+    {
+      "overtraedelse": "Spirituskørsel",
+      "anholdelser_2025": 10472,
+      "maend": 9524,
+      "kvinder": 948,
+      "loesladt": 10463,
+      "varetaegtsfaengslet": 8,
+      "anholdelser_2015": 9801
+    },
+    {
+      "overtraedelse": "Særlove i alt",
+      "anholdelser_2025": 5032,
+      "maend": 4358,
+      "kvinder": 674,
+      "loesladt": 4535,
+      "varetaegtsfaengslet": 495,
+      "anholdelser_2015": 8587
+    },
+    {
+      "overtraedelse": "Særlove i øvrigt",
+      "anholdelser_2025": 34,
+      "maend": 22,
+      "kvinder": 12,
+      "loesladt": 28,
+      "varetaegtsfaengslet": 6,
+      "anholdelser_2015": 41
+    },
+    {
+      "overtraedelse": "Lov om euforiserende stoffer",
+      "anholdelser_2025": 2043,
+      "maend": 1881,
+      "kvinder": 162,
+      "loesladt": 1935,
+      "varetaegtsfaengslet": 107,
+      "anholdelser_2015": 1451
+    },
+    {
+      "overtraedelse": "Våbenloven",
+      "anholdelser_2025": 570,
+      "maend": 551,
+      "kvinder": 19,
+      "loesladt": 548,
+      "varetaegtsfaengslet": 22,
+      "anholdelser_2015": 380
+    },
+    {
+      "overtraedelse": "Udlændingeloven",
+      "anholdelser_2025": 1988,
+      "maend": 1553,
+      "kvinder": 435,
+      "loesladt": 1627,
+      "varetaegtsfaengslet": 360,
+      "anholdelser_2015": 4312
+    },
+    {
+      "overtraedelse": "Ordensbekendtgørelsen",
+      "anholdelser_2025": 397,
+      "maend": 351,
+      "kvinder": 46,
+      "loesladt": 397,
+      "varetaegtsfaengslet": 0,
+      "anholdelser_2015": 2403
+    }
+  ],
+  "meta": {
+    "title": "Anholdelser efter overtrædelsens art (2025) - Free Download",
+    "description": "Antal anholdelser i Danmark i 2025 fordelt på overtrædelsens art, køn og afslutningsmåde (løsladt eller varetægtsfængslet) samt sammenligningstal for 2015. Kilde: Danmarks Statistik, tabel STRAF70. Contains 55 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Anholdelser efter overtrædelsens art (2025) | ListBase",
+    "seo_description": "Download Anholdelser efter overtrædelsens art (2025) — 55 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 55 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/STRAF70"
+    ]
+  }
+}

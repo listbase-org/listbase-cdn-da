@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-04T02:10:39.737Z",
-  "total_datasets": 552,
-  "total_records": 248565,
+  "generated": "2026-12-05T02:14:38.513Z",
+  "total_datasets": 553,
+  "total_records": 248620,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -5151,6 +5151,34 @@
         "xlsx": {
           "name": "da-stednavneendelser_DA.xlsx",
           "size": 10287
+        }
+      }
+    },
+    {
+      "id": "da-anholdelser-efter-overtraedelsens-art-2025",
+      "name": "Anholdelser efter overtrædelsens art (2025)",
+      "category": "law",
+      "record_count": 55,
+      "columns": [
+        "overtraedelse",
+        "anholdelser_2025",
+        "maend",
+        "kvinder",
+        "loesladt",
+        "varetaegtsfaengslet",
+        "anholdelser_2015"
+      ],
+      "source": "https://www.statistikbanken.dk/STRAF70",
+      "updated": "2026-12",
+      "size": 14369,
+      "files": {
+        "csv": {
+          "name": "da-anholdelser-efter-overtraedelsens-art-2025_DA.csv",
+          "size": 3540
+        },
+        "xlsx": {
+          "name": "da-anholdelser-efter-overtraedelsens-art-2025_DA.xlsx",
+          "size": 9595
         }
       }
     },
