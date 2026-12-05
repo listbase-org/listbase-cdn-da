@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-05T02:14:38.513Z",
-  "total_datasets": 553,
-  "total_records": 248620,
+  "generated": "2026-12-05T02:14:47.154Z",
+  "total_datasets": 554,
+  "total_records": 248639,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -2256,6 +2256,38 @@
         "xlsx": {
           "name": "da-biografbesoeg-og-billetindtaegter-aarlig_DA.xlsx",
           "size": 9066
+        }
+      }
+    },
+    {
+      "id": "da-biografbilletter-efter-filmens-nationalitet",
+      "name": "Solgte biografbilletter og forevist film efter filmens nationalitet (2007–2025)",
+      "category": "entertainment",
+      "record_count": 19,
+      "columns": [
+        "aar",
+        "billetter_1000_i_alt",
+        "billetter_1000_danske",
+        "billetter_1000_amerikanske",
+        "billetter_1000_europaeiske_ekskl_dk",
+        "billetter_1000_oevrige_verden",
+        "film_antal_i_alt",
+        "film_antal_danske",
+        "film_antal_amerikanske",
+        "film_antal_europaeiske_ekskl_dk",
+        "film_antal_oevrige_verden"
+      ],
+      "source": "https://www.statistikbanken.dk/BIO5",
+      "updated": "2026-12",
+      "size": 10976,
+      "files": {
+        "csv": {
+          "name": "da-biografbilletter-efter-filmens-nationalitet_DA.csv",
+          "size": 1605
+        },
+        "xlsx": {
+          "name": "da-biografbilletter-efter-filmens-nationalitet_DA.xlsx",
+          "size": 8048
         }
       }
     },

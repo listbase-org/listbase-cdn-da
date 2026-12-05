@@ -1,0 +1,328 @@
+{
+  "id": "da-biografbilletter-efter-filmens-nationalitet",
+  "name": "Solgte biografbilletter og forevist film efter filmens nationalitet (2007–2025)",
+  "title": "Solgte biografbilletter og forevist film efter filmens nationalitet (2007–2025)",
+  "description": "Årligt antal solgte biografbilletter (i 1.000) og antal foreviste film i danske biografer fordelt på danske, amerikanske, øvrige europæiske og andre udenlandske film. Kilde: Danmarks Statistik, tabel BIO5.",
+  "category": "entertainment",
+  "source": "https://www.statistikbanken.dk/BIO5",
+  "source_url": "https://www.statistikbanken.dk/BIO5",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "billetter_1000_i_alt",
+      "label": "Billetter 1000 I Alt",
+      "type": "number"
+    },
+    {
+      "key": "billetter_1000_danske",
+      "label": "Billetter 1000 Danske",
+      "type": "number"
+    },
+    {
+      "key": "billetter_1000_amerikanske",
+      "label": "Billetter 1000 Amerikanske",
+      "type": "number"
+    },
+    {
+      "key": "billetter_1000_europaeiske_ekskl_dk",
+      "label": "Billetter 1000 Europaeiske Ekskl Dk",
+      "type": "number"
+    },
+    {
+      "key": "billetter_1000_oevrige_verden",
+      "label": "Billetter 1000 Oevrige Verden",
+      "type": "number"
+    },
+    {
+      "key": "film_antal_i_alt",
+      "label": "Film Antal I Alt",
+      "type": "number"
+    },
+    {
+      "key": "film_antal_danske",
+      "label": "Film Antal Danske",
+      "type": "number"
+    },
+    {
+      "key": "film_antal_amerikanske",
+      "label": "Film Antal Amerikanske",
+      "type": "number"
+    },
+    {
+      "key": "film_antal_europaeiske_ekskl_dk",
+      "label": "Film Antal Europaeiske Ekskl Dk",
+      "type": "number"
+    },
+    {
+      "key": "film_antal_oevrige_verden",
+      "label": "Film Antal Oevrige Verden",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 2007,
+      "billetter_1000_i_alt": 12106,
+      "billetter_1000_danske": 3101,
+      "billetter_1000_amerikanske": 6397,
+      "billetter_1000_europaeiske_ekskl_dk": 2374,
+      "billetter_1000_oevrige_verden": 234,
+      "film_antal_i_alt": 676,
+      "film_antal_danske": 114,
+      "film_antal_amerikanske": 292,
+      "film_antal_europaeiske_ekskl_dk": 227,
+      "film_antal_oevrige_verden": 43
+    },
+    {
+      "aar": 2008,
+      "billetter_1000_i_alt": 13246,
+      "billetter_1000_danske": 4275,
+      "billetter_1000_amerikanske": 6880,
+      "billetter_1000_europaeiske_ekskl_dk": 1912,
+      "billetter_1000_oevrige_verden": 179,
+      "film_antal_i_alt": 625,
+      "film_antal_danske": 128,
+      "film_antal_amerikanske": 266,
+      "film_antal_europaeiske_ekskl_dk": 189,
+      "film_antal_oevrige_verden": 42
+    },
+    {
+      "aar": 2009,
+      "billetter_1000_i_alt": 14081,
+      "billetter_1000_danske": 2434,
+      "billetter_1000_amerikanske": 7110,
+      "billetter_1000_europaeiske_ekskl_dk": 3899,
+      "billetter_1000_oevrige_verden": 638,
+      "film_antal_i_alt": 665,
+      "film_antal_danske": 130,
+      "film_antal_amerikanske": 269,
+      "film_antal_europaeiske_ekskl_dk": 214,
+      "film_antal_oevrige_verden": 52
+    },
+    {
+      "aar": 2010,
+      "billetter_1000_i_alt": 12952,
+      "billetter_1000_danske": 2882,
+      "billetter_1000_amerikanske": 7744,
+      "billetter_1000_europaeiske_ekskl_dk": 1959,
+      "billetter_1000_oevrige_verden": 368,
+      "film_antal_i_alt": 641,
+      "film_antal_danske": 118,
+      "film_antal_amerikanske": 253,
+      "film_antal_europaeiske_ekskl_dk": 224,
+      "film_antal_oevrige_verden": 46
+    },
+    {
+      "aar": 2011,
+      "billetter_1000_i_alt": 12433,
+      "billetter_1000_danske": 3363,
+      "billetter_1000_amerikanske": 6985,
+      "billetter_1000_europaeiske_ekskl_dk": 1899,
+      "billetter_1000_oevrige_verden": 186,
+      "film_antal_i_alt": 656,
+      "film_antal_danske": 110,
+      "film_antal_amerikanske": 259,
+      "film_antal_europaeiske_ekskl_dk": 224,
+      "film_antal_oevrige_verden": 63
+    },
+    {
+      "aar": 2012,
+      "billetter_1000_i_alt": 13591,
+      "billetter_1000_danske": 3898,
+      "billetter_1000_amerikanske": 6943,
+      "billetter_1000_europaeiske_ekskl_dk": 2585,
+      "billetter_1000_oevrige_verden": 164,
+      "film_antal_i_alt": 541,
+      "film_antal_danske": 85,
+      "film_antal_amerikanske": 222,
+      "film_antal_europaeiske_ekskl_dk": 198,
+      "film_antal_oevrige_verden": 36
+    },
+    {
+      "aar": 2013,
+      "billetter_1000_i_alt": 12866,
+      "billetter_1000_danske": 3884,
+      "billetter_1000_amerikanske": 7091,
+      "billetter_1000_europaeiske_ekskl_dk": 1634,
+      "billetter_1000_oevrige_verden": 256,
+      "film_antal_i_alt": 500,
+      "film_antal_danske": 70,
+      "film_antal_amerikanske": 214,
+      "film_antal_europaeiske_ekskl_dk": 172,
+      "film_antal_oevrige_verden": 44
+    },
+    {
+      "aar": 2014,
+      "billetter_1000_i_alt": 11916,
+      "billetter_1000_danske": 3261,
+      "billetter_1000_amerikanske": 6937,
+      "billetter_1000_europaeiske_ekskl_dk": 1343,
+      "billetter_1000_oevrige_verden": 376,
+      "film_antal_i_alt": 457,
+      "film_antal_danske": 70,
+      "film_antal_amerikanske": 195,
+      "film_antal_europaeiske_ekskl_dk": 157,
+      "film_antal_oevrige_verden": 35
+    },
+    {
+      "aar": 2015,
+      "billetter_1000_i_alt": 13789,
+      "billetter_1000_danske": 4112,
+      "billetter_1000_amerikanske": 6957,
+      "billetter_1000_europaeiske_ekskl_dk": 2510,
+      "billetter_1000_oevrige_verden": 210,
+      "film_antal_i_alt": 487,
+      "film_antal_danske": 80,
+      "film_antal_amerikanske": 186,
+      "film_antal_europaeiske_ekskl_dk": 179,
+      "film_antal_oevrige_verden": 42
+    },
+    {
+      "aar": 2016,
+      "billetter_1000_i_alt": 12994,
+      "billetter_1000_danske": 2731,
+      "billetter_1000_amerikanske": 7759,
+      "billetter_1000_europaeiske_ekskl_dk": 1754,
+      "billetter_1000_oevrige_verden": 749,
+      "film_antal_i_alt": 512,
+      "film_antal_danske": 82,
+      "film_antal_amerikanske": 189,
+      "film_antal_europaeiske_ekskl_dk": 190,
+      "film_antal_oevrige_verden": 51
+    },
+    {
+      "aar": 2017,
+      "billetter_1000_i_alt": 11927,
+      "billetter_1000_danske": 2531,
+      "billetter_1000_amerikanske": 7249,
+      "billetter_1000_europaeiske_ekskl_dk": 1743,
+      "billetter_1000_oevrige_verden": 404,
+      "film_antal_i_alt": 526,
+      "film_antal_danske": 82,
+      "film_antal_amerikanske": 175,
+      "film_antal_europaeiske_ekskl_dk": 217,
+      "film_antal_oevrige_verden": 52
+    },
+    {
+      "aar": 2018,
+      "billetter_1000_i_alt": 12486,
+      "billetter_1000_danske": 3700,
+      "billetter_1000_amerikanske": 6507,
+      "billetter_1000_europaeiske_ekskl_dk": 1994,
+      "billetter_1000_oevrige_verden": 285,
+      "film_antal_i_alt": 507,
+      "film_antal_danske": 87,
+      "film_antal_amerikanske": 171,
+      "film_antal_europaeiske_ekskl_dk": 207,
+      "film_antal_oevrige_verden": 42
+    },
+    {
+      "aar": 2019,
+      "billetter_1000_i_alt": 12808,
+      "billetter_1000_danske": 3417,
+      "billetter_1000_amerikanske": 7465,
+      "billetter_1000_europaeiske_ekskl_dk": 1559,
+      "billetter_1000_oevrige_verden": 367,
+      "film_antal_i_alt": 506,
+      "film_antal_danske": 81,
+      "film_antal_amerikanske": 166,
+      "film_antal_europaeiske_ekskl_dk": 211,
+      "film_antal_oevrige_verden": 48
+    },
+    {
+      "aar": 2020,
+      "billetter_1000_i_alt": 6989,
+      "billetter_1000_danske": 3507,
+      "billetter_1000_amerikanske": 2579,
+      "billetter_1000_europaeiske_ekskl_dk": 635,
+      "billetter_1000_oevrige_verden": 268,
+      "film_antal_i_alt": 433,
+      "film_antal_danske": 65,
+      "film_antal_amerikanske": 159,
+      "film_antal_europaeiske_ekskl_dk": 169,
+      "film_antal_oevrige_verden": 40
+    },
+    {
+      "aar": 2021,
+      "billetter_1000_i_alt": 6625,
+      "billetter_1000_danske": 2759,
+      "billetter_1000_amerikanske": 2457,
+      "billetter_1000_europaeiske_ekskl_dk": 1336,
+      "billetter_1000_oevrige_verden": 74,
+      "film_antal_i_alt": 406,
+      "film_antal_danske": 63,
+      "film_antal_amerikanske": 146,
+      "film_antal_europaeiske_ekskl_dk": 160,
+      "film_antal_oevrige_verden": 37
+    },
+    {
+      "aar": 2022,
+      "billetter_1000_i_alt": 9890,
+      "billetter_1000_danske": 2971,
+      "billetter_1000_amerikanske": 5822,
+      "billetter_1000_europaeiske_ekskl_dk": 1042,
+      "billetter_1000_oevrige_verden": 55,
+      "film_antal_i_alt": 494,
+      "film_antal_danske": 94,
+      "film_antal_amerikanske": 165,
+      "film_antal_europaeiske_ekskl_dk": 189,
+      "film_antal_oevrige_verden": 46
+    },
+    {
+      "aar": 2023,
+      "billetter_1000_i_alt": 9703,
+      "billetter_1000_danske": 2415,
+      "billetter_1000_amerikanske": 6056,
+      "billetter_1000_europaeiske_ekskl_dk": 1155,
+      "billetter_1000_oevrige_verden": 76,
+      "film_antal_i_alt": 555,
+      "film_antal_danske": 87,
+      "film_antal_amerikanske": 210,
+      "film_antal_europaeiske_ekskl_dk": 203,
+      "film_antal_oevrige_verden": 55
+    },
+    {
+      "aar": 2024,
+      "billetter_1000_i_alt": 9400,
+      "billetter_1000_danske": 2200,
+      "billetter_1000_amerikanske": 5694,
+      "billetter_1000_europaeiske_ekskl_dk": 1274,
+      "billetter_1000_oevrige_verden": 232,
+      "film_antal_i_alt": 489,
+      "film_antal_danske": 70,
+      "film_antal_amerikanske": 194,
+      "film_antal_europaeiske_ekskl_dk": 179,
+      "film_antal_oevrige_verden": 46
+    },
+    {
+      "aar": 2025,
+      "billetter_1000_i_alt": 9854,
+      "billetter_1000_danske": 3674,
+      "billetter_1000_amerikanske": 4596,
+      "billetter_1000_europaeiske_ekskl_dk": 1371,
+      "billetter_1000_oevrige_verden": 212,
+      "film_antal_i_alt": 587,
+      "film_antal_danske": 92,
+      "film_antal_amerikanske": 212,
+      "film_antal_europaeiske_ekskl_dk": 219,
+      "film_antal_oevrige_verden": 64
+    }
+  ],
+  "meta": {
+    "title": "Solgte biografbilletter og forevist film efter filmens nationalitet (2007–2025) - Free Download",
+    "description": "Årligt antal solgte biografbilletter (i 1.000) og antal foreviste film i danske biografer fordelt på danske, amerikanske, øvrige europæiske og andre udenlandske film. Kilde: Danmarks Statistik, tabel BIO5. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Solgte biografbilletter og forevist film efter filmens nationalitet (2007–2025) | ListBase",
+    "seo_description": "Download Solgte biografbilletter og forevist film efter filmens nationalitet (2007–2025) — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/BIO5"
+    ]
+  }
+}
