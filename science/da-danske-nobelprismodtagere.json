@@ -1,0 +1,168 @@
+{
+  "id": "da-danske-nobelprismodtagere",
+  "name": "Danske nobelprismodtagere",
+  "title": "Danske nobelprismodtagere",
+  "description": "Liste over danske statsborgere, der har modtaget en nobelpris, med år, prisområde samt fødsels- og dødsdato. Kilde: Wikidata.",
+  "category": "science",
+  "source": "https://www.wikidata.org/wiki/Q7191",
+  "source_url": "https://www.wikidata.org/wiki/Q7191",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "navn",
+      "label": "Navn",
+      "type": "string"
+    },
+    {
+      "key": "nobelpris",
+      "label": "Nobelpris",
+      "type": "string"
+    },
+    {
+      "key": "foedt",
+      "label": "Foedt",
+      "type": "date"
+    },
+    {
+      "key": "doed",
+      "label": "Doed",
+      "type": "date"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 1903,
+      "navn": "Niels Ryberg Finsen",
+      "nobelpris": "Nobelprisen i fysiologi eller medicin",
+      "foedt": "1860-12-15",
+      "doed": "1904-09-24",
+      "wikidata": "Q182964"
+    },
+    {
+      "aar": 1908,
+      "navn": "Fredrik Bajer",
+      "nobelpris": "Nobels fredspris",
+      "foedt": "1837-04-21",
+      "doed": "1922-01-22",
+      "wikidata": "Q191016"
+    },
+    {
+      "aar": 1917,
+      "navn": "Henrik Pontoppidan",
+      "nobelpris": "Nobelprisen i litteratur",
+      "foedt": "1857-07-24",
+      "doed": "1943-08-21",
+      "wikidata": "Q225554"
+    },
+    {
+      "aar": 1917,
+      "navn": "Karl Gjellerup",
+      "nobelpris": "Nobelprisen i litteratur",
+      "foedt": "1857-06-02",
+      "doed": "1919-10-11",
+      "wikidata": "Q131487"
+    },
+    {
+      "aar": 1920,
+      "navn": "August Krogh",
+      "nobelpris": "Nobelprisen i fysiologi eller medicin",
+      "foedt": "1874-11-15",
+      "doed": "1949-09-13",
+      "wikidata": "Q152187"
+    },
+    {
+      "aar": 1922,
+      "navn": "Niels Bohr",
+      "nobelpris": "Nobelprisen i fysik",
+      "foedt": "1885-10-07",
+      "doed": "1962-11-18",
+      "wikidata": "Q7085"
+    },
+    {
+      "aar": 1926,
+      "navn": "Johannes Fibiger",
+      "nobelpris": "Nobelprisen i fysiologi eller medicin",
+      "foedt": "1867-04-23",
+      "doed": "1928-01-30",
+      "wikidata": "Q216324"
+    },
+    {
+      "aar": 1943,
+      "navn": "Henrik Dam",
+      "nobelpris": "Nobelprisen i fysiologi eller medicin",
+      "foedt": "1895-02-21",
+      "doed": "1976-04-17",
+      "wikidata": "Q190501"
+    },
+    {
+      "aar": 1944,
+      "navn": "Johannes V. Jensen",
+      "nobelpris": "Nobelprisen i litteratur",
+      "foedt": "1873-01-20",
+      "doed": "1950-11-25",
+      "wikidata": "Q159552"
+    },
+    {
+      "aar": 1975,
+      "navn": "Aage Bohr",
+      "nobelpris": "Nobelprisen i fysik",
+      "foedt": "1922-06-19",
+      "doed": "2009-09-08",
+      "wikidata": "Q103854"
+    },
+    {
+      "aar": 1975,
+      "navn": "Ben Roy Mottelson",
+      "nobelpris": "Nobelprisen i fysik",
+      "foedt": "1926-07-09",
+      "doed": "2022-05-13",
+      "wikidata": "Q107423"
+    },
+    {
+      "aar": 1984,
+      "navn": "Niels K. Jerne",
+      "nobelpris": "Nobelprisen i fysiologi eller medicin",
+      "foedt": "1911-12-23",
+      "doed": "1994-10-07",
+      "wikidata": "Q309876"
+    },
+    {
+      "aar": 1997,
+      "navn": "Jens Christian Skou",
+      "nobelpris": "Nobelprisen i kemi",
+      "foedt": "1918-10-08",
+      "doed": "2018-05-28",
+      "wikidata": "Q1687170"
+    },
+    {
+      "aar": 2022,
+      "navn": "Morten Meldal",
+      "nobelpris": "Nobelprisen i kemi",
+      "foedt": "1954-01-16",
+      "doed": "",
+      "wikidata": "Q6914509"
+    }
+  ],
+  "meta": {
+    "title": "Danske nobelprismodtagere - Free Download",
+    "description": "Liste over danske statsborgere, der har modtaget en nobelpris, med år, prisområde samt fødsels- og dødsdato. Kilde: Wikidata. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske nobelprismodtagere | ListBase",
+    "seo_description": "Download Danske nobelprismodtagere — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.wikidata.org/wiki/Q7191"
+    ]
+  }
+}

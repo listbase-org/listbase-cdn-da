@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-05T02:14:47.154Z",
-  "total_datasets": 554,
-  "total_records": 248639,
+  "generated": "2026-12-05T02:14:55.506Z",
+  "total_datasets": 555,
+  "total_records": 248653,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -13092,6 +13092,33 @@
         "xlsx": {
           "name": "da-arter-habitatdirektivets-bilag-iv_DA.xlsx",
           "size": 8362
+        }
+      }
+    },
+    {
+      "id": "da-danske-nobelprismodtagere",
+      "name": "Danske nobelprismodtagere",
+      "category": "science",
+      "record_count": 14,
+      "columns": [
+        "aar",
+        "navn",
+        "nobelpris",
+        "foedt",
+        "doed",
+        "wikidata"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q7191",
+      "updated": "2026-12",
+      "size": 4404,
+      "files": {
+        "csv": {
+          "name": "da-danske-nobelprismodtagere_DA.csv",
+          "size": 1297
+        },
+        "xlsx": {
+          "name": "da-danske-nobelprismodtagere_DA.xlsx",
+          "size": 7627
         }
       }
     },
