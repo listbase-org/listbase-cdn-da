@@ -1,0 +1,176 @@
+{
+  "id": "da-overnatninger-lystbaadehavne-efter-landsdel-2025",
+  "name": "Overnatninger i lystbådehavne efter landsdel og nationalitet (2025)",
+  "title": "Overnatninger i lystbådehavne efter landsdel og nationalitet (2025)",
+  "description": "Antal overnatninger (bådnætter) i danske lystbådehavne i hele 2025 fordelt på landsdele og sejlernes nationalitet. Kilde: Danmarks Statistik, tabel LYST1.",
+  "category": "tourism",
+  "source": "https://www.statistikbanken.dk/LYST1",
+  "source_url": "https://www.statistikbanken.dk/LYST1",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "landsdel",
+      "label": "Landsdel",
+      "type": "string"
+    },
+    {
+      "key": "overnatninger_i_alt",
+      "label": "Overnatninger I Alt",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_danske",
+      "label": "Overnatninger Danske",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_udenlandske",
+      "label": "Overnatninger Udenlandske",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_tyske",
+      "label": "Overnatninger Tyske",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_svenske",
+      "label": "Overnatninger Svenske",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_norske",
+      "label": "Overnatninger Norske",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_hollandske",
+      "label": "Overnatninger Hollandske",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "landsdel": "Byen København",
+      "overnatninger_i_alt": 92903,
+      "overnatninger_danske": 40172,
+      "overnatninger_udenlandske": 52731,
+      "overnatninger_tyske": 22708,
+      "overnatninger_svenske": 14929,
+      "overnatninger_norske": 2042,
+      "overnatninger_hollandske": 5445
+    },
+    {
+      "landsdel": "Københavns omegn",
+      "overnatninger_i_alt": 21598,
+      "overnatninger_danske": 10347,
+      "overnatninger_udenlandske": 11251,
+      "overnatninger_tyske": 3574,
+      "overnatninger_svenske": 2788,
+      "overnatninger_norske": 303,
+      "overnatninger_hollandske": 1024
+    },
+    {
+      "landsdel": "Nordsjælland",
+      "overnatninger_i_alt": 135228,
+      "overnatninger_danske": 79708,
+      "overnatninger_udenlandske": 55520,
+      "overnatninger_tyske": 24907,
+      "overnatninger_svenske": 21948,
+      "overnatninger_norske": 1928,
+      "overnatninger_hollandske": 3839
+    },
+    {
+      "landsdel": "Bornholm",
+      "overnatninger_i_alt": 53601,
+      "overnatninger_danske": 15013,
+      "overnatninger_udenlandske": 38588,
+      "overnatninger_tyske": 20199,
+      "overnatninger_svenske": 4900,
+      "overnatninger_norske": 455,
+      "overnatninger_hollandske": 1994
+    },
+    {
+      "landsdel": "Østsjælland",
+      "overnatninger_i_alt": 24261,
+      "overnatninger_danske": 14712,
+      "overnatninger_udenlandske": 9549,
+      "overnatninger_tyske": 5027,
+      "overnatninger_svenske": 1605,
+      "overnatninger_norske": 571,
+      "overnatninger_hollandske": 1030
+    },
+    {
+      "landsdel": "Vest- og Sydsjælland",
+      "overnatninger_i_alt": 272195,
+      "overnatninger_danske": 124156,
+      "overnatninger_udenlandske": 148039,
+      "overnatninger_tyske": 108851,
+      "overnatninger_svenske": 10399,
+      "overnatninger_norske": 2586,
+      "overnatninger_hollandske": 14815
+    },
+    {
+      "landsdel": "Fyn",
+      "overnatninger_i_alt": 547007,
+      "overnatninger_danske": 224690,
+      "overnatninger_udenlandske": 322317,
+      "overnatninger_tyske": 261565,
+      "overnatninger_svenske": 9132,
+      "overnatninger_norske": 7147,
+      "overnatninger_hollandske": 24824
+    },
+    {
+      "landsdel": "Sydjylland",
+      "overnatninger_i_alt": 238269,
+      "overnatninger_danske": 86400,
+      "overnatninger_udenlandske": 151869,
+      "overnatninger_tyske": 129644,
+      "overnatninger_svenske": 3317,
+      "overnatninger_norske": 2131,
+      "overnatninger_hollandske": 9430
+    },
+    {
+      "landsdel": "Østjylland",
+      "overnatninger_i_alt": 290263,
+      "overnatninger_danske": 159927,
+      "overnatninger_udenlandske": 130336,
+      "overnatninger_tyske": 86130,
+      "overnatninger_svenske": 17493,
+      "overnatninger_norske": 8293,
+      "overnatninger_hollandske": 9065
+    },
+    {
+      "landsdel": "Vestjylland",
+      "overnatninger_i_alt": 53372,
+      "overnatninger_danske": 43165,
+      "overnatninger_udenlandske": 10207,
+      "overnatninger_tyske": 4457,
+      "overnatninger_svenske": 569,
+      "overnatninger_norske": 1353,
+      "overnatninger_hollandske": 2326
+    },
+    {
+      "landsdel": "Nordjylland",
+      "overnatninger_i_alt": 221191,
+      "overnatninger_danske": 126797,
+      "overnatninger_udenlandske": 94394,
+      "overnatninger_tyske": 31336,
+      "overnatninger_svenske": 31943,
+      "overnatninger_norske": 18465,
+      "overnatninger_hollandske": 5522
+    }
+  ],
+  "meta": {
+    "title": "Overnatninger i lystbådehavne efter landsdel og nationalitet (2025) - Free Download",
+    "description": "Antal overnatninger (bådnætter) i danske lystbådehavne i hele 2025 fordelt på landsdele og sejlernes nationalitet. Kilde: Danmarks Statistik, tabel LYST1. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Overnatninger i lystbådehavne efter landsdel og nationalitet (2025) | ListBase",
+    "seo_description": "Download Overnatninger i lystbådehavne efter landsdel og nationalitet (2025) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/LYST1"
+    ]
+  }
+}

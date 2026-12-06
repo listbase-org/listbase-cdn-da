@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-06T02:17:57.621Z",
-  "total_datasets": 557,
-  "total_records": 248702,
+  "generated": "2026-12-06T02:18:06.166Z",
+  "total_datasets": 558,
+  "total_records": 248713,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -15625,6 +15625,35 @@
         "xlsx": {
           "name": "da-overnatninger-efter-nationalitet_DA.xlsx",
           "size": 38186
+        }
+      }
+    },
+    {
+      "id": "da-overnatninger-lystbaadehavne-efter-landsdel-2025",
+      "name": "Overnatninger i lystbådehavne efter landsdel og nationalitet (2025)",
+      "category": "tourism",
+      "record_count": 11,
+      "columns": [
+        "landsdel",
+        "overnatninger_i_alt",
+        "overnatninger_danske",
+        "overnatninger_udenlandske",
+        "overnatninger_tyske",
+        "overnatninger_svenske",
+        "overnatninger_norske",
+        "overnatninger_hollandske"
+      ],
+      "source": "https://www.statistikbanken.dk/LYST1",
+      "updated": "2026-12",
+      "size": 5755,
+      "files": {
+        "csv": {
+          "name": "da-overnatninger-lystbaadehavne-efter-landsdel-2025_DA.csv",
+          "size": 948
+        },
+        "xlsx": {
+          "name": "da-overnatninger-lystbaadehavne-efter-landsdel-2025_DA.xlsx",
+          "size": 7487
         }
       }
     },
