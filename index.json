@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-06T02:17:48.844Z",
-  "total_datasets": 556,
-  "total_records": 248663,
+  "generated": "2026-12-06T02:17:57.621Z",
+  "total_datasets": 557,
+  "total_records": 248702,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -13866,6 +13866,38 @@
         "xlsx": {
           "name": "da-internationale-sportsmedaljer-efter-idraet_DA.xlsx",
           "size": 46365
+        }
+      }
+    },
+    {
+      "id": "da-kvindehaandboldlandsholdet-vm-em-resultater",
+      "name": "Danmarks kvindehåndboldlandshold ved VM og EM – resultater",
+      "category": "sports",
+      "record_count": 39,
+      "columns": [
+        "mesterskab",
+        "år",
+        "resultat",
+        "placering",
+        "kampe",
+        "vundne",
+        "uafgjorte",
+        "tabte",
+        "mål_scoret",
+        "mål_imod",
+        "målforskel"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Danmarks_håndboldlandshold_(damer)",
+      "updated": "2026-12",
+      "size": 12960,
+      "files": {
+        "csv": {
+          "name": "da-kvindehaandboldlandsholdet-vm-em-resultater_DA.csv",
+          "size": 2684
+        },
+        "xlsx": {
+          "name": "da-kvindehaandboldlandsholdet-vm-em-resultater_DA.xlsx",
+          "size": 8763
         }
       }
     },
