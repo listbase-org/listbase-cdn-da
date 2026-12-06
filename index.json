@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-05T02:14:55.506Z",
-  "total_datasets": 555,
-  "total_records": 248653,
+  "generated": "2026-12-06T02:17:48.844Z",
+  "total_datasets": 556,
+  "total_records": 248663,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -15436,6 +15436,37 @@
         "xlsx": {
           "name": "da-campingpladser_DA.xlsx",
           "size": 46747
+        }
+      }
+    },
+    {
+      "id": "da-feriehusudlejning-efter-landsdel-2025",
+      "name": "Udlejning af feriehuse efter landsdel og gæsternes nationalitet (2025)",
+      "category": "tourism",
+      "record_count": 10,
+      "columns": [
+        "landsdel",
+        "overnatninger_i_alt",
+        "overnatninger_danske",
+        "overnatninger_tyske",
+        "overnatninger_hollandske",
+        "overnatninger_svenske",
+        "overnatninger_norske",
+        "overnatninger_uoplyst",
+        "udlejede_hus_uger",
+        "kontrakter"
+      ],
+      "source": "https://www.statistikbanken.dk/FERIEH3",
+      "updated": "2026-12",
+      "size": 6291,
+      "files": {
+        "csv": {
+          "name": "da-feriehusudlejning-efter-landsdel-2025_DA.csv",
+          "size": 1108
+        },
+        "xlsx": {
+          "name": "da-feriehusudlejning-efter-landsdel-2025_DA.xlsx",
+          "size": 7644
         }
       }
     },

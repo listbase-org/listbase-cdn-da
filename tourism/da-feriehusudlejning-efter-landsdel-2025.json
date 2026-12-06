@@ -1,0 +1,196 @@
+{
+  "id": "da-feriehusudlejning-efter-landsdel-2025",
+  "name": "Udlejning af feriehuse efter landsdel og gæsternes nationalitet (2025)",
+  "title": "Udlejning af feriehuse efter landsdel og gæsternes nationalitet (2025)",
+  "description": "Overnatninger i udlejede feriehuse i 2025 fordelt på landsdele og gæsternes nationalitet samt antal udlejede hus-uger og kontrakter. Kilde: Danmarks Statistik, tabel FERIEH3.",
+  "category": "tourism",
+  "source": "https://www.statistikbanken.dk/FERIEH3",
+  "source_url": "https://www.statistikbanken.dk/FERIEH3",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "landsdel",
+      "label": "Landsdel",
+      "type": "string"
+    },
+    {
+      "key": "overnatninger_i_alt",
+      "label": "Overnatninger I Alt",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_danske",
+      "label": "Overnatninger Danske",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_tyske",
+      "label": "Overnatninger Tyske",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_hollandske",
+      "label": "Overnatninger Hollandske",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_svenske",
+      "label": "Overnatninger Svenske",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_norske",
+      "label": "Overnatninger Norske",
+      "type": "number"
+    },
+    {
+      "key": "overnatninger_uoplyst",
+      "label": "Overnatninger Uoplyst",
+      "type": "number"
+    },
+    {
+      "key": "udlejede_hus_uger",
+      "label": "Udlejede Hus Uger",
+      "type": "number"
+    },
+    {
+      "key": "kontrakter",
+      "label": "Kontrakter",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "landsdel": "Byen København",
+      "overnatninger_i_alt": 223383,
+      "overnatninger_danske": 35809,
+      "overnatninger_tyske": 20774,
+      "overnatninger_hollandske": 13334,
+      "overnatninger_svenske": 4359,
+      "overnatninger_norske": 3604,
+      "overnatninger_uoplyst": 145503,
+      "udlejede_hus_uger": 15751,
+      "kontrakter": 20325
+    },
+    {
+      "landsdel": "Nordsjælland",
+      "overnatninger_i_alt": 614113,
+      "overnatninger_danske": 307628,
+      "overnatninger_tyske": 186495,
+      "overnatninger_hollandske": 24909,
+      "overnatninger_svenske": 13517,
+      "overnatninger_norske": 20158,
+      "overnatninger_uoplyst": 61407,
+      "udlejede_hus_uger": 19542,
+      "kontrakter": 18426
+    },
+    {
+      "landsdel": "Bornholm",
+      "overnatninger_i_alt": 1023501,
+      "overnatninger_danske": 592744,
+      "overnatninger_tyske": 374462,
+      "overnatninger_hollandske": 4709,
+      "overnatninger_svenske": 15864,
+      "overnatninger_norske": 8283,
+      "overnatninger_uoplyst": 27439,
+      "udlejede_hus_uger": 38093,
+      "kontrakter": 44735
+    },
+    {
+      "landsdel": "Østsjælland",
+      "overnatninger_i_alt": 25511,
+      "overnatninger_danske": 11970,
+      "overnatninger_tyske": 6780,
+      "overnatninger_hollandske": 2883,
+      "overnatninger_svenske": 106,
+      "overnatninger_norske": 402,
+      "overnatninger_uoplyst": 3370,
+      "udlejede_hus_uger": 1090,
+      "kontrakter": 947
+    },
+    {
+      "landsdel": "Vest- og Sydsjælland",
+      "overnatninger_i_alt": 1889919,
+      "overnatninger_danske": 821955,
+      "overnatninger_tyske": 875228,
+      "overnatninger_hollandske": 51173,
+      "overnatninger_svenske": 21336,
+      "overnatninger_norske": 22925,
+      "overnatninger_uoplyst": 97302,
+      "udlejede_hus_uger": 61019,
+      "kontrakter": 56321
+    },
+    {
+      "landsdel": "Fyn",
+      "overnatninger_i_alt": 981467,
+      "overnatninger_danske": 430389,
+      "overnatninger_tyske": 450304,
+      "overnatninger_hollandske": 48484,
+      "overnatninger_svenske": 3420,
+      "overnatninger_norske": 11597,
+      "overnatninger_uoplyst": 37274,
+      "udlejede_hus_uger": 32485,
+      "kontrakter": 31704
+    },
+    {
+      "landsdel": "Sydjylland",
+      "overnatninger_i_alt": 7383266,
+      "overnatninger_danske": 1114009,
+      "overnatninger_tyske": 5931713,
+      "overnatninger_hollandske": 168803,
+      "overnatninger_svenske": 15555,
+      "overnatninger_norske": 36648,
+      "overnatninger_uoplyst": 116538,
+      "udlejede_hus_uger": 253328,
+      "kontrakter": 219828
+    },
+    {
+      "landsdel": "Østjylland",
+      "overnatninger_i_alt": 1943530,
+      "overnatninger_danske": 884760,
+      "overnatninger_tyske": 817242,
+      "overnatninger_hollandske": 66379,
+      "overnatninger_svenske": 10891,
+      "overnatninger_norske": 70406,
+      "overnatninger_uoplyst": 93852,
+      "udlejede_hus_uger": 59249,
+      "kontrakter": 61447
+    },
+    {
+      "landsdel": "Vestjylland",
+      "overnatninger_i_alt": 5867099,
+      "overnatninger_danske": 765695,
+      "overnatninger_tyske": 4882286,
+      "overnatninger_hollandske": 76967,
+      "overnatninger_svenske": 13311,
+      "overnatninger_norske": 33725,
+      "overnatninger_uoplyst": 95114,
+      "udlejede_hus_uger": 216522,
+      "kontrakter": 172699
+    },
+    {
+      "landsdel": "Nordjylland",
+      "overnatninger_i_alt": 3721832,
+      "overnatninger_danske": 1187390,
+      "overnatninger_tyske": 2209332,
+      "overnatninger_hollandske": 58476,
+      "overnatninger_svenske": 46553,
+      "overnatninger_norske": 132699,
+      "overnatninger_uoplyst": 87381,
+      "udlejede_hus_uger": 133692,
+      "kontrakter": 110783
+    }
+  ],
+  "meta": {
+    "title": "Udlejning af feriehuse efter landsdel og gæsternes nationalitet (2025) - Free Download",
+    "description": "Overnatninger i udlejede feriehuse i 2025 fordelt på landsdele og gæsternes nationalitet samt antal udlejede hus-uger og kontrakter. Kilde: Danmarks Statistik, tabel FERIEH3. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Udlejning af feriehuse efter landsdel og gæsternes nationalitet (2025) | ListBase",
+    "seo_description": "Download Udlejning af feriehuse efter landsdel og gæsternes nationalitet (2025) — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/FERIEH3"
+    ]
+  }
+}
