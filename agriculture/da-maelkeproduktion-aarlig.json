@@ -1,0 +1,434 @@
+{
+  "id": "da-maelkeproduktion-aarlig",
+  "name": "Mælkeproduktion i Danmark (årlig)",
+  "title": "Mælkeproduktion i Danmark (årlig)",
+  "description": "Årlig dansk mælkeproduktion: antal malkekøer og besætninger, mælk ab landmand, økologisk mælk, fedt- og proteinprocent samt afregningspris og værdi. Kilde: Danmarks Statistik, tabel ANI7.",
+  "category": "agriculture",
+  "source": "https://www.statistikbanken.dk/ANI7",
+  "source_url": "https://www.statistikbanken.dk/ANI7",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "malkekoer_1000_stk",
+      "label": "Malkekoer 1000 Stk",
+      "type": "number"
+    },
+    {
+      "key": "malkekobesaetninger_1000_stk",
+      "label": "Malkekobesaetninger 1000 Stk",
+      "type": "number"
+    },
+    {
+      "key": "maelk_ab_landmand_mio_kg",
+      "label": "Maelk Ab Landmand Mio Kg",
+      "type": "number"
+    },
+    {
+      "key": "oekologisk_maelk_indvejet_mio_kg",
+      "label": "Oekologisk Maelk Indvejet Mio Kg",
+      "type": "number"
+    },
+    {
+      "key": "fedtprocent",
+      "label": "Fedtprocent",
+      "type": "number"
+    },
+    {
+      "key": "proteinprocent",
+      "label": "Proteinprocent",
+      "type": "number"
+    },
+    {
+      "key": "pris_oere_pr_kg",
+      "label": "Pris Oere Pr Kg",
+      "type": "number"
+    },
+    {
+      "key": "vaerdi_mio_kr",
+      "label": "Vaerdi Mio Kr",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 1993,
+      "malkekoer_1000_stk": 714,
+      "malkekobesaetninger_1000_stk": 18,
+      "maelk_ab_landmand_mio_kg": 4660,
+      "oekologisk_maelk_indvejet_mio_kg": 36.7,
+      "fedtprocent": 4.4,
+      "proteinprocent": 3.4,
+      "pris_oere_pr_kg": 256,
+      "vaerdi_mio_kr": 11616
+    },
+    {
+      "aar": 1994,
+      "malkekoer_1000_stk": 700,
+      "malkekobesaetninger_1000_stk": 17,
+      "maelk_ab_landmand_mio_kg": 4642,
+      "oekologisk_maelk_indvejet_mio_kg": 41.1,
+      "fedtprocent": 4.42,
+      "proteinprocent": 3.41,
+      "pris_oere_pr_kg": 255,
+      "vaerdi_mio_kr": 11525
+    },
+    {
+      "aar": 1995,
+      "malkekoer_1000_stk": 702,
+      "malkekobesaetninger_1000_stk": 16,
+      "maelk_ab_landmand_mio_kg": 4676,
+      "oekologisk_maelk_indvejet_mio_kg": 49.1,
+      "fedtprocent": 4.35,
+      "proteinprocent": 3.42,
+      "pris_oere_pr_kg": 245.24,
+      "vaerdi_mio_kr": 11152
+    },
+    {
+      "aar": 1996,
+      "malkekoer_1000_stk": 701,
+      "malkekobesaetninger_1000_stk": 15,
+      "maelk_ab_landmand_mio_kg": 4695,
+      "oekologisk_maelk_indvejet_mio_kg": 95.4,
+      "fedtprocent": 4.35,
+      "proteinprocent": 3.42,
+      "pris_oere_pr_kg": 248,
+      "vaerdi_mio_kr": 11322
+    },
+    {
+      "aar": 1997,
+      "malkekoer_1000_stk": 670,
+      "malkekobesaetninger_1000_stk": 13,
+      "maelk_ab_landmand_mio_kg": 4632,
+      "oekologisk_maelk_indvejet_mio_kg": 137.3,
+      "fedtprocent": 4.36,
+      "proteinprocent": 3.44,
+      "pris_oere_pr_kg": 248,
+      "vaerdi_mio_kr": 11177
+    },
+    {
+      "aar": 1998,
+      "malkekoer_1000_stk": 669,
+      "malkekobesaetninger_1000_stk": 12,
+      "maelk_ab_landmand_mio_kg": 4668,
+      "oekologisk_maelk_indvejet_mio_kg": 169,
+      "fedtprocent": 4.36,
+      "proteinprocent": 3.44,
+      "pris_oere_pr_kg": 248,
+      "vaerdi_mio_kr": 11280
+    },
+    {
+      "aar": 1999,
+      "malkekoer_1000_stk": 640,
+      "malkekobesaetninger_1000_stk": 11,
+      "maelk_ab_landmand_mio_kg": 4655.2,
+      "oekologisk_maelk_indvejet_mio_kg": 291.8,
+      "fedtprocent": 4.33,
+      "proteinprocent": 3.41,
+      "pris_oere_pr_kg": 240.96,
+      "vaerdi_mio_kr": 10907.31
+    },
+    {
+      "aar": 2000,
+      "malkekoer_1000_stk": 636,
+      "malkekobesaetninger_1000_stk": 10,
+      "maelk_ab_landmand_mio_kg": 4719.8,
+      "oekologisk_maelk_indvejet_mio_kg": 416.4,
+      "fedtprocent": 4.28,
+      "proteinprocent": 3.42,
+      "pris_oere_pr_kg": 246.1,
+      "vaerdi_mio_kr": 11298.02
+    },
+    {
+      "aar": 2001,
+      "malkekoer_1000_stk": 623,
+      "malkekobesaetninger_1000_stk": 10,
+      "maelk_ab_landmand_mio_kg": 4552.9,
+      "oekologisk_maelk_indvejet_mio_kg": 451.1,
+      "fedtprocent": 4.33,
+      "proteinprocent": 3.41,
+      "pris_oere_pr_kg": 255.81,
+      "vaerdi_mio_kr": 11319.66
+    },
+    {
+      "aar": 2002,
+      "malkekoer_1000_stk": 610,
+      "malkekobesaetninger_1000_stk": 9,
+      "maelk_ab_landmand_mio_kg": 4589.5,
+      "oekologisk_maelk_indvejet_mio_kg": 443.3,
+      "fedtprocent": 4.29,
+      "proteinprocent": 3.4,
+      "pris_oere_pr_kg": 254.27,
+      "vaerdi_mio_kr": 11347.78
+    },
+    {
+      "aar": 2003,
+      "malkekoer_1000_stk": 596,
+      "malkekobesaetninger_1000_stk": 8,
+      "maelk_ab_landmand_mio_kg": 4675.1,
+      "oekologisk_maelk_indvejet_mio_kg": 433.7,
+      "fedtprocent": 4.3,
+      "proteinprocent": 3.4,
+      "pris_oere_pr_kg": 246,
+      "vaerdi_mio_kr": 11189.26
+    },
+    {
+      "aar": 2004,
+      "malkekoer_1000_stk": 563.45,
+      "malkekobesaetninger_1000_stk": 7.2,
+      "maelk_ab_landmand_mio_kg": 4568.88,
+      "oekologisk_maelk_indvejet_mio_kg": 399.2,
+      "fedtprocent": 4.31,
+      "proteinprocent": 3.43,
+      "pris_oere_pr_kg": 233.88,
+      "vaerdi_mio_kr": 10391.25
+    },
+    {
+      "aar": 2005,
+      "malkekoer_1000_stk": 557.87,
+      "malkekobesaetninger_1000_stk": 6.5,
+      "maelk_ab_landmand_mio_kg": 4584,
+      "oekologisk_maelk_indvejet_mio_kg": 404.3,
+      "fedtprocent": 4.3,
+      "proteinprocent": 3.42,
+      "pris_oere_pr_kg": 226.09,
+      "vaerdi_mio_kr": 10076.25
+    },
+    {
+      "aar": 2006,
+      "malkekoer_1000_stk": 550.28,
+      "malkekobesaetninger_1000_stk": 5.94,
+      "maelk_ab_landmand_mio_kg": 4627.2,
+      "oekologisk_maelk_indvejet_mio_kg": 417,
+      "fedtprocent": 4.31,
+      "proteinprocent": 3.42,
+      "pris_oere_pr_kg": 226.55,
+      "vaerdi_mio_kr": 10195.37
+    },
+    {
+      "aar": 2007,
+      "malkekoer_1000_stk": 545.4,
+      "malkekobesaetninger_1000_stk": 5.38,
+      "maelk_ab_landmand_mio_kg": 4649.6,
+      "oekologisk_maelk_indvejet_mio_kg": 420.8,
+      "fedtprocent": 4.26,
+      "proteinprocent": 3.42,
+      "pris_oere_pr_kg": 244.69,
+      "vaerdi_mio_kr": 11032.6
+    },
+    {
+      "aar": 2008,
+      "malkekoer_1000_stk": 558,
+      "malkekobesaetninger_1000_stk": 4.97,
+      "maelk_ab_landmand_mio_kg": 4720.4,
+      "oekologisk_maelk_indvejet_mio_kg": 430.8,
+      "fedtprocent": 4.3,
+      "proteinprocent": 3.42,
+      "pris_oere_pr_kg": 281.77,
+      "vaerdi_mio_kr": 12953.69
+    },
+    {
+      "aar": 2009,
+      "malkekoer_1000_stk": 563.13,
+      "malkekobesaetninger_1000_stk": 4.38,
+      "maelk_ab_landmand_mio_kg": 4813.9,
+      "oekologisk_maelk_indvejet_mio_kg": 442.9,
+      "fedtprocent": 4.31,
+      "proteinprocent": 3.45,
+      "pris_oere_pr_kg": 215.29,
+      "vaerdi_mio_kr": 10188.83
+    },
+    {
+      "aar": 2010,
+      "malkekoer_1000_stk": 568.2,
+      "malkekobesaetninger_1000_stk": 4.25,
+      "maelk_ab_landmand_mio_kg": 4909.4,
+      "oekologisk_maelk_indvejet_mio_kg": 476.9,
+      "fedtprocent": 4.3,
+      "proteinprocent": 3.45,
+      "pris_oere_pr_kg": 252.24,
+      "vaerdi_mio_kr": 12172.25
+    },
+    {
+      "aar": 2011,
+      "malkekoer_1000_stk": 565.11,
+      "malkekobesaetninger_1000_stk": 4.06,
+      "maelk_ab_landmand_mio_kg": 4880.5,
+      "oekologisk_maelk_indvejet_mio_kg": 473.8,
+      "fedtprocent": 4.28,
+      "proteinprocent": 3.46,
+      "pris_oere_pr_kg": 268.31,
+      "vaerdi_mio_kr": 12893.79
+    },
+    {
+      "aar": 2012,
+      "malkekoer_1000_stk": 587.19,
+      "malkekobesaetninger_1000_stk": 3.89,
+      "maelk_ab_landmand_mio_kg": 4995.02,
+      "oekologisk_maelk_indvejet_mio_kg": 479.1,
+      "fedtprocent": 4.28,
+      "proteinprocent": 3.48,
+      "pris_oere_pr_kg": 267.48,
+      "vaerdi_mio_kr": 13151.75
+    },
+    {
+      "aar": 2013,
+      "malkekoer_1000_stk": 582.34,
+      "malkekobesaetninger_1000_stk": 3.68,
+      "maelk_ab_landmand_mio_kg": 5104.72,
+      "oekologisk_maelk_indvejet_mio_kg": 481.67,
+      "fedtprocent": 4.26,
+      "proteinprocent": 3.48,
+      "pris_oere_pr_kg": 299.05,
+      "vaerdi_mio_kr": 15037.92
+    },
+    {
+      "aar": 2014,
+      "malkekoer_1000_stk": 562.63,
+      "malkekobesaetninger_1000_stk": 3.52,
+      "maelk_ab_landmand_mio_kg": 5191.1,
+      "oekologisk_maelk_indvejet_mio_kg": 479.75,
+      "fedtprocent": 4.21,
+      "proteinprocent": 3.5,
+      "pris_oere_pr_kg": 301.34,
+      "vaerdi_mio_kr": 15434.98
+    },
+    {
+      "aar": 2015,
+      "malkekoer_1000_stk": 561,
+      "malkekobesaetninger_1000_stk": 3.38,
+      "maelk_ab_landmand_mio_kg": 5356.27,
+      "oekologisk_maelk_indvejet_mio_kg": 466.35,
+      "fedtprocent": 4.24,
+      "proteinprocent": 3.51,
+      "pris_oere_pr_kg": 241.43,
+      "vaerdi_mio_kr": 12747.06
+    },
+    {
+      "aar": 2016,
+      "malkekoer_1000_stk": 571.64,
+      "malkekobesaetninger_1000_stk": 3.17,
+      "maelk_ab_landmand_mio_kg": 5454.96,
+      "oekologisk_maelk_indvejet_mio_kg": 516.13,
+      "fedtprocent": 4.34,
+      "proteinprocent": 3.54,
+      "pris_oere_pr_kg": 235.29,
+      "vaerdi_mio_kr": 12632.7
+    },
+    {
+      "aar": 2017,
+      "malkekoer_1000_stk": 570.04,
+      "malkekobesaetninger_1000_stk": 2.95,
+      "maelk_ab_landmand_mio_kg": 5572.83,
+      "oekologisk_maelk_indvejet_mio_kg": 594,
+      "fedtprocent": 4.27,
+      "proteinprocent": 3.57,
+      "pris_oere_pr_kg": 294.57,
+      "vaerdi_mio_kr": 16180.08
+    },
+    {
+      "aar": 2018,
+      "malkekoer_1000_stk": 575.42,
+      "malkekobesaetninger_1000_stk": 2.88,
+      "maelk_ab_landmand_mio_kg": 5693.89,
+      "oekologisk_maelk_indvejet_mio_kg": 689.6,
+      "fedtprocent": 4.25,
+      "proteinprocent": 3.57,
+      "pris_oere_pr_kg": 285.91,
+      "vaerdi_mio_kr": 16040.78
+    },
+    {
+      "aar": 2019,
+      "malkekoer_1000_stk": 566.64,
+      "malkekobesaetninger_1000_stk": 2.82,
+      "maelk_ab_landmand_mio_kg": 5693.37,
+      "oekologisk_maelk_indvejet_mio_kg": 708.4,
+      "fedtprocent": 4.32,
+      "proteinprocent": 3.59,
+      "pris_oere_pr_kg": 278.27,
+      "vaerdi_mio_kr": 15627.63
+    },
+    {
+      "aar": 2020,
+      "malkekoer_1000_stk": 566.99,
+      "malkekobesaetninger_1000_stk": 2.64,
+      "maelk_ab_landmand_mio_kg": 5744.52,
+      "oekologisk_maelk_indvejet_mio_kg": 727.72,
+      "fedtprocent": 4.3,
+      "proteinprocent": 3.62,
+      "pris_oere_pr_kg": 283.63,
+      "vaerdi_mio_kr": 16073.55
+    },
+    {
+      "aar": 2021,
+      "malkekoer_1000_stk": 564.19,
+      "malkekobesaetninger_1000_stk": 2.51,
+      "maelk_ab_landmand_mio_kg": 5721.87,
+      "oekologisk_maelk_indvejet_mio_kg": 745.9,
+      "fedtprocent": 4.33,
+      "proteinprocent": 3.63,
+      "pris_oere_pr_kg": 305.78,
+      "vaerdi_mio_kr": 17261.65
+    },
+    {
+      "aar": 2022,
+      "malkekoer_1000_stk": 557.11,
+      "malkekobesaetninger_1000_stk": 2.38,
+      "maelk_ab_landmand_mio_kg": 5742,
+      "oekologisk_maelk_indvejet_mio_kg": 727.6,
+      "fedtprocent": 4.33,
+      "proteinprocent": 3.63,
+      "pris_oere_pr_kg": 428.63,
+      "vaerdi_mio_kr": 24276.85
+    },
+    {
+      "aar": 2023,
+      "malkekoer_1000_stk": 547.43,
+      "malkekobesaetninger_1000_stk": 2.23,
+      "maelk_ab_landmand_mio_kg": 5763.51,
+      "oekologisk_maelk_indvejet_mio_kg": 691.3,
+      "fedtprocent": 4.38,
+      "proteinprocent": 3.66,
+      "pris_oere_pr_kg": 374.56,
+      "vaerdi_mio_kr": 21293.24
+    },
+    {
+      "aar": 2024,
+      "malkekoer_1000_stk": 546.85,
+      "malkekobesaetninger_1000_stk": 2.12,
+      "maelk_ab_landmand_mio_kg": 5767.62,
+      "oekologisk_maelk_indvejet_mio_kg": 635,
+      "fedtprocent": 4.43,
+      "proteinprocent": 3.67,
+      "pris_oere_pr_kg": 401.75,
+      "vaerdi_mio_kr": 22829.55
+    },
+    {
+      "aar": 2025,
+      "malkekoer_1000_stk": 548.75,
+      "malkekobesaetninger_1000_stk": 1.98,
+      "maelk_ab_landmand_mio_kg": 5832.28,
+      "oekologisk_maelk_indvejet_mio_kg": 582.3,
+      "fedtprocent": 4.53,
+      "proteinprocent": 3.71,
+      "pris_oere_pr_kg": 454.83,
+      "vaerdi_mio_kr": 26179.06
+    }
+  ],
+  "meta": {
+    "title": "Mælkeproduktion i Danmark (årlig) - Free Download",
+    "description": "Årlig dansk mælkeproduktion: antal malkekøer og besætninger, mælk ab landmand, økologisk mælk, fedt- og proteinprocent samt afregningspris og værdi. Kilde: Danmarks Statistik, tabel ANI7. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mælkeproduktion i Danmark (årlig) | ListBase",
+    "seo_description": "Download Mælkeproduktion i Danmark (årlig) — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/ANI7"
+    ]
+  }
+}

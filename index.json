@@ -1,12 +1,12 @@
 {
   "lang": "da",
-  "generated": "2026-12-07T02:14:12.378Z",
-  "total_datasets": 560,
-  "total_records": 248910,
+  "generated": "2026-12-07T02:14:20.992Z",
+  "total_datasets": 561,
+  "total_records": 248943,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -285,6 +285,36 @@
         "xlsx": {
           "name": "da-landinger-af-fisk-efter-art_DA.xlsx",
           "size": 19145
+        }
+      }
+    },
+    {
+      "id": "da-maelkeproduktion-aarlig",
+      "name": "Mælkeproduktion i Danmark (årlig)",
+      "category": "agriculture",
+      "record_count": 33,
+      "columns": [
+        "aar",
+        "malkekoer_1000_stk",
+        "malkekobesaetninger_1000_stk",
+        "maelk_ab_landmand_mio_kg",
+        "oekologisk_maelk_indvejet_mio_kg",
+        "fedtprocent",
+        "proteinprocent",
+        "pris_oere_pr_kg",
+        "vaerdi_mio_kr"
+      ],
+      "source": "https://www.statistikbanken.dk/ANI7",
+      "updated": "2026-12",
+      "size": 12887,
+      "files": {
+        "csv": {
+          "name": "da-maelkeproduktion-aarlig_DA.csv",
+          "size": 2503
+        },
+        "xlsx": {
+          "name": "da-maelkeproduktion-aarlig_DA.xlsx",
+          "size": 8723
         }
       }
     },
