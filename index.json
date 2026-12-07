@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-07T02:14:02.884Z",
-  "total_datasets": 559,
-  "total_records": 248811,
+  "generated": "2026-12-07T02:14:12.378Z",
+  "total_datasets": 560,
+  "total_records": 248910,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -2045,6 +2045,38 @@
         "xlsx": {
           "name": "da-gymnasier_DA.xlsx",
           "size": 39363
+        }
+      }
+    },
+    {
+      "id": "da-hoejeste-fuldfoerte-uddannelse-kommuner-2025",
+      "name": "Befolkningens højeste fuldførte uddannelse pr. kommune (2025)",
+      "category": "education",
+      "record_count": 99,
+      "columns": [
+        "kommune",
+        "grundskole",
+        "gymnasiale_uddannelser",
+        "erhvervsfaglige_uddannelser",
+        "korte_videregaaende_uddannelser_kvu",
+        "mellemlange_videregaaende_uddannelser_mvu",
+        "bacheloruddannelser_bach",
+        "lange_videregaaende_uddannelser_lvu",
+        "phd_og_forskeruddannelser",
+        "uoplyst_mv",
+        "i_alt"
+      ],
+      "source": "https://www.statistikbanken.dk/HFUDD11",
+      "updated": "2026-12",
+      "size": 45769,
+      "files": {
+        "csv": {
+          "name": "da-hoejeste-fuldfoerte-uddannelse-kommuner-2025_DA.csv",
+          "size": 8150
+        },
+        "xlsx": {
+          "name": "da-hoejeste-fuldfoerte-uddannelse-kommuner-2025_DA.xlsx",
+          "size": 13867
         }
       }
     },
