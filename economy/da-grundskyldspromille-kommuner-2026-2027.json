@@ -1,0 +1,737 @@
+{
+  "id": "da-grundskyldspromille-kommuner-2026-2027",
+  "name": "Grundskyldspromille og dækningsafgift pr. kommune (2026–2027)",
+  "title": "Grundskyldspromille og dækningsafgift pr. kommune (2026–2027)",
+  "description": "Kommunernes grundskyldspromille og dækningsafgift af forretningsejendomme (promille) for skatteårene 2026 og 2027 for alle 98 kommuner. Kilde: Danmarks Statistik, tabel EJDSK2.",
+  "category": "economy",
+  "source": "https://www.statistikbanken.dk/EJDSK2",
+  "source_url": "https://www.statistikbanken.dk/EJDSK2",
+  "updated": "2026-12",
+  "record_count": 98,
+  "columns": [
+    {
+      "key": "kommune",
+      "label": "Kommune",
+      "type": "string"
+    },
+    {
+      "key": "grundskyldspromille_2026",
+      "label": "Grundskyldspromille 2026",
+      "type": "number"
+    },
+    {
+      "key": "grundskyldspromille_2027",
+      "label": "Grundskyldspromille 2027",
+      "type": "number"
+    },
+    {
+      "key": "daekningsafgift_forretning_2026",
+      "label": "Daekningsafgift Forretning 2026",
+      "type": "number"
+    },
+    {
+      "key": "daekningsafgift_forretning_2027",
+      "label": "Daekningsafgift Forretning 2027",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kommune": "København",
+      "grundskyldspromille_2026": 5.1,
+      "grundskyldspromille_2027": 5.1,
+      "daekningsafgift_forretning_2026": 12.7,
+      "daekningsafgift_forretning_2027": 12.7
+    },
+    {
+      "kommune": "Frederiksberg",
+      "grundskyldspromille_2026": 3.1,
+      "grundskyldspromille_2027": 3.1,
+      "daekningsafgift_forretning_2026": 5,
+      "daekningsafgift_forretning_2027": 5
+    },
+    {
+      "kommune": "Ballerup",
+      "grundskyldspromille_2026": 8.3,
+      "grundskyldspromille_2027": 8.3,
+      "daekningsafgift_forretning_2026": 8.2,
+      "daekningsafgift_forretning_2027": 8.2
+    },
+    {
+      "kommune": "Brøndby",
+      "grundskyldspromille_2026": 4.9,
+      "grundskyldspromille_2027": 4.9,
+      "daekningsafgift_forretning_2026": 12.1,
+      "daekningsafgift_forretning_2027": 12.1
+    },
+    {
+      "kommune": "Dragør",
+      "grundskyldspromille_2026": 8.1,
+      "grundskyldspromille_2027": 8.1,
+      "daekningsafgift_forretning_2026": 5.5,
+      "daekningsafgift_forretning_2027": 5.5
+    },
+    {
+      "kommune": "Gentofte",
+      "grundskyldspromille_2026": 5.1,
+      "grundskyldspromille_2027": 5.1,
+      "daekningsafgift_forretning_2026": 12.9,
+      "daekningsafgift_forretning_2027": 12.9
+    },
+    {
+      "kommune": "Gladsaxe",
+      "grundskyldspromille_2026": 5.9,
+      "grundskyldspromille_2027": 5.9,
+      "daekningsafgift_forretning_2026": 7,
+      "daekningsafgift_forretning_2027": 7
+    },
+    {
+      "kommune": "Glostrup",
+      "grundskyldspromille_2026": 6.5,
+      "grundskyldspromille_2027": 6.5,
+      "daekningsafgift_forretning_2026": 8.5,
+      "daekningsafgift_forretning_2027": 8.5
+    },
+    {
+      "kommune": "Herlev",
+      "grundskyldspromille_2026": 5.4,
+      "grundskyldspromille_2027": 5.4,
+      "daekningsafgift_forretning_2026": 9.9,
+      "daekningsafgift_forretning_2027": 9.9
+    },
+    {
+      "kommune": "Albertslund",
+      "grundskyldspromille_2026": 9.1,
+      "grundskyldspromille_2027": 9.1,
+      "daekningsafgift_forretning_2026": 5.8,
+      "daekningsafgift_forretning_2027": 5.8
+    },
+    {
+      "kommune": "Hvidovre",
+      "grundskyldspromille_2026": 6.5,
+      "grundskyldspromille_2027": 6.5,
+      "daekningsafgift_forretning_2026": 6.1,
+      "daekningsafgift_forretning_2027": 6.1
+    },
+    {
+      "kommune": "Høje-Taastrup",
+      "grundskyldspromille_2026": 6.3,
+      "grundskyldspromille_2027": 6.3,
+      "daekningsafgift_forretning_2026": 4.9,
+      "daekningsafgift_forretning_2027": 4.9
+    },
+    {
+      "kommune": "Lyngby-Taarbæk",
+      "grundskyldspromille_2026": 6.7,
+      "grundskyldspromille_2027": 6.7,
+      "daekningsafgift_forretning_2026": 13.1,
+      "daekningsafgift_forretning_2027": 13.1
+    },
+    {
+      "kommune": "Rødovre",
+      "grundskyldspromille_2026": 7.8,
+      "grundskyldspromille_2027": 7.8,
+      "daekningsafgift_forretning_2026": 6.4,
+      "daekningsafgift_forretning_2027": 6.4
+    },
+    {
+      "kommune": "Ishøj",
+      "grundskyldspromille_2026": 6.5,
+      "grundskyldspromille_2027": 6.5,
+      "daekningsafgift_forretning_2026": 6.9,
+      "daekningsafgift_forretning_2027": 6.9
+    },
+    {
+      "kommune": "Tårnby",
+      "grundskyldspromille_2026": 6,
+      "grundskyldspromille_2027": 6,
+      "daekningsafgift_forretning_2026": 7.5,
+      "daekningsafgift_forretning_2027": 7.5
+    },
+    {
+      "kommune": "Vallensbæk",
+      "grundskyldspromille_2026": 8.6,
+      "grundskyldspromille_2027": 8.6,
+      "daekningsafgift_forretning_2026": 8.3,
+      "daekningsafgift_forretning_2027": 8.3
+    },
+    {
+      "kommune": "Furesø",
+      "grundskyldspromille_2026": 7,
+      "grundskyldspromille_2027": 7,
+      "daekningsafgift_forretning_2026": 3.9,
+      "daekningsafgift_forretning_2027": 3.9
+    },
+    {
+      "kommune": "Allerød",
+      "grundskyldspromille_2026": 8,
+      "grundskyldspromille_2027": 8,
+      "daekningsafgift_forretning_2026": 8.6,
+      "daekningsafgift_forretning_2027": 8.6
+    },
+    {
+      "kommune": "Fredensborg",
+      "grundskyldspromille_2026": 8.3,
+      "grundskyldspromille_2027": 8.3,
+      "daekningsafgift_forretning_2026": 6.8,
+      "daekningsafgift_forretning_2027": 6.8
+    },
+    {
+      "kommune": "Helsingør",
+      "grundskyldspromille_2026": 9.5,
+      "grundskyldspromille_2027": 9.5,
+      "daekningsafgift_forretning_2026": 5.7,
+      "daekningsafgift_forretning_2027": 4.7
+    },
+    {
+      "kommune": "Hillerød",
+      "grundskyldspromille_2026": 6.6,
+      "grundskyldspromille_2027": 6.6,
+      "daekningsafgift_forretning_2026": 5.7,
+      "daekningsafgift_forretning_2027": 5.7
+    },
+    {
+      "kommune": "Hørsholm",
+      "grundskyldspromille_2026": 8.5,
+      "grundskyldspromille_2027": 8.5,
+      "daekningsafgift_forretning_2026": 10.7,
+      "daekningsafgift_forretning_2027": 10.7
+    },
+    {
+      "kommune": "Rudersdal",
+      "grundskyldspromille_2026": 9.4,
+      "grundskyldspromille_2027": 9.4,
+      "daekningsafgift_forretning_2026": 9.2,
+      "daekningsafgift_forretning_2027": 9.2
+    },
+    {
+      "kommune": "Egedal",
+      "grundskyldspromille_2026": 8.8,
+      "grundskyldspromille_2027": 8.8,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Frederikssund",
+      "grundskyldspromille_2026": 12,
+      "grundskyldspromille_2027": 12,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Greve",
+      "grundskyldspromille_2026": 5.5,
+      "grundskyldspromille_2027": 5.5,
+      "daekningsafgift_forretning_2026": 3,
+      "daekningsafgift_forretning_2027": 3
+    },
+    {
+      "kommune": "Køge",
+      "grundskyldspromille_2026": 5.3,
+      "grundskyldspromille_2027": 5.3,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Halsnæs",
+      "grundskyldspromille_2026": 10.9,
+      "grundskyldspromille_2027": 10.9,
+      "daekningsafgift_forretning_2026": 5.7,
+      "daekningsafgift_forretning_2027": 5.7
+    },
+    {
+      "kommune": "Roskilde",
+      "grundskyldspromille_2026": 7.4,
+      "grundskyldspromille_2027": 7.4,
+      "daekningsafgift_forretning_2026": 6.9,
+      "daekningsafgift_forretning_2027": 6.9
+    },
+    {
+      "kommune": "Solrød",
+      "grundskyldspromille_2026": 7.9,
+      "grundskyldspromille_2027": 7.9,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Gribskov",
+      "grundskyldspromille_2026": 11.1,
+      "grundskyldspromille_2027": 11.1,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Odsherred",
+      "grundskyldspromille_2026": 12.3,
+      "grundskyldspromille_2027": 12.3,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Holbæk",
+      "grundskyldspromille_2026": 8.1,
+      "grundskyldspromille_2027": 8.1,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Faxe",
+      "grundskyldspromille_2026": 8,
+      "grundskyldspromille_2027": 8,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Kalundborg",
+      "grundskyldspromille_2026": 16.6,
+      "grundskyldspromille_2027": 16.6,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Ringsted",
+      "grundskyldspromille_2026": 7,
+      "grundskyldspromille_2027": 7,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Slagelse",
+      "grundskyldspromille_2026": 11.1,
+      "grundskyldspromille_2027": 11.1,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Stevns",
+      "grundskyldspromille_2026": 8.3,
+      "grundskyldspromille_2027": 8.3,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Sorø",
+      "grundskyldspromille_2026": 9.8,
+      "grundskyldspromille_2027": 9.8,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Lejre",
+      "grundskyldspromille_2026": 9.6,
+      "grundskyldspromille_2027": 9.6,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Lolland",
+      "grundskyldspromille_2026": 17.4,
+      "grundskyldspromille_2027": 17.4,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Næstved",
+      "grundskyldspromille_2026": 9.8,
+      "grundskyldspromille_2027": 9.8,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Guldborgsund",
+      "grundskyldspromille_2026": 15.9,
+      "grundskyldspromille_2027": 15.9,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Vordingborg",
+      "grundskyldspromille_2026": 13.5,
+      "grundskyldspromille_2027": 13.5,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Bornholm",
+      "grundskyldspromille_2026": 10.7,
+      "grundskyldspromille_2027": 10.7,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Middelfart",
+      "grundskyldspromille_2026": 6.8,
+      "grundskyldspromille_2027": 6.8,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Assens",
+      "grundskyldspromille_2026": 11.2,
+      "grundskyldspromille_2027": 11.2,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Faaborg-Midtfyn",
+      "grundskyldspromille_2026": 8.5,
+      "grundskyldspromille_2027": 8.5,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Kerteminde",
+      "grundskyldspromille_2026": 12.4,
+      "grundskyldspromille_2027": 12.4,
+      "daekningsafgift_forretning_2026": 3.1,
+      "daekningsafgift_forretning_2027": 3.1
+    },
+    {
+      "kommune": "Nyborg",
+      "grundskyldspromille_2026": 12.8,
+      "grundskyldspromille_2027": 12.8,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Odense",
+      "grundskyldspromille_2026": 5.7,
+      "grundskyldspromille_2027": 5.7,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Svendborg",
+      "grundskyldspromille_2026": 8.8,
+      "grundskyldspromille_2027": 8.8,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Nordfyns",
+      "grundskyldspromille_2026": 15.1,
+      "grundskyldspromille_2027": 15.1,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Langeland",
+      "grundskyldspromille_2026": 12.2,
+      "grundskyldspromille_2027": 12.2,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Ærø",
+      "grundskyldspromille_2026": 11.1,
+      "grundskyldspromille_2027": 11.1,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Haderslev",
+      "grundskyldspromille_2026": 12.7,
+      "grundskyldspromille_2027": 12.7,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Billund",
+      "grundskyldspromille_2026": 7.2,
+      "grundskyldspromille_2027": 7.2,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Sønderborg",
+      "grundskyldspromille_2026": 13.5,
+      "grundskyldspromille_2027": 13.5,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Tønder",
+      "grundskyldspromille_2026": 10.8,
+      "grundskyldspromille_2027": 10.8,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Esbjerg",
+      "grundskyldspromille_2026": 9.9,
+      "grundskyldspromille_2027": 9.9,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Fanø",
+      "grundskyldspromille_2026": 12.5,
+      "grundskyldspromille_2027": 12.5,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Varde",
+      "grundskyldspromille_2026": 17.7,
+      "grundskyldspromille_2027": 17.7,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Vejen",
+      "grundskyldspromille_2026": 9,
+      "grundskyldspromille_2027": 9,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Aabenraa",
+      "grundskyldspromille_2026": 7.8,
+      "grundskyldspromille_2027": 7.8,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Fredericia",
+      "grundskyldspromille_2026": 13,
+      "grundskyldspromille_2027": 13,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Horsens",
+      "grundskyldspromille_2026": 8.7,
+      "grundskyldspromille_2027": 8.7,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Kolding",
+      "grundskyldspromille_2026": 11.1,
+      "grundskyldspromille_2027": 11.1,
+      "daekningsafgift_forretning_2026": 7.2,
+      "daekningsafgift_forretning_2027": 4.8
+    },
+    {
+      "kommune": "Vejle",
+      "grundskyldspromille_2026": 10.5,
+      "grundskyldspromille_2027": 10.5,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Herning",
+      "grundskyldspromille_2026": 9.9,
+      "grundskyldspromille_2027": 9.9,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Holstebro",
+      "grundskyldspromille_2026": 11.5,
+      "grundskyldspromille_2027": 11.5,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Lemvig",
+      "grundskyldspromille_2026": 15.4,
+      "grundskyldspromille_2027": 15.4,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Struer",
+      "grundskyldspromille_2026": 15.5,
+      "grundskyldspromille_2027": 15.5,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Syddjurs",
+      "grundskyldspromille_2026": 14.2,
+      "grundskyldspromille_2027": 14.2,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Norddjurs",
+      "grundskyldspromille_2026": 16.8,
+      "grundskyldspromille_2027": 16.8,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Favrskov",
+      "grundskyldspromille_2026": 10.6,
+      "grundskyldspromille_2027": 10.6,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Odder",
+      "grundskyldspromille_2026": 14.4,
+      "grundskyldspromille_2027": 14.4,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Randers",
+      "grundskyldspromille_2026": 13.9,
+      "grundskyldspromille_2027": 13.9,
+      "daekningsafgift_forretning_2026": 6.2,
+      "daekningsafgift_forretning_2027": 6.2
+    },
+    {
+      "kommune": "Silkeborg",
+      "grundskyldspromille_2026": 11,
+      "grundskyldspromille_2027": 11,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Samsø",
+      "grundskyldspromille_2026": 10.5,
+      "grundskyldspromille_2027": 10.5,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Skanderborg",
+      "grundskyldspromille_2026": 8.6,
+      "grundskyldspromille_2027": 8.6,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Aarhus",
+      "grundskyldspromille_2026": 6,
+      "grundskyldspromille_2027": 6,
+      "daekningsafgift_forretning_2026": 3.8,
+      "daekningsafgift_forretning_2027": 5
+    },
+    {
+      "kommune": "Ikast-Brande",
+      "grundskyldspromille_2026": 9.1,
+      "grundskyldspromille_2027": 9.1,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Ringkøbing-Skjern",
+      "grundskyldspromille_2026": 16.4,
+      "grundskyldspromille_2027": 16.4,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Hedensted",
+      "grundskyldspromille_2026": 7.9,
+      "grundskyldspromille_2027": 7.9,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Morsø",
+      "grundskyldspromille_2026": 15.3,
+      "grundskyldspromille_2027": 15.3,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Skive",
+      "grundskyldspromille_2026": 11.6,
+      "grundskyldspromille_2027": 11.6,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Thisted",
+      "grundskyldspromille_2026": 11.2,
+      "grundskyldspromille_2027": 11.2,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Viborg",
+      "grundskyldspromille_2026": 11.5,
+      "grundskyldspromille_2027": 11.5,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Brønderslev",
+      "grundskyldspromille_2026": 17.1,
+      "grundskyldspromille_2027": 17.1,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Frederikshavn",
+      "grundskyldspromille_2026": 13.4,
+      "grundskyldspromille_2027": 13.4,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Vesthimmerlands",
+      "grundskyldspromille_2026": 9.3,
+      "grundskyldspromille_2027": 9.3,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Læsø",
+      "grundskyldspromille_2026": 12.7,
+      "grundskyldspromille_2027": 12.7,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Rebild",
+      "grundskyldspromille_2026": 8.9,
+      "grundskyldspromille_2027": 8.9,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Mariagerfjord",
+      "grundskyldspromille_2026": 15.7,
+      "grundskyldspromille_2027": 15.7,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Jammerbugt",
+      "grundskyldspromille_2026": 13.2,
+      "grundskyldspromille_2027": 13.2,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    },
+    {
+      "kommune": "Aalborg",
+      "grundskyldspromille_2026": 7.4,
+      "grundskyldspromille_2027": 7.4,
+      "daekningsafgift_forretning_2026": 8.4,
+      "daekningsafgift_forretning_2027": 8.4
+    },
+    {
+      "kommune": "Hjørring",
+      "grundskyldspromille_2026": 16.5,
+      "grundskyldspromille_2027": 16.5,
+      "daekningsafgift_forretning_2026": 0,
+      "daekningsafgift_forretning_2027": 0
+    }
+  ],
+  "meta": {
+    "title": "Grundskyldspromille og dækningsafgift pr. kommune (2026–2027) - Free Download",
+    "description": "Kommunernes grundskyldspromille og dækningsafgift af forretningsejendomme (promille) for skatteårene 2026 og 2027 for alle 98 kommuner. Kilde: Danmarks Statistik, tabel EJDSK2. Contains 98 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Grundskyldspromille og dækningsafgift pr. kommune (2026–2027) | ListBase",
+    "seo_description": "Download Grundskyldspromille og dækningsafgift pr. kommune (2026–2027) — 98 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 98 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/EJDSK2"
+    ]
+  }
+}

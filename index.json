@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-06T02:18:06.166Z",
-  "total_datasets": 558,
-  "total_records": 248713,
+  "generated": "2026-12-07T02:14:02.884Z",
+  "total_datasets": 559,
+  "total_records": 248811,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -1823,6 +1823,32 @@
         "xlsx": {
           "name": "da-gennemsnitsloen-efter-arbejdsfunktion-2025_DA.xlsx",
           "size": 27998
+        }
+      }
+    },
+    {
+      "id": "da-grundskyldspromille-kommuner-2026-2027",
+      "name": "Grundskyldspromille og dækningsafgift pr. kommune (2026–2027)",
+      "category": "economy",
+      "record_count": 98,
+      "columns": [
+        "kommune",
+        "grundskyldspromille_2026",
+        "grundskyldspromille_2027",
+        "daekningsafgift_forretning_2026",
+        "daekningsafgift_forretning_2027"
+      ],
+      "source": "https://www.statistikbanken.dk/EJDSK2",
+      "updated": "2026-12",
+      "size": 22537,
+      "files": {
+        "csv": {
+          "name": "da-grundskyldspromille-kommuner-2026-2027_DA.csv",
+          "size": 3377
+        },
+        "xlsx": {
+          "name": "da-grundskyldspromille-kommuner-2026-2027_DA.xlsx",
+          "size": 9631
         }
       }
     },
