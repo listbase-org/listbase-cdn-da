@@ -1,0 +1,304 @@
+{
+  "id": "da-kommunernes-langfristede-gaeld-aarlig",
+  "name": "Kommunernes langfristede gæld 2007–2025",
+  "title": "Kommunernes langfristede gæld 2007–2025",
+  "description": "Danske kommuners samlede langfristede gæld ved årets udgang fordelt på långiver/type (KommuneKredit, ældreboliger, leasing, realkredit, pengeinstitutter m.fl.), i 1.000 kr. Kilde: Danmarks Statistik, tabel REGK65 (4. kvartal).",
+  "category": "finance",
+  "source": "https://www.statistikbanken.dk/REGK65",
+  "source_url": "https://www.statistikbanken.dk/REGK65",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "langfristet_gaeld_i_alt",
+      "label": "Langfristet Gaeld I Alt",
+      "type": "number"
+    },
+    {
+      "key": "kommunekredit",
+      "label": "Kommunekredit",
+      "type": "number"
+    },
+    {
+      "key": "aeldreboliger",
+      "label": "Aeldreboliger",
+      "type": "number"
+    },
+    {
+      "key": "finansielt_leasede_aktiver",
+      "label": "Finansielt Leasede Aktiver",
+      "type": "number"
+    },
+    {
+      "key": "realkredit",
+      "label": "Realkredit",
+      "type": "number"
+    },
+    {
+      "key": "pengeinstitutter",
+      "label": "Pengeinstitutter",
+      "type": "number"
+    },
+    {
+      "key": "selvejende_institutioner",
+      "label": "Selvejende Institutioner",
+      "type": "number"
+    },
+    {
+      "key": "faergeinvesteringer",
+      "label": "Faergeinvesteringer",
+      "type": "number"
+    },
+    {
+      "key": "anden_indenlandsk_kreditor",
+      "label": "Anden Indenlandsk Kreditor",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 2007,
+      "langfristet_gaeld_i_alt": 72855303,
+      "kommunekredit": 38531085,
+      "aeldreboliger": 17926523,
+      "finansielt_leasede_aktiver": 7051355,
+      "realkredit": 1022879,
+      "pengeinstitutter": 2514698,
+      "selvejende_institutioner": 939679,
+      "faergeinvesteringer": 217174,
+      "anden_indenlandsk_kreditor": 3711562
+    },
+    {
+      "aar": 2008,
+      "langfristet_gaeld_i_alt": 74702376,
+      "kommunekredit": 40702781,
+      "aeldreboliger": 19435962,
+      "finansielt_leasede_aktiver": 4997446,
+      "realkredit": 1229999,
+      "pengeinstitutter": 2245037,
+      "selvejende_institutioner": 911032,
+      "faergeinvesteringer": 167158,
+      "anden_indenlandsk_kreditor": 4568077
+    },
+    {
+      "aar": 2009,
+      "langfristet_gaeld_i_alt": 77455408,
+      "kommunekredit": 42832470,
+      "aeldreboliger": 21879391,
+      "finansielt_leasede_aktiver": 5007022,
+      "realkredit": 1046772,
+      "pengeinstitutter": 1606624,
+      "selvejende_institutioner": 754102,
+      "faergeinvesteringer": 166407,
+      "anden_indenlandsk_kreditor": 3801693
+    },
+    {
+      "aar": 2010,
+      "langfristet_gaeld_i_alt": 81195168,
+      "kommunekredit": 49125354,
+      "aeldreboliger": 22399249,
+      "finansielt_leasede_aktiver": 5021256,
+      "realkredit": 908297,
+      "pengeinstitutter": 1250747,
+      "selvejende_institutioner": 664683,
+      "faergeinvesteringer": 154519,
+      "anden_indenlandsk_kreditor": 1286258
+    },
+    {
+      "aar": 2011,
+      "langfristet_gaeld_i_alt": 81844779,
+      "kommunekredit": 46354861,
+      "aeldreboliger": 23443085,
+      "finansielt_leasede_aktiver": 4877417,
+      "realkredit": 801071,
+      "pengeinstitutter": 1126259,
+      "selvejende_institutioner": 571278,
+      "faergeinvesteringer": 159492,
+      "anden_indenlandsk_kreditor": 1234240
+    },
+    {
+      "aar": 2012,
+      "langfristet_gaeld_i_alt": 83534239,
+      "kommunekredit": 48022954,
+      "aeldreboliger": 24777996,
+      "finansielt_leasede_aktiver": 4044319,
+      "realkredit": 739350,
+      "pengeinstitutter": 902301,
+      "selvejende_institutioner": 520137,
+      "faergeinvesteringer": 178628,
+      "anden_indenlandsk_kreditor": 1200246
+    },
+    {
+      "aar": 2013,
+      "langfristet_gaeld_i_alt": 85042414,
+      "kommunekredit": 49149413,
+      "aeldreboliger": 25464773,
+      "finansielt_leasede_aktiver": 4182978,
+      "realkredit": 695454,
+      "pengeinstitutter": 734696,
+      "selvejende_institutioner": 500369,
+      "faergeinvesteringer": 185162,
+      "anden_indenlandsk_kreditor": 1134367
+    },
+    {
+      "aar": 2014,
+      "langfristet_gaeld_i_alt": 85855847,
+      "kommunekredit": 49393871,
+      "aeldreboliger": 26162914,
+      "finansielt_leasede_aktiver": 4383840,
+      "realkredit": 644915,
+      "pengeinstitutter": 561013,
+      "selvejende_institutioner": 471010,
+      "faergeinvesteringer": 182970,
+      "anden_indenlandsk_kreditor": 1092797
+    },
+    {
+      "aar": 2015,
+      "langfristet_gaeld_i_alt": 85310591,
+      "kommunekredit": 49744332,
+      "aeldreboliger": 25627288,
+      "finansielt_leasede_aktiver": 4404637,
+      "realkredit": 582315,
+      "pengeinstitutter": 464776,
+      "selvejende_institutioner": 426291,
+      "faergeinvesteringer": 171476,
+      "anden_indenlandsk_kreditor": 1025324
+    },
+    {
+      "aar": 2016,
+      "langfristet_gaeld_i_alt": 85121468,
+      "kommunekredit": 50541298,
+      "aeldreboliger": 25167806,
+      "finansielt_leasede_aktiver": 4375275,
+      "realkredit": 493435,
+      "pengeinstitutter": 372144,
+      "selvejende_institutioner": 369030,
+      "faergeinvesteringer": 151626,
+      "anden_indenlandsk_kreditor": 877153
+    },
+    {
+      "aar": 2017,
+      "langfristet_gaeld_i_alt": 83086279,
+      "kommunekredit": 49834217,
+      "aeldreboliger": 24312146,
+      "finansielt_leasede_aktiver": 4112138,
+      "realkredit": 377129,
+      "pengeinstitutter": 226978,
+      "selvejende_institutioner": 492550,
+      "faergeinvesteringer": 156537,
+      "anden_indenlandsk_kreditor": 834812
+    },
+    {
+      "aar": 2018,
+      "langfristet_gaeld_i_alt": 80993030,
+      "kommunekredit": 49286043,
+      "aeldreboliger": 23712923,
+      "finansielt_leasede_aktiver": 3782819,
+      "realkredit": 348686,
+      "pengeinstitutter": 155439,
+      "selvejende_institutioner": 480219,
+      "faergeinvesteringer": 194721,
+      "anden_indenlandsk_kreditor": 196350
+    },
+    {
+      "aar": 2019,
+      "langfristet_gaeld_i_alt": 79532129,
+      "kommunekredit": 50985088,
+      "aeldreboliger": 23101946,
+      "finansielt_leasede_aktiver": 3653137,
+      "realkredit": 181420,
+      "pengeinstitutter": 76283,
+      "selvejende_institutioner": 447319,
+      "faergeinvesteringer": 200793,
+      "anden_indenlandsk_kreditor": 447665
+    },
+    {
+      "aar": 2020,
+      "langfristet_gaeld_i_alt": 90108734,
+      "kommunekredit": 52399024,
+      "aeldreboliger": 22698917,
+      "finansielt_leasede_aktiver": 4051215,
+      "realkredit": 1785166,
+      "pengeinstitutter": 107559,
+      "selvejende_institutioner": 427261,
+      "faergeinvesteringer": 206321,
+      "anden_indenlandsk_kreditor": 162085
+    },
+    {
+      "aar": 2021,
+      "langfristet_gaeld_i_alt": 92857026,
+      "kommunekredit": 51927334,
+      "aeldreboliger": 22536962,
+      "finansielt_leasede_aktiver": 3692195,
+      "realkredit": 1833958,
+      "pengeinstitutter": 53290,
+      "selvejende_institutioner": 438231,
+      "faergeinvesteringer": 229345,
+      "anden_indenlandsk_kreditor": 110627
+    },
+    {
+      "aar": 2022,
+      "langfristet_gaeld_i_alt": 91972774,
+      "kommunekredit": 51121758,
+      "aeldreboliger": 21666702,
+      "finansielt_leasede_aktiver": 3487896,
+      "realkredit": 1784436,
+      "pengeinstitutter": 42915,
+      "selvejende_institutioner": 439509,
+      "faergeinvesteringer": 210210,
+      "anden_indenlandsk_kreditor": 88307
+    },
+    {
+      "aar": 2023,
+      "langfristet_gaeld_i_alt": 89599239,
+      "kommunekredit": 49947335,
+      "aeldreboliger": 20816750,
+      "finansielt_leasede_aktiver": 4041980,
+      "realkredit": 1749687,
+      "pengeinstitutter": 35655,
+      "selvejende_institutioner": 425420,
+      "faergeinvesteringer": 195148,
+      "anden_indenlandsk_kreditor": 78389
+    },
+    {
+      "aar": 2024,
+      "langfristet_gaeld_i_alt": 89802697,
+      "kommunekredit": 49384262,
+      "aeldreboliger": 20237777,
+      "finansielt_leasede_aktiver": 4858284,
+      "realkredit": 2193665,
+      "pengeinstitutter": 30436,
+      "selvejende_institutioner": 382385,
+      "faergeinvesteringer": 199831,
+      "anden_indenlandsk_kreditor": 67793
+    },
+    {
+      "aar": 2025,
+      "langfristet_gaeld_i_alt": 85729500,
+      "kommunekredit": 46558859,
+      "aeldreboliger": 19190321,
+      "finansielt_leasede_aktiver": 4852662,
+      "realkredit": 2355041,
+      "pengeinstitutter": 91175,
+      "selvejende_institutioner": 355503,
+      "faergeinvesteringer": 161038,
+      "anden_indenlandsk_kreditor": 26186
+    }
+  ],
+  "meta": {
+    "title": "Kommunernes langfristede gæld 2007–2025 - Free Download",
+    "description": "Danske kommuners samlede langfristede gæld ved årets udgang fordelt på långiver/type (KommuneKredit, ældreboliger, leasing, realkredit, pengeinstitutter m.fl.), i 1.000 kr. Kilde: Danmarks Statistik, tabel REGK65 (4. kvartal). Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kommunernes langfristede gæld 2007–2025 | ListBase",
+    "seo_description": "Download Kommunernes langfristede gæld 2007–2025 — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/REGK65"
+    ]
+  }
+}

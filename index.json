@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-08T02:08:42.368Z",
-  "total_datasets": 562,
-  "total_records": 249009,
+  "generated": "2026-12-08T02:08:51.614Z",
+  "total_datasets": 563,
+  "total_records": 249028,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -3028,6 +3028,37 @@
         "xlsx": {
           "name": "da-ejendomspriser-efter-landsdel-2025_DA.xlsx",
           "size": 7688
+        }
+      }
+    },
+    {
+      "id": "da-kommunernes-langfristede-gaeld-aarlig",
+      "name": "Kommunernes langfristede gæld 2007–2025",
+      "category": "finance",
+      "record_count": 19,
+      "columns": [
+        "aar",
+        "langfristet_gaeld_i_alt",
+        "kommunekredit",
+        "aeldreboliger",
+        "finansielt_leasede_aktiver",
+        "realkredit",
+        "pengeinstitutter",
+        "selvejende_institutioner",
+        "faergeinvesteringer",
+        "anden_indenlandsk_kreditor"
+      ],
+      "source": "https://www.statistikbanken.dk/REGK65",
+      "updated": "2026-12",
+      "size": 9557,
+      "files": {
+        "csv": {
+          "name": "da-kommunernes-langfristede-gaeld-aarlig_DA.csv",
+          "size": 2023
+        },
+        "xlsx": {
+          "name": "da-kommunernes-langfristede-gaeld-aarlig_DA.xlsx",
+          "size": 8383
         }
       }
     },
