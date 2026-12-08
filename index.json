@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-08T02:08:51.614Z",
-  "total_datasets": 563,
-  "total_records": 249028,
+  "generated": "2026-12-08T02:09:00.580Z",
+  "total_datasets": 564,
+  "total_records": 249053,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -2827,6 +2827,39 @@
         "xlsx": {
           "name": "da-kulkraftvaerker_DA.xlsx",
           "size": 8261
+        }
+      }
+    },
+    {
+      "id": "da-luftemissioner-aarlig",
+      "name": "Danmarks emissioner til luften 2000–2024",
+      "category": "environment",
+      "record_count": 25,
+      "columns": [
+        "aar",
+        "co2_ekskl_biomasse_1000_ton",
+        "co2_biomasse_1000_ton",
+        "ch4_ton",
+        "n2o_ton",
+        "so2_ton",
+        "nox_ton",
+        "co_ton",
+        "nh3_ton",
+        "nmvoc_ton",
+        "pm10_ton",
+        "pm25_ton"
+      ],
+      "source": "https://www.statistikbanken.dk/MRU1",
+      "updated": "2026-12",
+      "size": 10987,
+      "files": {
+        "csv": {
+          "name": "da-luftemissioner-aarlig_DA.csv",
+          "size": 2679
+        },
+        "xlsx": {
+          "name": "da-luftemissioner-aarlig_DA.xlsx",
+          "size": 8883
         }
       }
     },
