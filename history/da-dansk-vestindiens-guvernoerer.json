@@ -1,0 +1,726 @@
+{
+  "id": "da-dansk-vestindiens-guvernoerer",
+  "name": "Dansk Vestindiens guvernører 1672–1917",
+  "title": "Dansk Vestindiens guvernører 1672–1917",
+  "description": "Guvernører og generalguvernører for De Dansk-Vestindiske Øer (Sankt Thomas, Sankt Jan og Sankt Croix) fra 1672 til salget til USA i 1917, med embedsperioder.",
+  "category": "history",
+  "source": "https://da.wikipedia.org/wiki/Dansk_Vestindiens_guvernører",
+  "source_url": "https://da.wikipedia.org/wiki/Dansk_Vestindiens_guvernører",
+  "updated": "2026-12",
+  "record_count": 66,
+  "columns": [
+    {
+      "key": "nr",
+      "label": "Nr",
+      "type": "number"
+    },
+    {
+      "key": "guvernoer",
+      "label": "Guvernoer",
+      "type": "string"
+    },
+    {
+      "key": "afsnit",
+      "label": "Afsnit",
+      "type": "string"
+    },
+    {
+      "key": "embedsperiode",
+      "label": "Embedsperiode",
+      "type": "string"
+    },
+    {
+      "key": "fra_aar",
+      "label": "Fra Aar",
+      "type": "number"
+    },
+    {
+      "key": "til_aar",
+      "label": "Til Aar",
+      "type": "number"
+    },
+    {
+      "key": "fungerende",
+      "label": "Fungerende",
+      "type": "string"
+    },
+    {
+      "key": "bemaerkning",
+      "label": "Bemaerkning",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nr": 1,
+      "guvernoer": "Jørgen Iversen Dyppel",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "25. maj 1672 – 4. juli 1680",
+      "fra_aar": 1672,
+      "til_aar": 1680,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 2,
+      "guvernoer": "Nicolai Esmit",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "4. juli 1680 – november 1682",
+      "fra_aar": 1680,
+      "til_aar": 1682,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 3,
+      "guvernoer": "Adolph Esmit",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "november 1682 – 7. maj 1684",
+      "fra_aar": 1682,
+      "til_aar": 1684,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 4,
+      "guvernoer": "Gabriel Milan",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "7. maj 1684 – 27. februar 1686",
+      "fra_aar": 1684,
+      "til_aar": 1686,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 5,
+      "guvernoer": "Mikkel Mikkelsen",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "27. februar 1686 – 29. juni 1686",
+      "fra_aar": 1686,
+      "til_aar": 1686,
+      "fungerende": "ja",
+      "bemaerkning": "fungerende"
+    },
+    {
+      "nr": 6,
+      "guvernoer": "Christopher Heins",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "29. juni 1686 – marts 1687",
+      "fra_aar": 1686,
+      "til_aar": 1687,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 7,
+      "guvernoer": "Adolph Esmit",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "marts 1687 – oktober 1688",
+      "fra_aar": 1687,
+      "til_aar": 1688,
+      "fungerende": "nej",
+      "bemaerkning": "anden periode"
+    },
+    {
+      "nr": 8,
+      "guvernoer": "Christopher Heins",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "oktober 1688 – oktober 1689",
+      "fra_aar": 1688,
+      "til_aar": 1689,
+      "fungerende": "nej",
+      "bemaerkning": "anden periode"
+    },
+    {
+      "nr": 9,
+      "guvernoer": "Johan Lorensen",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "oktober 1689 – 17. september 1692",
+      "fra_aar": 1689,
+      "til_aar": 1692,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 10,
+      "guvernoer": "Frans de la Vigne",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "17. september 1692 – 7. april 1693",
+      "fra_aar": 1692,
+      "til_aar": 1693,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 11,
+      "guvernoer": "Johan Lorensen",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "7. april 1693 – 19. februar 1702",
+      "fra_aar": 1693,
+      "til_aar": 1702,
+      "fungerende": "nej",
+      "bemaerkning": "anden periode"
+    },
+    {
+      "nr": 12,
+      "guvernoer": "Claus Hansen",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "19. februar 1702 – 8. februar 1706",
+      "fra_aar": 1702,
+      "til_aar": 1706,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 13,
+      "guvernoer": "Joachim Melchior von Holten",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "8. februar 1706 – 21. december 1708",
+      "fra_aar": 1706,
+      "til_aar": 1708,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 14,
+      "guvernoer": "Diderich Mogensen",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "21. december 1708 – 1710",
+      "fra_aar": 1708,
+      "til_aar": 1710,
+      "fungerende": "ja",
+      "bemaerkning": "fungerende"
+    },
+    {
+      "nr": 15,
+      "guvernoer": "Mikkel Knudsen Crone",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "1710 – 8. august 1716",
+      "fra_aar": 1710,
+      "til_aar": 1716,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 16,
+      "guvernoer": "Erich Bredal",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "8. august 1716 – april 1724",
+      "fra_aar": 1716,
+      "til_aar": 1724,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 17,
+      "guvernoer": "Otto Jacob Thambsen",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "1. maj 1724 – 18. september 1724",
+      "fra_aar": 1724,
+      "til_aar": 1724,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 18,
+      "guvernoer": "Frederik Moth",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "19. september 1724 – maj 1727",
+      "fra_aar": 1724,
+      "til_aar": 1727,
+      "fungerende": "ja",
+      "bemaerkning": "fungerende"
+    },
+    {
+      "nr": 19,
+      "guvernoer": "Hendrich von Suhm",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "maj 1727 – 21. februar 1733",
+      "fra_aar": 1727,
+      "til_aar": 1733,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 20,
+      "guvernoer": "Philip Gardelin",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "21. februar 1733 – 21. februar 1736",
+      "fra_aar": 1733,
+      "til_aar": 1736,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 21,
+      "guvernoer": "Frederik Moth",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "21. februar 1736 – 13. april 1744",
+      "fra_aar": 1736,
+      "til_aar": 1744,
+      "fungerende": "nej",
+      "bemaerkning": "anden periode"
+    },
+    {
+      "nr": 22,
+      "guvernoer": "Jacob Schönemann",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "1740 – 1744",
+      "fra_aar": 1740,
+      "til_aar": 1744,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 23,
+      "guvernoer": "Christian von Schweder",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "13. april 1744 – 25. april 1747",
+      "fra_aar": 1744,
+      "til_aar": 1747,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 24,
+      "guvernoer": "Christian Suhm",
+      "afsnit": "Sankt Thomas og Sankt Jan",
+      "embedsperiode": "25. april 1747 – 1758",
+      "fra_aar": 1747,
+      "til_aar": 1758,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 25,
+      "guvernoer": "Frederik Moth",
+      "afsnit": "Sankt Croix",
+      "embedsperiode": "8. januar 1735 – 15. maj 1747",
+      "fra_aar": 1735,
+      "til_aar": 1747,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 26,
+      "guvernoer": "Gregers Høg Nissen",
+      "afsnit": "Sankt Croix",
+      "embedsperiode": "24. februar 1736 – 16. april 1744",
+      "fra_aar": 1736,
+      "til_aar": 1744,
+      "fungerende": "ja",
+      "bemaerkning": "fungerende"
+    },
+    {
+      "nr": 27,
+      "guvernoer": "Paul Lindemark",
+      "afsnit": "Sankt Croix",
+      "embedsperiode": "16. april 1744 – 15. maj 1747",
+      "fra_aar": 1744,
+      "til_aar": 1747,
+      "fungerende": "ja",
+      "bemaerkning": "fungerende"
+    },
+    {
+      "nr": 28,
+      "guvernoer": "Jens Hansen",
+      "afsnit": "Sankt Croix",
+      "embedsperiode": "15. maj 1747 – december 1751",
+      "fra_aar": 1747,
+      "til_aar": 1751,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 29,
+      "guvernoer": "Peter Clausen",
+      "afsnit": "Sankt Croix",
+      "embedsperiode": "december 1751 – 1758",
+      "fra_aar": 1751,
+      "til_aar": 1758,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 30,
+      "guvernoer": "Christian Leberecht von Pröck",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1755 – 1766",
+      "fra_aar": 1755,
+      "til_aar": 1766,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 31,
+      "guvernoer": "Peter Clausen",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1766 – 1771",
+      "fra_aar": 1766,
+      "til_aar": 1771,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 32,
+      "guvernoer": "Frederik Moth",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1770 – 1772",
+      "fra_aar": 1770,
+      "til_aar": 1772,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 33,
+      "guvernoer": "Ulrich Wilhelm von Roepstorff",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1772 – 1773",
+      "fra_aar": 1772,
+      "til_aar": 1773,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 34,
+      "guvernoer": "Heinrich Ludwig Ernst von Schimmelmann",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "juli 1773 – oktober 1773",
+      "fra_aar": 1773,
+      "til_aar": 1773,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 35,
+      "guvernoer": "Peter Clausen",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "oktober 1773 – 1784",
+      "fra_aar": 1773,
+      "til_aar": 1784,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 36,
+      "guvernoer": "Heinrich Ludwig Ernst von Schimmelmann",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1784 – 1787",
+      "fra_aar": 1784,
+      "til_aar": 1787,
+      "fungerende": "nej",
+      "bemaerkning": "anden periode"
+    },
+    {
+      "nr": 37,
+      "guvernoer": "Ernst Frederik von Walterstorff",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1787 – 1794",
+      "fra_aar": 1787,
+      "til_aar": 1794,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 38,
+      "guvernoer": "Wilhelm Anton Lindemann",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1794 – 1796",
+      "fra_aar": 1794,
+      "til_aar": 1796,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 39,
+      "guvernoer": "Thomas de Malleville",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1796 – 1799",
+      "fra_aar": 1796,
+      "til_aar": 1799,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 40,
+      "guvernoer": "Wilhelm Anton Lindemann",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1799 – 31. marts 1801",
+      "fra_aar": 1799,
+      "til_aar": 1801,
+      "fungerende": "nej",
+      "bemaerkning": "anden periode"
+    },
+    {
+      "nr": 41,
+      "guvernoer": "Ernst Frederik von Walterstorff",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "16. februar 1802 – 27. oktober 1802",
+      "fra_aar": 1802,
+      "til_aar": 1802,
+      "fungerende": "nej",
+      "bemaerkning": "anden periode"
+    },
+    {
+      "nr": 42,
+      "guvernoer": "Balthazar Frederik Mühlenfels",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "27. oktober 1802 – 1807",
+      "fra_aar": 1802,
+      "til_aar": 1807,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 43,
+      "guvernoer": "Hans Christopher Lillienskjøld",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1807",
+      "fra_aar": 1807,
+      "til_aar": 1807,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 44,
+      "guvernoer": "Peter Lotharius von Oxholm",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1815 – 1816",
+      "fra_aar": 1815,
+      "til_aar": 1816,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 45,
+      "guvernoer": "Johan Henrik von Stabel",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1816",
+      "fra_aar": 1816,
+      "til_aar": 1816,
+      "fungerende": "ja",
+      "bemaerkning": "fungerende"
+    },
+    {
+      "nr": 46,
+      "guvernoer": "Adrian Benjamin Bentzon",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1816 – 1820",
+      "fra_aar": 1816,
+      "til_aar": 1820,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 47,
+      "guvernoer": "Carl Adolph Rothe",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1820 – 1822",
+      "fra_aar": 1820,
+      "til_aar": 1822,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 48,
+      "guvernoer": "Johan Frederik Bardenfleth",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "1822 – 1827",
+      "fra_aar": 1822,
+      "til_aar": 1827,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 49,
+      "guvernoer": "Peter von Scholten",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "fungerende generalguvernør 1827 – 1835; generalguvernør 1835 – 6. juli 1848",
+      "fra_aar": 1827,
+      "til_aar": 1848,
+      "fungerende": "ja",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 50,
+      "guvernoer": "Frederik von Oxholm",
+      "afsnit": "Generalguvernører efter statens overtagelse",
+      "embedsperiode": "6. juli 1848 – 27. november 1848",
+      "fra_aar": 1848,
+      "til_aar": 1848,
+      "fungerende": "ja",
+      "bemaerkning": "fungerende"
+    },
+    {
+      "nr": 51,
+      "guvernoer": "Peder Hansen",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "27. november 1848 – 24. juni 1851",
+      "fra_aar": 1848,
+      "til_aar": 1851,
+      "fungerende": "ja",
+      "bemaerkning": "regeringskommissær og fungerende øverste embedsmand"
+    },
+    {
+      "nr": 52,
+      "guvernoer": "Hans Ditmar Frederik Feddersen",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "24. juni 1851 – 27. april 1855",
+      "fra_aar": 1851,
+      "til_aar": 1855,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 53,
+      "guvernoer": "Johan Frederik Schlegel",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "27. april 1855 – 31. maj 1860",
+      "fra_aar": 1855,
+      "til_aar": 1860,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 54,
+      "guvernoer": "Vilhelm Ludvig Birch",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "31. maj 1860 – 25. februar 1871",
+      "fra_aar": 1860,
+      "til_aar": 1871,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 55,
+      "guvernoer": "John Christmas",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "26. februar 1871 – 30. juni 1871",
+      "fra_aar": 1871,
+      "til_aar": 1871,
+      "fungerende": "ja",
+      "bemaerkning": "fungerende"
+    },
+    {
+      "nr": 56,
+      "guvernoer": "Frantz Ernst Bille",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "30. juni 1871 – 1. juli 1872",
+      "fra_aar": 1871,
+      "til_aar": 1872,
+      "fungerende": "ja",
+      "bemaerkning": "fungerende"
+    },
+    {
+      "nr": 57,
+      "guvernoer": "Johan August Stakeman",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "1. juli 1872 – 24. september 1872",
+      "fra_aar": 1872,
+      "til_aar": 1872,
+      "fungerende": "ja",
+      "bemaerkning": "fungerende"
+    },
+    {
+      "nr": 58,
+      "guvernoer": "Janus August Garde",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "25. september 1872 – 23. marts 1881",
+      "fra_aar": 1872,
+      "til_aar": 1881,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 59,
+      "guvernoer": "Christian Henrik Arendrup",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "15. april 1881 – 22. december 1893",
+      "fra_aar": 1881,
+      "til_aar": 1893,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 60,
+      "guvernoer": "Carl Emil Hedemann",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "22. december 1893 – 17. april 1903",
+      "fra_aar": 1893,
+      "til_aar": 1903,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 61,
+      "guvernoer": "Herman August Jürs",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "17. april 1903 – 21. januar 1904",
+      "fra_aar": 1903,
+      "til_aar": 1904,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 62,
+      "guvernoer": "Frederik Theodor Martin Mortensen Nordlien",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "22. januar 1904 – 2. april 1905",
+      "fra_aar": 1904,
+      "til_aar": 1905,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 63,
+      "guvernoer": "Christian Magdalus Thestrup Cold",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "27. april 1905 – 21. februar 1908",
+      "fra_aar": 1905,
+      "til_aar": 1908,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 64,
+      "guvernoer": "Peter Carl Limpricht",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "21. februar 1908 – 4. august 1911",
+      "fra_aar": 1908,
+      "til_aar": 1911,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 65,
+      "guvernoer": "Lars Christian Helweg-Larsen",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "7. november 1911 – 3. oktober 1916",
+      "fra_aar": 1911,
+      "til_aar": 1916,
+      "fungerende": "nej",
+      "bemaerkning": ""
+    },
+    {
+      "nr": 66,
+      "guvernoer": "Henri Konow",
+      "afsnit": "Guvernører efter 1848",
+      "embedsperiode": "3. oktober 1916 – 31. marts 1917",
+      "fra_aar": 1916,
+      "til_aar": 1917,
+      "fungerende": "ja",
+      "bemaerkning": "fungerende"
+    }
+  ],
+  "meta": {
+    "title": "Dansk Vestindiens guvernører 1672–1917 - Free Download",
+    "description": "Guvernører og generalguvernører for De Dansk-Vestindiske Øer (Sankt Thomas, Sankt Jan og Sankt Croix) fra 1672 til salget til USA i 1917, med embedsperioder. Contains 66 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Dansk Vestindiens guvernører 1672–1917 | ListBase",
+    "seo_description": "Download Dansk Vestindiens guvernører 1672–1917 — 66 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 66 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Dansk_Vestindiens_guvernører"
+    ]
+  }
+}
