@@ -1,0 +1,226 @@
+{
+  "id": "da-zoologiske-haver-og-akvarier-aktivitet",
+  "name": "Aktivitet i danske zoologiske haver og akvarier 2021–2025",
+  "title": "Aktivitet i danske zoologiske haver og akvarier 2021–2025",
+  "description": "Årlige nøgletal for zoologiske haver og akvarier i Danmark: antal anlæg, besøg, åbningstimer, formidlingsaktiviteter, frivillige og entréindtægter, 2021–2025. Kilde: Danmarks Statistik, tabel ZOO3.",
+  "category": "entertainment",
+  "source": "https://www.statistikbanken.dk/ZOO3",
+  "source_url": "https://www.statistikbanken.dk/ZOO3",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "anlaeg",
+      "label": "Anlaeg",
+      "type": "number"
+    },
+    {
+      "key": "besoeg",
+      "label": "Besoeg",
+      "type": "number"
+    },
+    {
+      "key": "aarlige_aabningstimer",
+      "label": "Aarlige Aabningstimer",
+      "type": "number"
+    },
+    {
+      "key": "formidlingsaktiviteter",
+      "label": "Formidlingsaktiviteter",
+      "type": "number"
+    },
+    {
+      "key": "deltagere_formidling",
+      "label": "Deltagere Formidling",
+      "type": "number"
+    },
+    {
+      "key": "lukkede_arrangementer",
+      "label": "Lukkede Arrangementer",
+      "type": "number"
+    },
+    {
+      "key": "deltagere_lukkede_arrangementer",
+      "label": "Deltagere Lukkede Arrangementer",
+      "type": "number"
+    },
+    {
+      "key": "frivillige",
+      "label": "Frivillige",
+      "type": "number"
+    },
+    {
+      "key": "frivilligtimer",
+      "label": "Frivilligtimer",
+      "type": "number"
+    },
+    {
+      "key": "entreindtaegter_kr",
+      "label": "Entreindtaegter Kr",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 2021,
+      "type": "Akvarier",
+      "anlaeg": 6,
+      "besoeg": 693720,
+      "aarlige_aabningstimer": 8708,
+      "formidlingsaktiviteter": 1265,
+      "deltagere_formidling": 34336,
+      "lukkede_arrangementer": 3161,
+      "deltagere_lukkede_arrangementer": 19856,
+      "frivillige": 17,
+      "frivilligtimer": 2671,
+      "entreindtaegter_kr": 78068882
+    },
+    {
+      "aar": 2021,
+      "type": "Zoologiske haver",
+      "anlaeg": 15,
+      "besoeg": 2948356,
+      "aarlige_aabningstimer": 24986,
+      "formidlingsaktiviteter": 1727,
+      "deltagere_formidling": 46294,
+      "lukkede_arrangementer": 2944,
+      "deltagere_lukkede_arrangementer": 43270,
+      "frivillige": 136,
+      "frivilligtimer": 10386,
+      "entreindtaegter_kr": 288702551
+    },
+    {
+      "aar": 2022,
+      "type": "Akvarier",
+      "anlaeg": 6,
+      "besoeg": 1083665,
+      "aarlige_aabningstimer": 12811,
+      "formidlingsaktiviteter": 2406,
+      "deltagere_formidling": 53469,
+      "lukkede_arrangementer": 3356,
+      "deltagere_lukkede_arrangementer": 26843,
+      "frivillige": 20,
+      "frivilligtimer": 5475,
+      "entreindtaegter_kr": 130454580
+    },
+    {
+      "aar": 2022,
+      "type": "Zoologiske haver",
+      "anlaeg": 16,
+      "besoeg": 4125559,
+      "aarlige_aabningstimer": 31140,
+      "formidlingsaktiviteter": 3801,
+      "deltagere_formidling": 79384,
+      "lukkede_arrangementer": 3787,
+      "deltagere_lukkede_arrangementer": 73101,
+      "frivillige": 153,
+      "frivilligtimer": 10627,
+      "entreindtaegter_kr": 423331196
+    },
+    {
+      "aar": 2023,
+      "type": "Akvarier",
+      "anlaeg": 7,
+      "besoeg": 1188773,
+      "aarlige_aabningstimer": 16064,
+      "formidlingsaktiviteter": 2501,
+      "deltagere_formidling": 57748,
+      "lukkede_arrangementer": 4201,
+      "deltagere_lukkede_arrangementer": 36405,
+      "frivillige": 32,
+      "frivilligtimer": 7420,
+      "entreindtaegter_kr": 142652506
+    },
+    {
+      "aar": 2023,
+      "type": "Zoologiske haver",
+      "anlaeg": 19,
+      "besoeg": 4175145,
+      "aarlige_aabningstimer": 36006,
+      "formidlingsaktiviteter": 4021,
+      "deltagere_formidling": 116950,
+      "lukkede_arrangementer": 2564,
+      "deltagere_lukkede_arrangementer": 67318,
+      "frivillige": 161,
+      "frivilligtimer": 12093,
+      "entreindtaegter_kr": 447212066
+    },
+    {
+      "aar": 2024,
+      "type": "Akvarier",
+      "anlaeg": 7,
+      "besoeg": 1125840,
+      "aarlige_aabningstimer": 15673,
+      "formidlingsaktiviteter": 2436,
+      "deltagere_formidling": 56716,
+      "lukkede_arrangementer": 4751,
+      "deltagere_lukkede_arrangementer": 43551,
+      "frivillige": 26,
+      "frivilligtimer": 5718,
+      "entreindtaegter_kr": 138857345
+    },
+    {
+      "aar": 2024,
+      "type": "Zoologiske haver",
+      "anlaeg": 21,
+      "besoeg": 4360030,
+      "aarlige_aabningstimer": 38389,
+      "formidlingsaktiviteter": 4814,
+      "deltagere_formidling": 134861,
+      "lukkede_arrangementer": 2557,
+      "deltagere_lukkede_arrangementer": 54795,
+      "frivillige": 235,
+      "frivilligtimer": 19850,
+      "entreindtaegter_kr": 473900904
+    },
+    {
+      "aar": 2025,
+      "type": "Akvarier",
+      "anlaeg": 7,
+      "besoeg": 1131426,
+      "aarlige_aabningstimer": 15980,
+      "formidlingsaktiviteter": 2576,
+      "deltagere_formidling": 57035,
+      "lukkede_arrangementer": 5159,
+      "deltagere_lukkede_arrangementer": 47906,
+      "frivillige": 33,
+      "frivilligtimer": 7645,
+      "entreindtaegter_kr": 144593500
+    },
+    {
+      "aar": 2025,
+      "type": "Zoologiske haver",
+      "anlaeg": 22,
+      "besoeg": 4432489,
+      "aarlige_aabningstimer": 38977,
+      "formidlingsaktiviteter": 6491,
+      "deltagere_formidling": 148775,
+      "lukkede_arrangementer": 2596,
+      "deltagere_lukkede_arrangementer": 64733,
+      "frivillige": 245,
+      "frivilligtimer": 23351,
+      "entreindtaegter_kr": 491540784
+    }
+  ],
+  "meta": {
+    "title": "Aktivitet i danske zoologiske haver og akvarier 2021–2025 - Free Download",
+    "description": "Årlige nøgletal for zoologiske haver og akvarier i Danmark: antal anlæg, besøg, åbningstimer, formidlingsaktiviteter, frivillige og entréindtægter, 2021–2025. Kilde: Danmarks Statistik, tabel ZOO3. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Aktivitet i danske zoologiske haver og akvarier 2021–2025 | ListBase",
+    "seo_description": "Download Aktivitet i danske zoologiske haver og akvarier 2021–2025 — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 12 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/ZOO3"
+    ]
+  }
+}
