@@ -1,0 +1,436 @@
+{
+  "id": "da-oekologiske-foedevarer-detailsalg-2024",
+  "name": "Detailomsætning af økologiske fødevarer efter vare 2024",
+  "title": "Detailomsætning af økologiske fødevarer efter vare 2024",
+  "description": "Detailhandlens salg af økologiske fødevarer i Danmark i 2024 fordelt på varer: mængde i tons og værdi i 1000 kr. Kilde: Danmarks Statistik, tabel OEKO3.",
+  "category": "food",
+  "source": "https://www.statistikbanken.dk/OEKO3",
+  "source_url": "https://www.statistikbanken.dk/OEKO3",
+  "updated": "2026-12",
+  "record_count": 65,
+  "columns": [
+    {
+      "key": "varegruppe",
+      "label": "Varegruppe",
+      "type": "string"
+    },
+    {
+      "key": "vare",
+      "label": "Vare",
+      "type": "string"
+    },
+    {
+      "key": "maengde_tons",
+      "label": "Maengde Tons",
+      "type": "number"
+    },
+    {
+      "key": "vaerdi_1000_kr",
+      "label": "Vaerdi 1000 Kr",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "varegruppe": "Ris, brød, pasta, mel, gryn, kager",
+      "vare": "Ris",
+      "maengde_tons": 4431,
+      "vaerdi_1000_kr": 107228
+    },
+    {
+      "varegruppe": "Ris, brød, pasta, mel, gryn, kager",
+      "vare": "Rugbrød",
+      "maengde_tons": 4604,
+      "vaerdi_1000_kr": 100412
+    },
+    {
+      "varegruppe": "Ris, brød, pasta, mel, gryn, kager",
+      "vare": "Hvedebrød",
+      "maengde_tons": 4637,
+      "vaerdi_1000_kr": 308136
+    },
+    {
+      "varegruppe": "Ris, brød, pasta, mel, gryn, kager",
+      "vare": "Pasta",
+      "maengde_tons": 6352,
+      "vaerdi_1000_kr": 194851
+    },
+    {
+      "varegruppe": "Ris, brød, pasta, mel, gryn, kager",
+      "vare": "Kager, søde kiks, inkl. dybfrost",
+      "maengde_tons": 870,
+      "vaerdi_1000_kr": 71518
+    },
+    {
+      "varegruppe": "Ris, brød, pasta, mel, gryn, kager",
+      "vare": "Mel",
+      "maengde_tons": 10396,
+      "vaerdi_1000_kr": 149597
+    },
+    {
+      "varegruppe": "Ris, brød, pasta, mel, gryn, kager",
+      "vare": "Gryn, cornflakes, mysli o.l.",
+      "maengde_tons": 13587,
+      "vaerdi_1000_kr": 213373
+    },
+    {
+      "varegruppe": "Ris, brød, pasta, mel, gryn, kager",
+      "vare": "Knækbrød, riskager",
+      "maengde_tons": 1273,
+      "vaerdi_1000_kr": 115568
+    },
+    {
+      "varegruppe": "Ris, brød, pasta, mel, gryn, kager",
+      "vare": "Andre mel- og grynprodukter",
+      "maengde_tons": 2664,
+      "vaerdi_1000_kr": 170560
+    },
+    {
+      "varegruppe": "Kød, pålæg og indmad",
+      "vare": "Okse- og kalvekød",
+      "maengde_tons": 2679,
+      "vaerdi_1000_kr": 299132
+    },
+    {
+      "varegruppe": "Kød, pålæg og indmad",
+      "vare": "Svinekød",
+      "maengde_tons": 1352,
+      "vaerdi_1000_kr": 153729
+    },
+    {
+      "varegruppe": "Kød, pålæg og indmad",
+      "vare": "Kylling, kyllingekød",
+      "maengde_tons": 667,
+      "vaerdi_1000_kr": 110300
+    },
+    {
+      "varegruppe": "Kød, pålæg og indmad",
+      "vare": "Pålæg af kød og fjerkræ",
+      "maengde_tons": 1546,
+      "vaerdi_1000_kr": 211030
+    },
+    {
+      "varegruppe": "Kød, pålæg og indmad",
+      "vare": "Andre kødprodukter, forarbejdede",
+      "maengde_tons": 1210,
+      "vaerdi_1000_kr": 133085
+    },
+    {
+      "varegruppe": "Fisk, skaldyr",
+      "vare": "Fisk, skaldyr",
+      "maengde_tons": 250,
+      "vaerdi_1000_kr": 63227
+    },
+    {
+      "varegruppe": "Mælk, ost, æg",
+      "vare": "Sødmælk",
+      "maengde_tons": 15405,
+      "vaerdi_1000_kr": 216072
+    },
+    {
+      "varegruppe": "Mælk, ost, æg",
+      "vare": "Letmælk (2003 og 2004 er inkl. minimælk)",
+      "maengde_tons": 30821,
+      "vaerdi_1000_kr": 361255
+    },
+    {
+      "varegruppe": "Mælk, ost, æg",
+      "vare": "Minimælk (2005-)",
+      "maengde_tons": 57157,
+      "vaerdi_1000_kr": 638445
+    },
+    {
+      "varegruppe": "Mælk, ost, æg",
+      "vare": "Skummetmælk",
+      "maengde_tons": 25636,
+      "vaerdi_1000_kr": 306923
+    },
+    {
+      "varegruppe": "Mælk, ost, æg",
+      "vare": "Kærnemælk",
+      "maengde_tons": 3246,
+      "vaerdi_1000_kr": 48995
+    },
+    {
+      "varegruppe": "Mælk, ost, æg",
+      "vare": "Fløde, cremefraiche o.l.",
+      "maengde_tons": 6672,
+      "vaerdi_1000_kr": 305318
+    },
+    {
+      "varegruppe": "Mælk, ost, æg",
+      "vare": "Plantedrikke inkl. tofu (2016 -)",
+      "maengde_tons": 15695,
+      "vaerdi_1000_kr": 208579
+    },
+    {
+      "varegruppe": "Mælk, ost, æg",
+      "vare": "Anden mælk",
+      "maengde_tons": 4143,
+      "vaerdi_1000_kr": 103342
+    },
+    {
+      "varegruppe": "Mælk, ost, æg",
+      "vare": "Syrnede produkter",
+      "maengde_tons": 25847,
+      "vaerdi_1000_kr": 559289
+    },
+    {
+      "varegruppe": "Mælk, ost, æg",
+      "vare": "Ost",
+      "maengde_tons": 6042,
+      "vaerdi_1000_kr": 674659
+    },
+    {
+      "varegruppe": "Mælk, ost, æg",
+      "vare": "Æg",
+      "maengde_tons": 17186,
+      "vaerdi_1000_kr": 787636
+    },
+    {
+      "varegruppe": "Fedtstoffer, madolier",
+      "vare": "Smør, blandingsprodukter",
+      "maengde_tons": 3390,
+      "vaerdi_1000_kr": 308289
+    },
+    {
+      "varegruppe": "Fedtstoffer, madolier",
+      "vare": "Madolier",
+      "maengde_tons": 2419,
+      "vaerdi_1000_kr": 241332
+    },
+    {
+      "varegruppe": "Frugt",
+      "vare": "Citrusfrugter, friske",
+      "maengde_tons": 15885,
+      "vaerdi_1000_kr": 375520
+    },
+    {
+      "varegruppe": "Frugt",
+      "vare": "Bananer, friske",
+      "maengde_tons": 32480,
+      "vaerdi_1000_kr": 522529
+    },
+    {
+      "varegruppe": "Frugt",
+      "vare": "Æbler, friske",
+      "maengde_tons": 12614,
+      "vaerdi_1000_kr": 238513
+    },
+    {
+      "varegruppe": "Frugt",
+      "vare": "Sten- og bærfrugt, friske",
+      "maengde_tons": 4643,
+      "vaerdi_1000_kr": 340474
+    },
+    {
+      "varegruppe": "Frugt",
+      "vare": "Bærfrugt, dybfrost",
+      "maengde_tons": 1438,
+      "vaerdi_1000_kr": 85525
+    },
+    {
+      "varegruppe": "Frugt",
+      "vare": "Ananas, kiwi, melon, anden frugt",
+      "maengde_tons": 4663,
+      "vaerdi_1000_kr": 131727
+    },
+    {
+      "varegruppe": "Frugt",
+      "vare": "Tørret frugt, frugtpålæg",
+      "maengde_tons": 1816,
+      "vaerdi_1000_kr": 170247
+    },
+    {
+      "varegruppe": "Frugt",
+      "vare": "Nødder, mandler",
+      "maengde_tons": 630,
+      "vaerdi_1000_kr": 66288
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Salat, kinakål, spinat, frisk",
+      "maengde_tons": 4778,
+      "vaerdi_1000_kr": 389244
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Kål, frisk",
+      "maengde_tons": 11643,
+      "vaerdi_1000_kr": 399644
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Tomater, friske",
+      "maengde_tons": 6222,
+      "vaerdi_1000_kr": 318886
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Agurker, friske",
+      "maengde_tons": 7826,
+      "vaerdi_1000_kr": 288908
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Asier, græskar, auberginer, squash",
+      "maengde_tons": 2927,
+      "vaerdi_1000_kr": 68292
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Peberfrugt, friske",
+      "maengde_tons": 3647,
+      "vaerdi_1000_kr": 245526
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Gulerødder, friske",
+      "maengde_tons": 23164,
+      "vaerdi_1000_kr": 411297
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Andre rodfrugter, friske",
+      "maengde_tons": 5566,
+      "vaerdi_1000_kr": 151332
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Kartofler, friske",
+      "maengde_tons": 17659,
+      "vaerdi_1000_kr": 276684
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Løg, friske",
+      "maengde_tons": 9634,
+      "vaerdi_1000_kr": 192279
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Champignon, friske",
+      "maengde_tons": 1859,
+      "vaerdi_1000_kr": 125990
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Andre friske grøntsager",
+      "maengde_tons": 3803,
+      "vaerdi_1000_kr": 190437
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Frosne grøntsager, kartoffelprodukter",
+      "maengde_tons": 8078,
+      "vaerdi_1000_kr": 265775
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Grøntsager, konserves",
+      "maengde_tons": 13950,
+      "vaerdi_1000_kr": 371396
+    },
+    {
+      "varegruppe": "Grøntsager",
+      "vare": "Grønsagsretter, -postej, -salater o.l.",
+      "maengde_tons": 1241,
+      "vaerdi_1000_kr": 115126
+    },
+    {
+      "varegruppe": "Sukker, syltetøj, chokolade, slik, is o.l.",
+      "vare": "Sukker",
+      "maengde_tons": 2510,
+      "vaerdi_1000_kr": 53077
+    },
+    {
+      "varegruppe": "Sukker, syltetøj, chokolade, slik, is o.l.",
+      "vare": "Sirup, honning, kagepynt",
+      "maengde_tons": 751,
+      "vaerdi_1000_kr": 65059
+    },
+    {
+      "varegruppe": "Sukker, syltetøj, chokolade, slik, is o.l.",
+      "vare": "Syltetøj, marmelade o.l.",
+      "maengde_tons": 1588,
+      "vaerdi_1000_kr": 98269
+    },
+    {
+      "varegruppe": "Sukker, syltetøj, chokolade, slik, is o.l.",
+      "vare": "Chokolade (inkl. vekaoprodukter)",
+      "maengde_tons": 979,
+      "vaerdi_1000_kr": 172018
+    },
+    {
+      "varegruppe": "Sukker, syltetøj, chokolade, slik, is o.l.",
+      "vare": "Is, dessert",
+      "maengde_tons": 2230,
+      "vaerdi_1000_kr": 217877
+    },
+    {
+      "varegruppe": "Krydderier, suppeterninger o.l.",
+      "vare": "Ketchup, dressing, mayonaise",
+      "maengde_tons": 4072,
+      "vaerdi_1000_kr": 193512
+    },
+    {
+      "varegruppe": "Krydderier, suppeterninger o.l.",
+      "vare": "Krydderier",
+      "maengde_tons": 1241,
+      "vaerdi_1000_kr": 153467
+    },
+    {
+      "varegruppe": "Krydderier, suppeterninger o.l.",
+      "vare": "Babymad (konserves)",
+      "maengde_tons": 1498,
+      "vaerdi_1000_kr": 108316
+    },
+    {
+      "varegruppe": "Kaffe, te, kakao o.l.",
+      "vare": "Kaffe",
+      "maengde_tons": 2730,
+      "vaerdi_1000_kr": 345963
+    },
+    {
+      "varegruppe": "Kaffe, te, kakao o.l.",
+      "vare": "The",
+      "maengde_tons": 567,
+      "vaerdi_1000_kr": 94264
+    },
+    {
+      "varegruppe": "Juice, frugtsaft",
+      "vare": "Juice, frugtsaft",
+      "maengde_tons": 27892,
+      "vaerdi_1000_kr": 542546
+    },
+    {
+      "varegruppe": "Vin, hedvin, cider og spiritus",
+      "vare": "Vin, hedvin og cider (2016 -)",
+      "maengde_tons": 7374,
+      "vaerdi_1000_kr": 354137
+    },
+    {
+      "varegruppe": "Vin, hedvin, cider og spiritus",
+      "vare": "Spiritus (2016 -)",
+      "maengde_tons": 243,
+      "vaerdi_1000_kr": 31746
+    },
+    {
+      "varegruppe": "Øl",
+      "vare": "Øl",
+      "maengde_tons": 4972,
+      "vaerdi_1000_kr": 155205
+    }
+  ],
+  "meta": {
+    "title": "Detailomsætning af økologiske fødevarer efter vare 2024 - Free Download",
+    "description": "Detailhandlens salg af økologiske fødevarer i Danmark i 2024 fordelt på varer: mængde i tons og værdi i 1000 kr. Kilde: Danmarks Statistik, tabel OEKO3. Contains 65 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Detailomsætning af økologiske fødevarer efter vare 2024 | ListBase",
+    "seo_description": "Download Detailomsætning af økologiske fødevarer efter vare 2024 — 65 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 65 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/OEKO3"
+    ]
+  }
+}

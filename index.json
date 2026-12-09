@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-08T02:09:00.580Z",
-  "total_datasets": 564,
-  "total_records": 249053,
+  "generated": "2026-12-09T02:16:33.451Z",
+  "total_datasets": 565,
+  "total_records": 249118,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -3541,6 +3541,31 @@
         "xlsx": {
           "name": "da-michelin-restauranter_DA.xlsx",
           "size": 45758
+        }
+      }
+    },
+    {
+      "id": "da-oekologiske-foedevarer-detailsalg-2024",
+      "name": "Detailomsætning af økologiske fødevarer efter vare 2024",
+      "category": "food",
+      "record_count": 65,
+      "columns": [
+        "varegruppe",
+        "vare",
+        "maengde_tons",
+        "vaerdi_1000_kr"
+      ],
+      "source": "https://www.statistikbanken.dk/OEKO3",
+      "updated": "2026-12",
+      "size": 11642,
+      "files": {
+        "csv": {
+          "name": "da-oekologiske-foedevarer-detailsalg-2024_DA.csv",
+          "size": 3974
+        },
+        "xlsx": {
+          "name": "da-oekologiske-foedevarer-detailsalg-2024_DA.xlsx",
+          "size": 9143
         }
       }
     },
