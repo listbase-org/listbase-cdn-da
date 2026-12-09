@@ -1,0 +1,592 @@
+{
+  "id": "da-receptpligtig-medicin-efter-atc-gruppe-2025",
+  "name": "Køb af receptpligtig medicin efter lægemiddelgruppe (ATC) 2025",
+  "title": "Køb af receptpligtig medicin efter lægemiddelgruppe (ATC) 2025",
+  "description": "Antal personer der har indløst recept, antal recepter og recepter pr. 100 borgere i hele Danmark i 2025, fordelt på lægemiddelgrupper efter ATC-systemet. Kilde: Danmarks Statistik, tabel MEDI1.",
+  "category": "health",
+  "source": "https://www.statistikbanken.dk/MEDI1",
+  "source_url": "https://www.statistikbanken.dk/MEDI1",
+  "updated": "2026-12",
+  "record_count": 59,
+  "columns": [
+    {
+      "key": "hovedgruppe",
+      "label": "Hovedgruppe",
+      "type": "string"
+    },
+    {
+      "key": "atc_kode",
+      "label": "Atc Kode",
+      "type": "string"
+    },
+    {
+      "key": "laegemiddelgruppe",
+      "label": "Laegemiddelgruppe",
+      "type": "string"
+    },
+    {
+      "key": "forklaring",
+      "label": "Forklaring",
+      "type": "string"
+    },
+    {
+      "key": "personer_med_indloest_recept",
+      "label": "Personer Med Indloest Recept",
+      "type": "number"
+    },
+    {
+      "key": "recepter",
+      "label": "Recepter",
+      "type": "number"
+    },
+    {
+      "key": "recepter_pr_100_borgere",
+      "label": "Recepter Pr 100 Borgere",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "hovedgruppe": "Fordøjelsesorganer og stofskifte",
+      "atc_kode": "A01",
+      "laegemiddelgruppe": "Midler mod sygdomme i mundhulen",
+      "forklaring": "medicin mod infektioner og irritation i mund og tandkød",
+      "personer_med_indloest_recept": 96024,
+      "recepter": 167689,
+      "recepter_pr_100_borgere": 2.8
+    },
+    {
+      "hovedgruppe": "Fordøjelsesorganer og stofskifte",
+      "atc_kode": "A02",
+      "laegemiddelgruppe": "Midler mod syrerelaterede forstyrrelser",
+      "forklaring": "medicin til behandling af mavesyreproblemer (f.eks. halsbrand, sure opstød og mavesår)",
+      "personer_med_indloest_recept": 698890,
+      "recepter": 2469571,
+      "recepter_pr_100_borgere": 41.2
+    },
+    {
+      "hovedgruppe": "Fordøjelsesorganer og stofskifte",
+      "atc_kode": "A03",
+      "laegemiddelgruppe": "Midler mod funktionelle gastrointestinale forstyrrelser",
+      "forklaring": "medicin mod mavekneb og fordøjelsesgener (f.eks. kramper, oppustethed og irritabel tyktarm)",
+      "personer_med_indloest_recept": 58110,
+      "recepter": 112835,
+      "recepter_pr_100_borgere": 1.9
+    },
+    {
+      "hovedgruppe": "Fordøjelsesorganer og stofskifte",
+      "atc_kode": "A04",
+      "laegemiddelgruppe": "Antiemetika og midler mod kvalme",
+      "forklaring": "medicin mod kvalme og opkastning",
+      "personer_med_indloest_recept": 31983,
+      "recepter": 59032,
+      "recepter_pr_100_borgere": 1
+    },
+    {
+      "hovedgruppe": "Fordøjelsesorganer og stofskifte",
+      "atc_kode": "A06",
+      "laegemiddelgruppe": "Midler mod obstipation",
+      "forklaring": "medicin mod forstoppelse",
+      "personer_med_indloest_recept": 188409,
+      "recepter": 579805,
+      "recepter_pr_100_borgere": 9.7
+    },
+    {
+      "hovedgruppe": "Fordøjelsesorganer og stofskifte",
+      "atc_kode": "A07",
+      "laegemiddelgruppe": "Midler mod diarré og tarminflammation/-infektion",
+      "forklaring": "medicin mod diarré og betændelse i tarmen",
+      "personer_med_indloest_recept": 102473,
+      "recepter": 301215,
+      "recepter_pr_100_borgere": 5
+    },
+    {
+      "hovedgruppe": "Fordøjelsesorganer og stofskifte",
+      "atc_kode": "A10",
+      "laegemiddelgruppe": "Antidiabetika",
+      "forklaring": "medicin til behandling af diabetes",
+      "personer_med_indloest_recept": 587404,
+      "recepter": 5049597,
+      "recepter_pr_100_borgere": 84.3
+    },
+    {
+      "hovedgruppe": "Fordøjelsesorganer og stofskifte",
+      "atc_kode": "A12",
+      "laegemiddelgruppe": "Mineralpræparater",
+      "forklaring": "tilskud af mineraler som f.eks. calcium, magnesium og jern",
+      "personer_med_indloest_recept": 225258,
+      "recepter": 1035864,
+      "recepter_pr_100_borgere": 17.3
+    },
+    {
+      "hovedgruppe": "Fordøjelsesorganer og stofskifte",
+      "atc_kode": "A05, A08, A09, A11, A13, A14, A15 og A16",
+      "laegemiddelgruppe": "Andre midler til fordøjelse og stofskifte",
+      "forklaring": "",
+      "personer_med_indloest_recept": 26459,
+      "recepter": 115405,
+      "recepter_pr_100_borgere": 1.9
+    },
+    {
+      "hovedgruppe": "Blod og bloddannende organer",
+      "atc_kode": "B01",
+      "laegemiddelgruppe": "Antithrombosemidler",
+      "forklaring": "medicin der forebygger blodpropper",
+      "personer_med_indloest_recept": 613479,
+      "recepter": 2914644,
+      "recepter_pr_100_borgere": 48.6
+    },
+    {
+      "hovedgruppe": "Blod og bloddannende organer",
+      "atc_kode": "B03",
+      "laegemiddelgruppe": "Midler mod anæmi",
+      "forklaring": "medicin mod blodmangel, f.eks. jern og B12",
+      "personer_med_indloest_recept": 266143,
+      "recepter": 887824,
+      "recepter_pr_100_borgere": 14.8
+    },
+    {
+      "hovedgruppe": "Blod og bloddannende organer",
+      "atc_kode": "B02, B05 og B06",
+      "laegemiddelgruppe": "Andre midler til behandling af blod og væskebalance",
+      "forklaring": "",
+      "personer_med_indloest_recept": 12951,
+      "recepter": 19264,
+      "recepter_pr_100_borgere": 0.3
+    },
+    {
+      "hovedgruppe": "Kardiovaskulære system",
+      "atc_kode": "C01",
+      "laegemiddelgruppe": "Hjerteterapi",
+      "forklaring": "medicin til behandling af hjertesygdomme",
+      "personer_med_indloest_recept": 106007,
+      "recepter": 453913,
+      "recepter_pr_100_borgere": 7.6
+    },
+    {
+      "hovedgruppe": "Kardiovaskulære system",
+      "atc_kode": "C03",
+      "laegemiddelgruppe": "Diuretika",
+      "forklaring": "vanddrivende medicin",
+      "personer_med_indloest_recept": 460685,
+      "recepter": 2041516,
+      "recepter_pr_100_borgere": 34.1
+    },
+    {
+      "hovedgruppe": "Kardiovaskulære system",
+      "atc_kode": "C05",
+      "laegemiddelgruppe": "Vasoprotectiva",
+      "forklaring": "medicin der styrker blodkarrene",
+      "personer_med_indloest_recept": 160898,
+      "recepter": 251685,
+      "recepter_pr_100_borgere": 4.2
+    },
+    {
+      "hovedgruppe": "Kardiovaskulære system",
+      "atc_kode": "C07",
+      "laegemiddelgruppe": "Beta-blokerende midler",
+      "forklaring": "medicin der sænker puls og blodtryk",
+      "personer_med_indloest_recept": 411084,
+      "recepter": 1897181,
+      "recepter_pr_100_borgere": 31.7
+    },
+    {
+      "hovedgruppe": "Kardiovaskulære system",
+      "atc_kode": "C08",
+      "laegemiddelgruppe": "Calciumantagonister",
+      "forklaring": "blodtrykssænkende medicin",
+      "personer_med_indloest_recept": 607036,
+      "recepter": 2218140,
+      "recepter_pr_100_borgere": 37
+    },
+    {
+      "hovedgruppe": "Kardiovaskulære system",
+      "atc_kode": "C09",
+      "laegemiddelgruppe": "Midler med virkning på renin-angiotensin systemet",
+      "forklaring": "blodtrykssænkende medicin, f.eks. ACE-hæmmere og ARBer",
+      "personer_med_indloest_recept": 973922,
+      "recepter": 3950087,
+      "recepter_pr_100_borgere": 65.9
+    },
+    {
+      "hovedgruppe": "Kardiovaskulære system",
+      "atc_kode": "C10",
+      "laegemiddelgruppe": "Lipid-modificerende midler",
+      "forklaring": "kolesterolsænkende medicin",
+      "personer_med_indloest_recept": 970606,
+      "recepter": 4038147,
+      "recepter_pr_100_borgere": 67.4
+    },
+    {
+      "hovedgruppe": "Kardiovaskulære system",
+      "atc_kode": "C02 og C04",
+      "laegemiddelgruppe": "Øvrige lægemidler til blodtryk og kredsløb",
+      "forklaring": "",
+      "personer_med_indloest_recept": 30657,
+      "recepter": 147129,
+      "recepter_pr_100_borgere": 2.5
+    },
+    {
+      "hovedgruppe": "Dermatologiske midler",
+      "atc_kode": "D01",
+      "laegemiddelgruppe": "Fungicider til dermatologisk brug",
+      "forklaring": "svampemidler til huden",
+      "personer_med_indloest_recept": 334556,
+      "recepter": 498753,
+      "recepter_pr_100_borgere": 8.3
+    },
+    {
+      "hovedgruppe": "Dermatologiske midler",
+      "atc_kode": "D05",
+      "laegemiddelgruppe": "Midler mod psoriasis",
+      "forklaring": "medicin mod psoriasis",
+      "personer_med_indloest_recept": 31983,
+      "recepter": 69552,
+      "recepter_pr_100_borgere": 1.2
+    },
+    {
+      "hovedgruppe": "Dermatologiske midler",
+      "atc_kode": "D06",
+      "laegemiddelgruppe": "Antibiotika og kemoterapeutika til dermatologisk brug",
+      "forklaring": "midler mod bakterielle hudinfektioner og hudkræft",
+      "personer_med_indloest_recept": 156382,
+      "recepter": 189489,
+      "recepter_pr_100_borgere": 3.2
+    },
+    {
+      "hovedgruppe": "Dermatologiske midler",
+      "atc_kode": "D07",
+      "laegemiddelgruppe": "Kortikosteroider til dermatologisk brug",
+      "forklaring": "binyrebarkhormon baserede midler til behandling af hudbetændelse og eksem",
+      "personer_med_indloest_recept": 587009,
+      "recepter": 929753,
+      "recepter_pr_100_borgere": 15.5
+    },
+    {
+      "hovedgruppe": "Dermatologiske midler",
+      "atc_kode": "D10",
+      "laegemiddelgruppe": "Midler mod acne",
+      "forklaring": "medicin mod bumser og acne",
+      "personer_med_indloest_recept": 111937,
+      "recepter": 250508,
+      "recepter_pr_100_borgere": 4.2
+    },
+    {
+      "hovedgruppe": "Dermatologiske midler",
+      "atc_kode": "D11",
+      "laegemiddelgruppe": "Andre dermatologiske midler",
+      "forklaring": "anden hudmedicin, der ikke passer i de øvrige grupper",
+      "personer_med_indloest_recept": 76794,
+      "recepter": 141763,
+      "recepter_pr_100_borgere": 2.4
+    },
+    {
+      "hovedgruppe": "Dermatologiske midler",
+      "atc_kode": "D02, D03, D04, D08 og D09",
+      "laegemiddelgruppe": "Øvrige hudmidler",
+      "forklaring": "",
+      "personer_med_indloest_recept": 3418,
+      "recepter": 4423,
+      "recepter_pr_100_borgere": 0.1
+    },
+    {
+      "hovedgruppe": "Urogenitalsystem og kønshormoner",
+      "atc_kode": "G01",
+      "laegemiddelgruppe": "Gynækologiske antiinfektiva og antiseptika",
+      "forklaring": "medicin mod infektioner i kvindens underliv",
+      "personer_med_indloest_recept": 25979,
+      "recepter": 30665,
+      "recepter_pr_100_borgere": 0.5
+    },
+    {
+      "hovedgruppe": "Urogenitalsystem og kønshormoner",
+      "atc_kode": "G02",
+      "laegemiddelgruppe": "Andre gynækologiske midler",
+      "forklaring": "medicin til forskellige kvindelige underlivsproblemer, f.eks. menstruationssmerter eller livmodersammentrækninger",
+      "personer_med_indloest_recept": 50986,
+      "recepter": 73853,
+      "recepter_pr_100_borgere": 1.2
+    },
+    {
+      "hovedgruppe": "Urogenitalsystem og kønshormoner",
+      "atc_kode": "G03",
+      "laegemiddelgruppe": "Kønshormoner og modulatorer af genitalsystemet",
+      "forklaring": "hormonpræparater som påvirker kønshormoner",
+      "personer_med_indloest_recept": 601204,
+      "recepter": 2250650,
+      "recepter_pr_100_borgere": 37.6
+    },
+    {
+      "hovedgruppe": "Urogenitalsystem og kønshormoner",
+      "atc_kode": "G04",
+      "laegemiddelgruppe": "Urologika",
+      "forklaring": "medicin mod sygdomme i urinvejene og prostata",
+      "personer_med_indloest_recept": 308632,
+      "recepter": 1310962,
+      "recepter_pr_100_borgere": 21.9
+    },
+    {
+      "hovedgruppe": "Systemiske hormonpræparater, eksl. kønshormoner",
+      "atc_kode": "H02",
+      "laegemiddelgruppe": "Kortikosteroider til systemisk brug",
+      "forklaring": "binyrebarkhormon som tabletter eller injektioner for at dæmpe inflamation",
+      "personer_med_indloest_recept": 154474,
+      "recepter": 326686,
+      "recepter_pr_100_borgere": 5.5
+    },
+    {
+      "hovedgruppe": "Systemiske hormonpræparater, eksl. kønshormoner",
+      "atc_kode": "H03",
+      "laegemiddelgruppe": "Thyroidea-terapi",
+      "forklaring": "medicin mod for lav eller for høj stofskiftefunktion",
+      "personer_med_indloest_recept": 210979,
+      "recepter": 1031196,
+      "recepter_pr_100_borgere": 17.2
+    },
+    {
+      "hovedgruppe": "Systemiske hormonpræparater, eksl. kønshormoner",
+      "atc_kode": "H01, H04 og H05",
+      "laegemiddelgruppe": "Øvrige hormonbehandlinger",
+      "forklaring": "ikke kønshormoner",
+      "personer_med_indloest_recept": 22916,
+      "recepter": 68809,
+      "recepter_pr_100_borgere": 1.1
+    },
+    {
+      "hovedgruppe": "Midler mod infektionssygdomme til systemisk brug",
+      "atc_kode": "J01",
+      "laegemiddelgruppe": "Antibakterielle midler til systemisk brug",
+      "forklaring": "antibiotika som virker i hele kroppen",
+      "personer_med_indloest_recept": 1266402,
+      "recepter": 2313505,
+      "recepter_pr_100_borgere": 38.6
+    },
+    {
+      "hovedgruppe": "Midler mod infektionssygdomme til systemisk brug",
+      "atc_kode": "J05",
+      "laegemiddelgruppe": "Antivirale midler til systemisk brug",
+      "forklaring": "medicin mod virusinfektioner",
+      "personer_med_indloest_recept": 145346,
+      "recepter": 282353,
+      "recepter_pr_100_borgere": 4.7
+    },
+    {
+      "hovedgruppe": "Midler mod infektionssygdomme til systemisk brug",
+      "atc_kode": "J07",
+      "laegemiddelgruppe": "Vacciner",
+      "forklaring": "vaccinationer mod infektionssygdomme",
+      "personer_med_indloest_recept": 100436,
+      "recepter": 141404,
+      "recepter_pr_100_borgere": 2.4
+    },
+    {
+      "hovedgruppe": "Midler mod infektionssygdomme til systemisk brug",
+      "atc_kode": "J02, J04 og J06",
+      "laegemiddelgruppe": "Øvrige midler mod infektioner",
+      "forklaring": "",
+      "personer_med_indloest_recept": 80186,
+      "recepter": 124149,
+      "recepter_pr_100_borgere": 2.1
+    },
+    {
+      "hovedgruppe": "Muskulo-skeletalt system",
+      "atc_kode": "M01",
+      "laegemiddelgruppe": "Antiinflammatoriske og antirheumatiske midler",
+      "forklaring": "gigtmedicin og medicin mod smerter/betændelse i bevægeapparatet",
+      "personer_med_indloest_recept": 669608,
+      "recepter": 1198043,
+      "recepter_pr_100_borgere": 20
+    },
+    {
+      "hovedgruppe": "Muskulo-skeletalt system",
+      "atc_kode": "M03",
+      "laegemiddelgruppe": "Muskelrelaxantia",
+      "forklaring": "muskelafslappende medicin",
+      "personer_med_indloest_recept": 106014,
+      "recepter": 307387,
+      "recepter_pr_100_borgere": 5.1
+    },
+    {
+      "hovedgruppe": "Muskulo-skeletalt system",
+      "atc_kode": "M04",
+      "laegemiddelgruppe": "Midler mod arthritis urica",
+      "forklaring": "medicin mod urinsyregigt/podagra",
+      "personer_med_indloest_recept": 90715,
+      "recepter": 349473,
+      "recepter_pr_100_borgere": 5.8
+    },
+    {
+      "hovedgruppe": "Muskulo-skeletalt system",
+      "atc_kode": "M05",
+      "laegemiddelgruppe": "Midler til behandling af knoglesygdomme",
+      "forklaring": "medicin mod knogleskørhed og andre knoglesygdomme",
+      "personer_med_indloest_recept": 132589,
+      "recepter": 485659,
+      "recepter_pr_100_borgere": 8.1
+    },
+    {
+      "hovedgruppe": "Muskulo-skeletalt system",
+      "atc_kode": "M02, M06, M07, M08 og M09",
+      "laegemiddelgruppe": "Øvrige midler mod led-, muskel- og gigtsygdomme",
+      "forklaring": "",
+      "personer_med_indloest_recept": 12476,
+      "recepter": 20187,
+      "recepter_pr_100_borgere": 0.3
+    },
+    {
+      "hovedgruppe": "Nervesystemet",
+      "atc_kode": "N02",
+      "laegemiddelgruppe": "Analgetika",
+      "forklaring": "smertestillende medicin",
+      "personer_med_indloest_recept": 1493908,
+      "recepter": 6858905,
+      "recepter_pr_100_borgere": 114.5
+    },
+    {
+      "hovedgruppe": "Nervesystemet",
+      "atc_kode": "N03",
+      "laegemiddelgruppe": "Antiepileptika",
+      "forklaring": "medicin mod epilepsi",
+      "personer_med_indloest_recept": 93805,
+      "recepter": 924908,
+      "recepter_pr_100_borgere": 15.4
+    },
+    {
+      "hovedgruppe": "Nervesystemet",
+      "atc_kode": "N04",
+      "laegemiddelgruppe": "Anti-parkinson midler",
+      "forklaring": "medicin mod Parkinsons sygdom",
+      "personer_med_indloest_recept": 52206,
+      "recepter": 468398,
+      "recepter_pr_100_borgere": 7.8
+    },
+    {
+      "hovedgruppe": "Nervesystemet",
+      "atc_kode": "N05",
+      "laegemiddelgruppe": "Psykoleptika",
+      "forklaring": "beroligende medicin, sovemedicin og antipsykotika",
+      "personer_med_indloest_recept": 455664,
+      "recepter": 2404023,
+      "recepter_pr_100_borgere": 40.1
+    },
+    {
+      "hovedgruppe": "Nervesystemet",
+      "atc_kode": "N06",
+      "laegemiddelgruppe": "Psykoanaleptika",
+      "forklaring": "antidepressiv medicin og midler mod ADHD/demens",
+      "personer_med_indloest_recept": 666073,
+      "recepter": 4310708,
+      "recepter_pr_100_borgere": 71.9
+    },
+    {
+      "hovedgruppe": "Nervesystemet",
+      "atc_kode": "N01 og N07",
+      "laegemiddelgruppe": "Øvrige lægemidler til nervesystemet",
+      "forklaring": "",
+      "personer_med_indloest_recept": 57680,
+      "recepter": 201575,
+      "recepter_pr_100_borgere": 3.4
+    },
+    {
+      "hovedgruppe": "Antiparasitære midler, insekticider og repellenter",
+      "atc_kode": "P01",
+      "laegemiddelgruppe": "Antiprotozo-midler",
+      "forklaring": "medicin mod parasitinfektioner som f.eks. malaria",
+      "personer_med_indloest_recept": 120575,
+      "recepter": 152973,
+      "recepter_pr_100_borgere": 2.6
+    },
+    {
+      "hovedgruppe": "Antiparasitære midler, insekticider og repellenter",
+      "atc_kode": "P02",
+      "laegemiddelgruppe": "Anthelmintika",
+      "forklaring": "medicin mod orm",
+      "personer_med_indloest_recept": 149282,
+      "recepter": 193574,
+      "recepter_pr_100_borgere": 3.2
+    },
+    {
+      "hovedgruppe": "Antiparasitære midler, insekticider og repellenter",
+      "atc_kode": "P03",
+      "laegemiddelgruppe": "Ectoparasitmidler, inkl. scabiesmidler, insekticider og repellenter",
+      "forklaring": "midler mod lus, skab og andre parasitter på huden",
+      "personer_med_indloest_recept": 16338,
+      "recepter": 22275,
+      "recepter_pr_100_borgere": 0.4
+    },
+    {
+      "hovedgruppe": "Respirationssystemet",
+      "atc_kode": "R01",
+      "laegemiddelgruppe": "Midler mod sygdomme i næsehulen",
+      "forklaring": "midler mod tilstoppet, irriteret næse eller allergi i næsen",
+      "personer_med_indloest_recept": 442163,
+      "recepter": 949972,
+      "recepter_pr_100_borgere": 15.9
+    },
+    {
+      "hovedgruppe": "Respirationssystemet",
+      "atc_kode": "R03",
+      "laegemiddelgruppe": "Midler mod obstruktiv lungesygdom",
+      "forklaring": "medicin mod astma og KOL",
+      "personer_med_indloest_recept": 535553,
+      "recepter": 2605402,
+      "recepter_pr_100_borgere": 43.5
+    },
+    {
+      "hovedgruppe": "Respirationssystemet",
+      "atc_kode": "R06",
+      "laegemiddelgruppe": "Antihistaminer til systemisk brug",
+      "forklaring": "allergimedicin",
+      "personer_med_indloest_recept": 410776,
+      "recepter": 910946,
+      "recepter_pr_100_borgere": 15.2
+    },
+    {
+      "hovedgruppe": "Respirationssystemet",
+      "atc_kode": "R02, R04, R05",
+      "laegemiddelgruppe": "Øvrige midler mod luftveje og hoste",
+      "forklaring": "",
+      "personer_med_indloest_recept": 71602,
+      "recepter": 136048,
+      "recepter_pr_100_borgere": 2.3
+    },
+    {
+      "hovedgruppe": "Sanseorganer",
+      "atc_kode": "S01",
+      "laegemiddelgruppe": "Oftalmologika",
+      "forklaring": "lægemidler til øjet",
+      "personer_med_indloest_recept": 560929,
+      "recepter": 1571686,
+      "recepter_pr_100_borgere": 26.2
+    },
+    {
+      "hovedgruppe": "Sanseorganer",
+      "atc_kode": "S02",
+      "laegemiddelgruppe": "Otologika",
+      "forklaring": "lægemidler til øret",
+      "personer_med_indloest_recept": 133475,
+      "recepter": 175129,
+      "recepter_pr_100_borgere": 2.9
+    },
+    {
+      "hovedgruppe": "Sanseorganer",
+      "atc_kode": "S03",
+      "laegemiddelgruppe": "Oftalmologika og otologika",
+      "forklaring": "midler der kan bruges til både øjne og ører",
+      "personer_med_indloest_recept": 20956,
+      "recepter": 26124,
+      "recepter_pr_100_borgere": 0.4
+    }
+  ],
+  "meta": {
+    "title": "Køb af receptpligtig medicin efter lægemiddelgruppe (ATC) 2025 - Free Download",
+    "description": "Antal personer der har indløst recept, antal recepter og recepter pr. 100 borgere i hele Danmark i 2025, fordelt på lægemiddelgrupper efter ATC-systemet. Kilde: Danmarks Statistik, tabel MEDI1. Contains 59 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Køb af receptpligtig medicin efter lægemiddelgruppe (ATC) 2025 | ListBase",
+    "seo_description": "Download Køb af receptpligtig medicin efter lægemiddelgruppe (ATC) 2025 — 59 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 59 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/MEDI1"
+    ]
+  }
+}

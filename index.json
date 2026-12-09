@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-09T02:16:33.451Z",
-  "total_datasets": 565,
-  "total_records": 249118,
+  "generated": "2026-12-09T02:16:42.778Z",
+  "total_datasets": 566,
+  "total_records": 249177,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -4603,6 +4603,34 @@
         "xlsx": {
           "name": "da-optikere_DA.xlsx",
           "size": 16069
+        }
+      }
+    },
+    {
+      "id": "da-receptpligtig-medicin-efter-atc-gruppe-2025",
+      "name": "Køb af receptpligtig medicin efter lægemiddelgruppe (ATC) 2025",
+      "category": "health",
+      "record_count": 59,
+      "columns": [
+        "hovedgruppe",
+        "atc_kode",
+        "laegemiddelgruppe",
+        "forklaring",
+        "personer_med_indloest_recept",
+        "recepter",
+        "recepter_pr_100_borgere"
+      ],
+      "source": "https://www.statistikbanken.dk/MEDI1",
+      "updated": "2026-12",
+      "size": 21183,
+      "files": {
+        "csv": {
+          "name": "da-receptpligtig-medicin-efter-atc-gruppe-2025_DA.csv",
+          "size": 8016
+        },
+        "xlsx": {
+          "name": "da-receptpligtig-medicin-efter-atc-gruppe-2025_DA.xlsx",
+          "size": 11144
         }
       }
     },
