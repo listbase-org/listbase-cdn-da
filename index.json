@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-10T02:08:29.925Z",
-  "total_datasets": 568,
-  "total_records": 249210,
+  "generated": "2026-12-10T02:08:39.071Z",
+  "total_datasets": 569,
+  "total_records": 249309,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -5742,6 +5742,35 @@
         "xlsx": {
           "name": "da-strafferetlige-afgoerelser_DA.xlsx",
           "size": 12935
+        }
+      }
+    },
+    {
+      "id": "da-tvangsauktioner-efter-kommune-2021-2025",
+      "name": "Bekendtgjorte tvangsauktioner efter kommune 2021–2025",
+      "category": "law",
+      "record_count": 99,
+      "columns": [
+        "kommune",
+        "landsdel",
+        "region",
+        "tvangsauktioner_2021",
+        "tvangsauktioner_2022",
+        "tvangsauktioner_2023",
+        "tvangsauktioner_2024",
+        "tvangsauktioner_2025"
+      ],
+      "source": "https://www.statistikbanken.dk/TVANG3",
+      "updated": "2026-12",
+      "size": 30072,
+      "files": {
+        "csv": {
+          "name": "da-tvangsauktioner-efter-kommune-2021-2025_DA.csv",
+          "size": 7086
+        },
+        "xlsx": {
+          "name": "da-tvangsauktioner-efter-kommune-2021-2025_DA.xlsx",
+          "size": 10859
         }
       }
     },

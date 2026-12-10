@@ -1,0 +1,1056 @@
+{
+  "id": "da-tvangsauktioner-efter-kommune-2021-2025",
+  "name": "Bekendtgjorte tvangsauktioner efter kommune 2021–2025",
+  "title": "Bekendtgjorte tvangsauktioner efter kommune 2021–2025",
+  "description": "Antal bekendtgjorte tvangsauktioner over fast ejendom i hver af Danmarks 98 kommuner samt Christiansø, årligt 2021–2025, med landsdel og region. Kilde: Danmarks Statistik, tabel TVANG3.",
+  "category": "law",
+  "source": "https://www.statistikbanken.dk/TVANG3",
+  "source_url": "https://www.statistikbanken.dk/TVANG3",
+  "updated": "2026-12",
+  "record_count": 99,
+  "columns": [
+    {
+      "key": "kommune",
+      "label": "Kommune",
+      "type": "string"
+    },
+    {
+      "key": "landsdel",
+      "label": "Landsdel",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "tvangsauktioner_2021",
+      "label": "Tvangsauktioner 2021",
+      "type": "number"
+    },
+    {
+      "key": "tvangsauktioner_2022",
+      "label": "Tvangsauktioner 2022",
+      "type": "number"
+    },
+    {
+      "key": "tvangsauktioner_2023",
+      "label": "Tvangsauktioner 2023",
+      "type": "number"
+    },
+    {
+      "key": "tvangsauktioner_2024",
+      "label": "Tvangsauktioner 2024",
+      "type": "number"
+    },
+    {
+      "key": "tvangsauktioner_2025",
+      "label": "Tvangsauktioner 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kommune": "København",
+      "landsdel": "Byen København",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 31,
+      "tvangsauktioner_2022": 20,
+      "tvangsauktioner_2023": 20,
+      "tvangsauktioner_2024": 26,
+      "tvangsauktioner_2025": 25
+    },
+    {
+      "kommune": "Frederiksberg",
+      "landsdel": "Byen København",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 5,
+      "tvangsauktioner_2022": 7,
+      "tvangsauktioner_2023": 2,
+      "tvangsauktioner_2024": 4,
+      "tvangsauktioner_2025": 5
+    },
+    {
+      "kommune": "Dragør",
+      "landsdel": "Byen København",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 0,
+      "tvangsauktioner_2022": 0,
+      "tvangsauktioner_2023": 3,
+      "tvangsauktioner_2024": 1,
+      "tvangsauktioner_2025": 1
+    },
+    {
+      "kommune": "Tårnby",
+      "landsdel": "Byen København",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 2,
+      "tvangsauktioner_2022": 0,
+      "tvangsauktioner_2023": 5,
+      "tvangsauktioner_2024": 1,
+      "tvangsauktioner_2025": 2
+    },
+    {
+      "kommune": "Albertslund",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 0,
+      "tvangsauktioner_2022": 1,
+      "tvangsauktioner_2023": 0,
+      "tvangsauktioner_2024": 2,
+      "tvangsauktioner_2025": 0
+    },
+    {
+      "kommune": "Ballerup",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 1,
+      "tvangsauktioner_2022": 1,
+      "tvangsauktioner_2023": 1,
+      "tvangsauktioner_2024": 0,
+      "tvangsauktioner_2025": 2
+    },
+    {
+      "kommune": "Brøndby",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 3,
+      "tvangsauktioner_2022": 0,
+      "tvangsauktioner_2023": 2,
+      "tvangsauktioner_2024": 1,
+      "tvangsauktioner_2025": 2
+    },
+    {
+      "kommune": "Gentofte",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 5,
+      "tvangsauktioner_2022": 5,
+      "tvangsauktioner_2023": 12,
+      "tvangsauktioner_2024": 10,
+      "tvangsauktioner_2025": 6
+    },
+    {
+      "kommune": "Gladsaxe",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 0,
+      "tvangsauktioner_2022": 2,
+      "tvangsauktioner_2023": 2,
+      "tvangsauktioner_2024": 2,
+      "tvangsauktioner_2025": 1
+    },
+    {
+      "kommune": "Glostrup",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 1,
+      "tvangsauktioner_2022": 0,
+      "tvangsauktioner_2023": 4,
+      "tvangsauktioner_2024": 2,
+      "tvangsauktioner_2025": 1
+    },
+    {
+      "kommune": "Herlev",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 1,
+      "tvangsauktioner_2022": 0,
+      "tvangsauktioner_2023": 1,
+      "tvangsauktioner_2024": 0,
+      "tvangsauktioner_2025": 1
+    },
+    {
+      "kommune": "Hvidovre",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 0,
+      "tvangsauktioner_2022": 0,
+      "tvangsauktioner_2023": 3,
+      "tvangsauktioner_2024": 2,
+      "tvangsauktioner_2025": 0
+    },
+    {
+      "kommune": "Høje-Taastrup",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 8,
+      "tvangsauktioner_2022": 13,
+      "tvangsauktioner_2023": 5,
+      "tvangsauktioner_2024": 8,
+      "tvangsauktioner_2025": 8
+    },
+    {
+      "kommune": "Ishøj",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 0,
+      "tvangsauktioner_2022": 3,
+      "tvangsauktioner_2023": 2,
+      "tvangsauktioner_2024": 2,
+      "tvangsauktioner_2025": 0
+    },
+    {
+      "kommune": "Lyngby-Taarbæk",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 2,
+      "tvangsauktioner_2022": 3,
+      "tvangsauktioner_2023": 3,
+      "tvangsauktioner_2024": 5,
+      "tvangsauktioner_2025": 1
+    },
+    {
+      "kommune": "Rødovre",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 2,
+      "tvangsauktioner_2022": 4,
+      "tvangsauktioner_2023": 3,
+      "tvangsauktioner_2024": 0,
+      "tvangsauktioner_2025": 2
+    },
+    {
+      "kommune": "Vallensbæk",
+      "landsdel": "Københavns omegn",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 0,
+      "tvangsauktioner_2022": 0,
+      "tvangsauktioner_2023": 2,
+      "tvangsauktioner_2024": 1,
+      "tvangsauktioner_2025": 1
+    },
+    {
+      "kommune": "Allerød",
+      "landsdel": "Nordsjælland",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 1,
+      "tvangsauktioner_2022": 2,
+      "tvangsauktioner_2023": 3,
+      "tvangsauktioner_2024": 0,
+      "tvangsauktioner_2025": 0
+    },
+    {
+      "kommune": "Egedal",
+      "landsdel": "Nordsjælland",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 3,
+      "tvangsauktioner_2022": 4,
+      "tvangsauktioner_2023": 0,
+      "tvangsauktioner_2024": 3,
+      "tvangsauktioner_2025": 4
+    },
+    {
+      "kommune": "Fredensborg",
+      "landsdel": "Nordsjælland",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 2,
+      "tvangsauktioner_2022": 3,
+      "tvangsauktioner_2023": 1,
+      "tvangsauktioner_2024": 3,
+      "tvangsauktioner_2025": 5
+    },
+    {
+      "kommune": "Frederikssund",
+      "landsdel": "Nordsjælland",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 12,
+      "tvangsauktioner_2022": 20,
+      "tvangsauktioner_2023": 12,
+      "tvangsauktioner_2024": 11,
+      "tvangsauktioner_2025": 7
+    },
+    {
+      "kommune": "Furesø",
+      "landsdel": "Nordsjælland",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 0,
+      "tvangsauktioner_2022": 1,
+      "tvangsauktioner_2023": 1,
+      "tvangsauktioner_2024": 2,
+      "tvangsauktioner_2025": 0
+    },
+    {
+      "kommune": "Gribskov",
+      "landsdel": "Nordsjælland",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 26,
+      "tvangsauktioner_2022": 24,
+      "tvangsauktioner_2023": 19,
+      "tvangsauktioner_2024": 11,
+      "tvangsauktioner_2025": 13
+    },
+    {
+      "kommune": "Halsnæs",
+      "landsdel": "Nordsjælland",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 7,
+      "tvangsauktioner_2022": 9,
+      "tvangsauktioner_2023": 11,
+      "tvangsauktioner_2024": 4,
+      "tvangsauktioner_2025": 11
+    },
+    {
+      "kommune": "Helsingør",
+      "landsdel": "Nordsjælland",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 8,
+      "tvangsauktioner_2022": 6,
+      "tvangsauktioner_2023": 12,
+      "tvangsauktioner_2024": 10,
+      "tvangsauktioner_2025": 12
+    },
+    {
+      "kommune": "Hillerød",
+      "landsdel": "Nordsjælland",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 12,
+      "tvangsauktioner_2022": 4,
+      "tvangsauktioner_2023": 5,
+      "tvangsauktioner_2024": 3,
+      "tvangsauktioner_2025": 3
+    },
+    {
+      "kommune": "Hørsholm",
+      "landsdel": "Nordsjælland",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 2,
+      "tvangsauktioner_2022": 3,
+      "tvangsauktioner_2023": 5,
+      "tvangsauktioner_2024": 4,
+      "tvangsauktioner_2025": 5
+    },
+    {
+      "kommune": "Rudersdal",
+      "landsdel": "Nordsjælland",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 0,
+      "tvangsauktioner_2022": 4,
+      "tvangsauktioner_2023": 4,
+      "tvangsauktioner_2024": 3,
+      "tvangsauktioner_2025": 3
+    },
+    {
+      "kommune": "Bornholm",
+      "landsdel": "Bornholm",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 8,
+      "tvangsauktioner_2022": 11,
+      "tvangsauktioner_2023": 7,
+      "tvangsauktioner_2024": 2,
+      "tvangsauktioner_2025": 4
+    },
+    {
+      "kommune": "Christiansø",
+      "landsdel": "Bornholm",
+      "region": "Region Hovedstaden",
+      "tvangsauktioner_2021": 0,
+      "tvangsauktioner_2022": 0,
+      "tvangsauktioner_2023": 0,
+      "tvangsauktioner_2024": 0,
+      "tvangsauktioner_2025": 0
+    },
+    {
+      "kommune": "Greve",
+      "landsdel": "Østsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 2,
+      "tvangsauktioner_2022": 4,
+      "tvangsauktioner_2023": 1,
+      "tvangsauktioner_2024": 5,
+      "tvangsauktioner_2025": 4
+    },
+    {
+      "kommune": "Køge",
+      "landsdel": "Østsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 10,
+      "tvangsauktioner_2022": 7,
+      "tvangsauktioner_2023": 6,
+      "tvangsauktioner_2024": 6,
+      "tvangsauktioner_2025": 3
+    },
+    {
+      "kommune": "Lejre",
+      "landsdel": "Østsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 2,
+      "tvangsauktioner_2022": 4,
+      "tvangsauktioner_2023": 3,
+      "tvangsauktioner_2024": 7,
+      "tvangsauktioner_2025": 2
+    },
+    {
+      "kommune": "Roskilde",
+      "landsdel": "Østsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 11,
+      "tvangsauktioner_2022": 8,
+      "tvangsauktioner_2023": 8,
+      "tvangsauktioner_2024": 13,
+      "tvangsauktioner_2025": 8
+    },
+    {
+      "kommune": "Solrød",
+      "landsdel": "Østsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 2,
+      "tvangsauktioner_2022": 2,
+      "tvangsauktioner_2023": 0,
+      "tvangsauktioner_2024": 0,
+      "tvangsauktioner_2025": 1
+    },
+    {
+      "kommune": "Faxe",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 14,
+      "tvangsauktioner_2022": 8,
+      "tvangsauktioner_2023": 14,
+      "tvangsauktioner_2024": 11,
+      "tvangsauktioner_2025": 12
+    },
+    {
+      "kommune": "Guldborgsund",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 52,
+      "tvangsauktioner_2022": 39,
+      "tvangsauktioner_2023": 40,
+      "tvangsauktioner_2024": 38,
+      "tvangsauktioner_2025": 31
+    },
+    {
+      "kommune": "Holbæk",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 28,
+      "tvangsauktioner_2022": 28,
+      "tvangsauktioner_2023": 23,
+      "tvangsauktioner_2024": 26,
+      "tvangsauktioner_2025": 16
+    },
+    {
+      "kommune": "Kalundborg",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 29,
+      "tvangsauktioner_2022": 51,
+      "tvangsauktioner_2023": 37,
+      "tvangsauktioner_2024": 20,
+      "tvangsauktioner_2025": 29
+    },
+    {
+      "kommune": "Lolland",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 58,
+      "tvangsauktioner_2022": 52,
+      "tvangsauktioner_2023": 51,
+      "tvangsauktioner_2024": 48,
+      "tvangsauktioner_2025": 27
+    },
+    {
+      "kommune": "Næstved",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 40,
+      "tvangsauktioner_2022": 37,
+      "tvangsauktioner_2023": 49,
+      "tvangsauktioner_2024": 30,
+      "tvangsauktioner_2025": 26
+    },
+    {
+      "kommune": "Odsherred",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 27,
+      "tvangsauktioner_2022": 29,
+      "tvangsauktioner_2023": 27,
+      "tvangsauktioner_2024": 28,
+      "tvangsauktioner_2025": 16
+    },
+    {
+      "kommune": "Ringsted",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 10,
+      "tvangsauktioner_2022": 7,
+      "tvangsauktioner_2023": 5,
+      "tvangsauktioner_2024": 3,
+      "tvangsauktioner_2025": 3
+    },
+    {
+      "kommune": "Slagelse",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 30,
+      "tvangsauktioner_2022": 37,
+      "tvangsauktioner_2023": 43,
+      "tvangsauktioner_2024": 25,
+      "tvangsauktioner_2025": 25
+    },
+    {
+      "kommune": "Sorø",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 13,
+      "tvangsauktioner_2022": 11,
+      "tvangsauktioner_2023": 14,
+      "tvangsauktioner_2024": 10,
+      "tvangsauktioner_2025": 10
+    },
+    {
+      "kommune": "Stevns",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 7,
+      "tvangsauktioner_2022": 6,
+      "tvangsauktioner_2023": 9,
+      "tvangsauktioner_2024": 7,
+      "tvangsauktioner_2025": 10
+    },
+    {
+      "kommune": "Vordingborg",
+      "landsdel": "Vest- og Sydsjælland",
+      "region": "Region Sjælland",
+      "tvangsauktioner_2021": 37,
+      "tvangsauktioner_2022": 28,
+      "tvangsauktioner_2023": 31,
+      "tvangsauktioner_2024": 31,
+      "tvangsauktioner_2025": 22
+    },
+    {
+      "kommune": "Assens",
+      "landsdel": "Fyn",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 25,
+      "tvangsauktioner_2022": 25,
+      "tvangsauktioner_2023": 29,
+      "tvangsauktioner_2024": 33,
+      "tvangsauktioner_2025": 34
+    },
+    {
+      "kommune": "Faaborg-Midtfyn",
+      "landsdel": "Fyn",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 27,
+      "tvangsauktioner_2022": 16,
+      "tvangsauktioner_2023": 15,
+      "tvangsauktioner_2024": 18,
+      "tvangsauktioner_2025": 19
+    },
+    {
+      "kommune": "Kerteminde",
+      "landsdel": "Fyn",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 10,
+      "tvangsauktioner_2022": 4,
+      "tvangsauktioner_2023": 4,
+      "tvangsauktioner_2024": 6,
+      "tvangsauktioner_2025": 1
+    },
+    {
+      "kommune": "Langeland",
+      "landsdel": "Fyn",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 11,
+      "tvangsauktioner_2022": 10,
+      "tvangsauktioner_2023": 16,
+      "tvangsauktioner_2024": 16,
+      "tvangsauktioner_2025": 14
+    },
+    {
+      "kommune": "Middelfart",
+      "landsdel": "Fyn",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 9,
+      "tvangsauktioner_2022": 14,
+      "tvangsauktioner_2023": 15,
+      "tvangsauktioner_2024": 17,
+      "tvangsauktioner_2025": 23
+    },
+    {
+      "kommune": "Nordfyns",
+      "landsdel": "Fyn",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 16,
+      "tvangsauktioner_2022": 20,
+      "tvangsauktioner_2023": 17,
+      "tvangsauktioner_2024": 20,
+      "tvangsauktioner_2025": 22
+    },
+    {
+      "kommune": "Nyborg",
+      "landsdel": "Fyn",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 14,
+      "tvangsauktioner_2022": 7,
+      "tvangsauktioner_2023": 14,
+      "tvangsauktioner_2024": 18,
+      "tvangsauktioner_2025": 9
+    },
+    {
+      "kommune": "Odense",
+      "landsdel": "Fyn",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 11,
+      "tvangsauktioner_2022": 17,
+      "tvangsauktioner_2023": 18,
+      "tvangsauktioner_2024": 24,
+      "tvangsauktioner_2025": 13
+    },
+    {
+      "kommune": "Svendborg",
+      "landsdel": "Fyn",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 18,
+      "tvangsauktioner_2022": 13,
+      "tvangsauktioner_2023": 13,
+      "tvangsauktioner_2024": 15,
+      "tvangsauktioner_2025": 9
+    },
+    {
+      "kommune": "Ærø",
+      "landsdel": "Fyn",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 3,
+      "tvangsauktioner_2022": 2,
+      "tvangsauktioner_2023": 7,
+      "tvangsauktioner_2024": 6,
+      "tvangsauktioner_2025": 3
+    },
+    {
+      "kommune": "Billund",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 6,
+      "tvangsauktioner_2022": 4,
+      "tvangsauktioner_2023": 5,
+      "tvangsauktioner_2024": 5,
+      "tvangsauktioner_2025": 7
+    },
+    {
+      "kommune": "Esbjerg",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 14,
+      "tvangsauktioner_2022": 12,
+      "tvangsauktioner_2023": 11,
+      "tvangsauktioner_2024": 15,
+      "tvangsauktioner_2025": 20
+    },
+    {
+      "kommune": "Fanø",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 0,
+      "tvangsauktioner_2022": 2,
+      "tvangsauktioner_2023": 1,
+      "tvangsauktioner_2024": 0,
+      "tvangsauktioner_2025": 0
+    },
+    {
+      "kommune": "Fredericia",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 7,
+      "tvangsauktioner_2022": 17,
+      "tvangsauktioner_2023": 17,
+      "tvangsauktioner_2024": 14,
+      "tvangsauktioner_2025": 6
+    },
+    {
+      "kommune": "Haderslev",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 21,
+      "tvangsauktioner_2022": 29,
+      "tvangsauktioner_2023": 21,
+      "tvangsauktioner_2024": 28,
+      "tvangsauktioner_2025": 21
+    },
+    {
+      "kommune": "Kolding",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 27,
+      "tvangsauktioner_2022": 20,
+      "tvangsauktioner_2023": 28,
+      "tvangsauktioner_2024": 28,
+      "tvangsauktioner_2025": 23
+    },
+    {
+      "kommune": "Sønderborg",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 23,
+      "tvangsauktioner_2022": 19,
+      "tvangsauktioner_2023": 17,
+      "tvangsauktioner_2024": 10,
+      "tvangsauktioner_2025": 7
+    },
+    {
+      "kommune": "Tønder",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 15,
+      "tvangsauktioner_2022": 27,
+      "tvangsauktioner_2023": 18,
+      "tvangsauktioner_2024": 16,
+      "tvangsauktioner_2025": 10
+    },
+    {
+      "kommune": "Varde",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 16,
+      "tvangsauktioner_2022": 13,
+      "tvangsauktioner_2023": 26,
+      "tvangsauktioner_2024": 24,
+      "tvangsauktioner_2025": 17
+    },
+    {
+      "kommune": "Vejen",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 12,
+      "tvangsauktioner_2022": 13,
+      "tvangsauktioner_2023": 30,
+      "tvangsauktioner_2024": 18,
+      "tvangsauktioner_2025": 17
+    },
+    {
+      "kommune": "Vejle",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 19,
+      "tvangsauktioner_2022": 21,
+      "tvangsauktioner_2023": 34,
+      "tvangsauktioner_2024": 39,
+      "tvangsauktioner_2025": 25
+    },
+    {
+      "kommune": "Aabenraa",
+      "landsdel": "Sydjylland",
+      "region": "Region Syddanmark",
+      "tvangsauktioner_2021": 23,
+      "tvangsauktioner_2022": 17,
+      "tvangsauktioner_2023": 20,
+      "tvangsauktioner_2024": 6,
+      "tvangsauktioner_2025": 10
+    },
+    {
+      "kommune": "Favrskov",
+      "landsdel": "Østjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 12,
+      "tvangsauktioner_2022": 14,
+      "tvangsauktioner_2023": 12,
+      "tvangsauktioner_2024": 14,
+      "tvangsauktioner_2025": 8
+    },
+    {
+      "kommune": "Hedensted",
+      "landsdel": "Østjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 23,
+      "tvangsauktioner_2022": 13,
+      "tvangsauktioner_2023": 16,
+      "tvangsauktioner_2024": 17,
+      "tvangsauktioner_2025": 17
+    },
+    {
+      "kommune": "Horsens",
+      "landsdel": "Østjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 12,
+      "tvangsauktioner_2022": 21,
+      "tvangsauktioner_2023": 23,
+      "tvangsauktioner_2024": 14,
+      "tvangsauktioner_2025": 13
+    },
+    {
+      "kommune": "Norddjurs",
+      "landsdel": "Østjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 25,
+      "tvangsauktioner_2022": 19,
+      "tvangsauktioner_2023": 26,
+      "tvangsauktioner_2024": 27,
+      "tvangsauktioner_2025": 12
+    },
+    {
+      "kommune": "Odder",
+      "landsdel": "Østjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 3,
+      "tvangsauktioner_2022": 0,
+      "tvangsauktioner_2023": 7,
+      "tvangsauktioner_2024": 3,
+      "tvangsauktioner_2025": 2
+    },
+    {
+      "kommune": "Randers",
+      "landsdel": "Østjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 55,
+      "tvangsauktioner_2022": 29,
+      "tvangsauktioner_2023": 39,
+      "tvangsauktioner_2024": 36,
+      "tvangsauktioner_2025": 26
+    },
+    {
+      "kommune": "Samsø",
+      "landsdel": "Østjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 3,
+      "tvangsauktioner_2022": 2,
+      "tvangsauktioner_2023": 0,
+      "tvangsauktioner_2024": 4,
+      "tvangsauktioner_2025": 3
+    },
+    {
+      "kommune": "Silkeborg",
+      "landsdel": "Østjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 16,
+      "tvangsauktioner_2022": 14,
+      "tvangsauktioner_2023": 19,
+      "tvangsauktioner_2024": 24,
+      "tvangsauktioner_2025": 15
+    },
+    {
+      "kommune": "Skanderborg",
+      "landsdel": "Østjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 4,
+      "tvangsauktioner_2022": 6,
+      "tvangsauktioner_2023": 3,
+      "tvangsauktioner_2024": 3,
+      "tvangsauktioner_2025": 9
+    },
+    {
+      "kommune": "Syddjurs",
+      "landsdel": "Østjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 21,
+      "tvangsauktioner_2022": 23,
+      "tvangsauktioner_2023": 18,
+      "tvangsauktioner_2024": 15,
+      "tvangsauktioner_2025": 12
+    },
+    {
+      "kommune": "Aarhus",
+      "landsdel": "Østjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 12,
+      "tvangsauktioner_2022": 13,
+      "tvangsauktioner_2023": 13,
+      "tvangsauktioner_2024": 21,
+      "tvangsauktioner_2025": 21
+    },
+    {
+      "kommune": "Herning",
+      "landsdel": "Vestjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 7,
+      "tvangsauktioner_2022": 15,
+      "tvangsauktioner_2023": 15,
+      "tvangsauktioner_2024": 15,
+      "tvangsauktioner_2025": 18
+    },
+    {
+      "kommune": "Holstebro",
+      "landsdel": "Vestjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 18,
+      "tvangsauktioner_2022": 13,
+      "tvangsauktioner_2023": 25,
+      "tvangsauktioner_2024": 25,
+      "tvangsauktioner_2025": 18
+    },
+    {
+      "kommune": "Ikast-Brande",
+      "landsdel": "Vestjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 11,
+      "tvangsauktioner_2022": 10,
+      "tvangsauktioner_2023": 7,
+      "tvangsauktioner_2024": 17,
+      "tvangsauktioner_2025": 7
+    },
+    {
+      "kommune": "Lemvig",
+      "landsdel": "Vestjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 8,
+      "tvangsauktioner_2022": 8,
+      "tvangsauktioner_2023": 17,
+      "tvangsauktioner_2024": 9,
+      "tvangsauktioner_2025": 9
+    },
+    {
+      "kommune": "Ringkøbing-Skjern",
+      "landsdel": "Vestjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 19,
+      "tvangsauktioner_2022": 24,
+      "tvangsauktioner_2023": 17,
+      "tvangsauktioner_2024": 9,
+      "tvangsauktioner_2025": 17
+    },
+    {
+      "kommune": "Skive",
+      "landsdel": "Vestjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 26,
+      "tvangsauktioner_2022": 20,
+      "tvangsauktioner_2023": 35,
+      "tvangsauktioner_2024": 21,
+      "tvangsauktioner_2025": 27
+    },
+    {
+      "kommune": "Struer",
+      "landsdel": "Vestjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 15,
+      "tvangsauktioner_2022": 16,
+      "tvangsauktioner_2023": 13,
+      "tvangsauktioner_2024": 12,
+      "tvangsauktioner_2025": 9
+    },
+    {
+      "kommune": "Viborg",
+      "landsdel": "Vestjylland",
+      "region": "Region Midtjylland",
+      "tvangsauktioner_2021": 17,
+      "tvangsauktioner_2022": 33,
+      "tvangsauktioner_2023": 34,
+      "tvangsauktioner_2024": 29,
+      "tvangsauktioner_2025": 24
+    },
+    {
+      "kommune": "Brønderslev",
+      "landsdel": "Nordjylland",
+      "region": "Region Nordjylland",
+      "tvangsauktioner_2021": 17,
+      "tvangsauktioner_2022": 26,
+      "tvangsauktioner_2023": 22,
+      "tvangsauktioner_2024": 16,
+      "tvangsauktioner_2025": 5
+    },
+    {
+      "kommune": "Frederikshavn",
+      "landsdel": "Nordjylland",
+      "region": "Region Nordjylland",
+      "tvangsauktioner_2021": 34,
+      "tvangsauktioner_2022": 40,
+      "tvangsauktioner_2023": 40,
+      "tvangsauktioner_2024": 37,
+      "tvangsauktioner_2025": 37
+    },
+    {
+      "kommune": "Hjørring",
+      "landsdel": "Nordjylland",
+      "region": "Region Nordjylland",
+      "tvangsauktioner_2021": 45,
+      "tvangsauktioner_2022": 34,
+      "tvangsauktioner_2023": 38,
+      "tvangsauktioner_2024": 31,
+      "tvangsauktioner_2025": 44
+    },
+    {
+      "kommune": "Jammerbugt",
+      "landsdel": "Nordjylland",
+      "region": "Region Nordjylland",
+      "tvangsauktioner_2021": 25,
+      "tvangsauktioner_2022": 19,
+      "tvangsauktioner_2023": 30,
+      "tvangsauktioner_2024": 22,
+      "tvangsauktioner_2025": 28
+    },
+    {
+      "kommune": "Læsø",
+      "landsdel": "Nordjylland",
+      "region": "Region Nordjylland",
+      "tvangsauktioner_2021": 1,
+      "tvangsauktioner_2022": 2,
+      "tvangsauktioner_2023": 1,
+      "tvangsauktioner_2024": 1,
+      "tvangsauktioner_2025": 1
+    },
+    {
+      "kommune": "Mariagerfjord",
+      "landsdel": "Nordjylland",
+      "region": "Region Nordjylland",
+      "tvangsauktioner_2021": 24,
+      "tvangsauktioner_2022": 22,
+      "tvangsauktioner_2023": 35,
+      "tvangsauktioner_2024": 20,
+      "tvangsauktioner_2025": 16
+    },
+    {
+      "kommune": "Morsø",
+      "landsdel": "Nordjylland",
+      "region": "Region Nordjylland",
+      "tvangsauktioner_2021": 13,
+      "tvangsauktioner_2022": 22,
+      "tvangsauktioner_2023": 20,
+      "tvangsauktioner_2024": 19,
+      "tvangsauktioner_2025": 13
+    },
+    {
+      "kommune": "Rebild",
+      "landsdel": "Nordjylland",
+      "region": "Region Nordjylland",
+      "tvangsauktioner_2021": 9,
+      "tvangsauktioner_2022": 10,
+      "tvangsauktioner_2023": 7,
+      "tvangsauktioner_2024": 15,
+      "tvangsauktioner_2025": 15
+    },
+    {
+      "kommune": "Thisted",
+      "landsdel": "Nordjylland",
+      "region": "Region Nordjylland",
+      "tvangsauktioner_2021": 23,
+      "tvangsauktioner_2022": 24,
+      "tvangsauktioner_2023": 30,
+      "tvangsauktioner_2024": 20,
+      "tvangsauktioner_2025": 13
+    },
+    {
+      "kommune": "Vesthimmerlands",
+      "landsdel": "Nordjylland",
+      "region": "Region Nordjylland",
+      "tvangsauktioner_2021": 23,
+      "tvangsauktioner_2022": 24,
+      "tvangsauktioner_2023": 32,
+      "tvangsauktioner_2024": 28,
+      "tvangsauktioner_2025": 22
+    },
+    {
+      "kommune": "Aalborg",
+      "landsdel": "Nordjylland",
+      "region": "Region Nordjylland",
+      "tvangsauktioner_2021": 40,
+      "tvangsauktioner_2022": 36,
+      "tvangsauktioner_2023": 32,
+      "tvangsauktioner_2024": 45,
+      "tvangsauktioner_2025": 39
+    }
+  ],
+  "meta": {
+    "title": "Bekendtgjorte tvangsauktioner efter kommune 2021–2025 - Free Download",
+    "description": "Antal bekendtgjorte tvangsauktioner over fast ejendom i hver af Danmarks 98 kommuner samt Christiansø, årligt 2021–2025, med landsdel og region. Kilde: Danmarks Statistik, tabel TVANG3. Contains 99 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bekendtgjorte tvangsauktioner efter kommune 2021–2025 | ListBase",
+    "seo_description": "Download Bekendtgjorte tvangsauktioner efter kommune 2021–2025 — 99 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 99 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/TVANG3"
+    ]
+  }
+}
