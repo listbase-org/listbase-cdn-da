@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-10T02:08:39.071Z",
-  "total_datasets": 569,
-  "total_records": 249309,
+  "generated": "2026-12-10T02:08:47.740Z",
+  "total_datasets": 570,
+  "total_records": 249365,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -6039,6 +6039,32 @@
         "xlsx": {
           "name": "da-registrerede-musikvaerker-aarlig_DA.xlsx",
           "size": 7190
+        }
+      }
+    },
+    {
+      "id": "da-roskilde-festival-aar-for-aar",
+      "name": "Roskilde Festival år for år 1971–2026",
+      "category": "music",
+      "record_count": 56,
+      "columns": [
+        "aar",
+        "datoer",
+        "gaester_inkl_frivillige",
+        "hovednavne",
+        "billetpris_kr"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Roskilde_Festival",
+      "updated": "2026-12",
+      "size": 15448,
+      "files": {
+        "csv": {
+          "name": "da-roskilde-festival-aar-for-aar_DA.csv",
+          "size": 7032
+        },
+        "xlsx": {
+          "name": "da-roskilde-festival-aar-for-aar_DA.xlsx",
+          "size": 11022
         }
       }
     },

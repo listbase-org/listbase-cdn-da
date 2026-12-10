@@ -1,0 +1,443 @@
+{
+  "id": "da-roskilde-festival-aar-for-aar",
+  "name": "Roskilde Festival år for år 1971–2026",
+  "title": "Roskilde Festival år for år 1971–2026",
+  "description": "Roskilde Festival for hvert år siden 1971: datoer, antal gæster inkl. frivillige, udvalgte hovednavne og billetpris i kroner (2020 og 2021 aflyst).",
+  "category": "music",
+  "source": "https://da.wikipedia.org/wiki/Roskilde_Festival",
+  "source_url": "https://da.wikipedia.org/wiki/Roskilde_Festival",
+  "updated": "2026-12",
+  "record_count": 56,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "datoer",
+      "label": "Datoer",
+      "type": "string"
+    },
+    {
+      "key": "gaester_inkl_frivillige",
+      "label": "Gaester Inkl Frivillige",
+      "type": "number"
+    },
+    {
+      "key": "hovednavne",
+      "label": "Hovednavne",
+      "type": "string"
+    },
+    {
+      "key": "billetpris_kr",
+      "label": "Billetpris Kr",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 1971,
+      "datoer": "28. - 29. august",
+      "gaester_inkl_frivillige": "10.000",
+      "hovednavne": "Burnin Red Ivanhoe, Strawbs, Gasolin', Midnight Sun, Andrew John og Povl Dissing",
+      "billetpris_kr": "30"
+    },
+    {
+      "aar": 1972,
+      "datoer": "30. juni - 2. juli",
+      "gaester_inkl_frivillige": "15.000",
+      "hovednavne": "The Kinks, Family og Sha Na Na",
+      "billetpris_kr": "40"
+    },
+    {
+      "aar": 1973,
+      "datoer": "29. juni - 1. juli",
+      "gaester_inkl_frivillige": "15.000",
+      "hovednavne": "Gasolin', Røde Mor, Canned Heat og Fumble",
+      "billetpris_kr": "40"
+    },
+    {
+      "aar": 1974,
+      "datoer": "28. - 30. juni",
+      "gaester_inkl_frivillige": "21.500",
+      "hovednavne": "Gasolin', Gnags, Røde Mor, Savage Rose og Status Quo",
+      "billetpris_kr": "50"
+    },
+    {
+      "aar": 1975,
+      "datoer": "27. - 29. juni",
+      "gaester_inkl_frivillige": "26.000",
+      "hovednavne": "Ravi Shankar, Focus, Gnags og Poul Dissing",
+      "billetpris_kr": "55"
+    },
+    {
+      "aar": 1976,
+      "datoer": "2. - 4. juli",
+      "gaester_inkl_frivillige": "32.500",
+      "hovednavne": "Weather Report, Wigwam og Dr. Hook",
+      "billetpris_kr": "60"
+    },
+    {
+      "aar": 1977,
+      "datoer": "1. - 3. juli",
+      "gaester_inkl_frivillige": "31.000",
+      "hovednavne": "Jack Bruce Band, John Miles og Dr. Feelgood",
+      "billetpris_kr": "80"
+    },
+    {
+      "aar": 1978,
+      "datoer": "30. juni - 2. juli",
+      "gaester_inkl_frivillige": "36.500",
+      "hovednavne": "Bob Marley and The Wailers, Dave Swarbrick og Elvis Costello",
+      "billetpris_kr": "100 (120 v/indg)."
+    },
+    {
+      "aar": 1979,
+      "datoer": "29. juni - 1. juli",
+      "gaester_inkl_frivillige": "40.000",
+      "hovednavne": "Jeff Beck & Stanley Clarke, Talking Heads og Taj Mahal",
+      "billetpris_kr": "110 (130 v/indg)."
+    },
+    {
+      "aar": 1980,
+      "datoer": "27. - 29. juni",
+      "gaester_inkl_frivillige": "50.100",
+      "hovednavne": "Santana og Steel Pulse",
+      "billetpris_kr": "130"
+    },
+    {
+      "aar": 1981,
+      "datoer": "26. - 28. juni",
+      "gaester_inkl_frivillige": "51.500",
+      "hovednavne": "Ian Dury & The Blockheads, Robert Palmer, UB40 og Saga",
+      "billetpris_kr": "150"
+    },
+    {
+      "aar": 1982,
+      "datoer": "2. - 4. juli",
+      "gaester_inkl_frivillige": "57.500",
+      "hovednavne": "U2, Mike Oldfield og Jackson Browne",
+      "billetpris_kr": "170 (190 v/indg)."
+    },
+    {
+      "aar": 1983,
+      "datoer": "1. - 3. juli",
+      "gaester_inkl_frivillige": "60.600",
+      "hovednavne": "Simple Minds, C. V. Jørgensen, Lars Lilholt, TV-2 og Tøsedrengene",
+      "billetpris_kr": "200 kr (225 v/indg)."
+    },
+    {
+      "aar": 1984,
+      "datoer": "29. juni - 1. juli",
+      "gaester_inkl_frivillige": "64.800",
+      "hovednavne": "Lou Reed, Paul Young og Björn Afzelius",
+      "billetpris_kr": "210"
+    },
+    {
+      "aar": 1985,
+      "datoer": "28. - 30. juni",
+      "gaester_inkl_frivillige": "53.500",
+      "hovednavne": "Leonard Cohen, Paul Young, Ramones, The Clash, The Style Council, Indochine og The Cure",
+      "billetpris_kr": "240"
+    },
+    {
+      "aar": 1986,
+      "datoer": "4. - 6. juli",
+      "gaester_inkl_frivillige": "56.900",
+      "hovednavne": "Eric Clapton, Metallica, Phil Collins, Madness og Elvis Costello",
+      "billetpris_kr": "290"
+    },
+    {
+      "aar": 1987,
+      "datoer": "3. - 5. juli",
+      "gaester_inkl_frivillige": "58.700",
+      "hovednavne": "Iggy Pop, Europe, Van Morrison og Sonic Youth",
+      "billetpris_kr": "320"
+    },
+    {
+      "aar": 1988,
+      "datoer": "30. juni - 3. juli",
+      "gaester_inkl_frivillige": "62.100",
+      "hovednavne": "Sting, INXS, Bryan Adams, Leonard Cohen og TOTO",
+      "billetpris_kr": "340"
+    },
+    {
+      "aar": 1989,
+      "datoer": "30. juni - 2. juli",
+      "gaester_inkl_frivillige": "56.300",
+      "hovednavne": "Elvis Costello, Joe Cocker og Georgia Satellites",
+      "billetpris_kr": "390"
+    },
+    {
+      "aar": 1990,
+      "datoer": "28. juni - 1. juli",
+      "gaester_inkl_frivillige": "70.600",
+      "hovednavne": "Bob Dylan, The Cure, Gorky Park, Midnight Oil og Sinéad O'Connor",
+      "billetpris_kr": "445"
+    },
+    {
+      "aar": 1991,
+      "datoer": "27. - 30. juni",
+      "gaester_inkl_frivillige": "60.500",
+      "hovednavne": "Iron Maiden, Billy Idol, Iggy Pop og Paul Simon",
+      "billetpris_kr": "490"
+    },
+    {
+      "aar": 1992,
+      "datoer": "25. - 28. juni",
+      "gaester_inkl_frivillige": "64.500",
+      "hovednavne": "Nirvana, Megadeth, Texas, Pearl Jam og David Byrne",
+      "billetpris_kr": "540"
+    },
+    {
+      "aar": 1993,
+      "datoer": "1. - 4. juli",
+      "gaester_inkl_frivillige": "76.500",
+      "hovednavne": "Red Hot Chili Peppers, Ray Charles og Velvet Underground",
+      "billetpris_kr": "540"
+    },
+    {
+      "aar": 1994,
+      "datoer": "30. juni - 3. juli",
+      "gaester_inkl_frivillige": "90.000",
+      "hovednavne": "Aerosmith, Rage Against The Machine, ZZ Top og Peter Gabriel",
+      "billetpris_kr": "540"
+    },
+    {
+      "aar": 1995,
+      "datoer": "29. juni - 2. juli",
+      "gaester_inkl_frivillige": "111.000",
+      "hovednavne": "R.E.M., Elvis Costello, Van Halen, The Offspring, The Cure, George Thorogood og Oasis",
+      "billetpris_kr": "600"
+    },
+    {
+      "aar": 1996,
+      "datoer": "27. - 30. juni",
+      "gaester_inkl_frivillige": "115.000",
+      "hovednavne": "Sex Pistols, David Bowie, No Doubt og Rage Against The Machine",
+      "billetpris_kr": "690"
+    },
+    {
+      "aar": 1997,
+      "datoer": "26. - 29. juni",
+      "gaester_inkl_frivillige": "115.000",
+      "hovednavne": "Suede, Smashing Pumpkins, Radiohead og Nick Cave & The Bad Seeds",
+      "billetpris_kr": "750"
+    },
+    {
+      "aar": 1998,
+      "datoer": "25. - 28. juni",
+      "gaester_inkl_frivillige": "100.000",
+      "hovednavne": "The Beastie Boys, Black Sabbath, Bob Dylan, Garbage, Kraftwerk, Portishead og The Verve",
+      "billetpris_kr": "810"
+    },
+    {
+      "aar": 1999,
+      "datoer": "1. - 4. juli",
+      "gaester_inkl_frivillige": "96.000",
+      "hovednavne": "Metallica, R.E.M., Suede, Blur, The Chemical Brothers, Culture Club, Marilyn Manson og Robbie Williams",
+      "billetpris_kr": "810"
+    },
+    {
+      "aar": 2000,
+      "datoer": "25. juni - 2. juli",
+      "gaester_inkl_frivillige": "102.000",
+      "hovednavne": "The Cure, Iron Maiden, Nine Inch Nails, Oasis, Pearl Jam, Pet Shop Boys og Lou Reed",
+      "billetpris_kr": "860"
+    },
+    {
+      "aar": 2001,
+      "datoer": "24. juni - 1. juli",
+      "gaester_inkl_frivillige": "92.000",
+      "hovednavne": "Robbie Williams, Aqua, Beck, Nick Cave & The Bad Seeds, Bob Dylan og Neil Young and Crazy Horse",
+      "billetpris_kr": "860"
+    },
+    {
+      "aar": 2002,
+      "datoer": "23. - 30. juni",
+      "gaester_inkl_frivillige": "100.000",
+      "hovednavne": "Manu Chao, The Chemical Brothers, Garbage, Pet Shop Boys, Rammstein, Red Hot Chili Peppers og Travis",
+      "billetpris_kr": "950"
+    },
+    {
+      "aar": 2003,
+      "datoer": "22. - 29. juni",
+      "gaester_inkl_frivillige": "107.000",
+      "hovednavne": "Björk, Blur, Coldplay, Dave Gahan, Metallica, Iron Maiden, Massive Attack og Queens Of The Stone Age",
+      "billetpris_kr": "1150"
+    },
+    {
+      "aar": 2004,
+      "datoer": "27. juni - 4. juli",
+      "gaester_inkl_frivillige": "106.000",
+      "hovednavne": "Slipknot, Fatboy Slim, KoRn, Morrissey, N.E.R.D, Pixies, Santana og Wu-Tang Clan",
+      "billetpris_kr": "1150"
+    },
+    {
+      "aar": 2005,
+      "datoer": "26. juni - 3. juli",
+      "gaester_inkl_frivillige": "97.000",
+      "hovednavne": "Black Sabbath, Duran Duran, Foo Fighters, Green Day, Kent, Snoop Dogg og Brian Wilson",
+      "billetpris_kr": "1250"
+    },
+    {
+      "aar": 2006,
+      "datoer": "25. juni - 2. juli",
+      "gaester_inkl_frivillige": "110.000",
+      "hovednavne": "Bob Dylan, Guns N' Roses, Franz Ferdinand, Morrissey, The Strokes, Roger Waters og Kanye West",
+      "billetpris_kr": "1350"
+    },
+    {
+      "aar": 2007,
+      "datoer": "1. - 8. juli",
+      "gaester_inkl_frivillige": "110.000",
+      "hovednavne": "Beastie Boys, Björk, Muse, Queens Of The Stone Age, Red Hot Chili Peppers, Tiësto og The Who",
+      "billetpris_kr": "1475"
+    },
+    {
+      "aar": 2008,
+      "datoer": "29. juni - 6 juli",
+      "gaester_inkl_frivillige": "93.000",
+      "hovednavne": "The Chemical Brothers, Jay-Z, Judas Priest, My Bloody Valentine, Radiohead, Slayer og Neil Young",
+      "billetpris_kr": "1650"
+    },
+    {
+      "aar": 2009,
+      "datoer": "28. juni - 5 juli",
+      "gaester_inkl_frivillige": "110.000",
+      "hovednavne": "Nick Cave, Coldplay, Nine Inch Nails, Oasis, Pet Shop Boys, Slipknot, Trentemøller og Kanye West",
+      "billetpris_kr": "1785"
+    },
+    {
+      "aar": 2010,
+      "datoer": "27. juni - 4. juli",
+      "gaester_inkl_frivillige": "130.000",
+      "hovednavne": "Prince, Gorillaz, Jack Johnson, Muse, The Prodigy, Patti Smith and band og Them Crooked Vultures",
+      "billetpris_kr": "1675"
+    },
+    {
+      "aar": 2011,
+      "datoer": "26. juni - 3. juli",
+      "gaester_inkl_frivillige": "130.000+",
+      "hovednavne": "Deadmau5, Arctic Monkeys, Iron Maiden, Kings of Leon, Mastodon, M.I.A., PJ Harvey og The Strokes",
+      "billetpris_kr": "1725"
+    },
+    {
+      "aar": 2012,
+      "datoer": "30. juni - 8. juli",
+      "gaester_inkl_frivillige": "130.000",
+      "hovednavne": "Björk, Bon Iver, The Cure, Bruce Springsteen and the E Street Band og Jack White",
+      "billetpris_kr": "1790"
+    },
+    {
+      "aar": 2013,
+      "datoer": "29. juni - 7. juli",
+      "gaester_inkl_frivillige": "130.000",
+      "hovednavne": "Kraftwerk, Metallica, The National, Queens of the Stone Age, Rihanna, Sigur Rós, Slipknot og Volbeat",
+      "billetpris_kr": "1910"
+    },
+    {
+      "aar": 2014,
+      "datoer": "29. juni - 6. juli",
+      "gaester_inkl_frivillige": "130.000",
+      "hovednavne": "Rolling Stones, Arctic Monkeys, Damon Albarn, Interpol, Major Lazer, Moderat, Outkast, Trentemøller, Stevie Wonder og Jack White",
+      "billetpris_kr": "1910"
+    },
+    {
+      "aar": 2015,
+      "datoer": "27. juni - 4. juli",
+      "gaester_inkl_frivillige": "130.000",
+      "hovednavne": "Paul McCartney, Florence + The Machine, Kendrick Lamar, Mew, Muse, Nicki Minaj, Marie Key og Pharrell Williams",
+      "billetpris_kr": "1940"
+    },
+    {
+      "aar": 2016,
+      "datoer": "25. juni - 2. juli",
+      "gaester_inkl_frivillige": "130.000",
+      "hovednavne": "Neil Young, Red Hot Chili Peppers, Wiz Khalifa, ScHoolboy Q, LCD Soundsystem, MØ, Tame Impala, PJ Harvey, New Order og Tenacious D",
+      "billetpris_kr": "1995"
+    },
+    {
+      "aar": 2017,
+      "datoer": "24. juni - 1. juli",
+      "gaester_inkl_frivillige": "130.000",
+      "hovednavne": "Foo Fighters, Arcade Fire, The Weeknd, The xx, Ice Cube, Justice, Trentemøller og Lorde",
+      "billetpris_kr": "1995"
+    },
+    {
+      "aar": 2018,
+      "datoer": "30. juni - 7. juli",
+      "gaester_inkl_frivillige": "130.000",
+      "hovednavne": "Eminem, Bruno Mars, Gorillaz, Nick Cave and the Bad Seeds, Nine Inch Nails, Massive Attack, David Byrne og Nephew",
+      "billetpris_kr": "2100"
+    },
+    {
+      "aar": 2019,
+      "datoer": "29. juni - 6. juli",
+      "gaester_inkl_frivillige": "130.000",
+      "hovednavne": "Bob Dylan, Cardi B, Travis Scott, MØ, Robert Plant and the Sensational Space Shifters, Robyn, Vampire Weekend, The Cure, Janelle Monáe",
+      "billetpris_kr": "2100"
+    },
+    {
+      "aar": 2020,
+      "datoer": "Aflyst",
+      "gaester_inkl_frivillige": "Aflyst",
+      "hovednavne": "Taylor Swift, Tyler, the Creator, Kendrick Lamar, Thom Yorke, FKA Twigs, Deftones, TLC, Charli XCX",
+      "billetpris_kr": "2250"
+    },
+    {
+      "aar": 2021,
+      "datoer": "Aflyst",
+      "gaester_inkl_frivillige": "Aflyst",
+      "hovednavne": "Kendrick Lamar, The Strokes, Tyler, the Creator og Faith No More",
+      "billetpris_kr": "2250"
+    },
+    {
+      "aar": 2022,
+      "datoer": "25. juni - 2. juli",
+      "gaester_inkl_frivillige": "135.000",
+      "hovednavne": "Post Malone, Dua Lipa, Tyler, the Creator, Haim og St. Vincent",
+      "billetpris_kr": "2250"
+    },
+    {
+      "aar": 2023,
+      "datoer": "24. juni - 1. juli",
+      "gaester_inkl_frivillige": "135.000",
+      "hovednavne": "Blur, Christine and the Queens, Lil Nas X, Queens of the Stone Age og Kendrick Lamar",
+      "billetpris_kr": "2400"
+    },
+    {
+      "aar": 2024,
+      "datoer": "29. juni - 6. juli",
+      "gaester_inkl_frivillige": "130.000+",
+      "hovednavne": "Doja Cat, Heilung, Jungle, 21 Savage, Ice Spice, Khruangbin, PinkPantheress, Foo Fighters, Aurora, Tinashe, Charli XCX, Gilli, PJ Harvey, Aurora, SZA, Jane's Addiction, Tems og Skrillex",
+      "billetpris_kr": "2400"
+    },
+    {
+      "aar": 2025,
+      "datoer": "28. juni - 5. juli",
+      "gaester_inkl_frivillige": "130.000+",
+      "hovednavne": "Olivia Rodrigo, Charli XCX, Stormzy, Artigeardit, Arca, Anohni and the Johnsons, Doechii og MØ",
+      "billetpris_kr": "2520"
+    },
+    {
+      "aar": 2026,
+      "datoer": "27. juni - 4. juli",
+      "gaester_inkl_frivillige": "130.000+",
+      "hovednavne": "The Cure, EsDeeKid, Wolf Alice, Gorillaz, Ethel Cain, Kneecap, LIttle Simz, Tobias Rahim, Addison Rae, Aphaca, David Byrne, Tessa, Yung Lean, Bladee, Zara Larsson, Clipse, Lily Allen og Tv·2",
+      "billetpris_kr": "2600"
+    }
+  ],
+  "meta": {
+    "title": "Roskilde Festival år for år 1971–2026 - Free Download",
+    "description": "Roskilde Festival for hvert år siden 1971: datoer, antal gæster inkl. frivillige, udvalgte hovednavne og billetpris i kroner (2020 og 2021 aflyst). Contains 56 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Roskilde Festival år for år 1971–2026 | ListBase",
+    "seo_description": "Download Roskilde Festival år for år 1971–2026 — 56 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 56 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Roskilde_Festival"
+    ]
+  }
+}
