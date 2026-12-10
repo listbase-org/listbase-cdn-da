@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-09T02:16:51.580Z",
-  "total_datasets": 567,
-  "total_records": 249187,
+  "generated": "2026-12-10T02:08:29.925Z",
+  "total_datasets": 568,
+  "total_records": 249210,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -6104,6 +6104,35 @@
         "xlsx": {
           "name": "da-europaparlamentsvalg-2024-stemmeandel-kommuner_DA.xlsx",
           "size": 13297
+        }
+      }
+    },
+    {
+      "id": "da-folkeafstemninger-i-danmark-1916-2022",
+      "name": "Folkeafstemninger i Danmark 1916–2022",
+      "category": "politics",
+      "record_count": 23,
+      "columns": [
+        "dato",
+        "emne",
+        "ja_stemmer",
+        "nej_stemmer",
+        "ja_pct",
+        "nej_pct",
+        "gyldige_stemmer_pct_af_stemmeberettigede",
+        "udfald"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Folkeafstemning",
+      "updated": "2026-12",
+      "size": 10096,
+      "files": {
+        "csv": {
+          "name": "da-folkeafstemninger-i-danmark-1916-2022_DA.csv",
+          "size": 3909
+        },
+        "xlsx": {
+          "name": "da-folkeafstemninger-i-danmark-1916-2022_DA.xlsx",
+          "size": 8914
         }
       }
     },

@@ -1,0 +1,296 @@
+{
+  "id": "da-folkeafstemninger-i-danmark-1916-2022",
+  "name": "Folkeafstemninger i Danmark 1916–2022",
+  "title": "Folkeafstemninger i Danmark 1916–2022",
+  "description": "Alle landsdækkende folkeafstemninger i Danmark fra salget af Dansk Vestindien i 1916 til forsvarsforbeholdet i 2022: dato, emne, ja- og nej-stemmer, procentfordeling, gyldige stemmer i procent af de stemmeberettigede samt udfald.",
+  "category": "politics",
+  "source": "https://da.wikipedia.org/wiki/Folkeafstemning",
+  "source_url": "https://da.wikipedia.org/wiki/Folkeafstemning",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "dato",
+      "label": "Dato",
+      "type": "string"
+    },
+    {
+      "key": "emne",
+      "label": "Emne",
+      "type": "string"
+    },
+    {
+      "key": "ja_stemmer",
+      "label": "Ja Stemmer",
+      "type": "number"
+    },
+    {
+      "key": "nej_stemmer",
+      "label": "Nej Stemmer",
+      "type": "number"
+    },
+    {
+      "key": "ja_pct",
+      "label": "Ja Pct",
+      "type": "number"
+    },
+    {
+      "key": "nej_pct",
+      "label": "Nej Pct",
+      "type": "number"
+    },
+    {
+      "key": "gyldige_stemmer_pct_af_stemmeberettigede",
+      "label": "Gyldige Stemmer Pct Af Stemmeberettigede",
+      "type": "number"
+    },
+    {
+      "key": "udfald",
+      "label": "Udfald",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "dato": "14. december 1916",
+      "emne": "Salg af Dansk Vestindien til USA (Delvist vejledende)",
+      "ja_stemmer": 283000,
+      "nej_stemmer": 158000,
+      "ja_pct": 64.2,
+      "nej_pct": 35.8,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 36.8,
+      "udfald": "Øerne blev formelt overleveret til USA den 31. marts 1917 og omdøbt til U.S. Virgin Islands."
+    },
+    {
+      "dato": "6. september 1920",
+      "emne": "Forfatningsændring: Grundlovsrevisionen af 1920",
+      "ja_stemmer": 614130,
+      "nej_stemmer": 19581,
+      "ja_pct": 96.9,
+      "nej_pct": 3.1,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 49,
+      "udfald": "Grundlovsændringen blev vedtaget"
+    },
+    {
+      "dato": "23. maj 1939",
+      "emne": "Forfatningsændring: Forslag til Danmarks Riges Grundlov af maj 1939",
+      "ja_stemmer": 966277,
+      "nej_stemmer": 85717,
+      "ja_pct": 91.9,
+      "nej_pct": 8.1,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 48.4,
+      "udfald": "Grundlovsforslaget blev forkastet."
+    },
+    {
+      "dato": "28. maj 1953",
+      "emne": "Forfatningsændring: Forslag til Danmarks Riges Grundlov af maj 1953 (yngste vælgere 25 år)",
+      "ja_stemmer": 1183292,
+      "nej_stemmer": 319135,
+      "ja_pct": 78.8,
+      "nej_pct": 21.2,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 58.1,
+      "udfald": "Forfatningsændringen vedtaget"
+    },
+    {
+      "dato": "28. maj 1953",
+      "emne": "Valgretsalderens nedsættelse fra 25 til 23 eller 21 år (yngste vælgere 21 år) – alternativ afstemning (ja-kolonne = 23 år, nej-kolonne = 21 år)",
+      "ja_stemmer": 840815,
+      "nej_stemmer": 700122,
+      "ja_pct": 54.6,
+      "nej_pct": 45.4,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 55,
+      "udfald": "Valgretsalderen blev 23 år"
+    },
+    {
+      "dato": "30. maj 1961",
+      "emne": "Forslag om ændring af valgretsalderen til Folketinget fra 23 til 21 år",
+      "ja_stemmer": 586113,
+      "nej_stemmer": 479146,
+      "ja_pct": 55,
+      "nej_pct": 45,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 36.9,
+      "udfald": "Valgretsalderen blev 21 år"
+    },
+    {
+      "dato": "25. juni 1963",
+      "emne": "Lov om erhvervelse af landbrugsejendomme (jordlovene)",
+      "ja_stemmer": 843756,
+      "nej_stemmer": 1354588,
+      "ja_pct": 38.4,
+      "nej_pct": 61.6,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 72.2,
+      "udfald": "„Jordlovene“ bortfaldt"
+    },
+    {
+      "dato": "25. juni 1963",
+      "emne": "Statshusmandsloven (jordlovene)",
+      "ja_stemmer": 848494,
+      "nej_stemmer": 1347942,
+      "ja_pct": 38.6,
+      "nej_pct": 61.4,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 72.2,
+      "udfald": "„Jordlovene“ bortfaldt"
+    },
+    {
+      "dato": "25. juni 1963",
+      "emne": "Kommuners forkøbsret (jordlovene)",
+      "ja_stemmer": 872042,
+      "nej_stemmer": 1328036,
+      "ja_pct": 39.6,
+      "nej_pct": 60.4,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 72.3,
+      "udfald": "„Jordlovene“ bortfaldt"
+    },
+    {
+      "dato": "25. juni 1963",
+      "emne": "Naturfredningsloven (jordlovene)",
+      "ja_stemmer": 937259,
+      "nej_stemmer": 1261545,
+      "ja_pct": 42.6,
+      "nej_pct": 57.4,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 72.3,
+      "udfald": "„Jordlovene“ bortfaldt"
+    },
+    {
+      "dato": "24. juni 1969",
+      "emne": "Forslag om ændring af valgretsalderen til Folketinget fra 21 til 18 år",
+      "ja_stemmer": 448724,
+      "nej_stemmer": 1646688,
+      "ja_pct": 21.4,
+      "nej_pct": 78.6,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 63.4,
+      "udfald": "Valgretsalderen forblev 21 år"
+    },
+    {
+      "dato": "21. september 1971",
+      "emne": "Forslag om ændring af valgretsalderen til Folketinget fra 21 til 20 år",
+      "ja_stemmer": 1601840,
+      "nej_stemmer": 1231804,
+      "ja_pct": 56.5,
+      "nej_pct": 43.5,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 83.9,
+      "udfald": "Valgretsalderen nedsat til 20 år"
+    },
+    {
+      "dato": "2. oktober 1972",
+      "emne": "Danmarks tiltrædelse af De Europæiske Fællesskaber",
+      "ja_stemmer": 1958043,
+      "nej_stemmer": 1135755,
+      "ja_pct": 63.3,
+      "nej_pct": 36.7,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 89.6,
+      "udfald": "Danmark tiltrådte De Europæiske Fællesskaber 1. januar 1973"
+    },
+    {
+      "dato": "19. september 1978",
+      "emne": "Forslag om ændring af valgretsalderen til Folketinget fra 20 til 18 år",
+      "ja_stemmer": 1224448,
+      "nej_stemmer": 1049832,
+      "ja_pct": 53.8,
+      "nej_pct": 46.2,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 63.2,
+      "udfald": "Valgretsalderen nedsat til 18 år"
+    },
+    {
+      "dato": "27. februar 1986",
+      "emne": "Danmarks tiltrædelse af EF-pakken (Europæisk Fælles Akt) (vejledende afstemning)",
+      "ja_stemmer": 1629786,
+      "nej_stemmer": 1268483,
+      "ja_pct": 56.2,
+      "nej_pct": 43.8,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 74.7,
+      "udfald": "Danmarks tiltrædelse af EF-pakken vedtages af Folketinget"
+    },
+    {
+      "dato": "2. juni 1992",
+      "emne": "Danmarks tiltrædelse af Maastrichttraktaten",
+      "ja_stemmer": 1606442,
+      "nej_stemmer": 1653289,
+      "ja_pct": 49.3,
+      "nej_pct": 50.7,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 82.2,
+      "udfald": "Danmark tiltrådte ikke Traktaten"
+    },
+    {
+      "dato": "18. maj 1993",
+      "emne": "Danmarks tiltrædelse af Maastrichttraktaten suppleret med Edinburghafgørelsen",
+      "ja_stemmer": 1930391,
+      "nej_stemmer": 1471914,
+      "ja_pct": 56.7,
+      "nej_pct": 43.3,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 85.6,
+      "udfald": "Danmark tiltrådte Traktaten suppleret med Edinburghafgørelsen"
+    },
+    {
+      "dato": "28. maj 1998",
+      "emne": "Danmarks tiltrædelse af Amsterdamtraktaten",
+      "ja_stemmer": 1647692,
+      "nej_stemmer": 1342595,
+      "ja_pct": 55.1,
+      "nej_pct": 44.9,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 74.8,
+      "udfald": "Danmark tiltrådte Traktaten"
+    },
+    {
+      "dato": "28. september 2000",
+      "emne": "Danmarks deltagelse i den fælles valuta",
+      "ja_stemmer": 1620353,
+      "nej_stemmer": 1842814,
+      "ja_pct": 46.8,
+      "nej_pct": 53.2,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 86.6,
+      "udfald": "Danmark tiltrådte ikke deltagelse i den fælles valuta"
+    },
+    {
+      "dato": "7. juni 2009",
+      "emne": "Forfatningsændring: Lov om ændring af tronfølgeloven",
+      "ja_stemmer": 1858180,
+      "nej_stemmer": 318931,
+      "ja_pct": 85.4,
+      "nej_pct": 14.6,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 53,
+      "udfald": "Ændringen af tronfølgeloven blev vedtaget"
+    },
+    {
+      "dato": "25. maj 2014",
+      "emne": "Danmarks tiltrædelse af fælles patentdomstol",
+      "ja_stemmer": 1386881,
+      "nej_stemmer": 833023,
+      "ja_pct": 62.5,
+      "nej_pct": 37.5,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 53.8,
+      "udfald": "Danmark tiltrådte den Fælles Patentdomstol"
+    },
+    {
+      "dato": "3. december 2015",
+      "emne": "Afskaffelse af retsforbeholdet",
+      "ja_stemmer": 1377538,
+      "nej_stemmer": 1556582,
+      "ja_pct": 46.9,
+      "nej_pct": 53.1,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 70.7,
+      "udfald": "Danmark bevarede sit retsforbehold og erstattede det ikke med en tilvalgsordning"
+    },
+    {
+      "dato": "1. juni 2022",
+      "emne": "Afskaffelse af forsvarsforbeholdet",
+      "ja_stemmer": 1848242,
+      "nej_stemmer": 915717,
+      "ja_pct": 66.9,
+      "nej_pct": 33.1,
+      "gyldige_stemmer_pct_af_stemmeberettigede": 64.9,
+      "udfald": "Danmark afskaffede forsvarsforbeholdet og deltager fuldgyldigt i forsvarssamarbejdet i EU"
+    }
+  ],
+  "meta": {
+    "title": "Folkeafstemninger i Danmark 1916–2022 - Free Download",
+    "description": "Alle landsdækkende folkeafstemninger i Danmark fra salget af Dansk Vestindien i 1916 til forsvarsforbeholdet i 2022: dato, emne, ja- og nej-stemmer, procentfordeling, gyldige stemmer i procent af de stemmeberettigede samt udfald. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Folkeafstemninger i Danmark 1916–2022 | ListBase",
+    "seo_description": "Download Folkeafstemninger i Danmark 1916–2022 — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Folkeafstemning"
+    ]
+  }
+}
