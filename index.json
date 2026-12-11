@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-11T02:16:48.456Z",
-  "total_datasets": 571,
-  "total_records": 249400,
+  "generated": "2026-12-11T02:16:56.421Z",
+  "total_datasets": 572,
+  "total_records": 249412,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -13676,6 +13676,34 @@
         "xlsx": {
           "name": "da-pattedyr_DA.xlsx",
           "size": 11572
+        }
+      }
+    },
+    {
+      "id": "da-temperaturrekorder-efter-maaned",
+      "name": "Temperaturrekorder i Danmark efter måned",
+      "category": "science",
+      "record_count": 12,
+      "columns": [
+        "maaned",
+        "laveste_temp_c",
+        "laveste_aar",
+        "laveste_lokalitet",
+        "hoejeste_temp_c",
+        "hoejeste_aar",
+        "hoejeste_lokalitet"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Vejrekstremer_i_Danmark",
+      "updated": "2026-12",
+      "size": 4850,
+      "files": {
+        "csv": {
+          "name": "da-temperaturrekorder-efter-maaned_DA.csv",
+          "size": 948
+        },
+        "xlsx": {
+          "name": "da-temperaturrekorder-efter-maaned_DA.xlsx",
+          "size": 7606
         }
       }
     },

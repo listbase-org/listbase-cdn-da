@@ -1,0 +1,169 @@
+{
+  "id": "da-temperaturrekorder-efter-maaned",
+  "name": "Temperaturrekorder i Danmark efter måned",
+  "title": "Temperaturrekorder i Danmark efter måned",
+  "description": "Laveste og højeste målte temperatur i Danmark for hver måned med år og målested.",
+  "category": "science",
+  "source": "https://da.wikipedia.org/wiki/Vejrekstremer_i_Danmark",
+  "source_url": "https://da.wikipedia.org/wiki/Vejrekstremer_i_Danmark",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "maaned",
+      "label": "Maaned",
+      "type": "string"
+    },
+    {
+      "key": "laveste_temp_c",
+      "label": "Laveste Temp C",
+      "type": "number"
+    },
+    {
+      "key": "laveste_aar",
+      "label": "Laveste Aar",
+      "type": "number"
+    },
+    {
+      "key": "laveste_lokalitet",
+      "label": "Laveste Lokalitet",
+      "type": "string"
+    },
+    {
+      "key": "hoejeste_temp_c",
+      "label": "Hoejeste Temp C",
+      "type": "number"
+    },
+    {
+      "key": "hoejeste_aar",
+      "label": "Hoejeste Aar",
+      "type": "number"
+    },
+    {
+      "key": "hoejeste_lokalitet",
+      "label": "Hoejeste Lokalitet",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "maaned": "Januar",
+      "laveste_temp_c": -31.2,
+      "laveste_aar": "1982",
+      "laveste_lokalitet": "Hørsted/ Thy",
+      "hoejeste_temp_c": 12.6,
+      "hoejeste_aar": "2023",
+      "hoejeste_lokalitet": "Abed på Lolland"
+    },
+    {
+      "maaned": "Februar",
+      "laveste_temp_c": -29,
+      "laveste_aar": "1942",
+      "laveste_lokalitet": "Brande",
+      "hoejeste_temp_c": 15.8,
+      "hoejeste_aar": "1990 og 2019",
+      "hoejeste_lokalitet": "København og Aarhus lufthavn"
+    },
+    {
+      "maaned": "Marts",
+      "laveste_temp_c": -27,
+      "laveste_aar": "1888",
+      "laveste_lokalitet": "Søndersted v/Holbæk",
+      "hoejeste_temp_c": 22.2,
+      "hoejeste_aar": "1990",
+      "hoejeste_lokalitet": "Karup"
+    },
+    {
+      "maaned": "April",
+      "laveste_temp_c": -19,
+      "laveste_aar": "1922",
+      "laveste_lokalitet": "Store Vildmose",
+      "hoejeste_temp_c": 28.6,
+      "hoejeste_aar": "1993",
+      "hoejeste_lokalitet": "Holbæk"
+    },
+    {
+      "maaned": "Maj",
+      "laveste_temp_c": -8,
+      "laveste_aar": "1900",
+      "laveste_lokalitet": "Gludsted Plantage",
+      "hoejeste_temp_c": 32.8,
+      "hoejeste_aar": "1892",
+      "hoejeste_lokalitet": "Herning"
+    },
+    {
+      "maaned": "Juni",
+      "laveste_temp_c": -3.5,
+      "laveste_aar": "1936",
+      "laveste_lokalitet": "Klosterhede Plantage",
+      "hoejeste_temp_c": 37,
+      "hoejeste_aar": "2026",
+      "hoejeste_lokalitet": "HCA airport Odense"
+    },
+    {
+      "maaned": "Juli",
+      "laveste_temp_c": -0.9,
+      "laveste_aar": "1903",
+      "laveste_lokalitet": "Gludsted Plantage",
+      "hoejeste_temp_c": 35.9,
+      "hoejeste_aar": "2022",
+      "hoejeste_lokalitet": "Abed på Lolland"
+    },
+    {
+      "maaned": "August",
+      "laveste_temp_c": -2,
+      "laveste_aar": "1885",
+      "laveste_lokalitet": "Varde",
+      "hoejeste_temp_c": 36.4,
+      "hoejeste_aar": "1975",
+      "hoejeste_lokalitet": "Holstebro"
+    },
+    {
+      "maaned": "September",
+      "laveste_temp_c": -5.6,
+      "laveste_aar": "1886",
+      "laveste_lokalitet": "Aalborg",
+      "hoejeste_temp_c": 32.3,
+      "hoejeste_aar": "1906",
+      "hoejeste_lokalitet": "Randers"
+    },
+    {
+      "maaned": "Oktober",
+      "laveste_temp_c": -11.9,
+      "laveste_aar": "1880",
+      "laveste_lokalitet": "Thorstedlund",
+      "hoejeste_temp_c": 26.9,
+      "hoejeste_aar": "2011",
+      "hoejeste_lokalitet": "Store Jyndevad"
+    },
+    {
+      "maaned": "November",
+      "laveste_temp_c": -21.3,
+      "laveste_aar": "1973",
+      "laveste_lokalitet": "Egvad v/Tarm",
+      "hoejeste_temp_c": 18.5,
+      "hoejeste_aar": "1968",
+      "hoejeste_lokalitet": "Faksinge v/Præstø"
+    },
+    {
+      "maaned": "December",
+      "laveste_temp_c": -25.6,
+      "laveste_aar": "1981",
+      "laveste_lokalitet": "Døvling",
+      "hoejeste_temp_c": 14.5,
+      "hoejeste_aar": "1953",
+      "hoejeste_lokalitet": "Nordby (Fanø)"
+    }
+  ],
+  "meta": {
+    "title": "Temperaturrekorder i Danmark efter måned - Free Download",
+    "description": "Laveste og højeste målte temperatur i Danmark for hver måned med år og målested. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Temperaturrekorder i Danmark efter måned | ListBase",
+    "seo_description": "Download Temperaturrekorder i Danmark efter måned — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Vejrekstremer_i_Danmark"
+    ]
+  }
+}
