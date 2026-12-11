@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-11T02:16:56.421Z",
-  "total_datasets": 572,
-  "total_records": 249412,
+  "generated": "2026-12-11T02:17:06.138Z",
+  "total_datasets": 573,
+  "total_records": 249473,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -4744,6 +4744,33 @@
         "xlsx": {
           "name": "da-befolkningen-ved-folketaellinger-1769-2026_DA.xlsx",
           "size": 12170
+        }
+      }
+    },
+    {
+      "id": "da-danmarks-dronninger",
+      "name": "Danmarks dronninger (dronninger og dronningegemaler)",
+      "category": "history",
+      "record_count": 61,
+      "columns": [
+        "navn",
+        "periode",
+        "foedt",
+        "foraeldre",
+        "aegtefaelle",
+        "doed"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Danmarks_dronninger",
+      "updated": "2026-12",
+      "size": 21172,
+      "files": {
+        "csv": {
+          "name": "da-danmarks-dronninger_DA.csv",
+          "size": 12223
+        },
+        "xlsx": {
+          "name": "da-danmarks-dronninger_DA.xlsx",
+          "size": 12562
         }
       }
     },

@@ -1,0 +1,544 @@
+{
+  "id": "da-danmarks-dronninger",
+  "name": "Danmarks dronninger (dronninger og dronningegemaler)",
+  "title": "Danmarks dronninger (dronninger og dronningegemaler)",
+  "description": "Danske dronninger fra vikingetiden til i dag med fødsel, forældre, ægtefælle og død, grupperet efter periode/kongehus.",
+  "category": "history",
+  "source": "https://da.wikipedia.org/wiki/Danmarks_dronninger",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_dronninger",
+  "updated": "2026-12",
+  "record_count": 61,
+  "columns": [
+    {
+      "key": "navn",
+      "label": "Navn",
+      "type": "string"
+    },
+    {
+      "key": "periode",
+      "label": "Periode",
+      "type": "string"
+    },
+    {
+      "key": "foedt",
+      "label": "Foedt",
+      "type": "string"
+    },
+    {
+      "key": "foraeldre",
+      "label": "Foraeldre",
+      "type": "string"
+    },
+    {
+      "key": "aegtefaelle",
+      "label": "Aegtefaelle",
+      "type": "string"
+    },
+    {
+      "key": "doed",
+      "label": "Doed",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "navn": "Asfrid Odinkarsdatter",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Levede i 930'erne",
+      "foraeldre": "Odinkar (måske en jysk stormand)",
+      "aegtefaelle": "Gnupa",
+      "doed": "Ukendt"
+    },
+    {
+      "navn": "Thyra Danebod (egentlig: Thorvi) (dåbsnavn: Theophani)",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Levede (overvejende sandsynligt) i 930'erne",
+      "foraeldre": "Kilderne har forskellige bud på, hvem faderen kunne være (en jysk jarl, Harald, og en engelsk konge (identifikationen er noget usikker) er blandt kandidaterne, der er i spil som Thyras far)",
+      "aegtefaelle": "Gorm den Gamle",
+      "doed": "Før eller i år 958 (Iflg. traditionen er hun begravet i gravhøjen i Jelling) (eller gravhøjen kan for et kortere tidsrum have tjent som gravsted for Thyra, da kilder lader antyde, at hun kan være blevet genbegravet op til flere gange)"
+    },
+    {
+      "navn": "Tove af Danmark (egentlig: Tófa) (oprindeligt slavisk navn uoplyst)",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ukendt",
+      "foraeldre": "Fyrst Mistivoj",
+      "aegtefaelle": "Knud Danaást forår-efterår 962 Harald Blåtand 963 -? (til den ene ægtefælles død)",
+      "doed": "Ukendt"
+    },
+    {
+      "navn": "Gunhild",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ukendt",
+      "foraeldre": "Ukendt",
+      "aegtefaelle": "Harald Blåtand",
+      "doed": "Ukendt"
+    },
+    {
+      "navn": "Gyrid (legendarisk?)",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Levede i 980'erne",
+      "foraeldre": "Olav Bjørnsson og Ingeborg Thrandsdatter",
+      "aegtefaelle": "Harald Blåtand",
+      "doed": "Ukendt"
+    },
+    {
+      "navn": "Gunhild af Polen (måske: Świętosława)",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 967",
+      "foraeldre": "\" Burislav af Venden \" (evt. Mieszko 1.)",
+      "aegtefaelle": "Svend Tveskæg Én af Svend Tveskægs hustruer skulle tillige have været gift med Erik Sejrsæl af Sverige (og dermed mor til Oluf Skotkonung)",
+      "doed": "Efter 1015"
+    },
+    {
+      "navn": "Svend Tveskægs 2. hustru (måske: Świętosława)",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Levede ca. 1013",
+      "foraeldre": "Omstridt",
+      "aegtefaelle": "Svend Tveskæg Én af Svend Tveskægs hustruer skulle tillige have været gift med Erik Sejrsæl af Sverige (og dermed mor til Oluf Skotkonung)",
+      "doed": "Ukendt"
+    },
+    {
+      "navn": "Emma af Normandiet",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 988",
+      "foraeldre": "Richard 1., hertug af Normandiet og Gunnora",
+      "aegtefaelle": "Knud den Store",
+      "doed": "6. marts 1052"
+    },
+    {
+      "navn": "Estrid Svendsdatter også kaldet Margrethe",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Før 1005",
+      "foraeldre": "Svend Tveskæg (moderens identitet er omtvistet)",
+      "aegtefaelle": "Ulf jarl",
+      "doed": "Efter 1057. Skulle være begravet i Roskilde eventuelt i domkirken"
+    },
+    {
+      "navn": "Gyda Anundsdatter",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ukendt",
+      "foraeldre": "Anund Jakob og muligvis dronning Gunhild",
+      "aegtefaelle": "Svend Estridsen",
+      "doed": "1049"
+    },
+    {
+      "navn": "Margrete Asbjørnsdatter (sv) også kaldet Estrid",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ukendt",
+      "foraeldre": "jarl Asbjørn (eller Hasbjørn)",
+      "aegtefaelle": "Harald Hen",
+      "doed": "9. maj 108?. Sandsynligvis begravet i Roskilde Domkirke"
+    },
+    {
+      "navn": "Adele af Flandern",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ukendt",
+      "foraeldre": "Robert af Flandern og Gertrud af Sachsen",
+      "aegtefaelle": "Knud den Hellige",
+      "doed": "Ca. 1115"
+    },
+    {
+      "navn": "Ingegerd Haraldsdatter",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "1046",
+      "foraeldre": "Harald Hårderåde og Ellisif af Kijev",
+      "aegtefaelle": "Olaf Hunger",
+      "doed": "sandsynligvis i 1120'erne"
+    },
+    {
+      "navn": "Bodil Thrugotsdatter",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1056",
+      "foraeldre": "Thrugot Ulfsen Fagerskind og Thorgunna Vagnsdatter",
+      "aegtefaelle": "Erik Ejegod",
+      "doed": "1103 på Oliebjerget ved Jerusalem"
+    },
+    {
+      "navn": "Margrete Fredkulla",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ukendt",
+      "foraeldre": "Inge den ældre og Helena",
+      "aegtefaelle": "Niels af Danmark",
+      "doed": "4. november 1129 eller 1130"
+    },
+    {
+      "navn": "Ulvhild Håkonsdatter",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1095",
+      "foraeldre": "Håkon Finnsson",
+      "aegtefaelle": "Niels af Danmark",
+      "doed": "27. juni, nok engang mellem 1143 & 1150"
+    },
+    {
+      "navn": "Rikissa af Polen",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "12. april 1106 (eller 1116)",
+      "foraeldre": "Boleslav 3. af Polen og Salome af Berg",
+      "aegtefaelle": "Magnus Nielsen",
+      "doed": "Efter december 1156"
+    },
+    {
+      "navn": "Ragnild Magnusdatter (no)",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1090",
+      "foraeldre": "Magnus Barfod",
+      "aegtefaelle": "Harald Kesja",
+      "doed": "1135 eller senere"
+    },
+    {
+      "navn": "Malmfrid Mstislavlsdatter",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1105",
+      "foraeldre": "Mstislav 1. af Kijev og Kristina Ingesdatter",
+      "aegtefaelle": "Erik Emune",
+      "doed": "Efter 1137"
+    },
+    {
+      "navn": "Lutgard af Salzwedel",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1100",
+      "foraeldre": "Markgreve Rudolf af Salzwedels og Richardis",
+      "aegtefaelle": "Erik Lam",
+      "doed": "Dræbt 29. januar 1152 i Winzenburg"
+    },
+    {
+      "navn": "Helena af Sverige",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ukendt",
+      "foraeldre": "Sverker Karlsson den ældre",
+      "aegtefaelle": "Knud 5.",
+      "doed": "Død ca. 1155"
+    },
+    {
+      "navn": "Adele af Meissen",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ukendt",
+      "foraeldre": "Konrad den store og Luitgard af Ravenstein",
+      "aegtefaelle": "Svend Grathe",
+      "doed": "23. oktober 1181. Muligvis begravet i Brandenburgs Domkirke"
+    },
+    {
+      "navn": "Dronning Sofie af Minsk eller Novgorod",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1140 i Rusland",
+      "foraeldre": "Volodar Glebovitj (måske) og Rikissa af Polen (oplysningerne om faderen er behæftet med uklarheder, hvorimod moderens identitet ligger fast)",
+      "aegtefaelle": "Valdemar den Store",
+      "doed": "5. maj 1198"
+    },
+    {
+      "navn": "Gertrud af Sachsen og Bayern",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1154",
+      "foraeldre": "Henrik Løve og Klementia af Zähringen",
+      "aegtefaelle": "Knud 6.",
+      "doed": "1. juli 1197"
+    },
+    {
+      "navn": "Dagmar",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1186",
+      "foraeldre": "Premysl Ottokar 1. af Bøhmen og Edel af Meissen",
+      "aegtefaelle": "Valdemar Sejr",
+      "doed": "24. maj 1212 i Ribe"
+    },
+    {
+      "navn": "Berengária af Portugal",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1194 i Portugal",
+      "foraeldre": "Sancho 1. af Portugal og Dulce Berenguer af Barcelona",
+      "aegtefaelle": "Valdemar Sejr",
+      "doed": "27. marts 1221"
+    },
+    {
+      "navn": "Eleonora af Portugal",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "1211 i Portugal",
+      "foraeldre": "Alfons 2. af Portugal og Urraca af Kastilien",
+      "aegtefaelle": "Valdemar den Unge",
+      "doed": "28. august 1231"
+    },
+    {
+      "navn": "Jutta af Sachsen",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1223",
+      "foraeldre": "Albrecht 1. af Sachsen og Agnes af Østrig",
+      "aegtefaelle": "Erik Plovpenning",
+      "doed": "Ca. 1267"
+    },
+    {
+      "navn": "Mechtilde af Holsten",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "1220 eller 1225",
+      "foraeldre": "Adolf 4. af Holsten og Hedvig af Lippe",
+      "aegtefaelle": "Abel af Danmark",
+      "doed": "Ca. 1288"
+    },
+    {
+      "navn": "Margrete Sambiria",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1230",
+      "foraeldre": "Sambor 2. af Pommerellen og Mechtild af Mecklenburg",
+      "aegtefaelle": "Christoffer 1.",
+      "doed": "1282"
+    },
+    {
+      "navn": "Agnes af Brandenburg",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "1257",
+      "foraeldre": "Johan 1. af Brandenburg og Jutta af Sachsen.",
+      "aegtefaelle": "Erik Klipping",
+      "doed": "29. september 1304"
+    },
+    {
+      "navn": "Ingeborg Magnusdatter af Sverige",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Tidligst 1277",
+      "foraeldre": "Magnus Ladelås og Helvig af Holsten",
+      "aegtefaelle": "Erik Menved",
+      "doed": "5. april eller 15. august 1319"
+    },
+    {
+      "navn": "Eufemia af Pommern",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1285",
+      "foraeldre": "Bogislaw 4. af Pommern og Margrete af Rügen",
+      "aegtefaelle": "Christoffer 2.",
+      "doed": "26. juli 1330"
+    },
+    {
+      "navn": "Elisabeth af Holsten-Rendsborg (de)",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ca. 1300",
+      "foraeldre": "Henrik 1. af Holsten og Hedvig af Bronkhorst",
+      "aegtefaelle": "Erik Christoffersen",
+      "doed": "Før 1340"
+    },
+    {
+      "navn": "Helvig af Slesvig",
+      "periode": "Dronninger fra 900-tallet og indtil 1374",
+      "foedt": "Ukendt",
+      "foraeldre": "Erik 2. af Sønderjylland og Adelheid af Holstein",
+      "aegtefaelle": "Valdemar Atterdag",
+      "doed": "Ca. 1374 i Esrum Kloster"
+    },
+    {
+      "navn": "Margrete 1. – regerende dronning som: \"Fuldmægtig Frue og Husbonde og ganske rigens af Danmark formynder\" (1387-1412)",
+      "periode": "Kalmarunionen 1375–1448",
+      "foedt": "Marts 1353 på Søborg Slot",
+      "foraeldre": "Valdemar Atterdag og Helvig af Slesvig",
+      "aegtefaelle": "Håkon 6. af Norge",
+      "doed": "28. oktober 1412 ved Flensborg Fjord"
+    },
+    {
+      "navn": "Philippa af England",
+      "periode": "Kalmarunionen 1375–1448",
+      "foedt": "4. juni 1394 på Peterborough Slot i England",
+      "foraeldre": "Henrik 4. af England og Mary de Bohun",
+      "aegtefaelle": "Erik af Pommern",
+      "doed": "5. januar 1430 på Vadstena i Lidköping"
+    },
+    {
+      "navn": "Dorothea af Brandenburg",
+      "periode": "Kalmarunionen 1375–1448",
+      "foedt": "1430 i Brandenburg, Tyskland",
+      "foraeldre": "Markgreve Johan af Brandenburg og Barbara af Sachsen",
+      "aegtefaelle": "Gift første gang med Christoffer af Bayern d. 12. september 1445 enke 6. januar 1448",
+      "doed": "10. november 1495 i Kalundborg"
+    },
+    {
+      "navn": "Dorothea af Brandenburg",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "1430 i Brandenburg, Tyskland",
+      "foraeldre": "Markgreve Johan af Brandenburg og Barbara af Sachsen",
+      "aegtefaelle": "Gift anden gang med Christian 1. d. 26. oktober 1449",
+      "doed": "10. november 1495 i Kalundborg"
+    },
+    {
+      "navn": "Christine af Sachsen",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "24. december 1461 i Torgau, Tyskland",
+      "foraeldre": "Kurfyrst Ernst af Sachsen og Elisabeth af Bayern",
+      "aegtefaelle": "Hans af Danmark",
+      "doed": "8. december 1521 i Odense"
+    },
+    {
+      "navn": "Elisabeth af Habsburg",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "18. juli 1501 i Bruxelles",
+      "foraeldre": "Filip den Smukke af Kastilien og Johanne af Kastilien",
+      "aegtefaelle": "Christian 2.",
+      "doed": "19. januar 1526 i Gent"
+    },
+    {
+      "navn": "Sophie af Pommern",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "1498 i Stettin",
+      "foraeldre": "Hertug Bugislav X af Pommern og Anna af Polen",
+      "aegtefaelle": "Frederik 1.",
+      "doed": "13. maj 1568 i Kiel"
+    },
+    {
+      "navn": "Dorothea af Sachsen-Lauenburg",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "9. juli 1511 på Lauenburg Slot (de), Lauenburg, Sachsen-Lauenburg",
+      "foraeldre": "Hertug Magnus I af Sachsen-Lauenburg og Katerine af Braunschweig-Wolfenbüttel",
+      "aegtefaelle": "Christian 3.",
+      "doed": "7. oktober 1571"
+    },
+    {
+      "navn": "Sophie af Mecklenburg",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "4. september 1557 i Wismar, Mecklenburg",
+      "foraeldre": "Ulrik 3. af Mecklenburg-Güstrow og Elisabeth af Danmark",
+      "aegtefaelle": "Frederik 2.",
+      "doed": "4. oktober 1631"
+    },
+    {
+      "navn": "Anna Cathrine af Brandenburg",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "26. juni 1575 i Wolmirstedt",
+      "foraeldre": "Joachim Frederik af Brandenburg, og Katharina af Brandenburg-Küstrin",
+      "aegtefaelle": "Christian 4.",
+      "doed": "29. marts 1612 i København"
+    },
+    {
+      "navn": "Sophie Amalie af Braunschweig-Lüneburg",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "24. april 1628 på Schloss Herzberg, Nedersachsen",
+      "foraeldre": "Georg af Braunschweig-Lüneburg og Anne Eleonora af Hessen-Darmstadt",
+      "aegtefaelle": "Frederik 3.",
+      "doed": "20. februar 1685 på Sophie Amalienborg i København"
+    },
+    {
+      "navn": "Charlotte Amalie af Hessen-Kassel",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "27. april 1650 i Kassel, Hessen",
+      "foraeldre": "Vilhelm 6. af Hessen-Kassel og Hedvig Sophie af Brandenburg",
+      "aegtefaelle": "Christian 5.",
+      "doed": "27. marts 1714 i København"
+    },
+    {
+      "navn": "Louise af Mecklenburg-Güstrow",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "28. august 1667 i Güstrow i Mecklenburg",
+      "foraeldre": "Gustav Adolf af Meklenborg-Güstrow og Magdalene Sibylle af Slesvig-Holsten-Gottorp",
+      "aegtefaelle": "Frederik 4.",
+      "doed": "15. marts 1721"
+    },
+    {
+      "navn": "Anna Sophie Reventlow",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "16. april 1693 på Clausholm",
+      "foraeldre": "Conrad Reventlow og Sophie Amalie Hahn",
+      "aegtefaelle": "Frederik 4., først gift til venstre hånd, efter Louise af Mecklenburg-Güstrows død i 1721 gift til højre hånd",
+      "doed": "7. januar 1743 på Clausholm"
+    },
+    {
+      "navn": "Sophie Magdalene af Brandenburg-Kulmbach",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "28. november 1700 på Slottet Schönberg i Schönberg, nu en stadsdel i Lauf an der Pegnitz",
+      "foraeldre": "Christian Henrik af Brandenburg-Kulmbach og Sophie Christiane af Wolfstein",
+      "aegtefaelle": "Christian 6.",
+      "doed": "27. maj 1770 på Christiansborg i København"
+    },
+    {
+      "navn": "Louise af Storbritannien",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "7. december 1724 på Leicester House i England",
+      "foraeldre": "Georg 2. af Storbritannien og Caroline af Ansbach",
+      "aegtefaelle": "Frederik 5.",
+      "doed": "19. december 1751 på Christiansborg i København"
+    },
+    {
+      "navn": "Juliane Marie af Braunschweig-Wolfenbüttel",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "4. september 1729 i Wolfenbüttel, Braunschweig",
+      "foraeldre": "Ferdinand af Braunschweig-Wolfenbüttel og Antoinette Amalie.",
+      "aegtefaelle": "Frederik 5., hans andet ægteskab",
+      "doed": "10. oktober 1796 på Fredensborg Slot"
+    },
+    {
+      "navn": "Caroline Mathilde",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "22. juli 1751 i London",
+      "foraeldre": "Fredrik Ludvig af Wales og Augusta af Sachsen-Gotha",
+      "aegtefaelle": "Christian 7.",
+      "doed": "10. maj 1775 i Celle, Hannover"
+    },
+    {
+      "navn": "Marie Sophie Frederikke af Hessen-Kassel",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "28. oktober 1767 i Hanau",
+      "foraeldre": "Carl af Hessen og Louise af Danmark",
+      "aegtefaelle": "Frederik 6.",
+      "doed": "21. marts 1852"
+    },
+    {
+      "navn": "Caroline Amalie",
+      "periode": "Huset Oldenborg 1448–1863",
+      "foedt": "28. juni 1796 i København",
+      "foraeldre": "Frederik Christian 2. af Slesvig-Holsten-Sønderborg-Augustenborg og Louise Augusta af Danmark",
+      "aegtefaelle": "Christian 8., hans andet ægteskab",
+      "doed": "9. marts 1881 på Amalienborg i København"
+    },
+    {
+      "navn": "Louise af Hessen-Kassel",
+      "periode": "Den Glücksburgske slægt 1863–",
+      "foedt": "7. september 1817 i Kassel",
+      "foraeldre": "Vilhelm af Hessen-Kassel og Charlotte af Danmark",
+      "aegtefaelle": "Christian 9.",
+      "doed": "29. september 1898 på Bernstorff Slot"
+    },
+    {
+      "navn": "Louise af Sverige-Norge",
+      "periode": "Den Glücksburgske slægt 1863–",
+      "foedt": "31. oktober 1851 på Stockholms Slot",
+      "foraeldre": "Karl 15. af Sverige og Louise af Nederlandene",
+      "aegtefaelle": "Frederik 8.",
+      "doed": "20. marts 1926 på Amalienborg i København"
+    },
+    {
+      "navn": "Alexandrine",
+      "periode": "Den Glücksburgske slægt 1863–",
+      "foedt": "24. december 1879, Schwerin, Mecklenburg-Vorpommern",
+      "foraeldre": "Frederik Frans 3. af Mecklenburg-Schwerin og Anastasia Mikhailovna af Rusland",
+      "aegtefaelle": "Christian 10.",
+      "doed": "28. december 1952 i Hellerup"
+    },
+    {
+      "navn": "Ingrid",
+      "periode": "Den Glücksburgske slægt 1863–",
+      "foedt": "28. marts 1910 på Stockholms Slot",
+      "foraeldre": "Gustav 6. Adolf af Sverige og Margareta af Connaught",
+      "aegtefaelle": "Frederik 9.",
+      "doed": "7. november 2000 på Fredensborg Slot"
+    },
+    {
+      "navn": "Margrethe 2. – regerende dronning (1972-2024)",
+      "periode": "Den Glücksburgske slægt 1863–",
+      "foedt": "16. april 1940 på Amalienborg",
+      "foraeldre": "Frederik 9. og Ingrid",
+      "aegtefaelle": "Prins Henrik",
+      "doed": ""
+    },
+    {
+      "navn": "Mary",
+      "periode": "Den Glücksburgske slægt 1863–",
+      "foedt": "5. februar 1972, Hobart, Tasmanien",
+      "foraeldre": "John Dalgleish Donaldson og Henrietta Clark Donaldson",
+      "aegtefaelle": "Frederik 10.",
+      "doed": ""
+    }
+  ],
+  "meta": {
+    "title": "Danmarks dronninger (dronninger og dronningegemaler) - Free Download",
+    "description": "Danske dronninger fra vikingetiden til i dag med fødsel, forældre, ægtefælle og død, grupperet efter periode/kongehus. Contains 61 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danmarks dronninger (dronninger og dronningegemaler) | ListBase",
+    "seo_description": "Download Danmarks dronninger (dronninger og dronningegemaler) — 61 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 61 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Danmarks_dronninger"
+    ]
+  }
+}
