@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-10T02:08:47.740Z",
-  "total_datasets": 570,
-  "total_records": 249365,
+  "generated": "2026-12-11T02:16:48.456Z",
+  "total_datasets": 571,
+  "total_records": 249400,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -14036,6 +14036,31 @@
         "xlsx": {
           "name": "da-vielser-efter-type-aarlig_DA.xlsx",
           "size": 7874
+        }
+      }
+    },
+    {
+      "id": "da-aarets-sportsnavn",
+      "name": "Årets Sportsnavn – vindere og indstillede",
+      "category": "sports",
+      "record_count": 35,
+      "columns": [
+        "aar",
+        "modtager",
+        "sportsgren",
+        "oevrige_indstillede"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Årets_Sportsnavn",
+      "updated": "2026-12",
+      "size": 8276,
+      "files": {
+        "csv": {
+          "name": "da-aarets-sportsnavn_DA.csv",
+          "size": 3430
+        },
+        "xlsx": {
+          "name": "da-aarets-sportsnavn_DA.xlsx",
+          "size": 8563
         }
       }
     },

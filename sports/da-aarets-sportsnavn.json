@@ -1,0 +1,256 @@
+{
+  "id": "da-aarets-sportsnavn",
+  "name": "Årets Sportsnavn – vindere og indstillede",
+  "title": "Årets Sportsnavn – vindere og indstillede",
+  "description": "Vindere af prisen Årets Sportsnavn (Danmarks Idrætsforbund og TV 2) med sportsgren og øvrige indstillede kandidater.",
+  "category": "sports",
+  "source": "https://da.wikipedia.org/wiki/Årets_Sportsnavn",
+  "source_url": "https://da.wikipedia.org/wiki/Årets_Sportsnavn",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "modtager",
+      "label": "Modtager",
+      "type": "string"
+    },
+    {
+      "key": "sportsgren",
+      "label": "Sportsgren",
+      "type": "string"
+    },
+    {
+      "key": "oevrige_indstillede",
+      "label": "Oevrige Indstillede",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 2025,
+      "modtager": "Mathias Gidsel",
+      "sportsgren": "håndbold",
+      "oevrige_indstillede": "Jonas Vingegaard (landevejscykling) Mads Pedersen (landevejscykling)"
+    },
+    {
+      "aar": 2024,
+      "modtager": "Viktor Axelsen",
+      "sportsgren": "badminton",
+      "oevrige_indstillede": "Herrelandsholdet (håndbold) Anne-Marie Rindom (sejlsport)"
+    },
+    {
+      "aar": 2023,
+      "modtager": "Herrelandsholdet",
+      "sportsgren": "håndbold",
+      "oevrige_indstillede": "Jonas Vingegaard (cykelsport) Viktor Axelsen (badminton)"
+    },
+    {
+      "aar": 2022,
+      "modtager": "Jonas Vingegaard",
+      "sportsgren": "cykelsport",
+      "oevrige_indstillede": "Viktor Axelsen (badminton) Cathrine Laudrup-Dufour, Carina Cassøe Krüth, Daniel Bachmann Andersen og Nanna Skodborg Merrald (dressurlandsholdet, hestesport)"
+    },
+    {
+      "aar": 2021,
+      "modtager": "Viktor Axelsen",
+      "sportsgren": "badminton",
+      "oevrige_indstillede": "Anne-Marie Rindom (sejlsport) Lasse Norman Hansen & Michael Mørkøv (cykelsport)"
+    },
+    {
+      "aar": 2020,
+      "modtager": "Lasse Norman Hansen, Julius Johansen, Frederik Rodenberg og Rasmus Lund Pedersen",
+      "sportsgren": "banelandsholdet, cykelsport",
+      "oevrige_indstillede": "Viktor Axelsen (badminton) Pernille Harder (fodbold)"
+    },
+    {
+      "aar": 2019,
+      "modtager": "Mads Pedersen",
+      "sportsgren": "cykelsport",
+      "oevrige_indstillede": "Herrehåndboldlandsholdet Anne-Marie Rindom (sejlsport, Laser Radial)"
+    },
+    {
+      "aar": 2018,
+      "modtager": "Caroline Wozniacki",
+      "sportsgren": "tennis",
+      "oevrige_indstillede": "Michael Valgren (cykelsport) Pernille Harder (fodbold)"
+    },
+    {
+      "aar": 2017,
+      "modtager": "Viktor Axelsen",
+      "sportsgren": "badminton",
+      "oevrige_indstillede": "Caroline Wozniacki (tennis) Katja Salskov-Iversen & Jena Mai Hansen (sejlsport, 49er FX)"
+    },
+    {
+      "aar": 2016,
+      "modtager": "Pernille Blume",
+      "sportsgren": "svømning",
+      "oevrige_indstillede": "Sara Slott Petersen (atletik, løb) Herrehåndboldlandsholdet"
+    },
+    {
+      "aar": 2015,
+      "modtager": "René Holten Poulsen",
+      "sportsgren": "kajak",
+      "oevrige_indstillede": "Jeanette Ottesen (svømning) Maja Alm (orienteringsløb) Anne-Marie Rindom (sejlsport, Laser Radial)"
+    },
+    {
+      "aar": 2014,
+      "modtager": "Camilla Pedersen",
+      "sportsgren": "triatlon",
+      "oevrige_indstillede": "Rikke Møller Pedersen, (svømning) Letvægtsfireren (Guldfireren), (roning)"
+    },
+    {
+      "aar": 2013,
+      "modtager": "Maja Jager",
+      "sportsgren": "bueskydning",
+      "oevrige_indstillede": "Tom Kristensen (motorsport) Jesper Hansen (skeetskydning)"
+    },
+    {
+      "aar": 2012,
+      "modtager": "Lasse Norman Hansen",
+      "sportsgren": "cykelsport",
+      "oevrige_indstillede": "Mads Reinholdt Rasmussen og Rasmus Quist Hansen (roning) Herrehåndboldlandsholdet"
+    },
+    {
+      "aar": 2011,
+      "modtager": "Jeanette Ottesen",
+      "sportsgren": "svømning",
+      "oevrige_indstillede": "Caroline Wozniacki (tennis) Herrehåndboldlandsholdet"
+    },
+    {
+      "aar": 2010,
+      "modtager": "Caroline Wozniacki",
+      "sportsgren": "tennis",
+      "oevrige_indstillede": "Lotte Friis (svømning) Matti Breschel (landevejscykling)"
+    },
+    {
+      "aar": 2009,
+      "modtager": "Lotte Friis",
+      "sportsgren": "svømning",
+      "oevrige_indstillede": "Caroline Wozniacki (tennis) Michael Maze (bordtennis)"
+    },
+    {
+      "aar": 2008,
+      "modtager": "Herrehåndboldlandsholdet",
+      "sportsgren": "",
+      "oevrige_indstillede": "Letvægtsfireren i roning Jonas Warrer og Martin Kirketerp (sejlsport, 49er)"
+    },
+    {
+      "aar": 2007,
+      "modtager": "Mads Reinholdt Rasmussen og Rasmus Quist Hansen",
+      "sportsgren": "roning",
+      "oevrige_indstillede": "Herrehåndboldlandsholdet Nicki Pedersen (speedway)"
+    },
+    {
+      "aar": 2006,
+      "modtager": "Mikkel Kessler",
+      "sportsgren": "boksning",
+      "oevrige_indstillede": "Michael Rasmussen (landevejscykling) Kristina Juel og Peter Stokkebroe (sportsdans)"
+    },
+    {
+      "aar": 2005,
+      "modtager": "Tom Kristensen",
+      "sportsgren": "motorsport",
+      "oevrige_indstillede": "Michael Maze (bordtennis) Joachim B. Olsen (atletik, kuglestød)"
+    },
+    {
+      "aar": 2004,
+      "modtager": "Eskild Ebbesen, Thomas Ebert, Thor Kristensen og Stephan Mølvig",
+      "sportsgren": "guldfireren, roning",
+      "oevrige_indstillede": "Kvindehåndboldlandsholdet Tom Kristensen (motorsport"
+    },
+    {
+      "aar": 2003,
+      "modtager": "Nicki Pedersen",
+      "sportsgren": "speedway",
+      "oevrige_indstillede": "Letvægtsfireren i roning Jonas Rasmussen og Lars Paaske (badminton)"
+    },
+    {
+      "aar": 2002,
+      "modtager": "Tom Kristensen",
+      "sportsgren": "motorsport",
+      "oevrige_indstillede": "Kvindehåndboldlandsholdet Wilson Kipketer (atletik, løb)"
+    },
+    {
+      "aar": 2001,
+      "modtager": "Thomas Bjørn",
+      "sportsgren": "golf",
+      "oevrige_indstillede": ""
+    },
+    {
+      "aar": 2000,
+      "modtager": "Kvindehåndboldlandsholdet",
+      "sportsgren": "",
+      "oevrige_indstillede": ""
+    },
+    {
+      "aar": 1999,
+      "modtager": "Camilla Martin",
+      "sportsgren": "badminton",
+      "oevrige_indstillede": ""
+    },
+    {
+      "aar": 1998,
+      "modtager": "Eskild Ebbesen, Thomas Ebert, Victor Feddersen og Thomas Poulsen",
+      "sportsgren": "letvægtsfireren, roning",
+      "oevrige_indstillede": ""
+    },
+    {
+      "aar": 1997,
+      "modtager": "Wilson Kipketer",
+      "sportsgren": "atletik, løb",
+      "oevrige_indstillede": ""
+    },
+    {
+      "aar": 1996,
+      "modtager": "Bjarne Riis",
+      "sportsgren": "cykelløb",
+      "oevrige_indstillede": ""
+    },
+    {
+      "aar": 1995,
+      "modtager": "Mette Jacobsen",
+      "sportsgren": "svømning",
+      "oevrige_indstillede": ""
+    },
+    {
+      "aar": 1994,
+      "modtager": "Kvindehåndboldlandsholdet",
+      "sportsgren": "",
+      "oevrige_indstillede": ""
+    },
+    {
+      "aar": 1993,
+      "modtager": "Kvindehåndboldlandsholdet",
+      "sportsgren": "",
+      "oevrige_indstillede": ""
+    },
+    {
+      "aar": 1992,
+      "modtager": "Jesper Bank, Jesper Seier og Steen Secher",
+      "sportsgren": "sejlsport, soling",
+      "oevrige_indstillede": "Herrelandsholdet i fodbold (Europamestre)"
+    },
+    {
+      "aar": 1991,
+      "modtager": "Mette Jacobsen",
+      "sportsgren": "svømning",
+      "oevrige_indstillede": ""
+    }
+  ],
+  "meta": {
+    "title": "Årets Sportsnavn – vindere og indstillede - Free Download",
+    "description": "Vindere af prisen Årets Sportsnavn (Danmarks Idrætsforbund og TV 2) med sportsgren og øvrige indstillede kandidater. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Årets Sportsnavn – vindere og indstillede | ListBase",
+    "seo_description": "Download Årets Sportsnavn – vindere og indstillede — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Årets_Sportsnavn"
+    ]
+  }
+}
