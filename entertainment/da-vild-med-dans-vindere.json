@@ -1,0 +1,212 @@
+{
+  "id": "da-vild-med-dans-vindere",
+  "name": "Vild med dans – vindere og finalister pr. sæson",
+  "title": "Vild med dans – vindere og finalister pr. sæson",
+  "description": "Vindere, andenpladser og tredjepladser (kendt & professionel danser) i TV 2-programmet Vild med dans for hver sæson siden 2005.",
+  "category": "entertainment",
+  "source": "https://da.wikipedia.org/wiki/Vild_med_dans",
+  "source_url": "https://da.wikipedia.org/wiki/Vild_med_dans",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "saeson",
+      "label": "Saeson",
+      "type": "string"
+    },
+    {
+      "key": "sendt",
+      "label": "Sendt",
+      "type": "string"
+    },
+    {
+      "key": "vindere",
+      "label": "Vindere",
+      "type": "string"
+    },
+    {
+      "key": "andenplads",
+      "label": "Andenplads",
+      "type": "string"
+    },
+    {
+      "key": "tredjeplads",
+      "label": "Tredjeplads",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "saeson": "Sæson 1",
+      "sendt": "Foråret 2005",
+      "vindere": "Mia Lyhne & Thomas Evers Poulsen",
+      "andenplads": "Erik Peitersen & Marianne Eihilt",
+      "tredjeplads": "Klaus Bondam & Soffie Dalsgaard"
+    },
+    {
+      "saeson": "Sæson 2",
+      "sendt": "Efteråret 2005",
+      "vindere": "David Owe & Vickie Jo Ringgaard",
+      "andenplads": "Eskild Ebbesen & Marianne Eihilt",
+      "tredjeplads": "Sisse Fisker & Steen Lund"
+    },
+    {
+      "saeson": "Sæson 3",
+      "sendt": "2006",
+      "vindere": "Christina Roslyng & Steen Lund",
+      "andenplads": "Simon Mathew & Viktoria Franova",
+      "tredjeplads": "Nikolaj Christensen & Soffie Dalsgaard"
+    },
+    {
+      "saeson": "Sæson 4",
+      "sendt": "2007",
+      "vindere": "Robert Hansen & Marianne Eihilt",
+      "andenplads": "Vicki Berlin & Steen Lund",
+      "tredjeplads": "Rikke Hørlykke & Mads Vad"
+    },
+    {
+      "saeson": "Julegalla",
+      "sendt": "December 2007",
+      "vindere": "Simon Mathew & Viktoria Franova",
+      "andenplads": "David Owe & Vickie Jo Ringgaard",
+      "tredjeplads": "Robert Hansen & Marianne Eihilt"
+    },
+    {
+      "saeson": "Sæson 5",
+      "sendt": "2008",
+      "vindere": "Joachim B. Olsen & Marianne Eihilt",
+      "andenplads": "Tina Lund & Tobias Karlsson",
+      "tredjeplads": "Anne-Grethe Bjarup Riis & Michael Olesen"
+    },
+    {
+      "saeson": "Sæson 6",
+      "sendt": "2009",
+      "vindere": "Casper Elgaard & Vickie Jo Ringgaard",
+      "andenplads": "Malena Belafonte & Silas Holst",
+      "tredjeplads": "Pernille Højmark & Thomas Evers Poulsen"
+    },
+    {
+      "saeson": "Sæson 7",
+      "sendt": "2010",
+      "vindere": "Cecilie Hother & Mads Vad",
+      "andenplads": "Laura Drasbæk & Silas Holst",
+      "tredjeplads": "Christina Hembo & Thomas Evers Poulsen"
+    },
+    {
+      "saeson": "Sæson 8",
+      "sendt": "2011",
+      "vindere": "Sophie Fjellvang-Sølling & Silas Holst",
+      "andenplads": "Patrick Nielsen & Claudia Rex",
+      "tredjeplads": "Tommy Kenter & Marianne Eihilt"
+    },
+    {
+      "saeson": "Sæson 9",
+      "sendt": "2012",
+      "vindere": "Joakim Ingversen & Claudia Rex",
+      "andenplads": "Louise Mieritz & Silas Holst",
+      "tredjeplads": "Louise Spellerberg & Mads Vad"
+    },
+    {
+      "saeson": "Sæson 10",
+      "sendt": "2013",
+      "vindere": "Mie Skov & Mads Vad",
+      "andenplads": "Uffe Holm & Karina Frimodt",
+      "tredjeplads": "Allan Simonsen & Sofie Kruuse"
+    },
+    {
+      "saeson": "Sæson 11",
+      "sendt": "2014",
+      "vindere": "Sara Maria Franch-Mærkedahl & Silas Holst",
+      "andenplads": "Johannes Nymark & Claudia Rex",
+      "tredjeplads": "Astrid Krag & Thomas Evers Poulsen"
+    },
+    {
+      "saeson": "Sæson 12",
+      "sendt": "2015",
+      "vindere": "Ena Spottag & Thomas Evers Poulsen",
+      "andenplads": "Stephania Potalivo & Morten Kjeldgaard",
+      "tredjeplads": "John «Faxe» Jensen & Karina Frimodt"
+    },
+    {
+      "saeson": "Sæson 13",
+      "sendt": "2016",
+      "vindere": "Sarah Mahfoud & Morten Kjeldgaard",
+      "andenplads": "Mille Dinesen & Mads Vad",
+      "tredjeplads": "Laura Bach & Michael Olesen"
+    },
+    {
+      "saeson": "Sæson 14",
+      "sendt": "2017",
+      "vindere": "Sofie Lassen-Kahlke & Michael Olesen",
+      "andenplads": "Iben Hjejle & Morten Kjeldgaard",
+      "tredjeplads": "Daniel Svensson & Karina Frimodt"
+    },
+    {
+      "saeson": "Sæson 15",
+      "sendt": "2018",
+      "vindere": "Simon Stenspil & Asta Björk Ívarsdóttir",
+      "andenplads": "Molly Egelind & Mads Vad",
+      "tredjeplads": "Esben Dalgaard Andersen & Mille Funk"
+    },
+    {
+      "saeson": "Sæson 16",
+      "sendt": "2019",
+      "vindere": "Jakob Fauerby & Silas Holst",
+      "andenplads": "Coco O. & Morten Kjeldgaard",
+      "tredjeplads": "Christopher Læssø & Karina Frimodt"
+    },
+    {
+      "saeson": "Sæson 17",
+      "sendt": "2020",
+      "vindere": "Merete Mærkedahl & Thomas Evers Poulsen",
+      "andenplads": "Albert Rosin Harson & Jenna Bagge",
+      "tredjeplads": "Nukâka Coster-Waldau & Silas Holst"
+    },
+    {
+      "saeson": "Sæson 18",
+      "sendt": "2021",
+      "vindere": "Jimilian & Asta Björk Ívarsdóttir",
+      "andenplads": "Lise Rønne & Silas Holst",
+      "tredjeplads": "Pernille Blume & Morten Kjeldgaard"
+    },
+    {
+      "saeson": "Sæson 19",
+      "sendt": "2022",
+      "vindere": "Caspar Phillipson & Malene Østergaard",
+      "andenplads": "Daniel Wagner Jørgensen & Asta Björk Ívarsdóttir",
+      "tredjeplads": "Natasha Brock & Thomas Evers Poulsen"
+    },
+    {
+      "saeson": "Sæson 20",
+      "sendt": "2023",
+      "vindere": "Kasper Fisker & Karina Frimodt",
+      "andenplads": "Fredrik Trudslev & Jenna Bagge",
+      "tredjeplads": "Mette Sommer & Morten Kjeldgaard"
+    },
+    {
+      "saeson": "Sæson 21",
+      "sendt": "2024",
+      "vindere": "Anna Munch & Eugen Miu",
+      "andenplads": "Morten Hemmingsen & Malene Østergaard",
+      "tredjeplads": "Rasmus Staghøj & Asta Björk Ivarsdottir"
+    },
+    {
+      "saeson": "Sæson 22",
+      "sendt": "2025",
+      "vindere": "Jasmin Lind & Michael Olesen",
+      "andenplads": "Camilla Ottesen & Thomas Evers Poulsen",
+      "tredjeplads": "Alfred Midé Erichsen & Camilla Dalsgaard"
+    }
+  ],
+  "meta": {
+    "title": "Vild med dans – vindere og finalister pr. sæson - Free Download",
+    "description": "Vindere, andenpladser og tredjepladser (kendt & professionel danser) i TV 2-programmet Vild med dans for hver sæson siden 2005. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vild med dans – vindere og finalister pr. sæson | ListBase",
+    "seo_description": "Download Vild med dans – vindere og finalister pr. sæson — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Vild_med_dans"
+    ]
+  }
+}
