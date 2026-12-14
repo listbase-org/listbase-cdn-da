@@ -1,0 +1,335 @@
+{
+  "id": "da-aegproduktion-efter-produktionsform",
+  "name": "Ægproduktion i Danmark efter produktionsform",
+  "title": "Ægproduktion i Danmark efter produktionsform",
+  "description": "Årlig dansk produktion af konsumæg fordelt på bur-, skrabe-, frilands- og økologiske æg samt rugeæg, produktionsværdi og gennemsnitlig salgspris ab producent (Danmarks Statistik, ANI8).",
+  "category": "agriculture",
+  "source": "https://www.statistikbanken.dk/ANI8",
+  "source_url": "https://www.statistikbanken.dk/ANI8",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "buraeg_mio_kg",
+      "label": "Buraeg Mio Kg",
+      "type": "number"
+    },
+    {
+      "key": "frilandsaeg_mio_kg",
+      "label": "Frilandsaeg Mio Kg",
+      "type": "number"
+    },
+    {
+      "key": "skrabeaeg_mio_kg",
+      "label": "Skrabeaeg Mio Kg",
+      "type": "number"
+    },
+    {
+      "key": "oekologiske_aeg_mio_kg",
+      "label": "Oekologiske Aeg Mio Kg",
+      "type": "number"
+    },
+    {
+      "key": "konsumaeg_i_alt_mio_kg",
+      "label": "Konsumaeg I Alt Mio Kg",
+      "type": "number"
+    },
+    {
+      "key": "konsumaegsvaerdi_mio_kr",
+      "label": "Konsumaegsvaerdi Mio Kr",
+      "type": "number"
+    },
+    {
+      "key": "salgspris_konsumaeg_oere_pr_kg",
+      "label": "Salgspris Konsumaeg Oere Pr Kg",
+      "type": "number"
+    },
+    {
+      "key": "rugeaeg_mio_kg",
+      "label": "Rugeaeg Mio Kg",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 1997,
+      "buraeg_mio_kg": 40,
+      "frilandsaeg_mio_kg": 5,
+      "skrabeaeg_mio_kg": 10,
+      "oekologiske_aeg_mio_kg": 4,
+      "konsumaeg_i_alt_mio_kg": 75,
+      "konsumaegsvaerdi_mio_kr": 613,
+      "salgspris_konsumaeg_oere_pr_kg": 816,
+      "rugeaeg_mio_kg": 10
+    },
+    {
+      "aar": 1998,
+      "buraeg_mio_kg": 39,
+      "frilandsaeg_mio_kg": 5,
+      "skrabeaeg_mio_kg": 8,
+      "oekologiske_aeg_mio_kg": 6,
+      "konsumaeg_i_alt_mio_kg": 74,
+      "konsumaegsvaerdi_mio_kr": 601,
+      "salgspris_konsumaeg_oere_pr_kg": 817,
+      "rugeaeg_mio_kg": 10
+    },
+    {
+      "aar": 1999,
+      "buraeg_mio_kg": 32,
+      "frilandsaeg_mio_kg": 4,
+      "skrabeaeg_mio_kg": 8,
+      "oekologiske_aeg_mio_kg": 6,
+      "konsumaeg_i_alt_mio_kg": 67,
+      "konsumaegsvaerdi_mio_kr": 524,
+      "salgspris_konsumaeg_oere_pr_kg": 784,
+      "rugeaeg_mio_kg": 11
+    },
+    {
+      "aar": 2000,
+      "buraeg_mio_kg": 29,
+      "frilandsaeg_mio_kg": 4,
+      "skrabeaeg_mio_kg": 8,
+      "oekologiske_aeg_mio_kg": 6,
+      "konsumaeg_i_alt_mio_kg": 63,
+      "konsumaegsvaerdi_mio_kr": 534,
+      "salgspris_konsumaeg_oere_pr_kg": 849,
+      "rugeaeg_mio_kg": 11
+    },
+    {
+      "aar": 2001,
+      "buraeg_mio_kg": 33,
+      "frilandsaeg_mio_kg": 5,
+      "skrabeaeg_mio_kg": 9,
+      "oekologiske_aeg_mio_kg": 7,
+      "konsumaeg_i_alt_mio_kg": 69,
+      "konsumaegsvaerdi_mio_kr": 621,
+      "salgspris_konsumaeg_oere_pr_kg": 900,
+      "rugeaeg_mio_kg": 12
+    },
+    {
+      "aar": 2002,
+      "buraeg_mio_kg": 32,
+      "frilandsaeg_mio_kg": 5,
+      "skrabeaeg_mio_kg": 10,
+      "oekologiske_aeg_mio_kg": 7,
+      "konsumaeg_i_alt_mio_kg": 70,
+      "konsumaegsvaerdi_mio_kr": 611,
+      "salgspris_konsumaeg_oere_pr_kg": 873,
+      "rugeaeg_mio_kg": 12
+    },
+    {
+      "aar": 2003,
+      "buraeg_mio_kg": 30,
+      "frilandsaeg_mio_kg": 5,
+      "skrabeaeg_mio_kg": 11,
+      "oekologiske_aeg_mio_kg": 8,
+      "konsumaeg_i_alt_mio_kg": 69,
+      "konsumaegsvaerdi_mio_kr": 639,
+      "salgspris_konsumaeg_oere_pr_kg": 925,
+      "rugeaeg_mio_kg": 12
+    },
+    {
+      "aar": 2004,
+      "buraeg_mio_kg": 32,
+      "frilandsaeg_mio_kg": 4,
+      "skrabeaeg_mio_kg": 13,
+      "oekologiske_aeg_mio_kg": 7,
+      "konsumaeg_i_alt_mio_kg": 72,
+      "konsumaegsvaerdi_mio_kr": 613,
+      "salgspris_konsumaeg_oere_pr_kg": 853,
+      "rugeaeg_mio_kg": 11
+    },
+    {
+      "aar": 2005,
+      "buraeg_mio_kg": 28,
+      "frilandsaeg_mio_kg": 4,
+      "skrabeaeg_mio_kg": 13,
+      "oekologiske_aeg_mio_kg": 7,
+      "konsumaeg_i_alt_mio_kg": 69,
+      "konsumaegsvaerdi_mio_kr": 573,
+      "salgspris_konsumaeg_oere_pr_kg": 829,
+      "rugeaeg_mio_kg": 11
+    },
+    {
+      "aar": 2006,
+      "buraeg_mio_kg": 29,
+      "frilandsaeg_mio_kg": 3,
+      "skrabeaeg_mio_kg": 12,
+      "oekologiske_aeg_mio_kg": 7,
+      "konsumaeg_i_alt_mio_kg": 67,
+      "konsumaegsvaerdi_mio_kr": 584,
+      "salgspris_konsumaeg_oere_pr_kg": 870,
+      "rugeaeg_mio_kg": 10
+    },
+    {
+      "aar": 2007,
+      "buraeg_mio_kg": 30,
+      "frilandsaeg_mio_kg": 3,
+      "skrabeaeg_mio_kg": 10,
+      "oekologiske_aeg_mio_kg": 8,
+      "konsumaeg_i_alt_mio_kg": 67,
+      "konsumaegsvaerdi_mio_kr": 653,
+      "salgspris_konsumaeg_oere_pr_kg": 979,
+      "rugeaeg_mio_kg": 12
+    },
+    {
+      "aar": 2008,
+      "buraeg_mio_kg": 31,
+      "frilandsaeg_mio_kg": 3,
+      "skrabeaeg_mio_kg": 10,
+      "oekologiske_aeg_mio_kg": 8,
+      "konsumaeg_i_alt_mio_kg": 68,
+      "konsumaegsvaerdi_mio_kr": 737,
+      "salgspris_konsumaeg_oere_pr_kg": 1082,
+      "rugeaeg_mio_kg": 13
+    },
+    {
+      "aar": 2009,
+      "buraeg_mio_kg": 32,
+      "frilandsaeg_mio_kg": 4,
+      "skrabeaeg_mio_kg": 10,
+      "oekologiske_aeg_mio_kg": 8,
+      "konsumaeg_i_alt_mio_kg": 61,
+      "konsumaegsvaerdi_mio_kr": 590,
+      "salgspris_konsumaeg_oere_pr_kg": 964,
+      "rugeaeg_mio_kg": 13
+    },
+    {
+      "aar": 2010,
+      "buraeg_mio_kg": 34,
+      "frilandsaeg_mio_kg": 4,
+      "skrabeaeg_mio_kg": 9,
+      "oekologiske_aeg_mio_kg": 8,
+      "konsumaeg_i_alt_mio_kg": 63,
+      "konsumaegsvaerdi_mio_kr": 608,
+      "salgspris_konsumaeg_oere_pr_kg": 963,
+      "rugeaeg_mio_kg": 13
+    },
+    {
+      "aar": 2011,
+      "buraeg_mio_kg": 35,
+      "frilandsaeg_mio_kg": 4,
+      "skrabeaeg_mio_kg": 10,
+      "oekologiske_aeg_mio_kg": 9,
+      "konsumaeg_i_alt_mio_kg": 66,
+      "konsumaegsvaerdi_mio_kr": 633,
+      "salgspris_konsumaeg_oere_pr_kg": 960,
+      "rugeaeg_mio_kg": 13
+    },
+    {
+      "aar": 2012,
+      "buraeg_mio_kg": 33,
+      "frilandsaeg_mio_kg": 4,
+      "skrabeaeg_mio_kg": 11,
+      "oekologiske_aeg_mio_kg": 11,
+      "konsumaeg_i_alt_mio_kg": 67,
+      "konsumaegsvaerdi_mio_kr": 724,
+      "salgspris_konsumaeg_oere_pr_kg": 1081,
+      "rugeaeg_mio_kg": 13
+    },
+    {
+      "aar": 2013,
+      "buraeg_mio_kg": 34,
+      "frilandsaeg_mio_kg": 3,
+      "skrabeaeg_mio_kg": 13,
+      "oekologiske_aeg_mio_kg": 11,
+      "konsumaeg_i_alt_mio_kg": 69,
+      "konsumaegsvaerdi_mio_kr": 736,
+      "salgspris_konsumaeg_oere_pr_kg": 1067,
+      "rugeaeg_mio_kg": 13
+    },
+    {
+      "aar": 2014,
+      "buraeg_mio_kg": 33,
+      "frilandsaeg_mio_kg": 3,
+      "skrabeaeg_mio_kg": 13,
+      "oekologiske_aeg_mio_kg": 12,
+      "konsumaeg_i_alt_mio_kg": 69,
+      "konsumaegsvaerdi_mio_kr": 722,
+      "salgspris_konsumaeg_oere_pr_kg": 1047,
+      "rugeaeg_mio_kg": 13
+    },
+    {
+      "aar": 2015,
+      "buraeg_mio_kg": 31,
+      "frilandsaeg_mio_kg": 4,
+      "skrabeaeg_mio_kg": 13,
+      "oekologiske_aeg_mio_kg": 15,
+      "konsumaeg_i_alt_mio_kg": 70,
+      "konsumaegsvaerdi_mio_kr": 768,
+      "salgspris_konsumaeg_oere_pr_kg": 1094,
+      "rugeaeg_mio_kg": 14
+    },
+    {
+      "aar": 2016,
+      "buraeg_mio_kg": 27,
+      "frilandsaeg_mio_kg": 4,
+      "skrabeaeg_mio_kg": 18,
+      "oekologiske_aeg_mio_kg": 17,
+      "konsumaeg_i_alt_mio_kg": 74,
+      "konsumaegsvaerdi_mio_kr": 806,
+      "salgspris_konsumaeg_oere_pr_kg": 1095,
+      "rugeaeg_mio_kg": 13
+    },
+    {
+      "aar": 2017,
+      "buraeg_mio_kg": 20,
+      "frilandsaeg_mio_kg": 5,
+      "skrabeaeg_mio_kg": 24,
+      "oekologiske_aeg_mio_kg": 19,
+      "konsumaeg_i_alt_mio_kg": 76,
+      "konsumaegsvaerdi_mio_kr": 852,
+      "salgspris_konsumaeg_oere_pr_kg": 1124,
+      "rugeaeg_mio_kg": 12
+    },
+    {
+      "aar": 2023,
+      "buraeg_mio_kg": 8,
+      "frilandsaeg_mio_kg": 6,
+      "skrabeaeg_mio_kg": 36,
+      "oekologiske_aeg_mio_kg": 22,
+      "konsumaeg_i_alt_mio_kg": 84,
+      "konsumaegsvaerdi_mio_kr": 1113,
+      "salgspris_konsumaeg_oere_pr_kg": 1333,
+      "rugeaeg_mio_kg": 11
+    },
+    {
+      "aar": 2024,
+      "buraeg_mio_kg": 8,
+      "frilandsaeg_mio_kg": 6,
+      "skrabeaeg_mio_kg": 40,
+      "oekologiske_aeg_mio_kg": 23,
+      "konsumaeg_i_alt_mio_kg": 89,
+      "konsumaegsvaerdi_mio_kr": 1217,
+      "salgspris_konsumaeg_oere_pr_kg": 1374,
+      "rugeaeg_mio_kg": 11
+    },
+    {
+      "aar": 2025,
+      "buraeg_mio_kg": 8,
+      "frilandsaeg_mio_kg": 7,
+      "skrabeaeg_mio_kg": 43,
+      "oekologiske_aeg_mio_kg": 23,
+      "konsumaeg_i_alt_mio_kg": 92,
+      "konsumaegsvaerdi_mio_kr": 1304,
+      "salgspris_konsumaeg_oere_pr_kg": 1413,
+      "rugeaeg_mio_kg": 12
+    }
+  ],
+  "meta": {
+    "title": "Ægproduktion i Danmark efter produktionsform - Free Download",
+    "description": "Årlig dansk produktion af konsumæg fordelt på bur-, skrabe-, frilands- og økologiske æg samt rugeæg, produktionsværdi og gennemsnitlig salgspris ab producent (Danmarks Statistik, ANI8). Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ægproduktion i Danmark efter produktionsform | ListBase",
+    "seo_description": "Download Ægproduktion i Danmark efter produktionsform — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/ANI8"
+    ]
+  }
+}

@@ -1,12 +1,12 @@
 {
   "lang": "da",
-  "generated": "2026-12-11T02:17:06.138Z",
-  "total_datasets": 573,
-  "total_records": 249473,
+  "generated": "2026-12-14T02:15:35.950Z",
+  "total_datasets": 574,
+  "total_records": 249497,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -102,6 +102,36 @@
     }
   ],
   "datasets": [
+    {
+      "id": "da-aegproduktion-efter-produktionsform",
+      "name": "Ægproduktion i Danmark efter produktionsform",
+      "category": "agriculture",
+      "record_count": 24,
+      "columns": [
+        "aar",
+        "buraeg_mio_kg",
+        "frilandsaeg_mio_kg",
+        "skrabeaeg_mio_kg",
+        "oekologiske_aeg_mio_kg",
+        "konsumaeg_i_alt_mio_kg",
+        "konsumaegsvaerdi_mio_kr",
+        "salgspris_konsumaeg_oere_pr_kg",
+        "rugeaeg_mio_kg"
+      ],
+      "source": "https://www.statistikbanken.dk/ANI8",
+      "updated": "2026-12",
+      "size": 9588,
+      "files": {
+        "csv": {
+          "name": "da-aegproduktion-efter-produktionsform_DA.csv",
+          "size": 1332
+        },
+        "xlsx": {
+          "name": "da-aegproduktion-efter-produktionsform_DA.xlsx",
+          "size": 7870
+        }
+      }
+    },
     {
       "id": "da-animalske-landbrugsprodukter",
       "name": "Værdi og indeks for animalske landbrugsprodukter",
