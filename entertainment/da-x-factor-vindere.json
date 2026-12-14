@@ -1,0 +1,280 @@
+{
+  "id": "da-x-factor-vindere",
+  "name": "X Factor (Danmark) – vindere, dommere og værter pr. sæson",
+  "title": "X Factor (Danmark) – vindere, dommere og værter pr. sæson",
+  "description": "Oversigt over alle sæsoner af det danske X Factor med kanal, premiere- og finaledato, vært, dommerpanel samt vinder, andenplads og tredjeplads.",
+  "category": "entertainment",
+  "source": "https://da.wikipedia.org/wiki/X_Factor_(Danmark)",
+  "source_url": "https://da.wikipedia.org/wiki/X_Factor_(Danmark)",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "saeson",
+      "label": "Saeson",
+      "type": "number"
+    },
+    {
+      "key": "kanal",
+      "label": "Kanal",
+      "type": "string"
+    },
+    {
+      "key": "premiere",
+      "label": "Premiere",
+      "type": "string"
+    },
+    {
+      "key": "finale",
+      "label": "Finale",
+      "type": "string"
+    },
+    {
+      "key": "vaert",
+      "label": "Vaert",
+      "type": "string"
+    },
+    {
+      "key": "dommere",
+      "label": "Dommere",
+      "type": "string"
+    },
+    {
+      "key": "vinder",
+      "label": "Vinder",
+      "type": "string"
+    },
+    {
+      "key": "andenplads",
+      "label": "Andenplads",
+      "type": "string"
+    },
+    {
+      "key": "tredjeplads",
+      "label": "Tredjeplads",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "saeson": 1,
+      "kanal": "DR1",
+      "premiere": "4. januar 2008",
+      "finale": "28. marts 2008",
+      "vaert": "Lise Rønne",
+      "dommere": "Remee Jackman, Lina Rafn, Thomas Blachman",
+      "vinder": "Martin Hedegaard (Saveus)",
+      "andenplads": "Laura Arensbak",
+      "tredjeplads": "Heidi Herløw"
+    },
+    {
+      "saeson": 2,
+      "kanal": "DR1",
+      "premiere": "2. januar 2009",
+      "finale": "27. marts 2009",
+      "vaert": "Lise Rønne",
+      "dommere": "Remee Jackman, Lina Rafn, Thomas Blachman",
+      "vinder": "Linda Andrews",
+      "andenplads": "Alien Beat Club",
+      "tredjeplads": "Mohamed Ali"
+    },
+    {
+      "saeson": 3,
+      "kanal": "DR1",
+      "premiere": "1. januar 2010",
+      "finale": "27. marts 2010",
+      "vaert": "Signe Muusmann",
+      "dommere": "Remee Jackman, Pernille Rosendahl, Carsten \"Soulshock\" Schack",
+      "vinder": "Thomas Ring",
+      "andenplads": "Tine Midtgaard",
+      "tredjeplads": "Jesper Nohrstedt"
+    },
+    {
+      "saeson": 4,
+      "kanal": "DR1",
+      "premiere": "1. januar 2011",
+      "finale": "25. marts 2011",
+      "vaert": "Lise Rønne",
+      "dommere": "Mich \"Cutfather\" Hansen, Pernille Rosendahl, Thomas Blachman",
+      "vinder": "Noah Skaalum",
+      "andenplads": "Annelouise Sørensen",
+      "tredjeplads": "Babou"
+    },
+    {
+      "saeson": 5,
+      "kanal": "DR1",
+      "premiere": "1. januar 2012",
+      "finale": "23. marts 2012",
+      "vaert": "Lise Rønne",
+      "dommere": "Mich \"Cutfather\" Hansen, Pernille Rosendahl, Thomas Blachman",
+      "vinder": "Ida Østergaard",
+      "andenplads": "Line Dissing",
+      "tredjeplads": "Sveinur"
+    },
+    {
+      "saeson": 6,
+      "kanal": "DR1",
+      "premiere": "28. december 2012",
+      "finale": "22. marts 2013",
+      "vaert": "Signe Molde",
+      "dommere": "Ida Corr, Anne Linnet, Thomas Blachman",
+      "vinder": "Chresten Flack",
+      "andenplads": "Karoline",
+      "tredjeplads": "Wasteland"
+    },
+    {
+      "saeson": 7,
+      "kanal": "DR1",
+      "premiere": "3. januar 2014",
+      "finale": "28. marts 2014",
+      "vaert": "Eva Harlou",
+      "dommere": "Remee Jackman, Lina Rafn, Thomas Blachman",
+      "vinder": "Anthony Jasmin",
+      "andenplads": "Lucy Mardou",
+      "tredjeplads": "Henriette Haubjerg"
+    },
+    {
+      "saeson": 8,
+      "kanal": "DR1",
+      "premiere": "2. januar 2015",
+      "finale": "27. marts 2015",
+      "vaert": "Eva Harlou",
+      "dommere": "Remee Jackman, Lina Rafn, Thomas Blachman",
+      "vinder": "Emilie Esther",
+      "andenplads": "Jógvan",
+      "tredjeplads": "Ivarsson, Bang og Neumann"
+    },
+    {
+      "saeson": 9,
+      "kanal": "DR1",
+      "premiere": "8. januar 2016",
+      "finale": "1. april 2016",
+      "vaert": "Sofie Linde",
+      "dommere": "Remee Jackman, Mette Lindberg, Thomas Blachman",
+      "vinder": "Embrace",
+      "andenplads": "Reem",
+      "tredjeplads": "Alex Benson"
+    },
+    {
+      "saeson": 10,
+      "kanal": "DR1",
+      "premiere": "30. december 2016",
+      "finale": "31. marts 2017",
+      "vaert": "Sofie Linde",
+      "dommere": "Remee Jackman, Mette Lindberg, Thomas Blachman",
+      "vinder": "Morten Nørgaard",
+      "andenplads": "Chili Pedersen",
+      "tredjeplads": "Mia Sørensen"
+    },
+    {
+      "saeson": 11,
+      "kanal": "DR1",
+      "premiere": "1. januar 2018",
+      "finale": "6. april 2018",
+      "vaert": "Sofie Linde (Auditions, Six Chair Challenge) & Joakim Ingversen (Live shows)",
+      "dommere": "Remee Jackman, Sanne Salomonsen, Thomas Blachman",
+      "vinder": "Place on Earth",
+      "andenplads": "Jamie Talbot",
+      "tredjeplads": "Rasmus Therkildsen"
+    },
+    {
+      "saeson": 12,
+      "kanal": "TV 2",
+      "premiere": "4. januar 2019",
+      "finale": "12. april 2019",
+      "vaert": "Sofie Linde",
+      "dommere": "Lars \"Ankerstjerne\" Christensen, Nanna \"Oh Land\" Fabricius, Thomas Blachman",
+      "vinder": "Kristian Kjærlund",
+      "andenplads": "Benjamin Rosenbohm",
+      "tredjeplads": "Live Vogel"
+    },
+    {
+      "saeson": 13,
+      "kanal": "TV 2",
+      "premiere": "1. januar 2020",
+      "finale": "23. maj 2020",
+      "vaert": "Sofie Linde",
+      "dommere": "Lars \"Ankerstjerne\" Christensen, Nanna \"Oh Land\" Fabricius, Thomas Blachman",
+      "vinder": "Alma Agger",
+      "andenplads": "Mathilde Caffey",
+      "tredjeplads": "Emil Wismann"
+    },
+    {
+      "saeson": 14,
+      "kanal": "TV 2",
+      "premiere": "1. januar 2021",
+      "finale": "9. april 2021",
+      "vaert": "Sofie Linde (Auditions), Melvin Kakooza (Six Chair Challenge) & Lise Rønne (Live shows)",
+      "dommere": "Martin Jensen, Nanna \"Oh Land\" Fabricius, Thomas Blachman",
+      "vinder": "Solveig Lindelof",
+      "andenplads": "Nikoline Kristensen",
+      "tredjeplads": "Simon & Marcus"
+    },
+    {
+      "saeson": 15,
+      "kanal": "TV 2",
+      "premiere": "1. januar 2022",
+      "finale": "8. april 2022",
+      "vaert": "Sofie Linde",
+      "dommere": "Martin Jensen, Kwamie Liv, Thomas Blachman",
+      "vinder": "Mads Moldt",
+      "andenplads": "Kári",
+      "tredjeplads": "Tina"
+    },
+    {
+      "saeson": 16,
+      "kanal": "TV 2",
+      "premiere": "1. januar 2023",
+      "finale": "31. marts 2023",
+      "vaert": "Sofie Linde",
+      "dommere": "Simon Kvamm, Kwamie Liv, Thomas Blachman",
+      "vinder": "Rosél",
+      "andenplads": "Sigalaz",
+      "tredjeplads": "Theodor Vestergaard"
+    },
+    {
+      "saeson": 17,
+      "kanal": "TV 2",
+      "premiere": "1. januar 2024",
+      "finale": "5. april 2024",
+      "vaert": "Maria Fantino",
+      "dommere": "Simon Kvamm, Nanna \"Oh Land\" Fabricius, Thomas Blachman",
+      "vinder": "Helene Frank",
+      "andenplads": "Selmani",
+      "tredjeplads": "Cristian Oprea"
+    },
+    {
+      "saeson": 18,
+      "kanal": "TV 2",
+      "premiere": "27. december 2024",
+      "finale": "4. april 2025",
+      "vaert": "Maria Fantino",
+      "dommere": "Simon Kvamm, Nanna \"Oh Land\" Fabricius, Thomas Blachman",
+      "vinder": "Leslie",
+      "andenplads": "9000 Håb",
+      "tredjeplads": "Svend"
+    },
+    {
+      "saeson": 19,
+      "kanal": "TV 2",
+      "premiere": "1. januar 2026",
+      "finale": "10. april 2026",
+      "vaert": "Maria Fantino",
+      "dommere": "Benjamin Hav, Drew Sycamore, Thomas Blachman",
+      "vinder": "Hugo A",
+      "andenplads": "Hevi",
+      "tredjeplads": "Ella Sophia"
+    }
+  ],
+  "meta": {
+    "title": "X Factor (Danmark) – vindere, dommere og værter pr. sæson - Free Download",
+    "description": "Oversigt over alle sæsoner af det danske X Factor med kanal, premiere- og finaledato, vært, dommerpanel samt vinder, andenplads og tredjeplads. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "X Factor (Danmark) – vindere, dommere og værter pr. sæson | ListBase",
+    "seo_description": "Download X Factor (Danmark) – vindere, dommere og værter pr. sæson — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/X_Factor_(Danmark)"
+    ]
+  }
+}
