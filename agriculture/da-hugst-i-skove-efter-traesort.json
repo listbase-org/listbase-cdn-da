@@ -1,0 +1,456 @@
+{
+  "id": "da-hugst-i-skove-efter-traesort",
+  "name": "Hugst i danske skove og plantager efter træsort og anvendelse",
+  "title": "Hugst i danske skove og plantager efter træsort og anvendelse",
+  "description": "Årlig hugst i danske skove og plantager (1.000 m³): hugst i alt (inkl. skovflis og energitræ), gavntræ, brænde samt løvtræ (bøg, eg, andet løvtræ) og nåletræ – hele landet (Danmarks Statistik, SKOV6).",
+  "category": "agriculture",
+  "source": "https://www.statistikbanken.dk/SKOV6",
+  "source_url": "https://www.statistikbanken.dk/SKOV6",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "hugst_i_alt",
+      "label": "Hugst I Alt",
+      "type": "number"
+    },
+    {
+      "key": "gavntrae",
+      "label": "Gavntrae",
+      "type": "number"
+    },
+    {
+      "key": "braende",
+      "label": "Braende",
+      "type": "number"
+    },
+    {
+      "key": "loevtrae_i_alt",
+      "label": "Loevtrae I Alt",
+      "type": "number"
+    },
+    {
+      "key": "boeg",
+      "label": "Boeg",
+      "type": "number"
+    },
+    {
+      "key": "eg",
+      "label": "Eg",
+      "type": "number"
+    },
+    {
+      "key": "andet_loevtrae",
+      "label": "Andet Loevtrae",
+      "type": "number"
+    },
+    {
+      "key": "naaletrae_i_alt",
+      "label": "Naaletrae I Alt",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 1990,
+      "hugst_i_alt": 2017.8,
+      "gavntrae": 1612.2,
+      "braende": 305.2,
+      "loevtrae_i_alt": 689,
+      "boeg": 483.6,
+      "eg": 70.3,
+      "andet_loevtrae": 135.1,
+      "naaletrae_i_alt": 1328.8
+    },
+    {
+      "aar": 1991,
+      "hugst_i_alt": 1913.5,
+      "gavntrae": 1451.8,
+      "braende": 351.2,
+      "loevtrae_i_alt": 735.3,
+      "boeg": 496.3,
+      "eg": 86.1,
+      "andet_loevtrae": 152.9,
+      "naaletrae_i_alt": 1178.2
+    },
+    {
+      "aar": 1992,
+      "hugst_i_alt": 1915.5,
+      "gavntrae": 1430.2,
+      "braende": 364,
+      "loevtrae_i_alt": 713.1,
+      "boeg": 488.4,
+      "eg": 73.8,
+      "andet_loevtrae": 150.9,
+      "naaletrae_i_alt": 1202.4
+    },
+    {
+      "aar": 1993,
+      "hugst_i_alt": 1777.8,
+      "gavntrae": 1236.5,
+      "braende": 407.5,
+      "loevtrae_i_alt": 697.5,
+      "boeg": 494.1,
+      "eg": 59.3,
+      "andet_loevtrae": 144.1,
+      "naaletrae_i_alt": 1080.3
+    },
+    {
+      "aar": 1994,
+      "hugst_i_alt": 1852.4,
+      "gavntrae": 1296.5,
+      "braende": 393.9,
+      "loevtrae_i_alt": 699.3,
+      "boeg": 476.1,
+      "eg": 83,
+      "andet_loevtrae": 140.2,
+      "naaletrae_i_alt": 1153.1
+    },
+    {
+      "aar": 1995,
+      "hugst_i_alt": 1925.8,
+      "gavntrae": 1365.2,
+      "braende": 399,
+      "loevtrae_i_alt": 706.2,
+      "boeg": 488.5,
+      "eg": 74.9,
+      "andet_loevtrae": 142.8,
+      "naaletrae_i_alt": 1219.6
+    },
+    {
+      "aar": 1996,
+      "hugst_i_alt": 1876.3,
+      "gavntrae": 1248.9,
+      "braende": 424.6,
+      "loevtrae_i_alt": 681.4,
+      "boeg": 475.7,
+      "eg": 65.8,
+      "andet_loevtrae": 139.9,
+      "naaletrae_i_alt": 1194.9
+    },
+    {
+      "aar": 1997,
+      "hugst_i_alt": 1817.5,
+      "gavntrae": 1192.2,
+      "braende": 419.3,
+      "loevtrae_i_alt": 648.6,
+      "boeg": 463.9,
+      "eg": 56.1,
+      "andet_loevtrae": 128.6,
+      "naaletrae_i_alt": 1168.9
+    },
+    {
+      "aar": 1998,
+      "hugst_i_alt": 1710.4,
+      "gavntrae": 1163.5,
+      "braende": 362.7,
+      "loevtrae_i_alt": 591.9,
+      "boeg": 414.3,
+      "eg": 57,
+      "andet_loevtrae": 120.6,
+      "naaletrae_i_alt": 1118.5
+    },
+    {
+      "aar": 1999,
+      "hugst_i_alt": 1715.4,
+      "gavntrae": 1159,
+      "braende": 357.9,
+      "loevtrae_i_alt": 577.8,
+      "boeg": 416.6,
+      "eg": 55.5,
+      "andet_loevtrae": 105.7,
+      "naaletrae_i_alt": 1137.6
+    },
+    {
+      "aar": 2000,
+      "hugst_i_alt": 3671.5,
+      "gavntrae": 2972.3,
+      "braende": 420.5,
+      "loevtrae_i_alt": 640.1,
+      "boeg": 490.9,
+      "eg": 55.5,
+      "andet_loevtrae": 93.7,
+      "naaletrae_i_alt": 3031.3
+    },
+    {
+      "aar": 2001,
+      "hugst_i_alt": 1792.6,
+      "gavntrae": 1107.5,
+      "braende": 425,
+      "loevtrae_i_alt": 506,
+      "boeg": 314.3,
+      "eg": 72.4,
+      "andet_loevtrae": 119.4,
+      "naaletrae_i_alt": 1286.6
+    },
+    {
+      "aar": 2002,
+      "hugst_i_alt": 1606.9,
+      "gavntrae": 876.7,
+      "braende": 405.1,
+      "loevtrae_i_alt": 424.2,
+      "boeg": 254.2,
+      "eg": 60,
+      "andet_loevtrae": 110,
+      "naaletrae_i_alt": 1182.7
+    },
+    {
+      "aar": 2003,
+      "hugst_i_alt": 1807.7,
+      "gavntrae": 900.4,
+      "braende": 438.2,
+      "loevtrae_i_alt": 456.4,
+      "boeg": 243.9,
+      "eg": 71.9,
+      "andet_loevtrae": 117.1,
+      "naaletrae_i_alt": 1351.3
+    },
+    {
+      "aar": 2004,
+      "hugst_i_alt": 1866.8,
+      "gavntrae": 917,
+      "braende": 427.8,
+      "loevtrae_i_alt": 433.5,
+      "boeg": 231.3,
+      "eg": 65.2,
+      "andet_loevtrae": 114.5,
+      "naaletrae_i_alt": 1433.3
+    },
+    {
+      "aar": 2005,
+      "hugst_i_alt": 2962.3,
+      "gavntrae": 1681.5,
+      "braende": 471.5,
+      "loevtrae_i_alt": 433.8,
+      "boeg": 224.7,
+      "eg": 69.2,
+      "andet_loevtrae": 116.3,
+      "naaletrae_i_alt": 2528.5
+    },
+    {
+      "aar": 2006,
+      "hugst_i_alt": 2349,
+      "gavntrae": 1193.6,
+      "braende": 408.7,
+      "loevtrae_i_alt": 464,
+      "boeg": 219.3,
+      "eg": 63.7,
+      "andet_loevtrae": 125.3,
+      "naaletrae_i_alt": 1885
+    },
+    {
+      "aar": 2007,
+      "hugst_i_alt": 2549.7,
+      "gavntrae": 1455,
+      "braende": 376.9,
+      "loevtrae_i_alt": 439.8,
+      "boeg": 231.1,
+      "eg": 63.7,
+      "andet_loevtrae": 116.8,
+      "naaletrae_i_alt": 2109.9
+    },
+    {
+      "aar": 2008,
+      "hugst_i_alt": 2371.2,
+      "gavntrae": 1315.1,
+      "braende": 308.9,
+      "loevtrae_i_alt": 454,
+      "boeg": 236.4,
+      "eg": 46.7,
+      "andet_loevtrae": 105.9,
+      "naaletrae_i_alt": 1917.1
+    },
+    {
+      "aar": 2009,
+      "hugst_i_alt": 2404.8,
+      "gavntrae": 1013.8,
+      "braende": 352.3,
+      "loevtrae_i_alt": 557.7,
+      "boeg": 246.4,
+      "eg": 47.5,
+      "andet_loevtrae": 113,
+      "naaletrae_i_alt": 1847.1
+    },
+    {
+      "aar": 2010,
+      "hugst_i_alt": 2655.4,
+      "gavntrae": 1293.2,
+      "braende": 378.2,
+      "loevtrae_i_alt": 625,
+      "boeg": 249.3,
+      "eg": 51.3,
+      "andet_loevtrae": 163.3,
+      "naaletrae_i_alt": 2030.4
+    },
+    {
+      "aar": 2011,
+      "hugst_i_alt": 2565.1,
+      "gavntrae": 1148.5,
+      "braende": 410.1,
+      "loevtrae_i_alt": 689.5,
+      "boeg": 234,
+      "eg": 55.7,
+      "andet_loevtrae": 238.1,
+      "naaletrae_i_alt": 1875.6
+    },
+    {
+      "aar": 2012,
+      "hugst_i_alt": 3111,
+      "gavntrae": 1283.3,
+      "braende": 504.1,
+      "loevtrae_i_alt": 950.8,
+      "boeg": 233.7,
+      "eg": 47.7,
+      "andet_loevtrae": 330.3,
+      "naaletrae_i_alt": 2160.3
+    },
+    {
+      "aar": 2013,
+      "hugst_i_alt": 3589.9,
+      "gavntrae": 1371.9,
+      "braende": 518.8,
+      "loevtrae_i_alt": 1107.2,
+      "boeg": 283.2,
+      "eg": 48.5,
+      "andet_loevtrae": 282.6,
+      "naaletrae_i_alt": 2482.7
+    },
+    {
+      "aar": 2014,
+      "hugst_i_alt": 3801.3,
+      "gavntrae": 1732.6,
+      "braende": 361.3,
+      "loevtrae_i_alt": 830.3,
+      "boeg": 244,
+      "eg": 54.2,
+      "andet_loevtrae": 177.5,
+      "naaletrae_i_alt": 2971
+    },
+    {
+      "aar": 2015,
+      "hugst_i_alt": 3915.2,
+      "gavntrae": 1637,
+      "braende": 380,
+      "loevtrae_i_alt": 1010,
+      "boeg": 304.7,
+      "eg": 53.9,
+      "andet_loevtrae": 174.5,
+      "naaletrae_i_alt": 2905.2
+    },
+    {
+      "aar": 2016,
+      "hugst_i_alt": 3557.4,
+      "gavntrae": 1496.5,
+      "braende": 297.8,
+      "loevtrae_i_alt": 928.8,
+      "boeg": 311,
+      "eg": 42,
+      "andet_loevtrae": 120.2,
+      "naaletrae_i_alt": 2628.6
+    },
+    {
+      "aar": 2017,
+      "hugst_i_alt": 3901.8,
+      "gavntrae": 1596.6,
+      "braende": 357.1,
+      "loevtrae_i_alt": 1113,
+      "boeg": 285.7,
+      "eg": 59.1,
+      "andet_loevtrae": 174.7,
+      "naaletrae_i_alt": 2788.8
+    },
+    {
+      "aar": 2018,
+      "hugst_i_alt": 3704.4,
+      "gavntrae": 1549.2,
+      "braende": 284.4,
+      "loevtrae_i_alt": 1123.9,
+      "boeg": 223.9,
+      "eg": 40.2,
+      "andet_loevtrae": 201,
+      "naaletrae_i_alt": 2580.5
+    },
+    {
+      "aar": 2019,
+      "hugst_i_alt": 3825.7,
+      "gavntrae": 1643.4,
+      "braende": 214.5,
+      "loevtrae_i_alt": 1219.6,
+      "boeg": 272.4,
+      "eg": 58.5,
+      "andet_loevtrae": 119.5,
+      "naaletrae_i_alt": 2606.1
+    },
+    {
+      "aar": 2020,
+      "hugst_i_alt": 3590.3,
+      "gavntrae": 1376.5,
+      "braende": 232.9,
+      "loevtrae_i_alt": 1174.1,
+      "boeg": 265.6,
+      "eg": 63.3,
+      "andet_loevtrae": 121,
+      "naaletrae_i_alt": 2416.2
+    },
+    {
+      "aar": 2021,
+      "hugst_i_alt": 4234.5,
+      "gavntrae": 1534.7,
+      "braende": 309.9,
+      "loevtrae_i_alt": 1388.6,
+      "boeg": 213.7,
+      "eg": 46.8,
+      "andet_loevtrae": 179.6,
+      "naaletrae_i_alt": 2845.9
+    },
+    {
+      "aar": 2022,
+      "hugst_i_alt": 4933.5,
+      "gavntrae": 1702.1,
+      "braende": 533.7,
+      "loevtrae_i_alt": 1818.9,
+      "boeg": 262.6,
+      "eg": 65.8,
+      "andet_loevtrae": 247.5,
+      "naaletrae_i_alt": 3086.9
+    },
+    {
+      "aar": 2023,
+      "hugst_i_alt": 5057.6,
+      "gavntrae": 1594.3,
+      "braende": 415.6,
+      "loevtrae_i_alt": 1806.6,
+      "boeg": 349.1,
+      "eg": 60.1,
+      "andet_loevtrae": 252.8,
+      "naaletrae_i_alt": 3251
+    },
+    {
+      "aar": 2024,
+      "hugst_i_alt": 4558.2,
+      "gavntrae": 1441.9,
+      "braende": 408.7,
+      "loevtrae_i_alt": 1630,
+      "boeg": 208.5,
+      "eg": 64.7,
+      "andet_loevtrae": 257.5,
+      "naaletrae_i_alt": 2928.2
+    }
+  ],
+  "meta": {
+    "title": "Hugst i danske skove og plantager efter træsort og anvendelse - Free Download",
+    "description": "Årlig hugst i danske skove og plantager (1.000 m³): hugst i alt (inkl. skovflis og energitræ), gavntræ, brænde samt løvtræ (bøg, eg, andet løvtræ) og nåletræ – hele landet (Danmarks Statistik, SKOV6). Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hugst i danske skove og plantager efter træsort og anvendelse | ListBase",
+    "seo_description": "Download Hugst i danske skove og plantager efter træsort og anvendelse — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/SKOV6"
+    ]
+  }
+}

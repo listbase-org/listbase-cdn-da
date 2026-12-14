@@ -1,12 +1,12 @@
 {
   "lang": "da",
-  "generated": "2026-12-14T02:15:35.950Z",
-  "total_datasets": 574,
-  "total_records": 249497,
+  "generated": "2026-12-14T02:15:45.334Z",
+  "total_datasets": 575,
+  "total_records": 249532,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -205,6 +205,36 @@
         "xlsx": {
           "name": "da-hoestresultat-afgroeder-2024_DA.xlsx",
           "size": 7907
+        }
+      }
+    },
+    {
+      "id": "da-hugst-i-skove-efter-traesort",
+      "name": "Hugst i danske skove og plantager efter træsort og anvendelse",
+      "category": "agriculture",
+      "record_count": 35,
+      "columns": [
+        "aar",
+        "hugst_i_alt",
+        "gavntrae",
+        "braende",
+        "loevtrae_i_alt",
+        "boeg",
+        "eg",
+        "andet_loevtrae",
+        "naaletrae_i_alt"
+      ],
+      "source": "https://www.statistikbanken.dk/SKOV6",
+      "updated": "2026-12",
+      "size": 10791,
+      "files": {
+        "csv": {
+          "name": "da-hugst-i-skove-efter-traesort_DA.csv",
+          "size": 2604
+        },
+        "xlsx": {
+          "name": "da-hugst-i-skove-efter-traesort_DA.xlsx",
+          "size": 8745
         }
       }
     },
