@@ -1,0 +1,344 @@
+{
+  "id": "da-slagtninger-af-fjerkrae-aarlig",
+  "name": "Slagtninger og produktion af fjerkræ i Danmark",
+  "title": "Slagtninger og produktion af fjerkræ i Danmark",
+  "description": "Årlige slagtninger af kyllinger, høns, ænder, gæs og kalkuner (1.000 stk.) samt samlet fjerkræproduktion (mio. kg) og salgsværdi (mio. kr.) i Danmark (Danmarks Statistik, ANI6).",
+  "category": "agriculture",
+  "source": "https://www.statistikbanken.dk/ANI6",
+  "source_url": "https://www.statistikbanken.dk/ANI6",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "slagtet_aender_1000_stk",
+      "label": "Slagtet Aender 1000 Stk",
+      "type": "number"
+    },
+    {
+      "key": "slagtet_fjerkrae_i_alt_1000_stk",
+      "label": "Slagtet Fjerkrae I Alt 1000 Stk",
+      "type": "number"
+    },
+    {
+      "key": "slagtet_kyllinger_1000_stk",
+      "label": "Slagtet Kyllinger 1000 Stk",
+      "type": "number"
+    },
+    {
+      "key": "produktion_fjerkrae_mio_kg",
+      "label": "Produktion Fjerkrae Mio Kg",
+      "type": "number"
+    },
+    {
+      "key": "salgsvaerdi_fjerkrae_mio_kr",
+      "label": "Salgsvaerdi Fjerkrae Mio Kr",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 1990,
+      "slagtet_aender_1000_stk": 1816,
+      "slagtet_fjerkrae_i_alt_1000_stk": 102242,
+      "slagtet_kyllinger_1000_stk": 94560,
+      "produktion_fjerkrae_mio_kg": 131.4,
+      "salgsvaerdi_fjerkrae_mio_kr": 938.6
+    },
+    {
+      "aar": 1991,
+      "slagtet_aender_1000_stk": 1888,
+      "slagtet_fjerkrae_i_alt_1000_stk": 107450,
+      "slagtet_kyllinger_1000_stk": 99363,
+      "produktion_fjerkrae_mio_kg": 138.9,
+      "salgsvaerdi_fjerkrae_mio_kr": 951.2
+    },
+    {
+      "aar": 1992,
+      "slagtet_aender_1000_stk": 1753,
+      "slagtet_fjerkrae_i_alt_1000_stk": 115092,
+      "slagtet_kyllinger_1000_stk": 107188,
+      "produktion_fjerkrae_mio_kg": 155.2,
+      "salgsvaerdi_fjerkrae_mio_kr": 1065.5
+    },
+    {
+      "aar": 1993,
+      "slagtet_aender_1000_stk": 1671,
+      "slagtet_fjerkrae_i_alt_1000_stk": 121249,
+      "slagtet_kyllinger_1000_stk": 112887,
+      "produktion_fjerkrae_mio_kg": 167.3,
+      "salgsvaerdi_fjerkrae_mio_kr": 1118
+    },
+    {
+      "aar": 1994,
+      "slagtet_aender_1000_stk": 1531,
+      "slagtet_fjerkrae_i_alt_1000_stk": 123905,
+      "slagtet_kyllinger_1000_stk": 116036,
+      "produktion_fjerkrae_mio_kg": 172.5,
+      "salgsvaerdi_fjerkrae_mio_kr": 1112.9
+    },
+    {
+      "aar": 1995,
+      "slagtet_aender_1000_stk": 2098,
+      "slagtet_fjerkrae_i_alt_1000_stk": 121187,
+      "slagtet_kyllinger_1000_stk": 112446,
+      "produktion_fjerkrae_mio_kg": 172.9,
+      "salgsvaerdi_fjerkrae_mio_kr": 1059.1
+    },
+    {
+      "aar": 1996,
+      "slagtet_aender_1000_stk": 1524,
+      "slagtet_fjerkrae_i_alt_1000_stk": 115051,
+      "slagtet_kyllinger_1000_stk": 107895,
+      "produktion_fjerkrae_mio_kg": 170.1,
+      "salgsvaerdi_fjerkrae_mio_kr": 1091
+    },
+    {
+      "aar": 1997,
+      "slagtet_aender_1000_stk": 1451,
+      "slagtet_fjerkrae_i_alt_1000_stk": 120232,
+      "slagtet_kyllinger_1000_stk": 112663,
+      "produktion_fjerkrae_mio_kg": 175.9,
+      "salgsvaerdi_fjerkrae_mio_kr": 1215.7
+    },
+    {
+      "aar": 1998,
+      "slagtet_aender_1000_stk": 1566,
+      "slagtet_fjerkrae_i_alt_1000_stk": 132850,
+      "slagtet_kyllinger_1000_stk": 126063,
+      "produktion_fjerkrae_mio_kg": 190.5,
+      "salgsvaerdi_fjerkrae_mio_kr": 1263.8
+    },
+    {
+      "aar": 1999,
+      "slagtet_aender_1000_stk": 1760,
+      "slagtet_fjerkrae_i_alt_1000_stk": 143631,
+      "slagtet_kyllinger_1000_stk": 136641,
+      "produktion_fjerkrae_mio_kg": 202.4,
+      "salgsvaerdi_fjerkrae_mio_kr": 1242.4
+    },
+    {
+      "aar": 2000,
+      "slagtet_aender_1000_stk": 1278,
+      "slagtet_fjerkrae_i_alt_1000_stk": 140856,
+      "slagtet_kyllinger_1000_stk": 133987,
+      "produktion_fjerkrae_mio_kg": 201.7,
+      "salgsvaerdi_fjerkrae_mio_kr": 1219.1
+    },
+    {
+      "aar": 2001,
+      "slagtet_aender_1000_stk": 1602,
+      "slagtet_fjerkrae_i_alt_1000_stk": 144061,
+      "slagtet_kyllinger_1000_stk": 136603,
+      "produktion_fjerkrae_mio_kg": 216.1,
+      "salgsvaerdi_fjerkrae_mio_kr": 1459.5
+    },
+    {
+      "aar": 2002,
+      "slagtet_aender_1000_stk": 1800,
+      "slagtet_fjerkrae_i_alt_1000_stk": 145989,
+      "slagtet_kyllinger_1000_stk": 136350,
+      "produktion_fjerkrae_mio_kg": 217.5,
+      "salgsvaerdi_fjerkrae_mio_kr": 1362.1
+    },
+    {
+      "aar": 2003,
+      "slagtet_aender_1000_stk": 1524,
+      "slagtet_fjerkrae_i_alt_1000_stk": 136725,
+      "slagtet_kyllinger_1000_stk": 129861,
+      "produktion_fjerkrae_mio_kg": 199.7,
+      "salgsvaerdi_fjerkrae_mio_kr": 1225.7
+    },
+    {
+      "aar": 2004,
+      "slagtet_aender_1000_stk": 1466,
+      "slagtet_fjerkrae_i_alt_1000_stk": 136835,
+      "slagtet_kyllinger_1000_stk": 130674,
+      "produktion_fjerkrae_mio_kg": 192.9,
+      "salgsvaerdi_fjerkrae_mio_kr": 1187.3
+    },
+    {
+      "aar": 2005,
+      "slagtet_aender_1000_stk": 1431,
+      "slagtet_fjerkrae_i_alt_1000_stk": 123872,
+      "slagtet_kyllinger_1000_stk": 120498,
+      "produktion_fjerkrae_mio_kg": 187.5,
+      "salgsvaerdi_fjerkrae_mio_kr": 1143.9
+    },
+    {
+      "aar": 2006,
+      "slagtet_aender_1000_stk": 1596,
+      "slagtet_fjerkrae_i_alt_1000_stk": 109376,
+      "slagtet_kyllinger_1000_stk": 105888,
+      "produktion_fjerkrae_mio_kg": 171.1,
+      "salgsvaerdi_fjerkrae_mio_kr": 953.2
+    },
+    {
+      "aar": 2007,
+      "slagtet_aender_1000_stk": 1,
+      "slagtet_fjerkrae_i_alt_1000_stk": 104953,
+      "slagtet_kyllinger_1000_stk": 104001,
+      "produktion_fjerkrae_mio_kg": 160.6,
+      "salgsvaerdi_fjerkrae_mio_kr": 991
+    },
+    {
+      "aar": 2008,
+      "slagtet_aender_1000_stk": 1,
+      "slagtet_fjerkrae_i_alt_1000_stk": 102919,
+      "slagtet_kyllinger_1000_stk": 101967,
+      "produktion_fjerkrae_mio_kg": 157.4,
+      "salgsvaerdi_fjerkrae_mio_kr": 1225.4
+    },
+    {
+      "aar": 2009,
+      "slagtet_aender_1000_stk": 2,
+      "slagtet_fjerkrae_i_alt_1000_stk": 101417,
+      "slagtet_kyllinger_1000_stk": 100464,
+      "produktion_fjerkrae_mio_kg": 150.7,
+      "salgsvaerdi_fjerkrae_mio_kr": 1026
+    },
+    {
+      "aar": 2010,
+      "slagtet_aender_1000_stk": 2,
+      "slagtet_fjerkrae_i_alt_1000_stk": 109357,
+      "slagtet_kyllinger_1000_stk": 108404,
+      "produktion_fjerkrae_mio_kg": 161.1,
+      "salgsvaerdi_fjerkrae_mio_kr": 1126.3
+    },
+    {
+      "aar": 2011,
+      "slagtet_aender_1000_stk": 11.1,
+      "slagtet_fjerkrae_i_alt_1000_stk": 107193.7,
+      "slagtet_kyllinger_1000_stk": 106217,
+      "produktion_fjerkrae_mio_kg": 160.8,
+      "salgsvaerdi_fjerkrae_mio_kr": 1329.6
+    },
+    {
+      "aar": 2012,
+      "slagtet_aender_1000_stk": 20,
+      "slagtet_fjerkrae_i_alt_1000_stk": 102057,
+      "slagtet_kyllinger_1000_stk": 101070.6,
+      "produktion_fjerkrae_mio_kg": 152.4,
+      "salgsvaerdi_fjerkrae_mio_kr": 1307
+    },
+    {
+      "aar": 2013,
+      "slagtet_aender_1000_stk": 32.7,
+      "slagtet_fjerkrae_i_alt_1000_stk": 108103.1,
+      "slagtet_kyllinger_1000_stk": 107098.8,
+      "produktion_fjerkrae_mio_kg": 167.7,
+      "salgsvaerdi_fjerkrae_mio_kr": 1563.8
+    },
+    {
+      "aar": 2014,
+      "slagtet_aender_1000_stk": 33.7,
+      "slagtet_fjerkrae_i_alt_1000_stk": 103945.3,
+      "slagtet_kyllinger_1000_stk": 102941.1,
+      "produktion_fjerkrae_mio_kg": 161.1,
+      "salgsvaerdi_fjerkrae_mio_kr": 1357.5
+    },
+    {
+      "aar": 2015,
+      "slagtet_aender_1000_stk": 39.1,
+      "slagtet_fjerkrae_i_alt_1000_stk": 96697.9,
+      "slagtet_kyllinger_1000_stk": 95681.4,
+      "produktion_fjerkrae_mio_kg": 146.7,
+      "salgsvaerdi_fjerkrae_mio_kr": 1169.7
+    },
+    {
+      "aar": 2016,
+      "slagtet_aender_1000_stk": 154.3,
+      "slagtet_fjerkrae_i_alt_1000_stk": 102728.1,
+      "slagtet_kyllinger_1000_stk": 101594.6,
+      "produktion_fjerkrae_mio_kg": 156.1,
+      "salgsvaerdi_fjerkrae_mio_kr": 1260.8
+    },
+    {
+      "aar": 2017,
+      "slagtet_aender_1000_stk": 581.5,
+      "slagtet_fjerkrae_i_alt_1000_stk": 102922.5,
+      "slagtet_kyllinger_1000_stk": 101371.3,
+      "produktion_fjerkrae_mio_kg": 155,
+      "salgsvaerdi_fjerkrae_mio_kr": 1250.3
+    },
+    {
+      "aar": 2018,
+      "slagtet_aender_1000_stk": 433.5,
+      "slagtet_fjerkrae_i_alt_1000_stk": 105114.5,
+      "slagtet_kyllinger_1000_stk": 103689.5,
+      "produktion_fjerkrae_mio_kg": 159.1,
+      "salgsvaerdi_fjerkrae_mio_kr": 1303
+    },
+    {
+      "aar": 2019,
+      "slagtet_aender_1000_stk": 430,
+      "slagtet_fjerkrae_i_alt_1000_stk": 105567.3,
+      "slagtet_kyllinger_1000_stk": 104155,
+      "produktion_fjerkrae_mio_kg": 169.3,
+      "salgsvaerdi_fjerkrae_mio_kr": 1412
+    },
+    {
+      "aar": 2020,
+      "slagtet_aender_1000_stk": 349,
+      "slagtet_fjerkrae_i_alt_1000_stk": 103937.2,
+      "slagtet_kyllinger_1000_stk": 103351.3,
+      "produktion_fjerkrae_mio_kg": 158,
+      "salgsvaerdi_fjerkrae_mio_kr": 1444.4
+    },
+    {
+      "aar": 2021,
+      "slagtet_aender_1000_stk": 65.2,
+      "slagtet_fjerkrae_i_alt_1000_stk": 102491.8,
+      "slagtet_kyllinger_1000_stk": 102212.1,
+      "produktion_fjerkrae_mio_kg": 156.6,
+      "salgsvaerdi_fjerkrae_mio_kr": 1446.5
+    },
+    {
+      "aar": 2022,
+      "slagtet_aender_1000_stk": 45.7,
+      "slagtet_fjerkrae_i_alt_1000_stk": 98056.4,
+      "slagtet_kyllinger_1000_stk": 97801,
+      "produktion_fjerkrae_mio_kg": 152.2,
+      "salgsvaerdi_fjerkrae_mio_kr": 2016.4
+    },
+    {
+      "aar": 2023,
+      "slagtet_aender_1000_stk": 48.5,
+      "slagtet_fjerkrae_i_alt_1000_stk": 102992,
+      "slagtet_kyllinger_1000_stk": 102735.7,
+      "produktion_fjerkrae_mio_kg": 159.5,
+      "salgsvaerdi_fjerkrae_mio_kr": 2033.8
+    },
+    {
+      "aar": 2024,
+      "slagtet_aender_1000_stk": 39.2,
+      "slagtet_fjerkrae_i_alt_1000_stk": 105536.1,
+      "slagtet_kyllinger_1000_stk": 105289.7,
+      "produktion_fjerkrae_mio_kg": 163.6,
+      "salgsvaerdi_fjerkrae_mio_kr": 1862.1
+    },
+    {
+      "aar": 2025,
+      "slagtet_aender_1000_stk": 39.3,
+      "slagtet_fjerkrae_i_alt_1000_stk": 106563.7,
+      "slagtet_kyllinger_1000_stk": 106315.6,
+      "produktion_fjerkrae_mio_kg": 172.7,
+      "salgsvaerdi_fjerkrae_mio_kr": 2117.8
+    }
+  ],
+  "meta": {
+    "title": "Slagtninger og produktion af fjerkræ i Danmark - Free Download",
+    "description": "Årlige slagtninger af kyllinger, høns, ænder, gæs og kalkuner (1.000 stk.) samt samlet fjerkræproduktion (mio. kg) og salgsværdi (mio. kr.) i Danmark (Danmarks Statistik, ANI6). Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Slagtninger og produktion af fjerkræ i Danmark | ListBase",
+    "seo_description": "Download Slagtninger og produktion af fjerkræ i Danmark — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/ANI6"
+    ]
+  }
+}
