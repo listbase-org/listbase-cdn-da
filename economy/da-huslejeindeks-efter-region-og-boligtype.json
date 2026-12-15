@@ -1,0 +1,160 @@
+{
+  "id": "da-huslejeindeks-efter-region-og-boligtype",
+  "name": "Huslejeindeks for boliger efter region og boligtype",
+  "title": "Huslejeindeks for boliger efter region og boligtype",
+  "description": "Huslejeindeks for private, almene og andelsboliger i hele landet og de fem regioner, 3. kvartal 2026, med ændring i procent i forhold til samme kvartal året før (Danmarks Statistik, HUS1).",
+  "category": "economy",
+  "source": "https://www.statistikbanken.dk/HUS1",
+  "source_url": "https://www.statistikbanken.dk/HUS1",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "boligtype",
+      "label": "Boligtype",
+      "type": "string"
+    },
+    {
+      "key": "huslejeindeks",
+      "label": "Huslejeindeks",
+      "type": "number"
+    },
+    {
+      "key": "aendring_pct_aar",
+      "label": "Aendring Pct Aar",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Hele landet",
+      "boligtype": "Boliger i alt",
+      "huslejeindeks": 111.9,
+      "aendring_pct_aar": 2.5
+    },
+    {
+      "region": "Hele landet",
+      "boligtype": "Almene boliger",
+      "huslejeindeks": 114.8,
+      "aendring_pct_aar": 3.1
+    },
+    {
+      "region": "Region Nordjylland",
+      "boligtype": "Boliger i alt",
+      "huslejeindeks": 109.6,
+      "aendring_pct_aar": 2
+    },
+    {
+      "region": "Region Nordjylland",
+      "boligtype": "Almene boliger",
+      "huslejeindeks": 111.6,
+      "aendring_pct_aar": 2.4
+    },
+    {
+      "region": "Region Midtjylland",
+      "boligtype": "Boliger i alt",
+      "huslejeindeks": 110.7,
+      "aendring_pct_aar": 2.2
+    },
+    {
+      "region": "Region Midtjylland",
+      "boligtype": "Almene boliger",
+      "huslejeindeks": 114.7,
+      "aendring_pct_aar": 2.8
+    },
+    {
+      "region": "Region Syddanmark",
+      "boligtype": "Boliger i alt",
+      "huslejeindeks": 111,
+      "aendring_pct_aar": 2.4
+    },
+    {
+      "region": "Region Syddanmark",
+      "boligtype": "Almene boliger",
+      "huslejeindeks": 114.5,
+      "aendring_pct_aar": 3
+    },
+    {
+      "region": "Region Hovedstaden",
+      "boligtype": "Boliger i alt",
+      "huslejeindeks": 113.3,
+      "aendring_pct_aar": 2.8
+    },
+    {
+      "region": "Region Hovedstaden",
+      "boligtype": "Almene boliger",
+      "huslejeindeks": 115.7,
+      "aendring_pct_aar": 3.6
+    },
+    {
+      "region": "Region Sjælland",
+      "boligtype": "Boliger i alt",
+      "huslejeindeks": 112.2,
+      "aendring_pct_aar": 2.5
+    },
+    {
+      "region": "Region Sjælland",
+      "boligtype": "Almene boliger",
+      "huslejeindeks": 114.6,
+      "aendring_pct_aar": 3.3
+    },
+    {
+      "region": "Hele landet",
+      "boligtype": "Private boliger",
+      "huslejeindeks": 111,
+      "aendring_pct_aar": 2.1
+    },
+    {
+      "region": "Hele landet",
+      "boligtype": "Andelsboliger",
+      "huslejeindeks": 107.1,
+      "aendring_pct_aar": 2.1
+    },
+    {
+      "region": "Region Nordjylland",
+      "boligtype": "Private boliger",
+      "huslejeindeks": 108.8,
+      "aendring_pct_aar": 1.8
+    },
+    {
+      "region": "Region Midtjylland",
+      "boligtype": "Private boliger",
+      "huslejeindeks": 109,
+      "aendring_pct_aar": 1.9
+    },
+    {
+      "region": "Region Syddanmark",
+      "boligtype": "Private boliger",
+      "huslejeindeks": 109.4,
+      "aendring_pct_aar": 2.1
+    },
+    {
+      "region": "Region Hovedstaden",
+      "boligtype": "Private boliger",
+      "huslejeindeks": 114,
+      "aendring_pct_aar": 2.6
+    },
+    {
+      "region": "Region Sjælland",
+      "boligtype": "Private boliger",
+      "huslejeindeks": 111.3,
+      "aendring_pct_aar": 1.9
+    }
+  ],
+  "meta": {
+    "title": "Huslejeindeks for boliger efter region og boligtype - Free Download",
+    "description": "Huslejeindeks for private, almene og andelsboliger i hele landet og de fem regioner, 3. kvartal 2026, med ændring i procent i forhold til samme kvartal året før (Danmarks Statistik, HUS1). Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Huslejeindeks for boliger efter region og boligtype | ListBase",
+    "seo_description": "Download Huslejeindeks for boliger efter region og boligtype — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/HUS1"
+    ]
+  }
+}

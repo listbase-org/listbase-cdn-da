@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-15T02:14:31.158Z",
-  "total_datasets": 578,
-  "total_records": 249610,
+  "generated": "2026-12-15T02:14:40.480Z",
+  "total_datasets": 579,
+  "total_records": 249629,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -1966,6 +1966,31 @@
         "xlsx": {
           "name": "da-grundskyldspromille-kommuner-2026-2027_DA.xlsx",
           "size": 9631
+        }
+      }
+    },
+    {
+      "id": "da-huslejeindeks-efter-region-og-boligtype",
+      "name": "Huslejeindeks for boliger efter region og boligtype",
+      "category": "economy",
+      "record_count": 19,
+      "columns": [
+        "region",
+        "boligtype",
+        "huslejeindeks",
+        "aendring_pct_aar"
+      ],
+      "source": "https://www.statistikbanken.dk/HUS1",
+      "updated": "2026-12",
+      "size": 4546,
+      "files": {
+        "csv": {
+          "name": "da-huslejeindeks-efter-region-og-boligtype_DA.csv",
+          "size": 996
+        },
+        "xlsx": {
+          "name": "da-huslejeindeks-efter-region-og-boligtype_DA.xlsx",
+          "size": 7227
         }
       }
     },
