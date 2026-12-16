@@ -1,0 +1,184 @@
+{
+  "id": "da-hoejeste-punkter-inkl-bygvaerker",
+  "name": "Danmarks højeste punkter inkl. bygværker",
+  "title": "Danmarks højeste punkter inkl. bygværker",
+  "description": "De højeste punkter i Danmark målt som samlet højde over havet (m, DVR90) inklusive master, tårne, pyloner og skorstene, med terrænhøjde og landsdel (Wikipedia).",
+  "category": "geography",
+  "source": "https://da.wikipedia.org/wiki/Højeste_punkter_i_Danmark",
+  "source_url": "https://da.wikipedia.org/wiki/Højeste_punkter_i_Danmark",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "punkt",
+      "label": "Punkt",
+      "type": "string"
+    },
+    {
+      "key": "terraenhoejde_m",
+      "label": "Terraenhoejde M",
+      "type": "number"
+    },
+    {
+      "key": "total_hoejde_over_havet_m",
+      "label": "Total Hoejde Over Havet M",
+      "type": "number"
+    },
+    {
+      "key": "landsdel",
+      "label": "Landsdel",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "punkt": "Rø-senderen",
+      "terraenhoejde_m": 115.5,
+      "total_hoejde_over_havet_m": 431.2,
+      "landsdel": "Bornholm"
+    },
+    {
+      "punkt": "Hadsten-senderen",
+      "terraenhoejde_m": 69.8,
+      "total_hoejde_over_havet_m": 390.1,
+      "landsdel": "Østjylland"
+    },
+    {
+      "punkt": "Hedensted-senderen",
+      "terraenhoejde_m": 72,
+      "total_hoejde_over_havet_m": 388,
+      "landsdel": "Østjylland"
+    },
+    {
+      "punkt": "Vordingborg-senderen",
+      "terraenhoejde_m": 54.6,
+      "total_hoejde_over_havet_m": 374.9,
+      "landsdel": "Sydsjælland"
+    },
+    {
+      "punkt": "Nibe-senderen",
+      "terraenhoejde_m": 52.1,
+      "total_hoejde_over_havet_m": 372.5,
+      "landsdel": "Nordjylland"
+    },
+    {
+      "punkt": "Tommerup-senderen",
+      "terraenhoejde_m": 43,
+      "total_hoejde_over_havet_m": 364.2,
+      "landsdel": "Fyn"
+    },
+    {
+      "punkt": "Viborg-senderen",
+      "terraenhoejde_m": 46,
+      "total_hoejde_over_havet_m": 362.2,
+      "landsdel": "Midtjylland"
+    },
+    {
+      "punkt": "Videbæk-senderen",
+      "terraenhoejde_m": 37.2,
+      "total_hoejde_over_havet_m": 357.5,
+      "landsdel": "Vestjylland"
+    },
+    {
+      "punkt": "Åbenrå-senderen",
+      "terraenhoejde_m": 33.5,
+      "total_hoejde_over_havet_m": 353.9,
+      "landsdel": "Sønderjylland"
+    },
+    {
+      "punkt": "Varde-senderen",
+      "terraenhoejde_m": 20.1,
+      "total_hoejde_over_havet_m": 335.9,
+      "landsdel": "Sydvestjylland"
+    },
+    {
+      "punkt": "Hove-senderen",
+      "terraenhoejde_m": 9.8,
+      "total_hoejde_over_havet_m": 331.1,
+      "landsdel": "Nordsjælland"
+    },
+    {
+      "punkt": "Jyderup-senderen",
+      "terraenhoejde_m": 10.7,
+      "total_hoejde_over_havet_m": 331,
+      "landsdel": "Vestsjælland"
+    },
+    {
+      "punkt": "Søsterhøj-senderen",
+      "terraenhoejde_m": 103.9,
+      "total_hoejde_over_havet_m": 320,
+      "landsdel": "Aarhus"
+    },
+    {
+      "punkt": "Sønder Højrup-senderen",
+      "terraenhoejde_m": 87.9,
+      "total_hoejde_over_havet_m": 309.1,
+      "landsdel": "Fyn"
+    },
+    {
+      "punkt": "Rangstrup-senderen",
+      "terraenhoejde_m": 82,
+      "total_hoejde_over_havet_m": 303.3,
+      "landsdel": "Sønderjylland"
+    },
+    {
+      "punkt": "Årsballe-senderen",
+      "terraenhoejde_m": 118.9,
+      "total_hoejde_over_havet_m": 294.1,
+      "landsdel": "Bornholm"
+    },
+    {
+      "punkt": "Næstved-senderen",
+      "terraenhoejde_m": 63.1,
+      "total_hoejde_over_havet_m": 283.2,
+      "landsdel": "Sydsjælland"
+    },
+    {
+      "punkt": "Mejrup-senderen",
+      "terraenhoejde_m": 61,
+      "total_hoejde_over_havet_m": 281,
+      "landsdel": "Vestjylland"
+    },
+    {
+      "punkt": "Storebæltsbroens pyloner",
+      "terraenhoejde_m": 0,
+      "total_hoejde_over_havet_m": 269.1,
+      "landsdel": ""
+    },
+    {
+      "punkt": "Frejlev-senderen",
+      "terraenhoejde_m": 53,
+      "total_hoejde_over_havet_m": 260.2,
+      "landsdel": "Nordjylland"
+    },
+    {
+      "punkt": "Tinghøjtårnet",
+      "terraenhoejde_m": 124,
+      "total_hoejde_over_havet_m": 256.3,
+      "landsdel": "Nordjylland"
+    },
+    {
+      "punkt": "Gladsaxe-senderen",
+      "terraenhoejde_m": 49.1,
+      "total_hoejde_over_havet_m": 255.1,
+      "landsdel": "København"
+    },
+    {
+      "punkt": "Esbjergværkets skorsten",
+      "terraenhoejde_m": 4,
+      "total_hoejde_over_havet_m": 254.2,
+      "landsdel": "Vestjylland"
+    }
+  ],
+  "meta": {
+    "title": "Danmarks højeste punkter inkl. bygværker - Free Download",
+    "description": "De højeste punkter i Danmark målt som samlet højde over havet (m, DVR90) inklusive master, tårne, pyloner og skorstene, med terrænhøjde og landsdel (Wikipedia). Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danmarks højeste punkter inkl. bygværker | ListBase",
+    "seo_description": "Download Danmarks højeste punkter inkl. bygværker — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Højeste_punkter_i_Danmark"
+    ]
+  }
+}

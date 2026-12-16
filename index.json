@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-16T02:18:11.926Z",
-  "total_datasets": 580,
-  "total_records": 249649,
+  "generated": "2026-12-16T02:22:22.554Z",
+  "total_datasets": 581,
+  "total_records": 249672,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 21
+      "dataset_count": 22
     },
     {
       "id": "health",
@@ -4248,6 +4248,31 @@
         "xlsx": {
           "name": "da-halvoer_DA.xlsx",
           "size": 11553
+        }
+      }
+    },
+    {
+      "id": "da-hoejeste-punkter-inkl-bygvaerker",
+      "name": "Danmarks højeste punkter inkl. bygværker",
+      "category": "geography",
+      "record_count": 23,
+      "columns": [
+        "punkt",
+        "terraenhoejde_m",
+        "total_hoejde_over_havet_m",
+        "landsdel"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Højeste_punkter_i_Danmark",
+      "updated": "2026-12",
+      "size": 5264,
+      "files": {
+        "csv": {
+          "name": "da-hoejeste-punkter-inkl-bygvaerker_DA.csv",
+          "size": 1151
+        },
+        "xlsx": {
+          "name": "da-hoejeste-punkter-inkl-bygvaerker_DA.xlsx",
+          "size": 7590
         }
       }
     },
