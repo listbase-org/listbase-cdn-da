@@ -1,0 +1,216 @@
+{
+  "id": "da-vandforbrug-efter-branche",
+  "name": "Vandforbrug i Danmark efter branche (2025)",
+  "title": "Vandforbrug i Danmark efter branche (2025)",
+  "description": "Forbrug af vand i Danmark i 2025 fordelt på husholdninger og brancher (1.000 m³), opdelt på eget indvundet grundvand, overfladevand og købt vand, samt samlet forbrug i 2010 til sammenligning (Danmarks Statistik, VANDRG2).",
+  "category": "environment",
+  "source": "https://www.statistikbanken.dk/VANDRG2",
+  "source_url": "https://www.statistikbanken.dk/VANDRG2",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "branche",
+      "label": "Branche",
+      "type": "string"
+    },
+    {
+      "key": "forbrug_i_alt_1000_m3_2010",
+      "label": "Forbrug I Alt 1000 M3 2010",
+      "type": "number"
+    },
+    {
+      "key": "koebt_vand_1000_m3_2025",
+      "label": "Koebt Vand 1000 M3 2025",
+      "type": "number"
+    },
+    {
+      "key": "forbrug_i_alt_1000_m3_2025",
+      "label": "Forbrug I Alt 1000 M3 2025",
+      "type": "number"
+    },
+    {
+      "key": "eget_grundvand_1000_m3_2025",
+      "label": "Eget Grundvand 1000 M3 2025",
+      "type": "number"
+    },
+    {
+      "key": "eget_overfladevand_1000_m3_2025",
+      "label": "Eget Overfladevand 1000 M3 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "branche": "Husholdninger",
+      "forbrug_i_alt_1000_m3_2010": 233871,
+      "koebt_vand_1000_m3_2025": 230321,
+      "forbrug_i_alt_1000_m3_2025": 230321,
+      "eget_grundvand_1000_m3_2025": "",
+      "eget_overfladevand_1000_m3_2025": ""
+    },
+    {
+      "branche": "Brancher og husholdninger",
+      "forbrug_i_alt_1000_m3_2010": 942650,
+      "koebt_vand_1000_m3_2025": 354806,
+      "forbrug_i_alt_1000_m3_2025": 932330,
+      "eget_grundvand_1000_m3_2025": 354279,
+      "eget_overfladevand_1000_m3_2025": 223245
+    },
+    {
+      "branche": "Brancher i alt",
+      "forbrug_i_alt_1000_m3_2010": 708779,
+      "koebt_vand_1000_m3_2025": 124485,
+      "forbrug_i_alt_1000_m3_2025": 702009,
+      "eget_grundvand_1000_m3_2025": 354279,
+      "eget_overfladevand_1000_m3_2025": 223245
+    },
+    {
+      "branche": "A Landbrug, skovbrug og fiskeri",
+      "forbrug_i_alt_1000_m3_2010": 542309,
+      "koebt_vand_1000_m3_2025": 42726,
+      "forbrug_i_alt_1000_m3_2025": 549594,
+      "eget_grundvand_1000_m3_2025": 293224,
+      "eget_overfladevand_1000_m3_2025": 213644
+    },
+    {
+      "branche": "B Råstofindvinding",
+      "forbrug_i_alt_1000_m3_2010": 8300,
+      "koebt_vand_1000_m3_2025": 107,
+      "forbrug_i_alt_1000_m3_2025": 11065,
+      "eget_grundvand_1000_m3_2025": 5538,
+      "eget_overfladevand_1000_m3_2025": 5420
+    },
+    {
+      "branche": "C Industri",
+      "forbrug_i_alt_1000_m3_2010": 59540,
+      "koebt_vand_1000_m3_2025": 35579,
+      "forbrug_i_alt_1000_m3_2025": 59692,
+      "eget_grundvand_1000_m3_2025": 22546,
+      "eget_overfladevand_1000_m3_2025": 1567
+    },
+    {
+      "branche": "D Energiforsyning",
+      "forbrug_i_alt_1000_m3_2010": 7510,
+      "koebt_vand_1000_m3_2025": 4568,
+      "forbrug_i_alt_1000_m3_2025": 6185,
+      "eget_grundvand_1000_m3_2025": 1617,
+      "eget_overfladevand_1000_m3_2025": 0
+    },
+    {
+      "branche": "E Vandforsyning og renovation",
+      "forbrug_i_alt_1000_m3_2010": 44266,
+      "koebt_vand_1000_m3_2025": 2119,
+      "forbrug_i_alt_1000_m3_2025": 29249,
+      "eget_grundvand_1000_m3_2025": 26691,
+      "eget_overfladevand_1000_m3_2025": 439
+    },
+    {
+      "branche": "F Bygge og anlæg",
+      "forbrug_i_alt_1000_m3_2010": 493,
+      "koebt_vand_1000_m3_2025": 499,
+      "forbrug_i_alt_1000_m3_2025": 499,
+      "eget_grundvand_1000_m3_2025": "",
+      "eget_overfladevand_1000_m3_2025": ""
+    },
+    {
+      "branche": "G Handel",
+      "forbrug_i_alt_1000_m3_2010": 8050,
+      "koebt_vand_1000_m3_2025": 6639,
+      "forbrug_i_alt_1000_m3_2025": 6639,
+      "eget_grundvand_1000_m3_2025": "",
+      "eget_overfladevand_1000_m3_2025": ""
+    },
+    {
+      "branche": "H Transport",
+      "forbrug_i_alt_1000_m3_2010": 3237,
+      "koebt_vand_1000_m3_2025": 1641,
+      "forbrug_i_alt_1000_m3_2025": 1810,
+      "eget_grundvand_1000_m3_2025": 165,
+      "eget_overfladevand_1000_m3_2025": 5
+    },
+    {
+      "branche": "I Hoteller og restauranter",
+      "forbrug_i_alt_1000_m3_2010": 4878,
+      "koebt_vand_1000_m3_2025": 4851,
+      "forbrug_i_alt_1000_m3_2025": 4999,
+      "eget_grundvand_1000_m3_2025": 148,
+      "eget_overfladevand_1000_m3_2025": 0
+    },
+    {
+      "branche": "J Information og kommunikation",
+      "forbrug_i_alt_1000_m3_2010": 400,
+      "koebt_vand_1000_m3_2025": 228,
+      "forbrug_i_alt_1000_m3_2025": 228,
+      "eget_grundvand_1000_m3_2025": "",
+      "eget_overfladevand_1000_m3_2025": ""
+    },
+    {
+      "branche": "K Finansiering og forsikring",
+      "forbrug_i_alt_1000_m3_2010": 265,
+      "koebt_vand_1000_m3_2025": 189,
+      "forbrug_i_alt_1000_m3_2025": 189,
+      "eget_grundvand_1000_m3_2025": "",
+      "eget_overfladevand_1000_m3_2025": ""
+    },
+    {
+      "branche": "M Videnservice",
+      "forbrug_i_alt_1000_m3_2010": 723,
+      "koebt_vand_1000_m3_2025": 705,
+      "forbrug_i_alt_1000_m3_2025": 836,
+      "eget_grundvand_1000_m3_2025": 131,
+      "eget_overfladevand_1000_m3_2025": ""
+    },
+    {
+      "branche": "N Rejsebureauer, rengøring og anden operationel service",
+      "forbrug_i_alt_1000_m3_2010": 427,
+      "koebt_vand_1000_m3_2025": 499,
+      "forbrug_i_alt_1000_m3_2025": 499,
+      "eget_grundvand_1000_m3_2025": "",
+      "eget_overfladevand_1000_m3_2025": ""
+    },
+    {
+      "branche": "O Offentlig administration, forsvar og politi",
+      "forbrug_i_alt_1000_m3_2010": 1211,
+      "koebt_vand_1000_m3_2025": 485,
+      "forbrug_i_alt_1000_m3_2025": 519,
+      "eget_grundvand_1000_m3_2025": 34,
+      "eget_overfladevand_1000_m3_2025": 0
+    },
+    {
+      "branche": "P Undervisning",
+      "forbrug_i_alt_1000_m3_2010": 6259,
+      "koebt_vand_1000_m3_2025": 6179,
+      "forbrug_i_alt_1000_m3_2025": 6432,
+      "eget_grundvand_1000_m3_2025": 27,
+      "eget_overfladevand_1000_m3_2025": 227
+    },
+    {
+      "branche": "Q Sundhed og socialvæsen",
+      "forbrug_i_alt_1000_m3_2010": 10791,
+      "koebt_vand_1000_m3_2025": 10414,
+      "forbrug_i_alt_1000_m3_2025": 10818,
+      "eget_grundvand_1000_m3_2025": 403,
+      "eget_overfladevand_1000_m3_2025": 0
+    },
+    {
+      "branche": "R Kultur og fritid",
+      "forbrug_i_alt_1000_m3_2010": 6150,
+      "koebt_vand_1000_m3_2025": 3705,
+      "forbrug_i_alt_1000_m3_2025": 7656,
+      "eget_grundvand_1000_m3_2025": 3757,
+      "eget_overfladevand_1000_m3_2025": 194
+    }
+  ],
+  "meta": {
+    "title": "Vandforbrug i Danmark efter branche (2025) - Free Download",
+    "description": "Forbrug af vand i Danmark i 2025 fordelt på husholdninger og brancher (1.000 m³), opdelt på eget indvundet grundvand, overfladevand og købt vand, samt samlet forbrug i 2010 til sammenligning (Danmarks Statistik, VANDRG2). Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vandforbrug i Danmark efter branche (2025) | ListBase",
+    "seo_description": "Download Vandforbrug i Danmark efter branche (2025) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikbanken.dk/VANDRG2"
+    ]
+  }
+}

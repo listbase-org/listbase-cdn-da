@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-15T02:14:40.480Z",
-  "total_datasets": 579,
-  "total_records": 249629,
+  "generated": "2026-12-16T02:18:11.926Z",
+  "total_datasets": 580,
+  "total_records": 249649,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -3187,6 +3187,33 @@
         "xlsx": {
           "name": "da-solkraftvaerker_DA.xlsx",
           "size": 24312
+        }
+      }
+    },
+    {
+      "id": "da-vandforbrug-efter-branche",
+      "name": "Vandforbrug i Danmark efter branche (2025)",
+      "category": "environment",
+      "record_count": 20,
+      "columns": [
+        "branche",
+        "forbrug_i_alt_1000_m3_2010",
+        "koebt_vand_1000_m3_2025",
+        "forbrug_i_alt_1000_m3_2025",
+        "eget_grundvand_1000_m3_2025",
+        "eget_overfladevand_1000_m3_2025"
+      ],
+      "source": "https://www.statistikbanken.dk/VANDRG2",
+      "updated": "2026-12",
+      "size": 7488,
+      "files": {
+        "csv": {
+          "name": "da-vandforbrug-efter-branche_DA.csv",
+          "size": 1320
+        },
+        "xlsx": {
+          "name": "da-vandforbrug-efter-branche_DA.xlsx",
+          "size": 7827
         }
       }
     },
