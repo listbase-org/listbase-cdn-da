@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-17T02:15:29.507Z",
-  "total_datasets": 582,
-  "total_records": 249762,
+  "generated": "2026-12-17T02:21:38.498Z",
+  "total_datasets": 583,
+  "total_records": 249880,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -13821,6 +13821,31 @@
         "xlsx": {
           "name": "da-fou-udgifter-efter-videnskabeligt-omraade_DA.xlsx",
           "size": 10069
+        }
+      }
+    },
+    {
+      "id": "da-grundstoffer-danske-navne",
+      "name": "Grundstoffer efter atomnummer – danske og latinske navne",
+      "category": "science",
+      "record_count": 118,
+      "columns": [
+        "atomnummer",
+        "symbol",
+        "danske_navne",
+        "latinsk_navn"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Grundstoffer_efter_atomnummer",
+      "updated": "2026-12",
+      "size": 17084,
+      "files": {
+        "csv": {
+          "name": "da-grundstoffer-danske-navne_DA.csv",
+          "size": 4345
+        },
+        "xlsx": {
+          "name": "da-grundstoffer-danske-navne_DA.xlsx",
+          "size": 10758
         }
       }
     },
