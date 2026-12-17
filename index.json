@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-16T02:22:22.554Z",
-  "total_datasets": 581,
-  "total_records": 249672,
+  "generated": "2026-12-17T02:15:29.507Z",
+  "total_datasets": 582,
+  "total_records": 249762,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 21
+      "dataset_count": 22
     }
   ],
   "datasets": [
@@ -16808,6 +16808,32 @@
         "xlsx": {
           "name": "da-unlocode_DA.xlsx",
           "size": 70445
+        }
+      }
+    },
+    {
+      "id": "da-gamle-danske-maaleenheder",
+      "name": "Gamle danske måleenheder",
+      "category": "units",
+      "record_count": 90,
+      "columns": [
+        "enhed",
+        "type",
+        "undergruppe",
+        "vaerdi",
+        "bemaerkning"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Danske_m%C3%A5leenheder",
+      "updated": "2026-12",
+      "size": 15137,
+      "files": {
+        "csv": {
+          "name": "da-gamle-danske-maaleenheder_DA.csv",
+          "size": 4157
+        },
+        "xlsx": {
+          "name": "da-gamle-danske-maaleenheder_DA.xlsx",
+          "size": 9873
         }
       }
     },

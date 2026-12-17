@@ -1,0 +1,681 @@
+{
+  "id": "da-gamle-danske-maaleenheder",
+  "name": "Gamle danske måleenheder",
+  "title": "Gamle danske måleenheder",
+  "description": "Traditionelle danske enheder for mængde, længde, areal, rumfang og vægt (fx alen, fod, tønde land, skæppe, pund) med omregning til metriske enheder.",
+  "category": "units",
+  "source": "https://da.wikipedia.org/wiki/Danske_m%C3%A5leenheder",
+  "source_url": "https://da.wikipedia.org/wiki/Danske_m%C3%A5leenheder",
+  "updated": "2026-12",
+  "record_count": 90,
+  "columns": [
+    {
+      "key": "enhed",
+      "label": "Enhed",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "undergruppe",
+      "label": "Undergruppe",
+      "type": "string"
+    },
+    {
+      "key": "vaerdi",
+      "label": "Vaerdi",
+      "type": "string"
+    },
+    {
+      "key": "bemaerkning",
+      "label": "Bemaerkning",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "enhed": "Dusin",
+      "type": "Mængde",
+      "undergruppe": "I alm.",
+      "vaerdi": "12 stykker",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Snes",
+      "type": "Mængde",
+      "undergruppe": "I alm.",
+      "vaerdi": "20 stykker",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Skok",
+      "type": "Mængde",
+      "undergruppe": "I alm.",
+      "vaerdi": "60 stykker",
+      "bemaerkning": "= 3 snese"
+    },
+    {
+      "enhed": "Ol",
+      "type": "Mængde",
+      "undergruppe": "I alm.",
+      "vaerdi": "80 stykker",
+      "bemaerkning": "= 4 snese"
+    },
+    {
+      "enhed": "Gros",
+      "type": "Mængde",
+      "undergruppe": "I alm.",
+      "vaerdi": "144 stykker",
+      "bemaerkning": "= 12 dusin"
+    },
+    {
+      "enhed": "Deger",
+      "type": "Mængde",
+      "undergruppe": "Skind og huder",
+      "vaerdi": "10 stykker",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Zimmer",
+      "type": "Mængde",
+      "undergruppe": "Skind og huder",
+      "vaerdi": "40 stykker",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Tylvt",
+      "type": "Mængde",
+      "undergruppe": "Tømmer",
+      "vaerdi": "12 stykker",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Bog",
+      "type": "Mængde",
+      "undergruppe": "Papir / Makulatur- og filtrerpapir",
+      "vaerdi": "20 ark",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Ris",
+      "type": "Mængde",
+      "undergruppe": "Papir / Makulatur- og filtrerpapir",
+      "vaerdi": "400 ark",
+      "bemaerkning": "= 20 bøger"
+    },
+    {
+      "enhed": "Balle",
+      "type": "Mængde",
+      "undergruppe": "Papir / Makulatur- og filtrerpapir",
+      "vaerdi": "4000 ark",
+      "bemaerkning": "= 10 ris"
+    },
+    {
+      "enhed": "Bog",
+      "type": "Mængde",
+      "undergruppe": "Papir / Post- skrive- og klatpapir",
+      "vaerdi": "24 ark",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Ris",
+      "type": "Mængde",
+      "undergruppe": "Papir / Post- skrive- og klatpapir",
+      "vaerdi": "480 ark",
+      "bemaerkning": "= 20 bøger"
+    },
+    {
+      "enhed": "Balle",
+      "type": "Mængde",
+      "undergruppe": "Papir / Post- skrive- og klatpapir",
+      "vaerdi": "4800 ark",
+      "bemaerkning": "= 10 ris"
+    },
+    {
+      "enhed": "Bog",
+      "type": "Mængde",
+      "undergruppe": "Papir / Trykpapir",
+      "vaerdi": "25 ark",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Ris",
+      "type": "Mængde",
+      "undergruppe": "Papir / Trykpapir",
+      "vaerdi": "500 ark",
+      "bemaerkning": "= 20 bøger"
+    },
+    {
+      "enhed": "Balle",
+      "type": "Mængde",
+      "undergruppe": "Papir / Trykpapir",
+      "vaerdi": "5000 ark",
+      "bemaerkning": "= 10 ris"
+    },
+    {
+      "enhed": "Tømmer",
+      "type": "Mængde",
+      "undergruppe": "Øvrige",
+      "vaerdi": "40 stykker",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Ring",
+      "type": "Mængde",
+      "undergruppe": "Øvrige",
+      "vaerdi": "240 stykker",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Skrupel",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "0,00018 meter (m)",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Linje",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "0,00218 m",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Bygkorn",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "0,0049 m",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Tomme",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "0,0261 m",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Kvarter",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "0,1569 m",
+      "bemaerkning": "= 1/4 alen"
+    },
+    {
+      "enhed": "Fod",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "0,3139 m",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Alen",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "0,6277 m",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Favn",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "1,884 m",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Kabellængde",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "185,11 m",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Dansk sømil",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "1.851,11 m",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Fjerdingvej, fjerdingmil og kvartmil",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "1.883 m",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Dansk mil",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "7.532,48 m",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Rode",
+      "type": "Længde",
+      "undergruppe": "",
+      "vaerdi": "3,13 m",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Kvadratalen",
+      "type": "Areal",
+      "undergruppe": "",
+      "vaerdi": "0,39 kvadratmeter (m²)",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Penning",
+      "type": "Areal",
+      "undergruppe": "",
+      "vaerdi": "14,37 m²",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Album",
+      "type": "Areal",
+      "undergruppe": "",
+      "vaerdi": "57,46 m²",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Fjerdingkar",
+      "type": "Areal",
+      "undergruppe": "",
+      "vaerdi": "172,38 m²",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Skæppe",
+      "type": "Areal",
+      "undergruppe": "",
+      "vaerdi": "689,50 m²",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Tønde land",
+      "type": "Areal",
+      "undergruppe": "",
+      "vaerdi": "5.516 m²",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Tønde hartkorn",
+      "type": "Areal",
+      "undergruppe": "",
+      "vaerdi": "varierende størrelse",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Kvadratmil",
+      "type": "Areal",
+      "undergruppe": "",
+      "vaerdi": "56.738.255 m²",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Rode",
+      "type": "Areal",
+      "undergruppe": "",
+      "vaerdi": "9,85 m²",
+      "bemaerkning": "også kaldet kvadratrode"
+    },
+    {
+      "enhed": "Hektar",
+      "type": "Areal",
+      "undergruppe": "",
+      "vaerdi": "10.000 m²",
+      "bemaerkning": "metersystemets afløser for tidligere flademål"
+    },
+    {
+      "enhed": "Pægl",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,0002415 kubikmeter (m³)",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Pot",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,00097 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Album",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,00145 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Kande",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,00193 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Ottingkar",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,00217 m³",
+      "bemaerkning": "= 1/8 skæppe"
+    },
+    {
+      "enhed": "Fjerdingkar",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,00435 m³",
+      "bemaerkning": "= 1/4 skæppe"
+    },
+    {
+      "enhed": "Viertel",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,00773 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Otting",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,01642 m³",
+      "bemaerkning": "1/8 tønde øl"
+    },
+    {
+      "enhed": "Skæppe",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,01740 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Bimpel",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,01883 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Kubikfod",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,03090 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Fjerding",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,03285 m³",
+      "bemaerkning": "= 1/4 tønde øl"
+    },
+    {
+      "enhed": "Anker",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,03766m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Tønde tjære",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "ca. 0,116 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Tønde øl",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,13140 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Tønde korn",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,13920 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Ahm vin",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,15064 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Tønde kul",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "ca. 0,170 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Oksehoved",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,22596 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Kubikalen",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,24720 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Fad øl",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,26278 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Fad korn",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,26278 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Fad vin",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "0,90383 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Læst",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "ca. 1,24 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Favn brænde",
+      "type": "Rumfang",
+      "undergruppe": "",
+      "vaerdi": "ca. 2,226 m³",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Gran",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,0000651 kilogram (kg)",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Ort",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,00050 kg eller 0,00098 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Skrupel",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,00124 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Drachme",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,00373 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Kvintin",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,00391 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Kvint",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,00500 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Lod sølv",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,0147 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Lod",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,01563 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Apotekerunse",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,02982 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Unse",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,03125 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Mark sølv",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,2353 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Mark",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,25000 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Apotekerpund",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,35785 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Pund",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "0,50000 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Bismerpund",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "ca. 6 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Lispund",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "8 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Otting smør",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "14,00 kg",
+      "bemaerkning": "= 1/8 tønde smør"
+    },
+    {
+      "enhed": "Fjerding smør",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "28,00 kg",
+      "bemaerkning": "= 1/4 tønde smør"
+    },
+    {
+      "enhed": "Centner",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "50 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Drittel smør",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "50,75 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Tønde smør",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "112,00 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Skippund",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "160,00 kg",
+      "bemaerkning": ""
+    },
+    {
+      "enhed": "Kommercelæst",
+      "type": "Vægt",
+      "undergruppe": "",
+      "vaerdi": "2.600,00 kg",
+      "bemaerkning": ""
+    }
+  ],
+  "meta": {
+    "title": "Gamle danske måleenheder - Free Download",
+    "description": "Traditionelle danske enheder for mængde, længde, areal, rumfang og vægt (fx alen, fod, tønde land, skæppe, pund) med omregning til metriske enheder. Contains 90 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gamle danske måleenheder | ListBase",
+    "seo_description": "Download Gamle danske måleenheder — 90 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 90 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Danske_m%C3%A5leenheder"
+    ]
+  }
+}
