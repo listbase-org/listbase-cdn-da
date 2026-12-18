@@ -1,0 +1,475 @@
+{
+  "id": "da-faeroeernes-lagmaend",
+  "name": "Færøernes lagmænd (ca. 1000–nu)",
+  "title": "Færøernes lagmænd (ca. 1000–nu)",
+  "description": "Historisk og moderne oversigt over Færøernes lagmænd (regeringsledere) fra omkring år 1000 til i dag med embedstid, parti og valgkreds.",
+  "category": "history",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 46,
+  "columns": [
+    {
+      "key": "era",
+      "label": "Era",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "life_span",
+      "label": "Life Span",
+      "type": "string"
+    },
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    },
+    {
+      "key": "term_start",
+      "label": "Term Start",
+      "type": "string"
+    },
+    {
+      "key": "term_end",
+      "label": "Term End",
+      "type": "string"
+    },
+    {
+      "key": "constituency",
+      "label": "Constituency",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Gilli",
+      "life_span": "",
+      "party": "",
+      "term_start": "ca. 1000",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Sjúrður",
+      "life_span": "",
+      "party": "",
+      "term_start": "ca. 1300",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Símun",
+      "life_span": "",
+      "party": "",
+      "term_start": "ca. 1350",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Dagfinnur Halvdanarson",
+      "life_span": "",
+      "party": "",
+      "term_start": "ca. 1400",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Haraldur Kálvsson",
+      "life_span": "",
+      "party": "",
+      "term_start": "ca. 1412",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Roald",
+      "life_span": "",
+      "party": "",
+      "term_start": "ca. 1450",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Jørundur Skógdrívsson",
+      "life_span": "",
+      "party": "",
+      "term_start": "1479–1524",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Tórmóður Sigurðsson",
+      "life_span": "",
+      "party": "",
+      "term_start": "1524–1531",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Andras Guttormsson",
+      "life_span": "ca. 1490–1543",
+      "party": "",
+      "term_start": "1531–1544",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Guttormur Andrasson",
+      "life_span": "Død 1572",
+      "party": "",
+      "term_start": "1544–1572",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Jógvan Heinason",
+      "life_span": "1541–1602",
+      "party": "",
+      "term_start": "1572–1583",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Ísak Guttormsson",
+      "life_span": "Død 1587",
+      "party": "",
+      "term_start": "1583–1588",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Pætur Jákupsson",
+      "life_span": "",
+      "party": "",
+      "term_start": "1588–1601",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Tummas Símunarson",
+      "life_span": "Død 1608",
+      "party": "",
+      "term_start": "1601–1608",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Zakarias Tormóðsson",
+      "life_span": "Død 1628",
+      "party": "",
+      "term_start": "1608–1628",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Jógvan Justinusson",
+      "life_span": "Død 1654",
+      "party": "",
+      "term_start": "1629–1654",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Jógvan Poulsen (1.)",
+      "life_span": "",
+      "party": "",
+      "term_start": "1654–1655",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Balzer Jacobsen",
+      "life_span": "",
+      "party": "",
+      "term_start": "1655–1661",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Jógvan Poulsen (2.)",
+      "life_span": "",
+      "party": "",
+      "term_start": "1662–1677",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Jákup Jógvansson",
+      "life_span": "",
+      "party": "",
+      "term_start": "1677–1679",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Jóhan Hendrik Weyhe",
+      "life_span": "",
+      "party": "",
+      "term_start": "1679–1706",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Sámal Pætursson Lamhauge",
+      "life_span": "Død 1752",
+      "party": "",
+      "term_start": "1706–1752",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Hans Jákupsson Debes",
+      "life_span": "1723–1769",
+      "party": "",
+      "term_start": "1752–1769",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Thorkild Fjeldsted",
+      "life_span": "1741–1796",
+      "party": "",
+      "term_start": "1769–1772",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Jacob Hveding",
+      "life_span": "Født 1736",
+      "party": "",
+      "term_start": "1772–1786",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Johan Michael Lund",
+      "life_span": "1753–1824",
+      "party": "",
+      "term_start": "1786–1808",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Historiske lagmænd (ca. 1000–1816)",
+      "name": "Jørgen Frantz Hammershaimb",
+      "life_span": "1767–1820",
+      "party": "",
+      "term_start": "1808–1816",
+      "term_end": "",
+      "constituency": ""
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Andrass Samuelsen (1873–1954)",
+      "life_span": "",
+      "party": "Sambandsflokkurin",
+      "term_start": "12. maj 1948",
+      "term_end": "15. december 1950",
+      "constituency": "Eysturoy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Kristian Djurhuus (1895–1984)",
+      "life_span": "",
+      "party": "Sambandsflokkurin",
+      "term_start": "15. december 1950",
+      "term_end": "9. januar 1959",
+      "constituency": "Suðuroy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Peter Mohr Dam (1898–1968)",
+      "life_span": "",
+      "party": "Javnaðarflokkurin",
+      "term_start": "9. januar 1959",
+      "term_end": "4. januar 1963",
+      "constituency": "Suðuroy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Hákun Djurhuus (1908–1987)",
+      "life_span": "",
+      "party": "Fólkaflokkurin",
+      "term_start": "4. januar 1963",
+      "term_end": "12. januar 1967",
+      "constituency": "Norðoyar"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Peter Mohr Dam (1898–1968)",
+      "life_span": "",
+      "party": "Javnaðarflokkurin",
+      "term_start": "12. januar 1967",
+      "term_end": "19. november 1968",
+      "constituency": "Suðuroy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Kristian Djurhuus (1895–1984)",
+      "life_span": "",
+      "party": "Sambandsflokkurin",
+      "term_start": "19. november 1968",
+      "term_end": "12. december 1970",
+      "constituency": "Suðuroy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Atli Dam (1932–2005)",
+      "life_span": "",
+      "party": "Javnaðarflokkurin",
+      "term_start": "12. december 1970",
+      "term_end": "5. januar 1981",
+      "constituency": "Suðuroy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Pauli Ellefsen (1936–2012)",
+      "life_span": "",
+      "party": "Sambandsflokkurin",
+      "term_start": "5. januar 1981",
+      "term_end": "10. januar 1985",
+      "constituency": "Suðurstreymoy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Atli Dam (1932–2005)",
+      "life_span": "",
+      "party": "Javnaðarflokkurin",
+      "term_start": "10. januar 1985",
+      "term_end": "18. januar 1989",
+      "constituency": "Suðuroy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Jógvan Sundstein (1933–)",
+      "life_span": "",
+      "party": "Fólkaflokkurin",
+      "term_start": "18. januar 1989",
+      "term_end": "15. januar 1991",
+      "constituency": "Suðurstreymoy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Atli Dam (1932–2005)",
+      "life_span": "",
+      "party": "Javnaðarflokkurin",
+      "term_start": "15. januar 1991",
+      "term_end": "18. januar 1993",
+      "constituency": "Suðurstreymoy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Marita Petersen (1940–2001)",
+      "life_span": "",
+      "party": "Javnaðarflokkurin",
+      "term_start": "18. januar 1993",
+      "term_end": "10. september 1994",
+      "constituency": "Suðurstreymoy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Edmund Joensen (1944–)",
+      "life_span": "",
+      "party": "Sambandsflokkurin",
+      "term_start": "10. september 1994",
+      "term_end": "15. maj 1998",
+      "constituency": "Eysturoy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Anfinn Kallsberg (1947–2024)",
+      "life_span": "",
+      "party": "Fólkaflokkurin",
+      "term_start": "15. maj 1998",
+      "term_end": "3. februar 2004",
+      "constituency": "Norðoyar"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Jóannes Eidesgaard (1951–)",
+      "life_span": "",
+      "party": "Javnaðarflokkurin",
+      "term_start": "3. februar 2004",
+      "term_end": "26. september 2008",
+      "constituency": "Suðuroy"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Kaj Leo Johannesen (1964–)",
+      "life_span": "",
+      "party": "Sambandsflokkurin",
+      "term_start": "26. september 2008",
+      "term_end": "15. september 2015",
+      "constituency": "Færøerne"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Aksel V. Johannesen (1972–)",
+      "life_span": "",
+      "party": "Javnaðarflokkurin",
+      "term_start": "15. september 2015",
+      "term_end": "14. september 2019",
+      "constituency": "Færøerne"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Bárður Nielsen (1972–)",
+      "life_span": "",
+      "party": "Sambandsflokkurin",
+      "term_start": "14. september 2019",
+      "term_end": "22. desember 2022",
+      "constituency": "Færøerne"
+    },
+    {
+      "era": "Moderne lagmænd (1948–nu)",
+      "name": "Aksel V. Johannesen (1972–)",
+      "life_span": "",
+      "party": "Javnaðarflokkurin",
+      "term_start": "22. desember 2022",
+      "term_end": "",
+      "constituency": "Færøerne"
+    }
+  ],
+  "meta": {
+    "title": "Færøernes lagmænd (ca. 1000–nu) - Free Download",
+    "description": "Historisk og moderne oversigt over Færøernes lagmænd (regeringsledere) fra omkring år 1000 til i dag med embedstid, parti og valgkreds. Contains 46 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Færøernes lagmænd (ca. 1000–nu) | ListBase",
+    "seo_description": "Download Færøernes lagmænd (ca. 1000–nu) — 46 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 46 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

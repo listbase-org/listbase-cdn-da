@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-17T02:21:38.498Z",
-  "total_datasets": 583,
-  "total_records": 249880,
+  "generated": "2026-12-18T02:22:14.662Z",
+  "total_datasets": 584,
+  "total_records": 249926,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -5020,6 +5020,34 @@
         "xlsx": {
           "name": "da-dansk-vestindiens-guvernoerer_DA.xlsx",
           "size": 10685
+        }
+      }
+    },
+    {
+      "id": "da-faeroeernes-lagmaend",
+      "name": "Færøernes lagmænd (ca. 1000–nu)",
+      "category": "history",
+      "record_count": 46,
+      "columns": [
+        "era",
+        "name",
+        "life_span",
+        "party",
+        "term_start",
+        "term_end",
+        "constituency"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 13158,
+      "files": {
+        "csv": {
+          "name": "da-faeroeernes-lagmaend_DA.csv",
+          "size": 5072
+        },
+        "xlsx": {
+          "name": "da-faeroeernes-lagmaend_DA.xlsx",
+          "size": 9100
         }
       }
     },
