@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-18T02:22:14.662Z",
-  "total_datasets": 584,
-  "total_records": 249926,
+  "generated": "2026-12-18T02:22:25.922Z",
+  "total_datasets": 585,
+  "total_records": 249935,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -5076,6 +5076,31 @@
         "xlsx": {
           "name": "da-fredede-fortidsminder-efter-kategori-og-region-2025_DA.xlsx",
           "size": 7171
+        }
+      }
+    },
+    {
+      "id": "da-groenlands-landsstyreformaend",
+      "name": "Formænd for Grønlands regering (1979–nu)",
+      "category": "history",
+      "record_count": 9,
+      "columns": [
+        "period",
+        "name",
+        "party",
+        "occupation"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2748,
+      "files": {
+        "csv": {
+          "name": "da-groenlands-landsstyreformaend_DA.csv",
+          "size": 559
+        },
+        "xlsx": {
+          "name": "da-groenlands-landsstyreformaend_DA.xlsx",
+          "size": 7135
         }
       }
     },
