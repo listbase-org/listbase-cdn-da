@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-19T02:12:36.137Z",
-  "total_datasets": 586,
-  "total_records": 249950,
+  "generated": "2026-12-19T02:12:44.474Z",
+  "total_datasets": 587,
+  "total_records": 249965,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -2095,6 +2095,28 @@
         "xlsx": {
           "name": "da-boernehaver_DA.xlsx",
           "size": 56971
+        }
+      }
+    },
+    {
+      "id": "da-erhvervsskoler",
+      "name": "Erhvervsskoler i Danmark",
+      "category": "education",
+      "record_count": 15,
+      "columns": [
+        "navn"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Kategori:Erhvervsskoler_i_Danmark",
+      "updated": "2026-12",
+      "size": 1957,
+      "files": {
+        "csv": {
+          "name": "da-erhvervsskoler_DA.csv",
+          "size": 313
+        },
+        "xlsx": {
+          "name": "da-erhvervsskoler_DA.xlsx",
+          "size": 6946
         }
       }
     },
