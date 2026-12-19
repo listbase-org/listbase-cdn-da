@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-18T02:22:25.922Z",
-  "total_datasets": 585,
-  "total_records": 249935,
+  "generated": "2026-12-19T02:12:36.137Z",
+  "total_datasets": 586,
+  "total_records": 249950,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -5647,6 +5647,28 @@
         "xlsx": {
           "name": "da-nato-stavealfabet_DA.xlsx",
           "size": 8117
+        }
+      }
+    },
+    {
+      "id": "da-peder-laales-ordsprog",
+      "name": "Ordsprog fra Peder Laales ordsprogssamling",
+      "category": "language",
+      "record_count": 15,
+      "columns": [
+        "ordsprog"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Peder_Laale",
+      "updated": "2026-12",
+      "size": 2483,
+      "files": {
+        "csv": {
+          "name": "da-peder-laales-ordsprog_DA.csv",
+          "size": 711
+        },
+        "xlsx": {
+          "name": "da-peder-laales-ordsprog_DA.xlsx",
+          "size": 7166
         }
       }
     },
