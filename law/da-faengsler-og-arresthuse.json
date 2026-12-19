@@ -1,0 +1,108 @@
+{
+  "id": "da-faengsler-og-arresthuse",
+  "name": "Statsfængsler og arresthuse i Danmark",
+  "title": "Statsfængsler og arresthuse i Danmark",
+  "description": "Statsfængsler i Danmark samt arresthuse under Københavns Fængsler.",
+  "category": "law",
+  "source": "https://da.wikipedia.org/wiki/Danske_fængsler_og_arresthuse",
+  "source_url": "https://da.wikipedia.org/wiki/Danske_fængsler_og_arresthuse",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "navn",
+      "label": "Navn",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "navn": "Enner Mark Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Herstedvester Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Horserød Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Jyderup Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Kragskovhede Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Møgelkær Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Nørre Snede Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Nyborg Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Nykøbing Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Renbæk Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Ringe Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Sdr. Omme Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Søbysøgård Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Storstrøm Fængsel",
+      "type": "Statsfængsel"
+    },
+    {
+      "navn": "Vestre Fængsel",
+      "type": "Arresthus (Københavns Fængsler)"
+    },
+    {
+      "navn": "Blegdamsvejens Fængsel",
+      "type": "Arresthus (Københavns Fængsler)"
+    },
+    {
+      "navn": "Polititorvets Arrest",
+      "type": "Arresthus (Københavns Fængsler)"
+    },
+    {
+      "navn": "Nytorvs Fængsel",
+      "type": "Arresthus (Københavns Fængsler)"
+    }
+  ],
+  "meta": {
+    "title": "Statsfængsler og arresthuse i Danmark - Free Download",
+    "description": "Statsfængsler i Danmark samt arresthuse under Københavns Fængsler. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Statsfængsler og arresthuse i Danmark | ListBase",
+    "seo_description": "Download Statsfængsler og arresthuse i Danmark — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Danske_fængsler_og_arresthuse"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-19T02:12:44.474Z",
-  "total_datasets": 587,
-  "total_records": 249965,
+  "generated": "2026-12-19T02:12:52.679Z",
+  "total_datasets": 588,
+  "total_records": 249983,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -5878,6 +5878,29 @@
         "xlsx": {
           "name": "da-byretter_DA.xlsx",
           "size": 7322
+        }
+      }
+    },
+    {
+      "id": "da-faengsler-og-arresthuse",
+      "name": "Statsfængsler og arresthuse i Danmark",
+      "category": "law",
+      "record_count": 18,
+      "columns": [
+        "navn",
+        "type"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Danske_fængsler_og_arresthuse",
+      "updated": "2026-12",
+      "size": 2824,
+      "files": {
+        "csv": {
+          "name": "da-faengsler-og-arresthuse_DA.csv",
+          "size": 770
+        },
+        "xlsx": {
+          "name": "da-faengsler-og-arresthuse_DA.xlsx",
+          "size": 7078
         }
       }
     },
