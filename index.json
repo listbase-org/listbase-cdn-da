@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-20T02:14:31.796Z",
-  "total_datasets": 590,
-  "total_records": 250605,
+  "generated": "2026-12-20T02:14:54.243Z",
+  "total_datasets": 591,
+  "total_records": 250613,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -3636,6 +3636,31 @@
         "xlsx": {
           "name": "da-bryggerier_DA.xlsx",
           "size": 14071
+        }
+      }
+    },
+    {
+      "id": "da-danske-nationalretter-afstemning",
+      "name": "Danske nationalretter – afstemning",
+      "category": "food",
+      "record_count": 8,
+      "columns": [
+        "rank",
+        "dish",
+        "votes",
+        "share_pct"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Det_danske_k%C3%B8kken",
+      "updated": "2026-12",
+      "size": 2348,
+      "files": {
+        "csv": {
+          "name": "da-danske-nationalretter-afstemning_DA.csv",
+          "size": 298
+        },
+        "xlsx": {
+          "name": "da-danske-nationalretter-afstemning_DA.xlsx",
+          "size": 6968
         }
       }
     },

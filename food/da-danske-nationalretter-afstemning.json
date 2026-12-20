@@ -1,0 +1,94 @@
+{
+  "id": "da-danske-nationalretter-afstemning",
+  "name": "Danske nationalretter – afstemning",
+  "title": "Danske nationalretter – afstemning",
+  "description": "Resultat af afstemningen om Danmarks nationalret med antal stemmer og stemmeandel for hver ret.",
+  "category": "food",
+  "source": "https://da.wikipedia.org/wiki/Det_danske_k%C3%B8kken",
+  "source_url": "https://da.wikipedia.org/wiki/Det_danske_k%C3%B8kken",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "dish",
+      "label": "Dish",
+      "type": "string"
+    },
+    {
+      "key": "votes",
+      "label": "Votes",
+      "type": "number"
+    },
+    {
+      "key": "share_pct",
+      "label": "Share Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "dish": "Stegt flæsk",
+      "votes": 27893,
+      "share_pct": 44.1
+    },
+    {
+      "rank": 2,
+      "dish": "Smørrebrød",
+      "votes": 17041,
+      "share_pct": 26.9
+    },
+    {
+      "rank": 3,
+      "dish": "Hakkebøf",
+      "votes": 7625,
+      "share_pct": 12.1
+    },
+    {
+      "rank": 4,
+      "dish": "Karbonade",
+      "votes": 3406,
+      "share_pct": 5.4
+    },
+    {
+      "rank": 5,
+      "dish": "Brændende kærlighed",
+      "votes": 2423,
+      "share_pct": 3.8
+    },
+    {
+      "rank": 6,
+      "dish": "Æbleflæsk",
+      "votes": 2276,
+      "share_pct": 3.6
+    },
+    {
+      "rank": 7,
+      "dish": "Stegte sild",
+      "votes": 2113,
+      "share_pct": 3.3
+    },
+    {
+      "rank": 8,
+      "dish": "Svine kotelet",
+      "votes": 486,
+      "share_pct": 0.8
+    }
+  ],
+  "meta": {
+    "title": "Danske nationalretter – afstemning - Free Download",
+    "description": "Resultat af afstemningen om Danmarks nationalret med antal stemmer og stemmeandel for hver ret. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske nationalretter – afstemning | ListBase",
+    "seo_description": "Download Danske nationalretter – afstemning — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Det_danske_k%C3%B8kken"
+    ]
+  }
+}
