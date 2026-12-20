@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-19T02:12:52.679Z",
-  "total_datasets": 588,
-  "total_records": 249983,
+  "generated": "2026-12-20T02:14:19.685Z",
+  "total_datasets": 589,
+  "total_records": 250349,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -5542,6 +5542,31 @@
         "xlsx": {
           "name": "da-aarets-ord_DA.xlsx",
           "size": 7616
+        }
+      }
+    },
+    {
+      "id": "da-danske-navnedage",
+      "name": "Danske navnedage",
+      "category": "language",
+      "record_count": 366,
+      "columns": [
+        "date",
+        "day",
+        "month",
+        "name_days"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Danske_navnedage",
+      "updated": "2026-12",
+      "size": 41711,
+      "files": {
+        "csv": {
+          "name": "da-danske-navnedage_DA.csv",
+          "size": 12936
+        },
+        "xlsx": {
+          "name": "da-danske-navnedage_DA.xlsx",
+          "size": 17391
         }
       }
     },

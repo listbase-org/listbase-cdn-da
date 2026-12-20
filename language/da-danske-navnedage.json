@@ -1,0 +1,2242 @@
+{
+  "id": "da-danske-navnedage",
+  "name": "Danske navnedage",
+  "title": "Danske navnedage",
+  "description": "Danske navnedage dag for dag gennem hele året efter den danske navnedagskalender.",
+  "category": "language",
+  "source": "https://da.wikipedia.org/wiki/Danske_navnedage",
+  "source_url": "https://da.wikipedia.org/wiki/Danske_navnedage",
+  "updated": "2026-12",
+  "record_count": 366,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "day",
+      "label": "Day",
+      "type": "number"
+    },
+    {
+      "key": "month",
+      "label": "Month",
+      "type": "string"
+    },
+    {
+      "key": "name_days",
+      "label": "Name Days",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "date": "1. jan",
+      "day": 1,
+      "month": "januar",
+      "name_days": "Nytårsdag"
+    },
+    {
+      "date": "1. feb",
+      "day": 1,
+      "month": "februar",
+      "name_days": "Brigida"
+    },
+    {
+      "date": "1. mar",
+      "day": 1,
+      "month": "marts",
+      "name_days": "Albinus"
+    },
+    {
+      "date": "1. apr",
+      "day": 1,
+      "month": "april",
+      "name_days": "Hugo"
+    },
+    {
+      "date": "1. maj",
+      "day": 1,
+      "month": "maj",
+      "name_days": "Jacob , Philip , Valborg"
+    },
+    {
+      "date": "1. jun",
+      "day": 1,
+      "month": "juni",
+      "name_days": "Nikomedes"
+    },
+    {
+      "date": "2. jan",
+      "day": 2,
+      "month": "januar",
+      "name_days": "Abel"
+    },
+    {
+      "date": "2. feb",
+      "day": 2,
+      "month": "februar",
+      "name_days": "Kyndelmisse"
+    },
+    {
+      "date": "2. mar",
+      "day": 2,
+      "month": "marts",
+      "name_days": "Simplicius"
+    },
+    {
+      "date": "2. apr",
+      "day": 2,
+      "month": "april",
+      "name_days": "Theodosius"
+    },
+    {
+      "date": "2. maj",
+      "day": 2,
+      "month": "maj",
+      "name_days": "Athanasius"
+    },
+    {
+      "date": "2. jun",
+      "day": 2,
+      "month": "juni",
+      "name_days": "Marcellinus"
+    },
+    {
+      "date": "3. jan",
+      "day": 3,
+      "month": "januar",
+      "name_days": "Enok"
+    },
+    {
+      "date": "3. feb",
+      "day": 3,
+      "month": "februar",
+      "name_days": "Blasius"
+    },
+    {
+      "date": "3. mar",
+      "day": 3,
+      "month": "marts",
+      "name_days": "Kunigunde"
+    },
+    {
+      "date": "3. apr",
+      "day": 3,
+      "month": "april",
+      "name_days": "Nicæas"
+    },
+    {
+      "date": "3. maj",
+      "day": 3,
+      "month": "maj",
+      "name_days": "Kormisse"
+    },
+    {
+      "date": "3. jun",
+      "day": 3,
+      "month": "juni",
+      "name_days": "Erasmus"
+    },
+    {
+      "date": "4. jan",
+      "day": 4,
+      "month": "januar",
+      "name_days": "Metusalem"
+    },
+    {
+      "date": "4. feb",
+      "day": 4,
+      "month": "februar",
+      "name_days": "Veronica"
+    },
+    {
+      "date": "4. mar",
+      "day": 4,
+      "month": "marts",
+      "name_days": "Adrianus"
+    },
+    {
+      "date": "4. apr",
+      "day": 4,
+      "month": "april",
+      "name_days": "Ambrosius"
+    },
+    {
+      "date": "4. maj",
+      "day": 4,
+      "month": "maj",
+      "name_days": "Florian"
+    },
+    {
+      "date": "4. jun",
+      "day": 4,
+      "month": "juni",
+      "name_days": "Optatus"
+    },
+    {
+      "date": "5. jan",
+      "day": 5,
+      "month": "januar",
+      "name_days": "Simeon"
+    },
+    {
+      "date": "5. feb",
+      "day": 5,
+      "month": "februar",
+      "name_days": "Agathe"
+    },
+    {
+      "date": "5. mar",
+      "day": 5,
+      "month": "marts",
+      "name_days": "Theophillus"
+    },
+    {
+      "date": "5. apr",
+      "day": 5,
+      "month": "april",
+      "name_days": "Irene"
+    },
+    {
+      "date": "5. maj",
+      "day": 5,
+      "month": "maj",
+      "name_days": "Gothard"
+    },
+    {
+      "date": "5. jun",
+      "day": 5,
+      "month": "juni",
+      "name_days": "Bonifacius"
+    },
+    {
+      "date": "6. jan",
+      "day": 6,
+      "month": "januar",
+      "name_days": "Hellige 3 Konger"
+    },
+    {
+      "date": "6. feb",
+      "day": 6,
+      "month": "februar",
+      "name_days": "Dorothea"
+    },
+    {
+      "date": "6. mar",
+      "day": 6,
+      "month": "marts",
+      "name_days": "Gotfred"
+    },
+    {
+      "date": "6. apr",
+      "day": 6,
+      "month": "april",
+      "name_days": "Sixtus"
+    },
+    {
+      "date": "6. maj",
+      "day": 6,
+      "month": "maj",
+      "name_days": "Johannes ante portam"
+    },
+    {
+      "date": "6. jun",
+      "day": 6,
+      "month": "juni",
+      "name_days": "Nobertus"
+    },
+    {
+      "date": "7. jan",
+      "day": 7,
+      "month": "januar",
+      "name_days": "Knud"
+    },
+    {
+      "date": "7. feb",
+      "day": 7,
+      "month": "februar",
+      "name_days": "Richard"
+    },
+    {
+      "date": "7. mar",
+      "day": 7,
+      "month": "marts",
+      "name_days": "Perpetua"
+    },
+    {
+      "date": "7. apr",
+      "day": 7,
+      "month": "april",
+      "name_days": "Egesippus"
+    },
+    {
+      "date": "7. maj",
+      "day": 7,
+      "month": "maj",
+      "name_days": "Flavia"
+    },
+    {
+      "date": "7. jun",
+      "day": 7,
+      "month": "juni",
+      "name_days": "Jeremias"
+    },
+    {
+      "date": "8. jan",
+      "day": 8,
+      "month": "januar",
+      "name_days": "Erhardt"
+    },
+    {
+      "date": "8. feb",
+      "day": 8,
+      "month": "februar",
+      "name_days": "Corintha"
+    },
+    {
+      "date": "8. mar",
+      "day": 8,
+      "month": "marts",
+      "name_days": "Beata"
+    },
+    {
+      "date": "8. apr",
+      "day": 8,
+      "month": "april",
+      "name_days": "Janus"
+    },
+    {
+      "date": "8. maj",
+      "day": 8,
+      "month": "maj",
+      "name_days": "Stanislaus"
+    },
+    {
+      "date": "8. jun",
+      "day": 8,
+      "month": "juni",
+      "name_days": "Medardus"
+    },
+    {
+      "date": "9. jan",
+      "day": 9,
+      "month": "januar",
+      "name_days": "Julianus"
+    },
+    {
+      "date": "9. feb",
+      "day": 9,
+      "month": "februar",
+      "name_days": "Apollonia"
+    },
+    {
+      "date": "9. mar",
+      "day": 9,
+      "month": "marts",
+      "name_days": "Fyrre riddere"
+    },
+    {
+      "date": "9. apr",
+      "day": 9,
+      "month": "april",
+      "name_days": "Otto , Procopius"
+    },
+    {
+      "date": "9. maj",
+      "day": 9,
+      "month": "maj",
+      "name_days": "Caspar"
+    },
+    {
+      "date": "9. jun",
+      "day": 9,
+      "month": "juni",
+      "name_days": "Primus"
+    },
+    {
+      "date": "10. jan",
+      "day": 10,
+      "month": "januar",
+      "name_days": "Paul"
+    },
+    {
+      "date": "10. feb",
+      "day": 10,
+      "month": "februar",
+      "name_days": "Scholastica"
+    },
+    {
+      "date": "10. mar",
+      "day": 10,
+      "month": "marts",
+      "name_days": "Edel"
+    },
+    {
+      "date": "10. apr",
+      "day": 10,
+      "month": "april",
+      "name_days": "Ezechiel"
+    },
+    {
+      "date": "10. maj",
+      "day": 10,
+      "month": "maj",
+      "name_days": "Gordianus"
+    },
+    {
+      "date": "10. jun",
+      "day": 10,
+      "month": "juni",
+      "name_days": "Onuphrius"
+    },
+    {
+      "date": "11. jan",
+      "day": 11,
+      "month": "januar",
+      "name_days": "Hyginus"
+    },
+    {
+      "date": "11. feb",
+      "day": 11,
+      "month": "februar",
+      "name_days": "Euphrosyne"
+    },
+    {
+      "date": "11. mar",
+      "day": 11,
+      "month": "marts",
+      "name_days": "Thala"
+    },
+    {
+      "date": "11. apr",
+      "day": 11,
+      "month": "april",
+      "name_days": "Leo"
+    },
+    {
+      "date": "11. maj",
+      "day": 11,
+      "month": "maj",
+      "name_days": "Mamertus"
+    },
+    {
+      "date": "11. jun",
+      "day": 11,
+      "month": "juni",
+      "name_days": "Barnabas"
+    },
+    {
+      "date": "12. jan",
+      "day": 12,
+      "month": "januar",
+      "name_days": "Reinhold"
+    },
+    {
+      "date": "12. feb",
+      "day": 12,
+      "month": "februar",
+      "name_days": "Eulalia"
+    },
+    {
+      "date": "12. mar",
+      "day": 12,
+      "month": "marts",
+      "name_days": "Gregorius"
+    },
+    {
+      "date": "12. apr",
+      "day": 12,
+      "month": "april",
+      "name_days": "Julius"
+    },
+    {
+      "date": "12. maj",
+      "day": 12,
+      "month": "maj",
+      "name_days": "Pancratius"
+    },
+    {
+      "date": "12. jun",
+      "day": 12,
+      "month": "juni",
+      "name_days": "Balisius"
+    },
+    {
+      "date": "13. jan",
+      "day": 13,
+      "month": "januar",
+      "name_days": "Hilarius"
+    },
+    {
+      "date": "13. feb",
+      "day": 13,
+      "month": "februar",
+      "name_days": "Benignus"
+    },
+    {
+      "date": "13. mar",
+      "day": 13,
+      "month": "marts",
+      "name_days": "Macedonius"
+    },
+    {
+      "date": "13. apr",
+      "day": 13,
+      "month": "april",
+      "name_days": "Justinus"
+    },
+    {
+      "date": "13. maj",
+      "day": 13,
+      "month": "maj",
+      "name_days": "Ingenuus"
+    },
+    {
+      "date": "13. jun",
+      "day": 13,
+      "month": "juni",
+      "name_days": "Cyrillus"
+    },
+    {
+      "date": "14. jan",
+      "day": 14,
+      "month": "januar",
+      "name_days": "Felix"
+    },
+    {
+      "date": "14. feb",
+      "day": 14,
+      "month": "februar",
+      "name_days": "Valentinus"
+    },
+    {
+      "date": "14. mar",
+      "day": 14,
+      "month": "marts",
+      "name_days": "Eutychius"
+    },
+    {
+      "date": "14. apr",
+      "day": 14,
+      "month": "april",
+      "name_days": "Tiburtius"
+    },
+    {
+      "date": "14. maj",
+      "day": 14,
+      "month": "maj",
+      "name_days": "Kristian"
+    },
+    {
+      "date": "14. jun",
+      "day": 14,
+      "month": "juni",
+      "name_days": "Rufinus"
+    },
+    {
+      "date": "15. jan",
+      "day": 15,
+      "month": "januar",
+      "name_days": "Maura"
+    },
+    {
+      "date": "15. feb",
+      "day": 15,
+      "month": "februar",
+      "name_days": "Faustinus"
+    },
+    {
+      "date": "15. mar",
+      "day": 15,
+      "month": "marts",
+      "name_days": "Zacharias"
+    },
+    {
+      "date": "15. apr",
+      "day": 15,
+      "month": "april",
+      "name_days": "Olympia"
+    },
+    {
+      "date": "15. maj",
+      "day": 15,
+      "month": "maj",
+      "name_days": "Sophie"
+    },
+    {
+      "date": "15. jun",
+      "day": 15,
+      "month": "juni",
+      "name_days": "Vitus"
+    },
+    {
+      "date": "16. jan",
+      "day": 16,
+      "month": "januar",
+      "name_days": "Marcellus"
+    },
+    {
+      "date": "16. feb",
+      "day": 16,
+      "month": "februar",
+      "name_days": "Juliane"
+    },
+    {
+      "date": "16. mar",
+      "day": 16,
+      "month": "marts",
+      "name_days": "Gudmund"
+    },
+    {
+      "date": "16. apr",
+      "day": 16,
+      "month": "april",
+      "name_days": "Mariane"
+    },
+    {
+      "date": "16. maj",
+      "day": 16,
+      "month": "maj",
+      "name_days": "Sara"
+    },
+    {
+      "date": "16. jun",
+      "day": 16,
+      "month": "juni",
+      "name_days": "Tycho"
+    },
+    {
+      "date": "17. jan",
+      "day": 17,
+      "month": "januar",
+      "name_days": "Antonius"
+    },
+    {
+      "date": "17. feb",
+      "day": 17,
+      "month": "februar",
+      "name_days": "Findanus"
+    },
+    {
+      "date": "17. mar",
+      "day": 17,
+      "month": "marts",
+      "name_days": "Gertrud"
+    },
+    {
+      "date": "17. apr",
+      "day": 17,
+      "month": "april",
+      "name_days": "Anicetus"
+    },
+    {
+      "date": "17. maj",
+      "day": 17,
+      "month": "maj",
+      "name_days": "Bruno"
+    },
+    {
+      "date": "17. jun",
+      "day": 17,
+      "month": "juni",
+      "name_days": "Botolphus"
+    },
+    {
+      "date": "18. jan",
+      "day": 18,
+      "month": "januar",
+      "name_days": "Prisca"
+    },
+    {
+      "date": "18. feb",
+      "day": 18,
+      "month": "februar",
+      "name_days": "Concordia"
+    },
+    {
+      "date": "18. mar",
+      "day": 18,
+      "month": "marts",
+      "name_days": "Alexander"
+    },
+    {
+      "date": "18. apr",
+      "day": 18,
+      "month": "april",
+      "name_days": "Eleutherius"
+    },
+    {
+      "date": "18. maj",
+      "day": 18,
+      "month": "maj",
+      "name_days": "Erik"
+    },
+    {
+      "date": "18. jun",
+      "day": 18,
+      "month": "juni",
+      "name_days": "Leontius"
+    },
+    {
+      "date": "19. jan",
+      "day": 19,
+      "month": "januar",
+      "name_days": "Pontianus"
+    },
+    {
+      "date": "19. feb",
+      "day": 19,
+      "month": "februar",
+      "name_days": "Ammon"
+    },
+    {
+      "date": "19. mar",
+      "day": 19,
+      "month": "marts",
+      "name_days": "Joseph"
+    },
+    {
+      "date": "19. apr",
+      "day": 19,
+      "month": "april",
+      "name_days": "Daniel"
+    },
+    {
+      "date": "19. maj",
+      "day": 19,
+      "month": "maj",
+      "name_days": "Potentiana"
+    },
+    {
+      "date": "19. jun",
+      "day": 19,
+      "month": "juni",
+      "name_days": "Gervasius"
+    },
+    {
+      "date": "20. jan",
+      "day": 20,
+      "month": "januar",
+      "name_days": "Fabian , Sebastian"
+    },
+    {
+      "date": "20. feb",
+      "day": 20,
+      "month": "februar",
+      "name_days": "Eucharias"
+    },
+    {
+      "date": "20. mar",
+      "day": 20,
+      "month": "marts",
+      "name_days": "Gordius"
+    },
+    {
+      "date": "20. apr",
+      "day": 20,
+      "month": "april",
+      "name_days": "Sulpicius"
+    },
+    {
+      "date": "20. maj",
+      "day": 20,
+      "month": "maj",
+      "name_days": "Angelica"
+    },
+    {
+      "date": "20. jun",
+      "day": 20,
+      "month": "juni",
+      "name_days": "Sylverius"
+    },
+    {
+      "date": "21. jan",
+      "day": 21,
+      "month": "januar",
+      "name_days": "Agnes"
+    },
+    {
+      "date": "21. feb",
+      "day": 21,
+      "month": "februar",
+      "name_days": "Samuel"
+    },
+    {
+      "date": "21. mar",
+      "day": 21,
+      "month": "marts",
+      "name_days": "Benedictus"
+    },
+    {
+      "date": "21. apr",
+      "day": 21,
+      "month": "april",
+      "name_days": "Florentius"
+    },
+    {
+      "date": "21. maj",
+      "day": 21,
+      "month": "maj",
+      "name_days": "Helene"
+    },
+    {
+      "date": "21. jun",
+      "day": 21,
+      "month": "juni",
+      "name_days": "Albanus"
+    },
+    {
+      "date": "22. jan",
+      "day": 22,
+      "month": "januar",
+      "name_days": "Vincentius"
+    },
+    {
+      "date": "22. feb",
+      "day": 22,
+      "month": "februar",
+      "name_days": "Peters stol"
+    },
+    {
+      "date": "22. mar",
+      "day": 22,
+      "month": "marts",
+      "name_days": "Paulus"
+    },
+    {
+      "date": "22. apr",
+      "day": 22,
+      "month": "april",
+      "name_days": "Cajus"
+    },
+    {
+      "date": "22. maj",
+      "day": 22,
+      "month": "maj",
+      "name_days": "Castus"
+    },
+    {
+      "date": "22. jun",
+      "day": 22,
+      "month": "juni",
+      "name_days": "10.000 martyrer"
+    },
+    {
+      "date": "23. jan",
+      "day": 23,
+      "month": "januar",
+      "name_days": "Emerentius"
+    },
+    {
+      "date": "23. feb",
+      "day": 23,
+      "month": "februar",
+      "name_days": "Papias"
+    },
+    {
+      "date": "23. mar",
+      "day": 23,
+      "month": "marts",
+      "name_days": "Fidelis"
+    },
+    {
+      "date": "23. apr",
+      "day": 23,
+      "month": "april",
+      "name_days": "Georgius"
+    },
+    {
+      "date": "23. maj",
+      "day": 23,
+      "month": "maj",
+      "name_days": "Desiderus"
+    },
+    {
+      "date": "23. jun",
+      "day": 23,
+      "month": "juni",
+      "name_days": "Paulinus"
+    },
+    {
+      "date": "24. jan",
+      "day": 24,
+      "month": "januar",
+      "name_days": "Timotheus"
+    },
+    {
+      "date": "24. feb",
+      "day": 24,
+      "month": "februar",
+      "name_days": "Mattias ( Skuddag )"
+    },
+    {
+      "date": "24. mar",
+      "day": 24,
+      "month": "marts",
+      "name_days": "Judica , Ulrica"
+    },
+    {
+      "date": "24. apr",
+      "day": 24,
+      "month": "april",
+      "name_days": "Albertus"
+    },
+    {
+      "date": "24. maj",
+      "day": 24,
+      "month": "maj",
+      "name_days": "Esther"
+    },
+    {
+      "date": "24. jun",
+      "day": 24,
+      "month": "juni",
+      "name_days": "Sankt Hans dag"
+    },
+    {
+      "date": "25. jan",
+      "day": 25,
+      "month": "januar",
+      "name_days": "Pauli Omvendelsesdag"
+    },
+    {
+      "date": "25. feb",
+      "day": 25,
+      "month": "februar",
+      "name_days": "Victorinus ( Mattias )"
+    },
+    {
+      "date": "25. mar",
+      "day": 25,
+      "month": "marts",
+      "name_days": "Mariæ bebudelsesdag"
+    },
+    {
+      "date": "25. apr",
+      "day": 25,
+      "month": "april",
+      "name_days": "Markus"
+    },
+    {
+      "date": "25. maj",
+      "day": 25,
+      "month": "maj",
+      "name_days": "Urbanus"
+    },
+    {
+      "date": "25. jun",
+      "day": 25,
+      "month": "juni",
+      "name_days": "Prosper"
+    },
+    {
+      "date": "26. jan",
+      "day": 26,
+      "month": "januar",
+      "name_days": "Polycarpus"
+    },
+    {
+      "date": "26. feb",
+      "day": 26,
+      "month": "februar",
+      "name_days": "Inger ( Victorinus )"
+    },
+    {
+      "date": "26. mar",
+      "day": 26,
+      "month": "marts",
+      "name_days": "Gabriel"
+    },
+    {
+      "date": "26. apr",
+      "day": 26,
+      "month": "april",
+      "name_days": "Cletus"
+    },
+    {
+      "date": "26. maj",
+      "day": 26,
+      "month": "maj",
+      "name_days": "Beda den Ærværdige"
+    },
+    {
+      "date": "26. jun",
+      "day": 26,
+      "month": "juni",
+      "name_days": "Pelagius"
+    },
+    {
+      "date": "27. jan",
+      "day": 27,
+      "month": "januar",
+      "name_days": "Chrysostomus"
+    },
+    {
+      "date": "27. feb",
+      "day": 27,
+      "month": "februar",
+      "name_days": "Leander ( Inger )"
+    },
+    {
+      "date": "27. mar",
+      "day": 27,
+      "month": "marts",
+      "name_days": "Kastor"
+    },
+    {
+      "date": "27. apr",
+      "day": 27,
+      "month": "april",
+      "name_days": "Ananias"
+    },
+    {
+      "date": "27. maj",
+      "day": 27,
+      "month": "maj",
+      "name_days": "Lucian"
+    },
+    {
+      "date": "27. jun",
+      "day": 27,
+      "month": "juni",
+      "name_days": "Syvsoverdag"
+    },
+    {
+      "date": "28. jan",
+      "day": 28,
+      "month": "januar",
+      "name_days": "Carolus , Magnus , Karl"
+    },
+    {
+      "date": "28. feb",
+      "day": 28,
+      "month": "februar",
+      "name_days": "Øllegaard ( Leander )"
+    },
+    {
+      "date": "28. mar",
+      "day": 28,
+      "month": "marts",
+      "name_days": "Eustachius"
+    },
+    {
+      "date": "28. apr",
+      "day": 28,
+      "month": "april",
+      "name_days": "Vitalis"
+    },
+    {
+      "date": "28. maj",
+      "day": 28,
+      "month": "maj",
+      "name_days": "Vilhelm"
+    },
+    {
+      "date": "28. jun",
+      "day": 28,
+      "month": "juni",
+      "name_days": "Eleonora"
+    },
+    {
+      "date": "29. jan",
+      "day": 29,
+      "month": "januar",
+      "name_days": "Valerius"
+    },
+    {
+      "date": "29. feb",
+      "day": 29,
+      "month": "februar",
+      "name_days": "( Øllegaard )"
+    },
+    {
+      "date": "29. mar",
+      "day": 29,
+      "month": "marts",
+      "name_days": "Jonas"
+    },
+    {
+      "date": "29. apr",
+      "day": 29,
+      "month": "april",
+      "name_days": "Peter Martyr"
+    },
+    {
+      "date": "29. maj",
+      "day": 29,
+      "month": "maj",
+      "name_days": "Maciminus"
+    },
+    {
+      "date": "29. jun",
+      "day": 29,
+      "month": "juni",
+      "name_days": "Petrus , Paulus"
+    },
+    {
+      "date": "30. jan",
+      "day": 30,
+      "month": "januar",
+      "name_days": "Adelgunde"
+    },
+    {
+      "date": "30. mar",
+      "day": 30,
+      "month": "marts",
+      "name_days": "Quirinus"
+    },
+    {
+      "date": "30. apr",
+      "day": 30,
+      "month": "april",
+      "name_days": "Serverus , Valborg"
+    },
+    {
+      "date": "30. maj",
+      "day": 30,
+      "month": "maj",
+      "name_days": "Vigand"
+    },
+    {
+      "date": "30. jun",
+      "day": 30,
+      "month": "juni",
+      "name_days": "Lucina"
+    },
+    {
+      "date": "31. jan",
+      "day": 31,
+      "month": "januar",
+      "name_days": "Vigilius"
+    },
+    {
+      "date": "31. mar",
+      "day": 31,
+      "month": "marts",
+      "name_days": "Balbina"
+    },
+    {
+      "date": "31. maj",
+      "day": 31,
+      "month": "maj",
+      "name_days": "Petronella"
+    },
+    {
+      "date": "1. jul",
+      "day": 1,
+      "month": "juli",
+      "name_days": "Theobaldus"
+    },
+    {
+      "date": "1. aug",
+      "day": 1,
+      "month": "august",
+      "name_days": "Peter fængsel"
+    },
+    {
+      "date": "1. sep",
+      "day": 1,
+      "month": "september",
+      "name_days": "Ægidius"
+    },
+    {
+      "date": "1. okt",
+      "day": 1,
+      "month": "oktober",
+      "name_days": "Remigius"
+    },
+    {
+      "date": "1. nov",
+      "day": 1,
+      "month": "november",
+      "name_days": "Allehelgensdag"
+    },
+    {
+      "date": "1. dec",
+      "day": 1,
+      "month": "december",
+      "name_days": "Arnold"
+    },
+    {
+      "date": "2. jul",
+      "day": 2,
+      "month": "juli",
+      "name_days": "Mariæ besøgelsesdag"
+    },
+    {
+      "date": "2. aug",
+      "day": 2,
+      "month": "august",
+      "name_days": "Hannibal"
+    },
+    {
+      "date": "2. sep",
+      "day": 2,
+      "month": "september",
+      "name_days": "Elisa"
+    },
+    {
+      "date": "2. okt",
+      "day": 2,
+      "month": "oktober",
+      "name_days": "Ditlev"
+    },
+    {
+      "date": "2. nov",
+      "day": 2,
+      "month": "november",
+      "name_days": "Alle sjæles dag"
+    },
+    {
+      "date": "2. dec",
+      "day": 2,
+      "month": "december",
+      "name_days": "Bibiana"
+    },
+    {
+      "date": "3. jul",
+      "day": 3,
+      "month": "juli",
+      "name_days": "Cornelius"
+    },
+    {
+      "date": "3. aug",
+      "day": 3,
+      "month": "august",
+      "name_days": "Nikodemus"
+    },
+    {
+      "date": "3. sep",
+      "day": 3,
+      "month": "september",
+      "name_days": "Seraphia"
+    },
+    {
+      "date": "3. okt",
+      "day": 3,
+      "month": "oktober",
+      "name_days": "Mette"
+    },
+    {
+      "date": "3. nov",
+      "day": 3,
+      "month": "november",
+      "name_days": "Hubertus"
+    },
+    {
+      "date": "3. dec",
+      "day": 3,
+      "month": "december",
+      "name_days": "Svend"
+    },
+    {
+      "date": "4. jul",
+      "day": 4,
+      "month": "juli",
+      "name_days": "Ulricus"
+    },
+    {
+      "date": "4. aug",
+      "day": 4,
+      "month": "august",
+      "name_days": "Dominicus"
+    },
+    {
+      "date": "4. sep",
+      "day": 4,
+      "month": "september",
+      "name_days": "Theodosias"
+    },
+    {
+      "date": "4. okt",
+      "day": 4,
+      "month": "oktober",
+      "name_days": "Franciscus"
+    },
+    {
+      "date": "4. nov",
+      "day": 4,
+      "month": "november",
+      "name_days": "Otto"
+    },
+    {
+      "date": "4. dec",
+      "day": 4,
+      "month": "december",
+      "name_days": "Barbara"
+    },
+    {
+      "date": "5. jul",
+      "day": 5,
+      "month": "juli",
+      "name_days": "Anshelmus"
+    },
+    {
+      "date": "5. aug",
+      "day": 5,
+      "month": "august",
+      "name_days": "Osvaldus"
+    },
+    {
+      "date": "5. sep",
+      "day": 5,
+      "month": "september",
+      "name_days": "Regina"
+    },
+    {
+      "date": "5. okt",
+      "day": 5,
+      "month": "oktober",
+      "name_days": "Placidus"
+    },
+    {
+      "date": "5. nov",
+      "day": 5,
+      "month": "november",
+      "name_days": "Malachias"
+    },
+    {
+      "date": "5. dec",
+      "day": 5,
+      "month": "december",
+      "name_days": "Sabina"
+    },
+    {
+      "date": "6. jul",
+      "day": 6,
+      "month": "juli",
+      "name_days": "Dion"
+    },
+    {
+      "date": "6. aug",
+      "day": 6,
+      "month": "august",
+      "name_days": "Kristi forklarelse"
+    },
+    {
+      "date": "6. sep",
+      "day": 6,
+      "month": "september",
+      "name_days": "Magnus"
+    },
+    {
+      "date": "6. okt",
+      "day": 6,
+      "month": "oktober",
+      "name_days": "Broderus"
+    },
+    {
+      "date": "6. nov",
+      "day": 6,
+      "month": "november",
+      "name_days": "Leonhardus"
+    },
+    {
+      "date": "6. dec",
+      "day": 6,
+      "month": "december",
+      "name_days": "Nikolaus"
+    },
+    {
+      "date": "7. jul",
+      "day": 7,
+      "month": "juli",
+      "name_days": "Villebaldus"
+    },
+    {
+      "date": "7. aug",
+      "day": 7,
+      "month": "august",
+      "name_days": "Donatus"
+    },
+    {
+      "date": "7. sep",
+      "day": 7,
+      "month": "september",
+      "name_days": "Robert"
+    },
+    {
+      "date": "7. okt",
+      "day": 7,
+      "month": "oktober",
+      "name_days": "Amalie"
+    },
+    {
+      "date": "7. nov",
+      "day": 7,
+      "month": "november",
+      "name_days": "Engelbrecht"
+    },
+    {
+      "date": "7. dec",
+      "day": 7,
+      "month": "december",
+      "name_days": "Agathon"
+    },
+    {
+      "date": "8. jul",
+      "day": 8,
+      "month": "juli",
+      "name_days": "Kjeld"
+    },
+    {
+      "date": "8. aug",
+      "day": 8,
+      "month": "august",
+      "name_days": "Ruth"
+    },
+    {
+      "date": "8. sep",
+      "day": 8,
+      "month": "september",
+      "name_days": "Mariæ fødselsdag"
+    },
+    {
+      "date": "8. okt",
+      "day": 8,
+      "month": "oktober",
+      "name_days": "Ingeborg"
+    },
+    {
+      "date": "8. nov",
+      "day": 8,
+      "month": "november",
+      "name_days": "Cladius"
+    },
+    {
+      "date": "8. dec",
+      "day": 8,
+      "month": "december",
+      "name_days": "Mariæ undfangelse"
+    },
+    {
+      "date": "9. jul",
+      "day": 9,
+      "month": "juli",
+      "name_days": "Sostrata"
+    },
+    {
+      "date": "9. aug",
+      "day": 9,
+      "month": "august",
+      "name_days": "Rosmanus"
+    },
+    {
+      "date": "9. sep",
+      "day": 9,
+      "month": "september",
+      "name_days": "Gorgonius"
+    },
+    {
+      "date": "9. okt",
+      "day": 9,
+      "month": "oktober",
+      "name_days": "Dionysius"
+    },
+    {
+      "date": "9. nov",
+      "day": 9,
+      "month": "november",
+      "name_days": "Theodor"
+    },
+    {
+      "date": "9. dec",
+      "day": 9,
+      "month": "december",
+      "name_days": "Rudolph"
+    },
+    {
+      "date": "10. jul",
+      "day": 10,
+      "month": "juli",
+      "name_days": "Knud Konge"
+    },
+    {
+      "date": "10. aug",
+      "day": 10,
+      "month": "august",
+      "name_days": "Laurentius"
+    },
+    {
+      "date": "10. sep",
+      "day": 10,
+      "month": "september",
+      "name_days": "Buchardt"
+    },
+    {
+      "date": "10. okt",
+      "day": 10,
+      "month": "oktober",
+      "name_days": "Gereon"
+    },
+    {
+      "date": "10. nov",
+      "day": 10,
+      "month": "november",
+      "name_days": "Luther"
+    },
+    {
+      "date": "10. dec",
+      "day": 10,
+      "month": "december",
+      "name_days": "Judith"
+    },
+    {
+      "date": "11. jul",
+      "day": 11,
+      "month": "juli",
+      "name_days": "Josva"
+    },
+    {
+      "date": "11. aug",
+      "day": 11,
+      "month": "august",
+      "name_days": "Herman"
+    },
+    {
+      "date": "11. sep",
+      "day": 11,
+      "month": "september",
+      "name_days": "Hillebert"
+    },
+    {
+      "date": "11. okt",
+      "day": 11,
+      "month": "oktober",
+      "name_days": "Probus"
+    },
+    {
+      "date": "11. nov",
+      "day": 11,
+      "month": "november",
+      "name_days": "Morten Bisp"
+    },
+    {
+      "date": "11. dec",
+      "day": 11,
+      "month": "december",
+      "name_days": "Damasus"
+    },
+    {
+      "date": "12. jul",
+      "day": 12,
+      "month": "juli",
+      "name_days": "Henrik"
+    },
+    {
+      "date": "12. aug",
+      "day": 12,
+      "month": "august",
+      "name_days": "Clara"
+    },
+    {
+      "date": "12. sep",
+      "day": 12,
+      "month": "september",
+      "name_days": "Guido"
+    },
+    {
+      "date": "12. okt",
+      "day": 12,
+      "month": "oktober",
+      "name_days": "Maximillian"
+    },
+    {
+      "date": "12. nov",
+      "day": 12,
+      "month": "november",
+      "name_days": "Torkild"
+    },
+    {
+      "date": "12. dec",
+      "day": 12,
+      "month": "december",
+      "name_days": "Epimachus"
+    },
+    {
+      "date": "13. jul",
+      "day": 13,
+      "month": "juli",
+      "name_days": "Margrethe"
+    },
+    {
+      "date": "13. aug",
+      "day": 13,
+      "month": "august",
+      "name_days": "Hippolytus"
+    },
+    {
+      "date": "13. sep",
+      "day": 13,
+      "month": "september",
+      "name_days": "Cyprianus"
+    },
+    {
+      "date": "13. okt",
+      "day": 13,
+      "month": "oktober",
+      "name_days": "Angelus"
+    },
+    {
+      "date": "13. nov",
+      "day": 13,
+      "month": "november",
+      "name_days": "Arcadius"
+    },
+    {
+      "date": "13. dec",
+      "day": 13,
+      "month": "december",
+      "name_days": "Lucia"
+    },
+    {
+      "date": "14. jul",
+      "day": 14,
+      "month": "juli",
+      "name_days": "Bonaventura"
+    },
+    {
+      "date": "14. aug",
+      "day": 14,
+      "month": "august",
+      "name_days": "Eusebius"
+    },
+    {
+      "date": "14. sep",
+      "day": 14,
+      "month": "september",
+      "name_days": "Korsets ophøjelsesdag"
+    },
+    {
+      "date": "14. okt",
+      "day": 14,
+      "month": "oktober",
+      "name_days": "Calixus"
+    },
+    {
+      "date": "14. nov",
+      "day": 14,
+      "month": "november",
+      "name_days": "Frederik"
+    },
+    {
+      "date": "14. dec",
+      "day": 14,
+      "month": "december",
+      "name_days": "Crispus"
+    },
+    {
+      "date": "15. jul",
+      "day": 15,
+      "month": "juli",
+      "name_days": "Apostlenes deling"
+    },
+    {
+      "date": "15. aug",
+      "day": 15,
+      "month": "august",
+      "name_days": "Maria himmelfart"
+    },
+    {
+      "date": "15. sep",
+      "day": 15,
+      "month": "september",
+      "name_days": "Eskild"
+    },
+    {
+      "date": "15. okt",
+      "day": 15,
+      "month": "oktober",
+      "name_days": "Hedevig"
+    },
+    {
+      "date": "15. nov",
+      "day": 15,
+      "month": "november",
+      "name_days": "Leopold"
+    },
+    {
+      "date": "15. dec",
+      "day": 15,
+      "month": "december",
+      "name_days": "Nikatius"
+    },
+    {
+      "date": "16. jul",
+      "day": 16,
+      "month": "juli",
+      "name_days": "Tychos"
+    },
+    {
+      "date": "16. aug",
+      "day": 16,
+      "month": "august",
+      "name_days": "Rochus"
+    },
+    {
+      "date": "16. sep",
+      "day": 16,
+      "month": "september",
+      "name_days": "Euphemia"
+    },
+    {
+      "date": "16. okt",
+      "day": 16,
+      "month": "oktober",
+      "name_days": "Gallus"
+    },
+    {
+      "date": "16. nov",
+      "day": 16,
+      "month": "november",
+      "name_days": "Othenius"
+    },
+    {
+      "date": "16. dec",
+      "day": 16,
+      "month": "december",
+      "name_days": "Lazarus"
+    },
+    {
+      "date": "17. jul",
+      "day": 17,
+      "month": "juli",
+      "name_days": "Alecius"
+    },
+    {
+      "date": "17. aug",
+      "day": 17,
+      "month": "august",
+      "name_days": "Anastatius"
+    },
+    {
+      "date": "17. sep",
+      "day": 17,
+      "month": "september",
+      "name_days": "Lambertu"
+    },
+    {
+      "date": "17. okt",
+      "day": 17,
+      "month": "oktober",
+      "name_days": "Floretinus"
+    },
+    {
+      "date": "17. nov",
+      "day": 17,
+      "month": "november",
+      "name_days": "Anianus"
+    },
+    {
+      "date": "17. dec",
+      "day": 17,
+      "month": "december",
+      "name_days": "Albina"
+    },
+    {
+      "date": "18. jul",
+      "day": 18,
+      "month": "juli",
+      "name_days": "Arnolphus"
+    },
+    {
+      "date": "18. aug",
+      "day": 18,
+      "month": "august",
+      "name_days": "Agapetus"
+    },
+    {
+      "date": "18. sep",
+      "day": 18,
+      "month": "september",
+      "name_days": "Titus"
+    },
+    {
+      "date": "18. okt",
+      "day": 18,
+      "month": "oktober",
+      "name_days": "Lucas"
+    },
+    {
+      "date": "18. nov",
+      "day": 18,
+      "month": "november",
+      "name_days": "Hesychius"
+    },
+    {
+      "date": "18. dec",
+      "day": 18,
+      "month": "december",
+      "name_days": "Lovise"
+    },
+    {
+      "date": "19. jul",
+      "day": 19,
+      "month": "juli",
+      "name_days": "Justa"
+    },
+    {
+      "date": "19. aug",
+      "day": 19,
+      "month": "august",
+      "name_days": "Selbadus"
+    },
+    {
+      "date": "19. sep",
+      "day": 19,
+      "month": "september",
+      "name_days": "Constantia"
+    },
+    {
+      "date": "19. okt",
+      "day": 19,
+      "month": "oktober",
+      "name_days": "Balthasar"
+    },
+    {
+      "date": "19. nov",
+      "day": 19,
+      "month": "november",
+      "name_days": "Elisabeth"
+    },
+    {
+      "date": "19. dec",
+      "day": 19,
+      "month": "december",
+      "name_days": "Nemesius"
+    },
+    {
+      "date": "20. jul",
+      "day": 20,
+      "month": "juli",
+      "name_days": "Elias"
+    },
+    {
+      "date": "20. aug",
+      "day": 20,
+      "month": "august",
+      "name_days": "Bernhard"
+    },
+    {
+      "date": "20. sep",
+      "day": 20,
+      "month": "september",
+      "name_days": "Tobias"
+    },
+    {
+      "date": "20. okt",
+      "day": 20,
+      "month": "oktober",
+      "name_days": "Felicianus"
+    },
+    {
+      "date": "20. nov",
+      "day": 20,
+      "month": "november",
+      "name_days": "Volkmarus"
+    },
+    {
+      "date": "20. dec",
+      "day": 20,
+      "month": "december",
+      "name_days": "Abraham"
+    },
+    {
+      "date": "21. jul",
+      "day": 21,
+      "month": "juli",
+      "name_days": "Evenus"
+    },
+    {
+      "date": "21. aug",
+      "day": 21,
+      "month": "august",
+      "name_days": "Salomon"
+    },
+    {
+      "date": "21. sep",
+      "day": 21,
+      "month": "september",
+      "name_days": "Matthæus"
+    },
+    {
+      "date": "21. okt",
+      "day": 21,
+      "month": "oktober",
+      "name_days": "11.000 jomfruer , Ursula"
+    },
+    {
+      "date": "21. nov",
+      "day": 21,
+      "month": "november",
+      "name_days": "Maria ofring"
+    },
+    {
+      "date": "21. dec",
+      "day": 21,
+      "month": "december",
+      "name_days": "Thomas"
+    },
+    {
+      "date": "22. jul",
+      "day": 22,
+      "month": "juli",
+      "name_days": "Maria Magdalene"
+    },
+    {
+      "date": "22. aug",
+      "day": 22,
+      "month": "august",
+      "name_days": "Symphorian"
+    },
+    {
+      "date": "22. sep",
+      "day": 22,
+      "month": "september",
+      "name_days": "Mauritius"
+    },
+    {
+      "date": "22. okt",
+      "day": 22,
+      "month": "oktober",
+      "name_days": "Cordula"
+    },
+    {
+      "date": "22. nov",
+      "day": 22,
+      "month": "november",
+      "name_days": "Cecilia"
+    },
+    {
+      "date": "22. dec",
+      "day": 22,
+      "month": "december",
+      "name_days": "Japetus"
+    },
+    {
+      "date": "23. jul",
+      "day": 23,
+      "month": "juli",
+      "name_days": "Apollinaris"
+    },
+    {
+      "date": "23. aug",
+      "day": 23,
+      "month": "august",
+      "name_days": "Zakæus"
+    },
+    {
+      "date": "23. sep",
+      "day": 23,
+      "month": "september",
+      "name_days": "Linus"
+    },
+    {
+      "date": "23. okt",
+      "day": 23,
+      "month": "oktober",
+      "name_days": "Søren"
+    },
+    {
+      "date": "23. nov",
+      "day": 23,
+      "month": "november",
+      "name_days": "Clemens"
+    },
+    {
+      "date": "23. dec",
+      "day": 23,
+      "month": "december",
+      "name_days": "Torlacus"
+    },
+    {
+      "date": "24. jul",
+      "day": 24,
+      "month": "juli",
+      "name_days": "Christina"
+    },
+    {
+      "date": "24. aug",
+      "day": 24,
+      "month": "august",
+      "name_days": "Bartholomæus"
+    },
+    {
+      "date": "24. sep",
+      "day": 24,
+      "month": "september",
+      "name_days": "Tecla"
+    },
+    {
+      "date": "24. okt",
+      "day": 24,
+      "month": "oktober",
+      "name_days": "Proclus"
+    },
+    {
+      "date": "24. nov",
+      "day": 24,
+      "month": "november",
+      "name_days": "Chrysogonus"
+    },
+    {
+      "date": "24. dec",
+      "day": 24,
+      "month": "december",
+      "name_days": "Adam , Alexandrine"
+    },
+    {
+      "date": "25. jul",
+      "day": 25,
+      "month": "juli",
+      "name_days": "Jacobus"
+    },
+    {
+      "date": "25. aug",
+      "day": 25,
+      "month": "august",
+      "name_days": "Ludvig"
+    },
+    {
+      "date": "25. sep",
+      "day": 25,
+      "month": "september",
+      "name_days": "Cleophas"
+    },
+    {
+      "date": "25. okt",
+      "day": 25,
+      "month": "oktober",
+      "name_days": "Crispinus"
+    },
+    {
+      "date": "25. nov",
+      "day": 25,
+      "month": "november",
+      "name_days": "Catharina"
+    },
+    {
+      "date": "25. dec",
+      "day": 25,
+      "month": "december",
+      "name_days": "Juledag"
+    },
+    {
+      "date": "26. jul",
+      "day": 26,
+      "month": "juli",
+      "name_days": "Anna"
+    },
+    {
+      "date": "26. aug",
+      "day": 26,
+      "month": "august",
+      "name_days": "Ienæus"
+    },
+    {
+      "date": "26. sep",
+      "day": 26,
+      "month": "september",
+      "name_days": "Adolph"
+    },
+    {
+      "date": "26. okt",
+      "day": 26,
+      "month": "oktober",
+      "name_days": "Amandus"
+    },
+    {
+      "date": "26. nov",
+      "day": 26,
+      "month": "november",
+      "name_days": "Conradus"
+    },
+    {
+      "date": "26. dec",
+      "day": 26,
+      "month": "december",
+      "name_days": "Stefan"
+    },
+    {
+      "date": "27. jul",
+      "day": 27,
+      "month": "juli",
+      "name_days": "Marta [ flertydigt link ønskes præciseret ]"
+    },
+    {
+      "date": "27. aug",
+      "day": 27,
+      "month": "august",
+      "name_days": "Gebhardus"
+    },
+    {
+      "date": "27. sep",
+      "day": 27,
+      "month": "september",
+      "name_days": "Cosmus"
+    },
+    {
+      "date": "27. okt",
+      "day": 27,
+      "month": "oktober",
+      "name_days": "Sem"
+    },
+    {
+      "date": "27. nov",
+      "day": 27,
+      "month": "november",
+      "name_days": "Facindus"
+    },
+    {
+      "date": "27. dec",
+      "day": 27,
+      "month": "december",
+      "name_days": "Johannesevangeliets dag"
+    },
+    {
+      "date": "28. jul",
+      "day": 28,
+      "month": "juli",
+      "name_days": "Aurelius"
+    },
+    {
+      "date": "28. aug",
+      "day": 28,
+      "month": "august",
+      "name_days": "Augustinus"
+    },
+    {
+      "date": "28. sep",
+      "day": 28,
+      "month": "september",
+      "name_days": "Venceslaus"
+    },
+    {
+      "date": "28. okt",
+      "day": 28,
+      "month": "oktober",
+      "name_days": "Judas , Simon"
+    },
+    {
+      "date": "28. nov",
+      "day": 28,
+      "month": "november",
+      "name_days": "Sophie , Magdalene"
+    },
+    {
+      "date": "28. dec",
+      "day": 28,
+      "month": "december",
+      "name_days": "Børnedag"
+    },
+    {
+      "date": "29. jul",
+      "day": 29,
+      "month": "juli",
+      "name_days": "Oluf"
+    },
+    {
+      "date": "29. aug",
+      "day": 29,
+      "month": "august",
+      "name_days": "Johannes' halshuggelsesdag"
+    },
+    {
+      "date": "29. sep",
+      "day": 29,
+      "month": "september",
+      "name_days": "St. Michael"
+    },
+    {
+      "date": "29. okt",
+      "day": 29,
+      "month": "oktober",
+      "name_days": "Narcissus"
+    },
+    {
+      "date": "29. nov",
+      "day": 29,
+      "month": "november",
+      "name_days": "Saturnius"
+    },
+    {
+      "date": "29. dec",
+      "day": 29,
+      "month": "december",
+      "name_days": "Noa"
+    },
+    {
+      "date": "30. jul",
+      "day": 30,
+      "month": "juli",
+      "name_days": "Abdon"
+    },
+    {
+      "date": "30. aug",
+      "day": 30,
+      "month": "august",
+      "name_days": "Albert , Benjamin"
+    },
+    {
+      "date": "30. sep",
+      "day": 30,
+      "month": "september",
+      "name_days": "Hieronymus"
+    },
+    {
+      "date": "30. okt",
+      "day": 30,
+      "month": "oktober",
+      "name_days": "Elsa , Absalon"
+    },
+    {
+      "date": "30. nov",
+      "day": 30,
+      "month": "november",
+      "name_days": "Andreas"
+    },
+    {
+      "date": "30. dec",
+      "day": 30,
+      "month": "december",
+      "name_days": "David"
+    },
+    {
+      "date": "31. jul",
+      "day": 31,
+      "month": "juli",
+      "name_days": "Helena , Germanus"
+    },
+    {
+      "date": "31. aug",
+      "day": 31,
+      "month": "august",
+      "name_days": "Bertha"
+    },
+    {
+      "date": "31. okt",
+      "day": 31,
+      "month": "oktober",
+      "name_days": "Louise"
+    },
+    {
+      "date": "31. dec",
+      "day": 31,
+      "month": "december",
+      "name_days": "Sylvester"
+    }
+  ],
+  "meta": {
+    "title": "Danske navnedage - Free Download",
+    "description": "Danske navnedage dag for dag gennem hele året efter den danske navnedagskalender. Contains 366 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske navnedage | ListBase",
+    "seo_description": "Download Danske navnedage — 366 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 366 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Danske_navnedage"
+    ]
+  }
+}
