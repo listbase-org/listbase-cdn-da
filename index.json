@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-20T02:14:19.685Z",
-  "total_datasets": 589,
-  "total_records": 250349,
+  "generated": "2026-12-20T02:14:31.796Z",
+  "total_datasets": 590,
+  "total_records": 250605,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -6268,6 +6268,30 @@
         "xlsx": {
           "name": "da-dma-aarets-danske-album_DA.xlsx",
           "size": 9991
+        }
+      }
+    },
+    {
+      "id": "da-italienske-franske-musikudtryk",
+      "name": "Italienske og franske musikudtryk",
+      "category": "music",
+      "record_count": 256,
+      "columns": [
+        "term",
+        "meaning_da",
+        "origin"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Italienske_og_franske_musikudtryk",
+      "updated": "2026-12",
+      "size": 30089,
+      "files": {
+        "csv": {
+          "name": "da-italienske-franske-musikudtryk_DA.csv",
+          "size": 11987
+        },
+        "xlsx": {
+          "name": "da-italienske-franske-musikudtryk_DA.xlsx",
+          "size": 15638
         }
       }
     },
