@@ -1,0 +1,590 @@
+{
+  "id": "da-hospitaler-liste",
+  "name": "Hospitaler og sygehuse i Danmark",
+  "title": "Hospitaler og sygehuse i Danmark",
+  "description": "Liste over nuværende offentlige og private hospitaler og sygehuse i Danmark, fordelt på regioner.",
+  "category": "health",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 77,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "ownership",
+      "label": "Ownership",
+      "type": "string"
+    },
+    {
+      "key": "parent",
+      "label": "Parent",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Amager Hospital",
+      "location": "Amager, København",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Bispebjerg Hospital",
+      "location": "København",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Bornholms Hospital",
+      "location": "Bornholm",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Frederiksberg Hospital",
+      "location": "Frederiksberg",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Gentofte Hospital",
+      "location": "Gentofte",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Herlev Hospital",
+      "location": "Herlev",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Hvidovre Hospital",
+      "location": "Hvidovre",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Nordsjællands Hospital",
+      "location": "Frederikssund, Hillerød og Sundhedshuset i Helsingør",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Region Hovedstadens Psykiatri",
+      "location": "psykiatrisk hospital med mange afdelinger rundt omkring i regionen",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Sct. Hans Hospital",
+      "location": "Roskilde",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": "Region Hovedstadens Psykiatri"
+    },
+    {
+      "name": "Psykiatrisk Center Ballerup",
+      "location": "",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": "Region Hovedstadens Psykiatri"
+    },
+    {
+      "name": "Rigshospitalet",
+      "location": "Blegdamsvej i København",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Rigshospitalet",
+      "location": "Glostrup (tidligere Glostrup Hospital) i Glostrup",
+      "region": "Region Hovedstaden",
+      "ownership": "offentligt",
+      "parent": "Rigshospitalet"
+    },
+    {
+      "name": "Holbæk Sygehus",
+      "location": "Holbæk",
+      "region": "Region Sjælland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Nykøbing Falster Sygehus",
+      "location": "Nykøbing Falster",
+      "region": "Region Sjælland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Næstved Sygehus",
+      "location": "Næstved",
+      "region": "Region Sjælland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Ringsted Sygehus",
+      "location": "Ringsted",
+      "region": "Region Sjælland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Sjællands Universitetshospital, Køge",
+      "location": "Køge",
+      "region": "Region Sjælland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Sjællands Universitetshospital, Roskilde",
+      "location": "Roskilde",
+      "region": "Region Sjælland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Slagelse Sygehus",
+      "location": "Slagelse",
+      "region": "Region Sjælland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Psykiatrien",
+      "location": "Region Sjælland - varetages af seks afdelinger, der herudover administrerer et antal ambulante enheder.",
+      "region": "Region Sjælland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Esbjerg og Grindsted Sygehus",
+      "location": "",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Brørup Sygehus",
+      "location": "Brørup",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Esbjerg og Grindsted Sygehus"
+    },
+    {
+      "name": "Esbjerg Sygehus",
+      "location": "Esbjerg",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Esbjerg og Grindsted Sygehus"
+    },
+    {
+      "name": "Grindsted Sygehus",
+      "location": "Grindsted",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Esbjerg og Grindsted Sygehus"
+    },
+    {
+      "name": "Sygehus Sønderjylland",
+      "location": "",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Aabenraa Sygehus",
+      "location": "Aabenraa",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Sygehus Sønderjylland"
+    },
+    {
+      "name": "Sønderborg Sygehus",
+      "location": "Sønderborg",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Sygehus Sønderjylland"
+    },
+    {
+      "name": "Tønder Sygehus",
+      "location": "Tønder",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Sygehus Sønderjylland"
+    },
+    {
+      "name": "Sygehus Lillebælt",
+      "location": "",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Kolding Sygehus",
+      "location": "Kolding",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Sygehus Lillebælt"
+    },
+    {
+      "name": "Middelfart Sygehus",
+      "location": "Middelfart",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Sygehus Lillebælt"
+    },
+    {
+      "name": "Vejle Sygehus",
+      "location": "Vejle",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Sygehus Lillebælt"
+    },
+    {
+      "name": "Fredericia sundhedshus",
+      "location": "Fredericia",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Sygehus Lillebælt"
+    },
+    {
+      "name": "Odense Universitetshospital/Svendborg",
+      "location": "",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Odense Universitetshospital",
+      "location": "Odense",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Odense Universitetshospital/Svendborg"
+    },
+    {
+      "name": "Svendborg Sygehus",
+      "location": "Svendborg",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Odense Universitetshospital/Svendborg"
+    },
+    {
+      "name": "Nyborg Sygehus",
+      "location": "Nyborg",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Odense Universitetshospital/Svendborg"
+    },
+    {
+      "name": "Ærøskøbing Sygehus",
+      "location": "Ærø",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": "Odense Universitetshospital/Svendborg"
+    },
+    {
+      "name": "Psykiatrien",
+      "location": "Region Syddanmark - er placeret på afdelinger i Varde, Vejle, Esbjerg, Fredericia, Esbjerg, Brørup, Kolding, Haderslev, Tønder, Aabenraa, Augustenborg, Middelfart, Odense og Svendborg.",
+      "region": "Region Syddanmark",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Aarhus Universitetshospital",
+      "location": "",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Århus Universitetshospital Århus Sygehus",
+      "location": "Aarhus",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": "Aarhus Universitetshospital"
+    },
+    {
+      "name": "Hospitalsenheden Horsens",
+      "location": "",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Regionshospitalet Horsens",
+      "location": "Horsens",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": "Hospitalsenheden Horsens"
+    },
+    {
+      "name": "Hospitalsenhed Midt",
+      "location": "",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Regionshospitalet Hammel Neurocenter",
+      "location": "Hammel",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": "Hospitalsenhed Midt"
+    },
+    {
+      "name": "Regionshospitalet Silkeborg",
+      "location": "Silkeborg",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": "Hospitalsenhed Midt"
+    },
+    {
+      "name": "Regionshospitalet Viborg",
+      "location": "Viborg",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": "Hospitalsenhed Midt"
+    },
+    {
+      "name": "Hospitalsenheden Vest",
+      "location": "",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Regionshospitalet Herning",
+      "location": "Herning",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": "Hospitalsenheden Vest"
+    },
+    {
+      "name": "Regionshospitalet Holstebro",
+      "location": "Holstebro",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": "Hospitalsenheden Vest"
+    },
+    {
+      "name": "Regionshospitalet Lemvig",
+      "location": "Lemvig",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": "Hospitalsenheden Vest"
+    },
+    {
+      "name": "Regionshospitalet Randers",
+      "location": "",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Regionshospitalet Randers",
+      "location": "Randers",
+      "region": "Region Midtjylland",
+      "ownership": "offentligt",
+      "parent": "Regionshospitalet Randers"
+    },
+    {
+      "name": "Region Nordjylland driver følgende hospitaler:",
+      "location": "",
+      "region": "Region Nordjylland",
+      "ownership": "offentligt",
+      "parent": ""
+    },
+    {
+      "name": "Aalborg Universitetshospital",
+      "location": "Aalborg, Farsø, Hobro, Frederikshavn, Hjørring, Thisted",
+      "region": "Region Nordjylland",
+      "ownership": "offentligt",
+      "parent": "Region Nordjylland driver følgende hospitaler:"
+    },
+    {
+      "name": "Regionshospital Nordjylland",
+      "location": "Hjørring, Frederikshavn, Brønderslev, Dronninglund, Læsø og Skagen",
+      "region": "Region Nordjylland",
+      "ownership": "offentligt",
+      "parent": "Region Nordjylland driver følgende hospitaler:"
+    },
+    {
+      "name": "Psykiatrien",
+      "location": "Region Nordjylland drives fra Aalborg Universitetshospital, Brønderslev Psykiatriske Sygehus, Psykiatrien i Frederikshavn, Psykiatrien i Hjørring og Psykiatrien i Thy-Mors",
+      "region": "Region Nordjylland",
+      "ownership": "offentligt",
+      "parent": "Region Nordjylland driver følgende hospitaler:"
+    },
+    {
+      "name": "Dan Clinic",
+      "location": "Beder",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Erichsens Privathospital",
+      "location": "Klampenborg",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Esbjerg Privathospital",
+      "location": "Esbjerg",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Privathospitalet Hamlet",
+      "location": "Frederiksberg",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Hellerup Privathospital",
+      "location": "Hellerup",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Privathospitalet Dalgas",
+      "location": "Herning og Aarhus",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Ciconia Aarhus Privathospital",
+      "location": "Højbjerg",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Privathospitalet Kollund",
+      "location": "Kollund",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Absalon Privatklinik",
+      "location": "København",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Nygart Privathospital",
+      "location": "København",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Parkens Privathospital",
+      "location": "København",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Privathospitalet Mølholm",
+      "location": "Herlev, Odense, Risskov, Vejle, og Aarhus",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Privathospitalet Hunderup",
+      "location": "Odense",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Privathospitalet Skørping",
+      "location": "Skørping",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "HjerteCenter Varde",
+      "location": "Varde",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Dagkirurgisk Hospital Viborg",
+      "location": "Viborg",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Søllerød Privathospital",
+      "location": "Virum",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Aros Privathospital",
+      "location": "Aarhus",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    },
+    {
+      "name": "Grymer Privathospital",
+      "location": "Aarhus",
+      "region": "",
+      "ownership": "privat",
+      "parent": ""
+    }
+  ],
+  "meta": {
+    "title": "Hospitaler og sygehuse i Danmark - Free Download",
+    "description": "Liste over nuværende offentlige og private hospitaler og sygehuse i Danmark, fordelt på regioner. Contains 77 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hospitaler og sygehuse i Danmark | ListBase",
+    "seo_description": "Download Hospitaler og sygehuse i Danmark — 77 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 77 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

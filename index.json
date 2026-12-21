@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-20T02:14:54.243Z",
-  "total_datasets": 591,
-  "total_records": 250613,
+  "generated": "2026-12-21T02:25:30.024Z",
+  "total_datasets": 592,
+  "total_records": 250690,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -4782,6 +4782,32 @@
         "xlsx": {
           "name": "da-hospitaler_DA.xlsx",
           "size": 8077
+        }
+      }
+    },
+    {
+      "id": "da-hospitaler-liste",
+      "name": "Hospitaler og sygehuse i Danmark",
+      "category": "health",
+      "record_count": 77,
+      "columns": [
+        "name",
+        "location",
+        "region",
+        "ownership",
+        "parent"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 15755,
+      "files": {
+        "csv": {
+          "name": "da-hospitaler-liste_DA.csv",
+          "size": 6670
+        },
+        "xlsx": {
+          "name": "da-hospitaler-liste_DA.xlsx",
+          "size": 9631
         }
       }
     },
