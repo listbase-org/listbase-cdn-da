@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-21T02:25:30.024Z",
-  "total_datasets": 592,
-  "total_records": 250690,
+  "generated": "2026-12-21T02:25:39.164Z",
+  "total_datasets": 593,
+  "total_records": 250752,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -14631,6 +14631,32 @@
         "xlsx": {
           "name": "da-danmarksmestre-i-fodbold_DA.xlsx",
           "size": 9441
+        }
+      }
+    },
+    {
+      "id": "da-dif-specialforbund",
+      "name": "Specialforbund i Danmarks Idrætsforbund",
+      "category": "sports",
+      "record_count": 62,
+      "columns": [
+        "name",
+        "abbreviation",
+        "activity",
+        "clubs",
+        "members"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11276,
+      "files": {
+        "csv": {
+          "name": "da-dif-specialforbund_DA.csv",
+          "size": 3666
+        },
+        "xlsx": {
+          "name": "da-dif-specialforbund_DA.xlsx",
+          "size": 9527
         }
       }
     },

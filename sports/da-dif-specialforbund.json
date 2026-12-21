@@ -1,0 +1,485 @@
+{
+  "id": "da-dif-specialforbund",
+  "name": "Specialforbund i Danmarks Idrætsforbund",
+  "title": "Specialforbund i Danmarks Idrætsforbund",
+  "description": "Specialforbundene under Danmarks Idrætsforbund (DIF) med forkortelse, aktivitet, antal foreninger og medlemstal (2023).",
+  "category": "sports",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 62,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "activity",
+      "label": "Activity",
+      "type": "string"
+    },
+    {
+      "key": "clubs",
+      "label": "Clubs",
+      "type": "number"
+    },
+    {
+      "key": "members",
+      "label": "Members",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Badminton Danmark",
+      "abbreviation": "BD",
+      "activity": "Badminton",
+      "clubs": 705,
+      "members": 88476
+    },
+    {
+      "name": "Bordtennis Danmark",
+      "abbreviation": "DBTU",
+      "activity": "Bordtennis",
+      "clubs": 168,
+      "members": 9717
+    },
+    {
+      "name": "Bueskydning Danmark",
+      "abbreviation": "DBSF",
+      "activity": "Bueskydning",
+      "clubs": 65,
+      "members": 3102
+    },
+    {
+      "name": "Danmarks Basketball-Forbund",
+      "abbreviation": "DBBF",
+      "activity": "Basketball",
+      "clubs": 138,
+      "members": 21280
+    },
+    {
+      "name": "Danmarks Bokse-Union",
+      "abbreviation": "DaBU",
+      "activity": "Boksning",
+      "clubs": 109,
+      "members": 12638
+    },
+    {
+      "name": "Danmarks Bowling Forbund",
+      "abbreviation": "DBwF",
+      "activity": "Bowling",
+      "clubs": 132,
+      "members": 3481
+    },
+    {
+      "name": "Danmarks Brydeforbund",
+      "abbreviation": "DB",
+      "activity": "Brydning",
+      "clubs": 27,
+      "members": 1691
+    },
+    {
+      "name": "Danmarks Cykle Union",
+      "abbreviation": "DCU",
+      "activity": "Cykling",
+      "clubs": 313,
+      "members": 30062
+    },
+    {
+      "name": "Danmarks Gymnastik Forbund",
+      "abbreviation": "DGF",
+      "activity": "Gymnastik Fitness",
+      "clubs": 454,
+      "members": 225601
+    },
+    {
+      "name": "Danmarks Ishockey Union",
+      "abbreviation": "DIU",
+      "activity": "Ishockey",
+      "clubs": 17,
+      "members": 6110
+    },
+    {
+      "name": "Danmarks Motor Union",
+      "abbreviation": "DMU",
+      "activity": "Motorsport (to hjul)",
+      "clubs": 76,
+      "members": 7895
+    },
+    {
+      "name": "Danmarks Skiforbund",
+      "abbreviation": "DSkiF",
+      "activity": "Skiløb",
+      "clubs": 46,
+      "members": 13299
+    },
+    {
+      "name": "Dans Danmark",
+      "abbreviation": "DS",
+      "activity": "Dans",
+      "clubs": 133,
+      "members": 7045
+    },
+    {
+      "name": "Dansk Amerikansk Fodbold Forbund",
+      "abbreviation": "DAFF",
+      "activity": "Amerikansk fodbold",
+      "clubs": 54,
+      "members": 4132
+    },
+    {
+      "name": "Dansk Arbejder Idrætsforbund 1",
+      "abbreviation": "DAI",
+      "activity": "Mange",
+      "clubs": 675,
+      "members": 71137
+    },
+    {
+      "name": "Dansk Atletik Forbund",
+      "abbreviation": "DAF",
+      "activity": "Atletik Gang Løb",
+      "clubs": 230,
+      "members": 30432
+    },
+    {
+      "name": "Dansk Automobil Sports Union",
+      "abbreviation": "DASU",
+      "activity": "Automobilsport (4 hjul)",
+      "clubs": 91,
+      "members": 8522
+    },
+    {
+      "name": "Dansk Boldspil-Union",
+      "abbreviation": "DBU",
+      "activity": "Fodbold",
+      "clubs": 1509,
+      "members": 373501
+    },
+    {
+      "name": "Dansk Cricket-Forbund",
+      "abbreviation": "DCF",
+      "activity": "Cricket",
+      "clubs": 39,
+      "members": 2151
+    },
+    {
+      "name": "Dansk Curling Forbund",
+      "abbreviation": "DCuF",
+      "activity": "Curling",
+      "clubs": 14,
+      "members": 633
+    },
+    {
+      "name": "Dansk Dart Union",
+      "abbreviation": "DDarU",
+      "activity": "Dart",
+      "clubs": 139,
+      "members": 4020
+    },
+    {
+      "name": "Dansk Faldskærms Union",
+      "abbreviation": "DFU",
+      "activity": "Faldskærmsudspring",
+      "clubs": 21,
+      "members": 2905
+    },
+    {
+      "name": "Dansk Forening for Rosport",
+      "abbreviation": "DFfR",
+      "activity": "Roning",
+      "clubs": 147,
+      "members": 15508
+    },
+    {
+      "name": "Dansk Fægte-Forbund",
+      "abbreviation": "DFF",
+      "activity": "Fægtning",
+      "clubs": 41,
+      "members": 1462
+    },
+    {
+      "name": "Dansk Golf Union",
+      "abbreviation": "DGU",
+      "activity": "Golf",
+      "clubs": 182,
+      "members": 165237
+    },
+    {
+      "name": "Dansk Hanggliding og Paragliding Union",
+      "abbreviation": "DHPU",
+      "activity": "Hanggliding Paragliding",
+      "clubs": 13,
+      "members": 623
+    },
+    {
+      "name": "Dansk Hockey Union",
+      "abbreviation": "DHU",
+      "activity": "Hockey",
+      "clubs": 11,
+      "members": 932
+    },
+    {
+      "name": "DanskHåndbold",
+      "abbreviation": "DHF",
+      "activity": "Håndbold",
+      "clubs": 714,
+      "members": 107666
+    },
+    {
+      "name": "Dansk Judo og Ju-Jitsu Union",
+      "abbreviation": "DJU",
+      "activity": "Judo Ju-jitsu",
+      "clubs": 83,
+      "members": 5450
+    },
+    {
+      "name": "Dansk Kano og Kajak Forbund",
+      "abbreviation": "DKF",
+      "activity": "Kano Kajak",
+      "clubs": 207,
+      "members": 24010
+    },
+    {
+      "name": "Dansk Karate Forbund",
+      "abbreviation": "DKarF",
+      "activity": "Karate",
+      "clubs": 117,
+      "members": 10229
+    },
+    {
+      "name": "Dansk Kegle Forbund",
+      "abbreviation": "DKeF",
+      "activity": "Kegle",
+      "clubs": 61,
+      "members": 2807
+    },
+    {
+      "name": "Dansk Kickboxing Forbund",
+      "abbreviation": "DKF",
+      "activity": "Kickboxing Thaiboxing",
+      "clubs": 26,
+      "members": 2499
+    },
+    {
+      "name": "Dansk Klatreforbund",
+      "abbreviation": "DKlaF",
+      "activity": "Klatring",
+      "clubs": 91,
+      "members": 11823
+    },
+    {
+      "name": "Dansk Militært Idrætsforbund 1",
+      "abbreviation": "DMI",
+      "activity": "Mange",
+      "clubs": 41,
+      "members": 15142
+    },
+    {
+      "name": "Dansk Minigolf Union",
+      "abbreviation": "DMgU",
+      "activity": "Minigolf",
+      "clubs": 30,
+      "members": 1748
+    },
+    {
+      "name": "Dansk Orienterings-Forbund",
+      "abbreviation": "DOF",
+      "activity": "Orientering",
+      "clubs": 72,
+      "members": 6565
+    },
+    {
+      "name": "Dansk Petanque Forbund",
+      "abbreviation": "DPF",
+      "activity": "Petanque",
+      "clubs": 65,
+      "members": 2843
+    },
+    {
+      "name": "Dansk Ride Forbund",
+      "abbreviation": "DRF",
+      "activity": "Ridning",
+      "clubs": 492,
+      "members": 62228
+    },
+    {
+      "name": "Dansk Rugby Union",
+      "abbreviation": "DRU",
+      "activity": "Rugby",
+      "clubs": 20,
+      "members": 2043
+    },
+    {
+      "name": "Dansk Sejlunion",
+      "abbreviation": "DSejlU",
+      "activity": "Sejlsport",
+      "clubs": 248,
+      "members": 54281
+    },
+    {
+      "name": "Dansk Skytte Union (Skydesport Danmark)",
+      "abbreviation": "DSkyU",
+      "activity": "Skydning",
+      "clubs": 353,
+      "members": 31506
+    },
+    {
+      "name": "Dansk Skøjte Union",
+      "abbreviation": "DSkøU",
+      "activity": "Skøjteløb",
+      "clubs": 20,
+      "members": 3648
+    },
+    {
+      "name": "Dansk Softball Forbund",
+      "abbreviation": "DSoF",
+      "activity": "Softball",
+      "clubs": 15,
+      "members": 998
+    },
+    {
+      "name": "Dansk Sportsdykker Forbund",
+      "abbreviation": "DSpF",
+      "activity": "Sportsdykning",
+      "clubs": 126,
+      "members": 6952
+    },
+    {
+      "name": "Dansk Squash Forbund",
+      "abbreviation": "DSqF",
+      "activity": "Squash",
+      "clubs": 40,
+      "members": 4272
+    },
+    {
+      "name": "Dansk Styrkeløft Forbund",
+      "abbreviation": "DSF",
+      "activity": "Styrkeløft",
+      "clubs": 66,
+      "members": 4499
+    },
+    {
+      "name": "Dansk Svæveflyver Union",
+      "abbreviation": "DSvU",
+      "activity": "Svæveflyvning",
+      "clubs": 29,
+      "members": 2172
+    },
+    {
+      "name": "Dansk Taekwondo Forbund",
+      "abbreviation": "DTaF",
+      "activity": "Taekwondo",
+      "clubs": 104,
+      "members": 7069
+    },
+    {
+      "name": "Dansk Tennis Forbund",
+      "abbreviation": "DTF",
+      "activity": "Tennis Padel",
+      "clubs": 272,
+      "members": 77975
+    },
+    {
+      "name": "Dansk Vandski & Wakeboard Forbund",
+      "abbreviation": "DVWF",
+      "activity": "Vandski Wakeboad",
+      "clubs": 31,
+      "members": 2631
+    },
+    {
+      "name": "Dansk Vægtløftnings-Forbund",
+      "abbreviation": "DVF",
+      "activity": "Vægtløftning",
+      "clubs": 45,
+      "members": 11275
+    },
+    {
+      "name": "Den Danske Billard Union",
+      "abbreviation": "DDBU",
+      "activity": "Billard",
+      "clubs": 292,
+      "members": 10684
+    },
+    {
+      "name": "Floorball Danmark",
+      "abbreviation": "FD",
+      "activity": "Floorball",
+      "clubs": 151,
+      "members": 9165
+    },
+    {
+      "name": "KFUMs Idrætsforbund 1",
+      "abbreviation": "KFUM Idræt",
+      "activity": "Mange",
+      "clubs": 128,
+      "members": 4881
+    },
+    {
+      "name": "Moderne Femkamp Danmark",
+      "abbreviation": "DMF",
+      "activity": "Moderne femkamp",
+      "clubs": 4,
+      "members": 88
+    },
+    {
+      "name": "Parasport Danmark 1",
+      "abbreviation": "DHIF",
+      "activity": "Idræt for mennesker med handicap eller særlige behov",
+      "clubs": 497,
+      "members": 5874
+    },
+    {
+      "name": "Rullesport Danmark",
+      "abbreviation": "",
+      "activity": "Rulleskøjte",
+      "clubs": 79,
+      "members": 7822
+    },
+    {
+      "name": "Surf & Sup Danmark",
+      "abbreviation": "DRSU",
+      "activity": "Surf SUP",
+      "clubs": 76,
+      "members": 3953
+    },
+    {
+      "name": "SvømDanmark",
+      "abbreviation": "SVØM",
+      "activity": "Svømning",
+      "clubs": 291,
+      "members": 183281
+    },
+    {
+      "name": "Triatlon Danmark",
+      "abbreviation": "DTriF",
+      "activity": "Triatlon",
+      "clubs": 81,
+      "members": 4433
+    },
+    {
+      "name": "Volleyball Danmark",
+      "abbreviation": "DVBF",
+      "activity": "Volleyball",
+      "clubs": 282,
+      "members": 17727
+    }
+  ],
+  "meta": {
+    "title": "Specialforbund i Danmarks Idrætsforbund - Free Download",
+    "description": "Specialforbundene under Danmarks Idrætsforbund (DIF) med forkortelse, aktivitet, antal foreninger og medlemstal (2023). Contains 62 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Specialforbund i Danmarks Idrætsforbund | ListBase",
+    "seo_description": "Download Specialforbund i Danmarks Idrætsforbund — 62 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 62 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
