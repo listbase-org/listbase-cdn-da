@@ -1,0 +1,1424 @@
+{
+  "id": "da-dekorationer",
+  "name": "Danske dekorationer",
+  "title": "Danske dekorationer",
+  "description": "Danske ridderordener, dekorationer og medaljer – aktuelle, uofficielle og historiske – med forkortelse og indstiftelsesår.",
+  "category": "society",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 171,
+  "columns": [
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "established",
+      "label": "Established",
+      "type": "number"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "group": "Aktuelle – Ridderordener",
+      "rank": "1",
+      "abbreviation": "R.E.",
+      "name": "Ridder af Elefantordenen",
+      "established": "1693",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Ridderordener",
+      "rank": "2",
+      "abbreviation": "S.Kmd.",
+      "name": "Storkommandør af Dannebrogordenen",
+      "established": "1808",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Ridderordener",
+      "rank": "3",
+      "abbreviation": "SK.i diam.",
+      "name": "Storkors af Dannebrogordenen med bryststjerne i diamanter",
+      "established": "-",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Ridderordener",
+      "rank": "4",
+      "abbreviation": "SK. (tidl. S.K.)",
+      "name": "Storkors af Dannebrogordenen",
+      "established": "1671",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Ridderordener",
+      "rank": "5",
+      "abbreviation": "K.1. (tidl. K.¹)",
+      "name": "Kommandør af 1. grad af Dannebrogordenen",
+      "established": "1861",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Ridderordener",
+      "rank": "6",
+      "abbreviation": "K. (tidl. K.²)",
+      "name": "Kommandør af Dannebrogordenen (tidl. Kommandør af 2. grad)",
+      "established": "1808",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "7",
+      "abbreviation": "Fsv. TK",
+      "name": "Tapperhedskorset",
+      "established": "1. januar 2011",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "8",
+      "abbreviation": "Fsv.M.F&S.",
+      "name": "Forsvarets Medalje for Faldne og Sårede i Tjeneste (hvis tildelt faldne)",
+      "established": "30. oktober 1996",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "9",
+      "abbreviation": "Fsv.M.F.",
+      "name": "Forsvarets Medalje for Faldne i Tjeneste",
+      "established": "7. december 2009",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "10",
+      "abbreviation": "Jum.M.F.",
+      "name": "Justitsministeriets Medalje for Omkomne i Tjeneste",
+      "established": "12. april 2019",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "11",
+      "abbreviation": "D. Ht. (tidl. DM.)",
+      "name": "Dannebrogordenens Hæderstegn (tidl. Dannebrogsmændenes Hæderstegn)",
+      "established": "1. december 1693",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "12",
+      "abbreviation": "R.1.",
+      "name": "Ridder af 1.grad af Dannebrogordenen",
+      "established": "1. december 1693",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "13",
+      "abbreviation": "R.",
+      "name": "Ridder af Dannebrogordenen",
+      "established": "1. december 1693",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "14",
+      "abbreviation": "F.M.1. (tidl. F.M.G.)",
+      "name": "Fortjenstmedaillen i guld",
+      "established": "16. maj 1792",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "15",
+      "abbreviation": "M.i.&a",
+      "name": "Ingenio et Arti",
+      "established": "31. august 1841",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "16",
+      "abbreviation": "Em.16.apr.2020.",
+      "name": "Erindringsmedaillen i anledning af Hendes Majestæt Dronningens 80-års fødselsdag",
+      "established": "16. april 2020",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "17",
+      "abbreviation": "Pr.H.Mm.",
+      "name": "Prins Henriks Mindemedaille",
+      "established": "11. juni 2018",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "18",
+      "abbreviation": "G.Em.",
+      "name": "Erindringsmedaillen i anledning af Hendes Majestæt Dronning Margrethes og Hans Kongelige Højhed Prins Henriks guldbryllup",
+      "established": "10. juni 2017",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "19",
+      "abbreviation": "Em.16.apr.2015.",
+      "name": "Erindringsmedaillen i anledning af Hendes Majestæt Dronningens 75 års fødselsdag",
+      "established": "16. april 2015",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "20",
+      "abbreviation": "R.40.Em.",
+      "name": "Erindringsmedaillen i anledning af Hendes Majestæt Dronningens 40 års regeringsjubilæum",
+      "established": "14. januar 2012",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "21",
+      "abbreviation": "Em.16.apr.2010",
+      "name": "Erindringsmedaillen i anledning af Hendes Majestæt Dronningens 70 års fødselsdag",
+      "established": "16. april 2010",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "22",
+      "abbreviation": "Em.11.juni.2009",
+      "name": "Erindringsmedaillen i anledning af Hans Kongelige Højhed Prinsgemalens 75 års fødselsdag",
+      "established": "11. juni 2009",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "23",
+      "abbreviation": "R.Em.",
+      "name": "Erindringsmedaillen i anledning af Hendes Majestæt Dronning Margrethe II’s 25 års regeringsjubilæum",
+      "established": "7. januar 1997",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "24",
+      "abbreviation": "S.Em.",
+      "name": "Erindringsmedaillen i anledning af Hendes Majestæt Dronning Margrethes og Hans Kongelige Højhed Prins Henriks sølvbryllup den 10.6.1992",
+      "established": "5. juni 1992",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "25",
+      "abbreviation": "Mm.11.marts 1899-1999",
+      "name": "Mindemedaljen i anledning af hundredårsdagen for Kong Frederik den IX.s fødsel",
+      "established": "8. marts 1999",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "26",
+      "abbreviation": "Fr.IX.Mm.",
+      "name": "Kong Frederik den IX’s mindemedaille",
+      "established": "30. juni 1972",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "27",
+      "abbreviation": "Mm.26.sept.1870-1970",
+      "name": "Mindemedaille i anledning af hundredårsdagen for Kong Christian den X’s fødsel",
+      "established": "26. september 1970",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "28",
+      "abbreviation": "Dr.I.Mm. (tidl.DR.I.M.M.)",
+      "name": "Dronning Ingrids Mindemedaille",
+      "established": "28. marts 2001",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "29",
+      "abbreviation": "Dr.I.Em.",
+      "name": "Erindringsmedaillen i anledning af 50-års dagen for Hendes Majestæt Dronning Ingrids ankomst til Danmark",
+      "established": "26. maj 1985",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "30",
+      "abbreviation": "B.M.1.* m. inskrip.",
+      "name": "Den kongelige Belønningsmedaille af 1. grad med krone med inskription",
+      "established": "4. december 1865",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "31",
+      "abbreviation": "M.f.æ.D.",
+      "name": "Medaljen for ædel dåd",
+      "established": "12. juni 1793",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "32",
+      "abbreviation": "M.f.D.R.",
+      "name": "Medaljen for druknedes redning",
+      "established": "19. august 1812",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "33",
+      "abbreviation": "Fsv.M.T.",
+      "name": "Forsvarets Medalje for Tapperhed",
+      "established": "30. oktober 1996",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "34",
+      "abbreviation": "F.M.2 . (tidl. F.M.S.)",
+      "name": "Fortjenstmedaillen i sølv",
+      "established": "16. maj 179",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "35",
+      "abbreviation": "B.M.1*.",
+      "name": "Den Kongelige Belønningsmedalje",
+      "established": "4. december 1865",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "36",
+      "abbreviation": "B.M.1.",
+      "name": "Den Kongelige Belønningsmedalje",
+      "established": "4. december 1865",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "37",
+      "abbreviation": "B.M.2*.",
+      "name": "Den Kongelige Belønningsmedalje",
+      "established": "4. december 1865",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "38",
+      "abbreviation": "B.M.2.",
+      "name": "Den Kongelige Belønningsmedalje",
+      "established": "4. december 1865",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "39",
+      "abbreviation": "Chr.X.Krg.Em. (tidl. Chr.X.Kr.E.M.)",
+      "name": "Kong Christian X's Erindringsmedalje for Deltagelse i Krigen 1940-45",
+      "established": "3. maj 1946",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "40",
+      "abbreviation": "Chr.X.Frm.",
+      "name": "Kong Christian den X.s frihedsmedalje",
+      "established": "5. maj 1946",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "41",
+      "abbreviation": "M.f.u.Lt. (tidl. MfuL.)",
+      "name": "Medaljen for Udmærket Lufttjeneste",
+      "established": "30. maj 1962",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "42",
+      "abbreviation": "Fm.M.",
+      "name": "Forsvarsministerens Medalje",
+      "established": "7. december 2009",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "43",
+      "abbreviation": "Jm.M.",
+      "name": "Justitsministerens Medalje",
+      "established": "12. april 2019",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "44",
+      "abbreviation": "Fsv.M.F&S.",
+      "name": "Forsvarets Medalje for Faldne og Sårede i Tjeneste (Hvis tildelt sårede)",
+      "established": "30. oktober 1996",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "45",
+      "abbreviation": "Fsv.M.S.",
+      "name": "Forsvarets Medalje for Sårede i Tjeneste",
+      "established": "7. december 2009",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "46",
+      "abbreviation": "Jum.M.S.",
+      "name": "Justitsministeriets Medalje for Sårede i Tjeneste",
+      "established": "12. april 2019",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "47",
+      "abbreviation": "Fsv.M.F.T.",
+      "name": "Forsvarets Medalje for Fremragende Tjeneste",
+      "established": "7. december 2009",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "48",
+      "abbreviation": "Ht.S. (tidl. H.H.T.)",
+      "name": "Hæderstegnet for god tjeneste ved Søetaten (indtil 1843: Holmens Hæderstegn)",
+      "established": "29. januar 1801",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "49",
+      "abbreviation": "Ht.H.",
+      "name": "Hæderstegnet for god tjeneste ved Hæren",
+      "established": "26. september 1945",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "50",
+      "abbreviation": "Ht.F.",
+      "name": "Hæderstegnet for god tjeneste ved Flyvevåbnet",
+      "established": "11. marts 1953",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "51",
+      "abbreviation": "F.Ht.",
+      "name": "Forsvarets hæderstegn for god tjeneste",
+      "established": "11. marts 1953",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "52",
+      "abbreviation": "Hjv.Ft.",
+      "name": "Hjemmeværnets Fortjensttegn",
+      "established": "11. februar 1959",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "53",
+      "abbreviation": "A.L.M.T.",
+      "name": "Major Anders Lassen-medaljen for Tapperhed",
+      "established": "20. juli 2020",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "54",
+      "abbreviation": "Fsv.M.",
+      "name": "Forsvarets Medalje",
+      "established": "27. november 1991",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "55",
+      "abbreviation": "Fsv.M.3",
+      "name": "Forsvarets Medalje for Fortjenstfuld Indsats",
+      "established": "7. december 2009",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "56",
+      "abbreviation": "Fsv.M.I.T",
+      "name": "Forsvarets Medalje for International Tjeneste",
+      "established": "7. december 2009",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "57",
+      "abbreviation": "Fsv.M.I.T. 48-09",
+      "name": "Forsvarets Medalje for International Tjeneste 1948-2009",
+      "established": "1. september 2015",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "58",
+      "abbreviation": "R.B.",
+      "name": "Redningsberedskabets medalje",
+      "established": "20. april 1994",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "59",
+      "abbreviation": "R.M.I.T.",
+      "name": "Redningsberedskabets Medalje for International Tjeneste",
+      "established": "8. juli 2015",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "60",
+      "abbreviation": "Jum. M.I.T.",
+      "name": "Justitsministeriets Medalje for International Indsats",
+      "established": "12. april 2019",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "61",
+      "abbreviation": "Fsv.M.I.T.br.",
+      "name": "Forsvarets Medalje for International Tjeneste i Bronze",
+      "established": "2. september 2020",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "62",
+      "abbreviation": "Ft.Fsv.R.40",
+      "name": "Fortjensttegn for god tjeneste i forsvarets reserve i 40 år",
+      "established": "1. maj 2012",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "63",
+      "abbreviation": "Ft.Fsv.R.25",
+      "name": "Fortjensttegnet for god tjeneste i Forsvarets Reserve",
+      "established": "16. april 1978",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "64",
+      "abbreviation": "Hjv.Jub.",
+      "name": "Hjemmeværnets Jubilæumsmedalje",
+      "established": "5. oktober 1998",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "65",
+      "abbreviation": "Hjv.70.",
+      "name": "Hjemmeværnets 70-årstegn",
+      "established": "25. september 2008",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "66",
+      "abbreviation": "Hjv.60.",
+      "name": "Hjemmeværnets 60-årstegn",
+      "established": "25. september 2008",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "67",
+      "abbreviation": "Hjv.50.",
+      "name": "Hjemmeværnets 50-årstegn",
+      "established": "12. april 2000",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "68",
+      "abbreviation": "Hjv.40.",
+      "name": "Hjemmeværnets 40-årstegn",
+      "established": "6. september 1988",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "69",
+      "abbreviation": "Hjv.25.",
+      "name": "Hjemmeværnets 25-årstegn",
+      "established": "26. november 1973",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "70",
+      "abbreviation": "Ht.RB.50.",
+      "name": "Hæderstegnet for god tjeneste i redningsberedskabet",
+      "established": "26. april 2012",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "71",
+      "abbreviation": "Ht.RB.40.",
+      "name": "Hæderstegnet for god tjeneste i redningsberedskabet",
+      "established": "26. april 2012",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "72",
+      "abbreviation": "Ht.RB.25.",
+      "name": "Hæderstegnet for god tjeneste i redningsberedskabet",
+      "established": "26. april 2012",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "73",
+      "abbreviation": "Ht.P.40.",
+      "name": "Hæderstegnet for 40 års god tjeneste i politiet",
+      "established": "1. november 2017",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "74",
+      "abbreviation": "Ht.P. (tidl. HTP)",
+      "name": "Hæderstegn for 25 års god tjeneste i politiet",
+      "established": "18. juni 1959",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "75",
+      "abbreviation": "R.Jubm.",
+      "name": "Redningsvæsenets 100-års jubilæumsmedalje",
+      "established": "26. marts 1952",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "76",
+      "abbreviation": "Ht.O.BM.K.B.",
+      "name": "Hæderstegn for officerer og andre befalingsmænd samt menige i Københavns brandvæsen",
+      "established": "29. juli 1903",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "77",
+      "abbreviation": "Ht.O.B.M.F.B.",
+      "name": "Hæderstegn for officerer og andre befalingsmænd samt menige i Frederiksberg brandvæsen",
+      "established": "25. marts 1926",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "78",
+      "abbreviation": "Ht.g.T.B.",
+      "name": "Hæderstegnet for god tjeneste i brandvæsenet",
+      "established": "5. december 1973",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "79",
+      "abbreviation": "G.M. (tidl. Gat.Sm.)",
+      "name": "Galathea Medaillen",
+      "established": "17. august 1955",
+      "status": "Tildeles ikke længere."
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "80",
+      "abbreviation": "K.M.",
+      "name": "Koreamedaillen",
+      "established": "17. januar 1956",
+      "status": "Tildeles ikke længere."
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "81",
+      "abbreviation": "D.r.K.Ht.",
+      "name": "Dansk Røde Kors’ hæderstegn",
+      "established": "19. februar 1916",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "82",
+      "abbreviation": "D.r.K.Ft.1.",
+      "name": "Dansk Røde Kors’ fortjensttegn af 1. grad",
+      "established": "28. marts 1963",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "83",
+      "abbreviation": "D.r.K.Ft.",
+      "name": "Dansk Røde Kors' fortjensttegn",
+      "established": "28. marts 1963",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "84",
+      "abbreviation": "D.r.K.M.",
+      "name": "Dansk Røde Kors’ medalje",
+      "established": "6. oktober 1927",
+      "status": "Tildeles ikke længere."
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "85",
+      "abbreviation": "Mt.Fi. (tidl. M.T.Fi.)",
+      "name": "Dansk Røde Kors’ mindetegn for hjælp til syge og sårede i krigen i Finland 1939-40",
+      "established": "7. september 1940",
+      "status": "Tildeles ikke længere."
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "86",
+      "abbreviation": "Mt.Kha. (tidl. M.T.Kha.)",
+      "name": "Dansk Røde Kors’ mindetegn for krigshjælpearbejde 1939-45",
+      "established": "1946",
+      "status": "Tildeles ikke længere."
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "87",
+      "abbreviation": "Mt.Kfu.K. (tidl. M.T.Kfu.K.)",
+      "name": "Dansk Røde Kors’ mindetegn for deltagelse i krigsfangeudvekslingen i Korea",
+      "established": "3. oktober 1956",
+      "status": "Tildeles ikke længere."
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "88",
+      "abbreviation": "B.F.Ht.",
+      "name": "Beredskabsforbundets Hæderstegn",
+      "established": "9. november 1956",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "89",
+      "abbreviation": "R.O.Ht.",
+      "name": "Reserveofficersforeningen i Danmarks hæderstegn",
+      "established": "27. april 1950",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "90",
+      "abbreviation": "F.P.M.",
+      "name": "Fredsprismedaljen",
+      "established": "24. oktober 1994",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "91",
+      "abbreviation": "N.B.B.M.1.-3.",
+      "name": "The Nordic Blue Berets Medal of Honour",
+      "established": "7. juli 2008",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "92",
+      "abbreviation": "D.S.G.I.Ht.",
+      "name": "De Danske Skytte-, Gymnastik- og Idrætsforeningers Hæderstegn",
+      "established": "7. juni 1941",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "93",
+      "abbreviation": "D.M.If.Ht.",
+      "name": "Dansk Militært Idrætsforbunds Hæderstegn",
+      "established": "23. november 1968",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "94",
+      "abbreviation": "D.T.Ht.",
+      "name": "Danmarks Turistråds Hæderstegn",
+      "established": "25. marts 1968",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Dekorationer",
+      "rank": "95",
+      "abbreviation": "H.Ht.",
+      "name": "Håndværksrådets Hæderstegn",
+      "established": "6. marts 1965",
+      "status": "-"
+    },
+    {
+      "group": "Aktuelle – Uofficielle dekorationer",
+      "rank": "",
+      "abbreviation": "Grøn.Kgn.2.",
+      "name": "Kungnait i Sølv (Kungnait-Plakette)",
+      "established": "1999",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Uofficielle dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Livgarden 350 års jubilæums medalje",
+      "established": "2008",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Uofficielle dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Politikompagniernes Fortjenstmedalje i guld/sølv",
+      "established": "-",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Uofficielle dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Fugleskydningsmedalje (Danske Forsvarsbrødres)",
+      "established": "-",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Uofficielle dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Danske Forsvarsbrødres Æreskors",
+      "established": "-",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Uofficielle dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Danske Forsvarsbrødres Æresmedalje",
+      "established": "-",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Uofficielle dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Danske Forsvarsbrødres Fortjenstmedalje",
+      "established": "-",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Uofficielle dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Danske Forsvarsbrødres 10 (25, 40, 50, 60, 65, 70, 75) Års Hæderstegn",
+      "established": "-",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Uofficielle dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Kongelig Dansk Yachtklubs fortjenstmedalje i guld (etabl. 1930)",
+      "established": "1930",
+      "status": ""
+    },
+    {
+      "group": "Aktuelle – Uofficielle dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Kongelig Dansk Yachtklubs ærestegn Honoris Causa",
+      "established": "1933",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Em.16.apr.1990",
+      "name": "Erindringsmedalje i Anledningen af Hendes Majestæt Dronningens 50-års Fødselsdag",
+      "established": "1990",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Grøn.Hjst.M.",
+      "name": "Nersornaat , Grønlands Selvstyres medalje",
+      "established": "1989",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "HT.C.F.",
+      "name": "Hæderstegn for 25 års god tjeneste i Civilforsvaret",
+      "established": "1963",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "CFFH.",
+      "name": "Civilforsvars-Forbundets Hæderstegn",
+      "established": "1956",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Chr.X.Mm.",
+      "name": "Kong Christian den X’s Mindemedalje",
+      "established": "1947",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Chr.X.Mt",
+      "name": "Kong Christian den X’s Mindetegn",
+      "established": "1947",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "M.M.3.Juni",
+      "name": "Kong Frederik den VIII’s 100 Års Mindemedalje",
+      "established": "1943",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Chr.X.Off.E.M.",
+      "name": "Kong Christian den X’s Erindringsmedaille til Minde om 50-års dagen for Hans Majestæts Afgang fra Officersskolen",
+      "established": "1941",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Mindemedaljen af 9. april 1940",
+      "established": "1940",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Erindringsmedaljen af 9. april 1940",
+      "established": "1940",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "H. 8",
+      "name": "Hæderstegn for 8 Års Tjeneste til Befalingsmænd af Kvartermestergruppen (Søværnet)",
+      "established": "1933",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "H. 16",
+      "name": "Hæderstegn for 16 Års Tjeneste til Befalingsmænd af Kvartermestergruppen (Søværnet)",
+      "established": "1935",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Jubilæumstegn for Brandkorps på Landet",
+      "established": "1928",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Jubilæumstegn for Frederiksberg Brandkorps",
+      "established": "1926",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "H. 8",
+      "name": "Hæderstegn for 8 Års Tjeneste til midlertidige Befalingsmænd og ligestillede (Søværnet)",
+      "established": "1924",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "H. 16",
+      "name": "Hæderstegn for 16 Års Tjeneste til midlertidige Befalingsmænd og ligestillede (Søværnet)",
+      "established": "1924",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Den slesvigske Erindringsmedalje af 1920",
+      "established": "1920",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Mt.Kfh. (tidl. M.T.Kfh.)",
+      "name": "Dansk Røde Kors’ mindetegn for Dansk Krigsfangehjaelp 1914-1919",
+      "established": "1919",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "M.M.8.April 1818/1918",
+      "name": "Kong Christian den IX’s 100 Års Mindemedalje",
+      "established": "1918",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Kong Christian den X’s Erindringsmedalje fra Rytteriet",
+      "established": "1916",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Hestgardens Erindringsmedalje",
+      "established": "1916",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Chr.X.Off.E.T.",
+      "name": "Kong Christian den X’s Erindringstegn fra Officersskolen",
+      "established": "1916",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Chr.X.E.M.",
+      "name": "Kong Christian den X’s Militære Erindringsmedalje",
+      "established": "1914/1939",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Fr.VIII.M.M.",
+      "name": "Kong Frederik den VIII’s Mindemedalje",
+      "established": "1912",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Fr.VIII.M.T.",
+      "name": "Kong Frederik den VIII’s Mindetegn",
+      "established": "1912",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "M.T.Kfh.",
+      "name": "Dansk Røde Kors' Mindetegn for Krigsfangehjælp 1914-19",
+      "established": "1919",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "H. 8",
+      "name": "Hæderstegn for 8 Års Tjeneste til Underofficerer m.fl. (Søværnet)",
+      "established": "1909",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "H. 16",
+      "name": "Hæderstegn for 16 Års Tjeneste til Underofficerer m.fl. (Søværnet)",
+      "established": "1909",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Chr.IX.M.T.",
+      "name": "Kong Christian den IX’s Mindetegn",
+      "established": "1907",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Jubilæumstegn for Brandkorps i Købstæder",
+      "established": "1906",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Chr.IX.M.M.",
+      "name": "Kong Christian den IX’s Mindemedalje",
+      "established": "1906",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "H. 8",
+      "name": "Hæderstegn for Underofficerer i Søværnet",
+      "established": "1902",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "H. 16",
+      "name": "Hæderstegn for Underofficerer i Søværnet",
+      "established": "1902",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Redningsvæsenets 50 års Jubilæumsmedalje",
+      "established": "1902",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Hæderstegn for Landpostbude",
+      "established": "1900",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "Gb.E.T.'",
+      "name": "Erindringstegnet om Kong Christian den IX’s og Dronning Louises Guldbryllup",
+      "established": "1892",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Kong Christian den IX’s Medalje for Tapperhed",
+      "established": "1879",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "E.M.1.2",
+      "name": "Erindringsmedaljen for Krigen 1848-50 og 1864",
+      "established": "1875",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "E.M.2",
+      "name": "Erindringsmedaljen for Krigen 1864",
+      "established": "1875",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "E.M.",
+      "name": "Erindringsmedaljen for Krigen 1848-50",
+      "established": "1875",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Kong Christian den IX’s Æresgave",
+      "established": "1865",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Medaljen for Tapper Daad",
+      "established": "1864",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Hæderstegn for Underofficerer",
+      "established": "1854",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Kong Frederik den VII’s Æresgave",
+      "established": "1851",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Medaljen for Fædrelandskjærlighed",
+      "established": "1848",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Medaljen for Tapperhed",
+      "established": "1848",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Kong Christian den VIII’s Kronings- og Salvingsmedalje",
+      "established": "1840",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Medaljen for Opdagelse af Kometer",
+      "established": "1831",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Medaljen for Driftige Islændinge",
+      "established": "1829",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Hæderstegn for Underofficerer i Landetaten",
+      "established": "1817/1842",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Medaljen Merito",
+      "established": "1414",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Medaljen for Flid",
+      "established": "1811",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Hæderstegn for Forligskommissærer",
+      "established": "1804",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Hæderstegn for Slaget på Reden",
+      "established": "1801",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Christian 7.s Orden (Ordenen Tessera Concordiæ",
+      "established": "1774-1796",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Mathildeordenen",
+      "established": "1771-1772",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Medaljen Pro Meritis",
+      "established": "1771",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Medaljen præmius virtutis",
+      "established": "1742",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Ordenen de l'Union Parfaite (Troskabsordenen)",
+      "established": "1732-1770",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Medaljen i Anledning af Marstands Erobing",
+      "established": "1719",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Belønningsmedaljen Virtuti et Fideli",
+      "established": "1709",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Belønningsmedalje for Landetaten",
+      "established": "1673",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Belønningsmedalje for Søetaten",
+      "established": "1673",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Væbnede Arms Orden",
+      "established": "1616",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Kontrafejrmedalje",
+      "established": "1567",
+      "status": ""
+    },
+    {
+      "group": "Historiske dekorationer",
+      "rank": "",
+      "abbreviation": "-",
+      "name": "Guds Moders Selskab (geninstifet i 1580 som Elefantordenen )",
+      "established": "1457",
+      "status": ""
+    }
+  ],
+  "meta": {
+    "title": "Danske dekorationer - Free Download",
+    "description": "Danske ridderordener, dekorationer og medaljer – aktuelle, uofficielle og historiske – med forkortelse og indstiftelsesår. Contains 171 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske dekorationer | ListBase",
+    "seo_description": "Download Danske dekorationer — 171 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 171 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
