@@ -1,0 +1,86 @@
+{
+  "id": "da-nationalparker",
+  "name": "Nationalparker i Danmark",
+  "title": "Nationalparker i Danmark",
+  "description": "De fem danske nationalparker med region, areal i km², etableringsår og hjemmeside.",
+  "category": "tourism",
+  "source": "https://da.wikipedia.org/wiki/Nationalparker_i_Danmark",
+  "source_url": "https://da.wikipedia.org/wiki/Nationalparker_i_Danmark",
+  "updated": "2026-12",
+  "record_count": 5,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "area_km2",
+      "label": "Area Km2",
+      "type": "number"
+    },
+    {
+      "key": "established",
+      "label": "Established",
+      "type": "number"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Nationalpark Thy",
+      "region": "Nordjylland",
+      "area_km2": 243.7,
+      "established": 2008,
+      "website": "nationalparkthy.dk"
+    },
+    {
+      "name": "Nationalpark Mols Bjerge",
+      "region": "Midtjylland",
+      "area_km2": 180,
+      "established": 2009,
+      "website": "nationalparkmolsbjerge.dk"
+    },
+    {
+      "name": "Nationalpark Vadehavet",
+      "region": "Syddanmark",
+      "area_km2": 1459,
+      "established": 2010,
+      "website": "nationalparkvadehavet.dk"
+    },
+    {
+      "name": "Nationalpark Skjoldungernes Land",
+      "region": "Sjælland",
+      "area_km2": 170,
+      "established": 2015,
+      "website": "nationalparkskjoldungernesland.dk"
+    },
+    {
+      "name": "Nationalpark Kongernes Nordsjælland",
+      "region": "Hovedstaden",
+      "area_km2": 263,
+      "established": 2018,
+      "website": "nationalparkkongernesnordsjaelland.dk"
+    }
+  ],
+  "meta": {
+    "title": "Nationalparker i Danmark - Free Download",
+    "description": "De fem danske nationalparker med region, areal i km², etableringsår og hjemmeside. Contains 5 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nationalparker i Danmark | ListBase",
+    "seo_description": "Download Nationalparker i Danmark — 5 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 5 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Nationalparker_i_Danmark"
+    ]
+  }
+}
