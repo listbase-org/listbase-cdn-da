@@ -1,0 +1,136 @@
+{
+  "id": "da-omxc25-aktier",
+  "name": "Aktier i OMXC25-indekset",
+  "title": "Aktier i OMXC25-indekset",
+  "description": "Selskaberne i det danske aktieindeks OMXC25 på Nasdaq Copenhagen med deres tickersymboler.",
+  "category": "finance",
+  "source": "https://da.wikipedia.org/wiki/OMX_C25",
+  "source_url": "https://da.wikipedia.org/wiki/OMX_C25",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "ticker",
+      "label": "Ticker",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "company": "A.P. Møller - Mærsk A",
+      "ticker": "MAERSK A"
+    },
+    {
+      "company": "A.P. Møller - Mærsk B",
+      "ticker": "MAERSK B"
+    },
+    {
+      "company": "Ambu",
+      "ticker": "AMBU B"
+    },
+    {
+      "company": "Bavarian Nordic",
+      "ticker": "BAVA"
+    },
+    {
+      "company": "Carlsberg B",
+      "ticker": "CARL B"
+    },
+    {
+      "company": "Coloplast B",
+      "ticker": "COLO B"
+    },
+    {
+      "company": "Danske Bank",
+      "ticker": "DANSKE"
+    },
+    {
+      "company": "Demant",
+      "ticker": "DEMANT"
+    },
+    {
+      "company": "DSV Panalpina",
+      "ticker": "DSV"
+    },
+    {
+      "company": "Genmab",
+      "ticker": "GEN"
+    },
+    {
+      "company": "GN Store Nord",
+      "ticker": "GN"
+    },
+    {
+      "company": "ISS",
+      "ticker": "ISS"
+    },
+    {
+      "company": "Jyske Bank",
+      "ticker": "JYSK"
+    },
+    {
+      "company": "NKT",
+      "ticker": "NKT"
+    },
+    {
+      "company": "Nordea Bank Abp",
+      "ticker": "NDA"
+    },
+    {
+      "company": "Novonesis",
+      "ticker": "NSIS B"
+    },
+    {
+      "company": "Novo Nordisk B",
+      "ticker": "NOVO B"
+    },
+    {
+      "company": "Pandora",
+      "ticker": "PNDORA"
+    },
+    {
+      "company": "Rockwool International B",
+      "ticker": "ROCK B"
+    },
+    {
+      "company": "Royal Unibrew",
+      "ticker": "RBREW"
+    },
+    {
+      "company": "Sydbank",
+      "ticker": "SYDB"
+    },
+    {
+      "company": "Tryg",
+      "ticker": "TRYG"
+    },
+    {
+      "company": "Vestas Wind Systems",
+      "ticker": "VWS"
+    },
+    {
+      "company": "Zealand Pharma",
+      "ticker": "ZEAL"
+    },
+    {
+      "company": "Ørsted",
+      "ticker": "ORSTED"
+    }
+  ],
+  "meta": {
+    "title": "Aktier i OMXC25-indekset - Free Download",
+    "description": "Selskaberne i det danske aktieindeks OMXC25 på Nasdaq Copenhagen med deres tickersymboler. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Aktier i OMXC25-indekset | ListBase",
+    "seo_description": "Download Aktier i OMXC25-indekset — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/OMX_C25"
+    ]
+  }
+}

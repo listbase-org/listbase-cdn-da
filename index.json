@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-21T02:25:55.577Z",
-  "total_datasets": 595,
-  "total_records": 250982,
+  "generated": "2026-12-22T02:10:21.448Z",
+  "total_datasets": 596,
+  "total_records": 251007,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -3433,6 +3433,29 @@
         "xlsx": {
           "name": "da-naturgaskraftvaerker_DA.xlsx",
           "size": 8319
+        }
+      }
+    },
+    {
+      "id": "da-omxc25-aktier",
+      "name": "Aktier i OMXC25-indekset",
+      "category": "finance",
+      "record_count": 25,
+      "columns": [
+        "company",
+        "ticker"
+      ],
+      "source": "https://da.wikipedia.org/wiki/OMX_C25",
+      "updated": "2026-12",
+      "size": 2954,
+      "files": {
+        "csv": {
+          "name": "da-omxc25-aktier_DA.csv",
+          "size": 577
+        },
+        "xlsx": {
+          "name": "da-omxc25-aktier_DA.xlsx",
+          "size": 7316
         }
       }
     },
