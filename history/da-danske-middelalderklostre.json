@@ -1,0 +1,1177 @@
+{
+  "id": "da-danske-middelalderklostre",
+  "name": "Danske middelalderklostre",
+  "title": "Danske middelalderklostre",
+  "description": "Liste over middelalderlige klostre i Danmark med sted, koordinater, munkeorden, oprettelses- og nedlæggelsesår.",
+  "category": "history",
+  "source": "https://da.wikipedia.org/wiki/Danske_middelalderklostre",
+  "source_url": "https://da.wikipedia.org/wiki/Danske_middelalderklostre",
+  "updated": "2026-12",
+  "record_count": 124,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "place",
+      "label": "Place",
+      "type": "string"
+    },
+    {
+      "key": "coordinates",
+      "label": "Coordinates",
+      "type": "string"
+    },
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "dissolved",
+      "label": "Dissolved",
+      "type": "number"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Helligåndsklostret i København",
+      "place": "Ved Amagertorv",
+      "coordinates": "55.6791278°N 12.5764306°Ø",
+      "order": "Helligåndsordenen",
+      "founded": "1469",
+      "dissolved": "1530",
+      "notes": "Se også: Helligåndskirken"
+    },
+    {
+      "name": "Eskilsø Kloster",
+      "place": "Eskilsø i Roskilde Fjord",
+      "coordinates": "55.73500°N 12.07861°Ø",
+      "order": "Augustinerordenen",
+      "founded": "",
+      "dissolved": "1175",
+      "notes": "Flytter til Æbelholt Kloster"
+    },
+    {
+      "name": "Æbelholt Kloster",
+      "place": "Tjæreby Sogn",
+      "coordinates": "55.9456000°N 12.2124667°Ø",
+      "order": "Augustinerordenen",
+      "founded": "1176",
+      "dissolved": "1560",
+      "notes": ""
+    },
+    {
+      "name": "Esrum Kloster",
+      "place": "Esbønderup Sogn",
+      "coordinates": "56.0474333°N 12.3807667°Ø",
+      "order": "Benediktinerordenen",
+      "founded": "1151",
+      "dissolved": "1559",
+      "notes": "overgår omkring 1153 til Cistercienserordenen"
+    },
+    {
+      "name": "Knardrup Kloster",
+      "place": "Ganløse Sogn",
+      "coordinates": "55.77639°N 12.28639°Ø",
+      "order": "Cistercienserordenen",
+      "founded": "1226",
+      "dissolved": "1539",
+      "notes": "Overdraget til Københavns Universitet i 1539"
+    },
+    {
+      "name": "Nonneklostret i Slangerup",
+      "place": "Slangerup Sogn",
+      "coordinates": "55.84556°N 12.17056°Ø",
+      "order": "Cistercienserordenen",
+      "founded": "før 1187",
+      "dissolved": "1536",
+      "notes": ""
+    },
+    {
+      "name": "Helsingør Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Helsingør",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i København",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "St Claras Nonnekloster i København",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Vor Frue Kloster",
+      "place": "Helsingør",
+      "coordinates": "56.03694°N 12.61333°Ø",
+      "order": "Karmeliterordenen",
+      "founded": "1430",
+      "dissolved": "1536",
+      "notes": ""
+    },
+    {
+      "name": "Helligåndsklostret i Nakskov",
+      "place": "",
+      "coordinates": "",
+      "order": "Helligåndsordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Karmeliterklostret i Skelskør",
+      "place": "",
+      "coordinates": "",
+      "order": "Karmeliterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Klostret i Præstø",
+      "place": "",
+      "coordinates": "",
+      "order": "Antoniterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Halsted Kloster",
+      "place": "Lolland",
+      "coordinates": "54.8467389°N 11.2253278°Ø",
+      "order": "Benediktinerordenen",
+      "founded": "1305",
+      "dissolved": "1536",
+      "notes": ""
+    },
+    {
+      "name": "Klostret i Næstved",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Vor frue Nonnekloster i Roskilde",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": "fra 1177 under Cistercienserordenen"
+    },
+    {
+      "name": "Skovkloster",
+      "place": "",
+      "coordinates": "55.24528°N 11.74722°Ø",
+      "order": "Benediktinerordenen",
+      "founded": "1135",
+      "dissolved": "1536",
+      "notes": "nuværende Herlufsholm"
+    },
+    {
+      "name": "Sorø Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "1142",
+      "dissolved": "",
+      "notes": "fra 1161 under Cistercienserordenen"
+    },
+    {
+      "name": "Maribo Kloster",
+      "place": "",
+      "coordinates": "54.77250°N 11.50000°Ø",
+      "order": "Birgittinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": "Maribo Domkirke var en del af klosteret."
+    },
+    {
+      "name": "St. Agnethes Nonnekloster",
+      "place": "Gavnø",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Holbæk Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Dominikanerklostret i Næstved",
+      "place": "",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "St. Katharina Kloster i Roskilde",
+      "place": "",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "St. Agnethes Nonnekloster i Roskilde",
+      "place": "",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Dominikanerklostret i Skelskør",
+      "place": "",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Dominikanerklostret i Vordingborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Kalundborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Køge",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Nykøbing Falster",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Nysted",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Næstved",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Roskilde",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "St. Claras Nonnekloster i Roskilde",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Antvorskov Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Johanniterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Helligåndsklostret i Ålborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Helligåndsordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Karmeliterklostret i Sæby",
+      "place": "",
+      "coordinates": "",
+      "order": "Karmeliterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Vestervig Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Augustinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Glenstrup Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": "fra omkring 1428 under Karteuserordenen"
+    },
+    {
+      "name": "Hundslund Kloster",
+      "place": "ved Dronninglund",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Sebber Nonnekloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Ø Nonnekloster",
+      "place": "Oxholm",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Vitskøl Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Ålborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Dueholm Kloster",
+      "place": "Nykøbing Mors",
+      "coordinates": "",
+      "order": "Johanniterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Børglum Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Præmonstratenserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Vrejlev Nonnekloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Præmonstratenserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Helligåndsklostret i Randers",
+      "place": "",
+      "coordinates": "",
+      "order": "Helligåndsordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Karmeliterklostret i Århus",
+      "place": "",
+      "coordinates": "",
+      "order": "Karmeliterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Asmild Nonnekloster",
+      "place": "Viborg",
+      "coordinates": "",
+      "order": "Augustinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Grinderslev Kloster",
+      "place": "Salling",
+      "coordinates": "",
+      "order": "Augustinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Tvilum Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Augustinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Mariaklostret i Viborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Augustinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Nonneklostret i Viborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Augustinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Alling Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Essenbæk Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Gudum Nonnekloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Klostret på Kalvø",
+      "place": "Skanderborg Sø",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "starten af det 12. århundrede",
+      "dissolved": "1172",
+      "notes": "senere under Cistercienserordenen"
+    },
+    {
+      "name": "Ring Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "12. århundrede",
+      "dissolved": "1715",
+      "notes": "nonne-kloster."
+    },
+    {
+      "name": "Stubber kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Veng Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Vejerslev Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Vissing Nonnekloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Voer Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Ørslev Nonnekloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Nonneklostret i Ålborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Mariager Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Birgittinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Sminge Kloster",
+      "place": "Sminge Sø",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "1165",
+      "dissolved": "1166",
+      "notes": ""
+    },
+    {
+      "name": "Tvis Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Øm Kloster",
+      "place": "Mossø",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "1172",
+      "dissolved": "1560",
+      "notes": "Nedrevet i 1561"
+    },
+    {
+      "name": "Dominikanerklostret i Vejle",
+      "place": "",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Dominikanerklostret i Viborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Dominikanerklostret i Århus",
+      "place": "",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Horsens",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Randers",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Viborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Johanniterklostret i Odense",
+      "place": "",
+      "coordinates": "",
+      "order": "Johanniterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Johanniterklostret i Horsens",
+      "place": "",
+      "coordinates": "",
+      "order": "Johanniterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Johanniterklostret i Viborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Johanniterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Helligåndsklostret i Fåborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Helligåndsordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Karmeliterklostret i Assens",
+      "place": "",
+      "coordinates": "",
+      "order": "Karmeliterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Dalum Nonnekloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "St. Knuds Kloster (Odense)",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Nonneklostret i Odense",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Nonneklostret i Ribe",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Seem Dobbeltkloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": "senere under Cistercienserordenen"
+    },
+    {
+      "name": "Holme Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": "senere Brahetrolleborg"
+    },
+    {
+      "name": "Løgum Kloster",
+      "place": "",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Haderslev Kloster",
+      "place": "",
+      "coordinates": "55.2485250°N 9.4849028°Ø",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Dominikanerklostret i Odense",
+      "place": "",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "St. Katharinæ Kloster",
+      "place": "Ribe",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "1228",
+      "dissolved": "1536",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Kolding",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Odense",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "St. Claras Nonnekloster i Odense",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Ribe",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Svendborg",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklostret i Tønder",
+      "place": "",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Johanniterklostret i Odense",
+      "place": "",
+      "coordinates": "",
+      "order": "Johanniterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Johanniterklostret i Ribe",
+      "place": "",
+      "coordinates": "",
+      "order": "Johanniterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Mårkær Kloster",
+      "place": "Sydslesvig",
+      "coordinates": "",
+      "order": "Antoniterordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "St. Michaels dobbeltkloster i Slesvig",
+      "place": "Sydslesvig",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Sankt Hans Kloster (Slesvig)",
+      "place": "Sydslesvig",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Guldholm Kloster",
+      "place": "Sydslesvig",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Ryd Kloster",
+      "place": "Lyksborg , Sydslesvig",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Dominikanerklosteret i Slesvig",
+      "place": "Sydslesvig",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Gråbrødrekloster (Flensborg)",
+      "place": "Sydslesvig",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Franciskanerklosteret i Husum",
+      "place": "Sydslesvig",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Gråkloster (Slesvig)",
+      "place": "Sydslesvig",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Bosø Kloster",
+      "place": "Skåne",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Lund Kloster",
+      "place": "Skåne",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Herrevad Kloster",
+      "place": "Skåne",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Ås Kloster",
+      "place": "Halland",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Åhus Kloster",
+      "place": "Skåne",
+      "coordinates": "",
+      "order": "Dominikanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Gråbrødreklostret",
+      "place": "Trelleborg (Skåne)",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Ysted Kloster",
+      "place": "Skåne",
+      "coordinates": "",
+      "order": "Franciskanerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Bækkeskov Kloster",
+      "place": "Skåne",
+      "coordinates": "",
+      "order": "Præmonstratenserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Tommerup Kloster",
+      "place": "Skåne",
+      "coordinates": "",
+      "order": "Præmonstratenserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Øvedkloster",
+      "place": "Skåne",
+      "coordinates": "",
+      "order": "Præmonstratenserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Belbuck",
+      "place": "Pommern",
+      "coordinates": "",
+      "order": "Benediktinerordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Bergen",
+      "place": "Rygen",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Dargun",
+      "place": "Pommern",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Eldena",
+      "place": "Pommern",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Kolbacz",
+      "place": "Pommern",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    },
+    {
+      "name": "Oliwa",
+      "place": "Pommern",
+      "coordinates": "",
+      "order": "Cistercienserordenen",
+      "founded": "",
+      "dissolved": "",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Danske middelalderklostre - Free Download",
+    "description": "Liste over middelalderlige klostre i Danmark med sted, koordinater, munkeorden, oprettelses- og nedlæggelsesår. Contains 124 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske middelalderklostre | ListBase",
+    "seo_description": "Download Danske middelalderklostre — 124 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 124 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Danske_middelalderklostre"
+    ]
+  }
+}
