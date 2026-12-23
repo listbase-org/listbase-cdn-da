@@ -1,0 +1,636 @@
+{
+  "id": "da-samfundsvidenskabelige-uddannelser",
+  "name": "Samfundsvidenskabelige videregående uddannelser i Danmark",
+  "title": "Samfundsvidenskabelige videregående uddannelser i Danmark",
+  "description": "Samfundsvidenskabelige uddannelser på danske universiteter efter universitet og niveau.",
+  "category": "education",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 119,
+  "columns": [
+    {
+      "key": "universitet",
+      "label": "Universitet",
+      "type": "string"
+    },
+    {
+      "key": "niveau",
+      "label": "Niveau",
+      "type": "string"
+    },
+    {
+      "key": "uddannelse",
+      "label": "Uddannelse",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Antropologi"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Psykologi"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Samfundsfag"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Sociologi"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Statskundskab"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Økonomi"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Datalogi-Økonomi"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidatuddannelsen i antropologi (Cand.scient.anth.)"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidatuddannelsen i global udvikling (Cand.soc.)"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidatuddannelsen i psykologi (Cand.psych.)"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidatuddannelsen i samfundsfag (Cand.soc.)"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidatuddannelsen i sikkerheds- og risikoledelse (Cand.soc.)"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidatuddannelsen i social datavidenskab (Cand.soc.)"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidatuddannelsen i sociologi (Cand.scient.soc.)"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidatuddannelsen i statskundskab (Cand.scient.pol.)"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Erhvervskandidatuddannelsen i statskundskab (Cand.scient.pol.)"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidatuddannelsen i økonomi (Cand.polit.)"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Ph.D.-uddannelser",
+      "uddannelse": "Ph.d.-uddannelsen i antropologi"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Ph.D.-uddannelser",
+      "uddannelse": "Ph.d.-uddannelsen i psykologi"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Ph.D.-uddannelser",
+      "uddannelse": "Ph.d.-uddannelsen i sociologi"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Ph.D.-uddannelser",
+      "uddannelse": "Ph.d.-uddannelsen i statskundskab"
+    },
+    {
+      "universitet": "Københavns Universitet",
+      "niveau": "Ph.D.-uddannelser",
+      "uddannelse": "Ph.d.-uddannelsen i økonomi"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Economics and Business Administration"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Erhvervsøkonomi"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Erhvervsjura"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Jura"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Politik og økonomi"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Psykologi"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Samfundsfag"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Statskundskab"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Økonomi"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i forretningsudvikling (Business Development) (Diplomingeniør)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Global Management and Manufacturing (GMM) (Diplomingeniør)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Merkantile kandidatuddannelser (Cand.merc.)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Revisor (Cand.merc.aud)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Erhvervsjura (Cand.merc.jur.)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Erhvervsøkonomi (Cand.soc.)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Jura (Cand.jur.)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Political Science (MSc in Political Science)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Psykologi (Cand.psych.)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Quantitative Economics (MSc in Quantitative Economics)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidatuddannelsen i samfundsfag (Cand.soc.)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidatuddannelsen i statskundskab (Cand.scient.pol.)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Økonomi (MSc in Economics)"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Ph.D.-programmer",
+      "uddannelse": "Ph.D. i Virksomhedsledelse"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Ph.D.-programmer",
+      "uddannelse": "Ph.D. i Forretningsudvikling og Teknologi"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Ph.D.-programmer",
+      "uddannelse": "Ph.D. i Økonomi"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Ph.D.-programmer",
+      "uddannelse": "Ph.D. i Jura"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Ph.D.-programmer",
+      "uddannelse": "Ph.D. i Statskundskab"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Ph.D.-programmer",
+      "uddannelse": "Ph.D. i Psykologi"
+    },
+    {
+      "universitet": "Aarhus Universitet",
+      "niveau": "Ph.D.-programmer",
+      "uddannelse": "Ph.D. i Erhvervs- og samfundsvidenskab"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Erhvervsøkonomi, hvor der er mulighed for specialisering"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Erhvevsjura"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Europæiske Studier"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Journalistik"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Jura"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Market and Management Anthropology"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Matematik-økonomi"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Økonomi med mulighed for specialisering i erhvervsøkonomi og samfundsøkonomi"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Samfundsfag"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Sociologi og kulturanalyse"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Statskundskab"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Merkantile kandidatuddannelser (Cand.merc.)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Revisor (Cand.merc.aud)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Erhvervsjura (Cand.merc.jur.)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Comparative Public Policy and Welfare Studies (MSc in Comparative Public Policy & Welfare Studies)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Cultural Sociology (MSc in Cultural Sociology)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Environmental and Resource Management (MSc in Environmental and Resource Management)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i International Security and Law (Cand.soc. i international sikkerhed og folkeret)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Journalistik (Cand.mag.)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Journalistik (Cand.public.)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Jura (Cand.jur.)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Matematik-økonomi (cand.scient.oecon.)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Økonomi med mulighed for specialisering i finansiering (cand.oecon.)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Samfundsfag (Cand.soc.)"
+    },
+    {
+      "universitet": "Syddansk Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Statskundskab (cand.scient.pol.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Erhvervsjura"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Erhvervsøkonomi"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Historie"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Innovation og Digitalisering"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Jura"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Politik & Administration"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Samfundsfag"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Professionsbachelor i Socialrådgiver"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Sociologi"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Økonomi"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Bacheloruddannelser",
+      "uddannelse": "Bachelor i Economics and Business Administration"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i By, Bolig og Bosætning (Cand.soc.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Erhvervsjura (Cand.merc.jur.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Erhvervsøkonomi (cand.merc.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Historie (Cand.mag.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i It-ledelse (cand.it)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Jura (Cand.jur.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Kriminologi (Cand.soc.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Politik & Administration (Cand.scient.adm.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Revision (cand.merc.aud.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Samfundsfag (Cand.soc.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Socialt Arbejde (Cand.soc.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Sociologi (Cand.scient.soc.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Økonomi (cand.oecon.)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i China and International Relations (MSc in China and International Relations)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Chinese Area Studies (MSc in Chinese Area Studies)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Development and International Relations (MSc in Development and International Relations)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i European Studies (MSc in European Studies)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Global Gender Studies (MSc in Global Gender Studies)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Global Refugee Studies (MSc in Global Refugee Studies)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Latin American Studies (MSc in Latin American Studies)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Innovation, Knowledge and Economic Dynamics (MSc in Innovation, Knowledge and Economic Dynamics)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Innovation, Knowledge and Entrepreneurial Dynamics (MSc in Innovation, Knowledge and Entrepreneurial Dynamics)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i Innovation Management (MSc in Innovation Management)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i International Business Economics (MSc in International Business Economics)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "Kandidatuddannelser",
+      "uddannelse": "Kandidat i International Marketing (MSc in International Marketing)"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "HD- og masteruddannelser",
+      "uddannelse": "HD"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "HD- og masteruddannelser",
+      "uddannelse": "Master of Business Administration"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "HD- og masteruddannelser",
+      "uddannelse": "Master i it"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "HD- og masteruddannelser",
+      "uddannelse": "Master of Public Administration"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "HD- og masteruddannelser",
+      "uddannelse": "Master of Public Governance"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "HD- og masteruddannelser",
+      "uddannelse": "Master i Udsatte Børn og Unge"
+    },
+    {
+      "universitet": "Aalborg Universitet",
+      "niveau": "HD- og masteruddannelser",
+      "uddannelse": "Master i Vidensbaseret Socialt Arbejde"
+    }
+  ],
+  "meta": {
+    "title": "Samfundsvidenskabelige videregående uddannelser i Danmark - Free Download",
+    "description": "Samfundsvidenskabelige uddannelser på danske universiteter efter universitet og niveau. Contains 119 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Samfundsvidenskabelige videregående uddannelser i Danmark | ListBase",
+    "seo_description": "Download Samfundsvidenskabelige videregående uddannelser i Danmark — 119 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 119 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

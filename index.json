@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-23T02:21:15.245Z",
-  "total_datasets": 599,
-  "total_records": 251159,
+  "generated": "2026-12-23T02:21:24.775Z",
+  "total_datasets": 600,
+  "total_records": 251278,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -2395,6 +2395,30 @@
         "xlsx": {
           "name": "da-professionshoejskoler-erhvervsakademier_DA.xlsx",
           "size": 7180
+        }
+      }
+    },
+    {
+      "id": "da-samfundsvidenskabelige-uddannelser",
+      "name": "Samfundsvidenskabelige videregående uddannelser i Danmark",
+      "category": "education",
+      "record_count": 119,
+      "columns": [
+        "universitet",
+        "niveau",
+        "uddannelse"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 20554,
+      "files": {
+        "csv": {
+          "name": "da-samfundsvidenskabelige-uddannelser_DA.csv",
+          "size": 10612
+        },
+        "xlsx": {
+          "name": "da-samfundsvidenskabelige-uddannelser_DA.xlsx",
+          "size": 9584
         }
       }
     },
