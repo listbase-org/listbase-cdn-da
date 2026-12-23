@@ -1,0 +1,128 @@
+{
+  "id": "da-stoerste-lodsejere",
+  "name": "Danmarks største lodsejere",
+  "title": "Danmarks største lodsejere",
+  "description": "Lodsejere i Danmark, der ejer mindst 3.000 hektar, med areal i hektar.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "lodsejer",
+      "label": "Lodsejer",
+      "type": "string"
+    },
+    {
+      "key": "areal_hektar",
+      "label": "Areal Hektar",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "lodsejer": "Naturstyrelsen",
+      "areal_hektar": 200000
+    },
+    {
+      "lodsejer": "Forsvaret",
+      "areal_hektar": 33000
+    },
+    {
+      "lodsejer": "Aage V. Jensen Naturfond",
+      "areal_hektar": 19300
+    },
+    {
+      "lodsejer": "Folkekirken",
+      "areal_hektar": 11000
+    },
+    {
+      "lodsejer": "Wefri (Wedellsborg og Frijsenborg)",
+      "areal_hektar": 10151
+    },
+    {
+      "lodsejer": "Bregentved",
+      "areal_hektar": 6519
+    },
+    {
+      "lodsejer": "Den Danske Naturfond",
+      "areal_hektar": 6500
+    },
+    {
+      "lodsejer": "Heartland A/S",
+      "areal_hektar": 6500
+    },
+    {
+      "lodsejer": "Banedanmark",
+      "areal_hektar": 6250
+    },
+    {
+      "lodsejer": "Hedeselskabet",
+      "areal_hektar": 6200
+    },
+    {
+      "lodsejer": "Dansk Demetra",
+      "areal_hektar": 4800
+    },
+    {
+      "lodsejer": "Lindenborg Gods",
+      "areal_hektar": 4405
+    },
+    {
+      "lodsejer": "Vallø Stift",
+      "areal_hektar": 4109
+    },
+    {
+      "lodsejer": "Gisselfeld",
+      "areal_hektar": 4000
+    },
+    {
+      "lodsejer": "JSJ Agro (bl.a. Birkelse Hovedgård)",
+      "areal_hektar": 4000
+    },
+    {
+      "lodsejer": "Krenkerup",
+      "areal_hektar": 3700
+    },
+    {
+      "lodsejer": "Svenstrup Gods",
+      "areal_hektar": 3650
+    },
+    {
+      "lodsejer": "Earthkeeper",
+      "areal_hektar": 3500
+    },
+    {
+      "lodsejer": "Overgaard Gods",
+      "areal_hektar": 3322
+    },
+    {
+      "lodsejer": "Løvenholm",
+      "areal_hektar": 3261
+    },
+    {
+      "lodsejer": "Rosenfeldt",
+      "areal_hektar": 3089
+    },
+    {
+      "lodsejer": "Tjele Gods",
+      "areal_hektar": 3061
+    },
+    {
+      "lodsejer": "Fruedal Agro (Goul 2011)",
+      "areal_hektar": 3000
+    }
+  ],
+  "meta": {
+    "title": "Danmarks største lodsejere - Free Download",
+    "description": "Lodsejere i Danmark, der ejer mindst 3.000 hektar, med areal i hektar. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danmarks største lodsejere | ListBase",
+    "seo_description": "Download Danmarks største lodsejere — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-22T02:10:29.903Z",
-  "total_datasets": 598,
-  "total_records": 251136,
+  "generated": "2026-12-23T02:21:15.245Z",
+  "total_datasets": 599,
+  "total_records": 251159,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "education",
@@ -2015,6 +2015,29 @@
         "xlsx": {
           "name": "da-statsejede-virksomheder_DA.xlsx",
           "size": 7588
+        }
+      }
+    },
+    {
+      "id": "da-stoerste-lodsejere",
+      "name": "Danmarks største lodsejere",
+      "category": "economy",
+      "record_count": 23,
+      "columns": [
+        "lodsejer",
+        "areal_hektar"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2892,
+      "files": {
+        "csv": {
+          "name": "da-stoerste-lodsejere_DA.csv",
+          "size": 611
+        },
+        "xlsx": {
+          "name": "da-stoerste-lodsejere_DA.xlsx",
+          "size": 7279
         }
       }
     },
