@@ -1,0 +1,1341 @@
+{
+  "id": "da-natura-2000-omraader",
+  "name": "Internationale naturbeskyttelsesområder i Danmark (Natura 2000)",
+  "title": "Internationale naturbeskyttelsesområder i Danmark (Natura 2000)",
+  "description": "Natura 2000-områder i Danmark med områdenummer, navn og koder for habitatområder (H), fuglebeskyttelsesområder (F) og Ramsarområder (R).",
+  "category": "environment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 260,
+  "columns": [
+    {
+      "key": "nr",
+      "label": "Nr",
+      "type": "number"
+    },
+    {
+      "key": "navn",
+      "label": "Navn",
+      "type": "string"
+    },
+    {
+      "key": "omraadekoder",
+      "label": "Omraadekoder",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nr": 1,
+      "navn": "Skagens Gren og Skagerrak",
+      "omraadekoder": "H1"
+    },
+    {
+      "nr": 2,
+      "navn": "Råbjerg Mile og Hulsig Hede",
+      "omraadekoder": "H2, F5"
+    },
+    {
+      "nr": 3,
+      "navn": "Jerup Hede, Råbjerg og Tolshave Mose",
+      "omraadekoder": "H3, F6"
+    },
+    {
+      "nr": 4,
+      "navn": "Hirsholmene, havet vest herfor og Elling Å's udløb",
+      "omraadekoder": "H4, F11, R8"
+    },
+    {
+      "nr": 5,
+      "navn": "Uggerby Klitplantage og Uggerby Å's udløb",
+      "omraadekoder": "H5"
+    },
+    {
+      "nr": 6,
+      "navn": "Kærsgård Strand, Vandplasken og Liver Å",
+      "omraadekoder": "H6"
+    },
+    {
+      "nr": 7,
+      "navn": "Rubjerg Knude og Lønstrup Klint",
+      "omraadekoder": "H7"
+    },
+    {
+      "nr": 8,
+      "navn": "Åsted Ådal, Bangsbo Ådal og omliggende overdrevsområder",
+      "omraadekoder": "H8, H216"
+    },
+    {
+      "nr": 9,
+      "navn": "Strandenge på Læsø og havet syd herfor",
+      "omraadekoder": "H9, F10, R10"
+    },
+    {
+      "nr": 10,
+      "navn": "Holtemmen, Højsande og Nordmarken",
+      "omraadekoder": "H10"
+    },
+    {
+      "nr": 11,
+      "navn": "Solsbæk",
+      "omraadekoder": "H11"
+    },
+    {
+      "nr": 12,
+      "navn": "Store Vildmose",
+      "omraadekoder": "H12"
+    },
+    {
+      "nr": 13,
+      "navn": "Svinkløv Klitplantage og Grønne Strand",
+      "omraadekoder": "H13"
+    },
+    {
+      "nr": 14,
+      "navn": "Ålborg Bugt, Randers Fjord og Mariager Fjord",
+      "omraadekoder": "H14, F2, F15, R11"
+    },
+    {
+      "nr": 15,
+      "navn": "Nibe Bredning, Halkær Ådal og Sønderup Ådal",
+      "omraadekoder": "H15, F1, R7"
+    },
+    {
+      "nr": 16,
+      "navn": "Løgstør Bredning, Vejlerne og Bulbjerg",
+      "omraadekoder": "H16, F8, F12, F13, F19, F20, R6"
+    },
+    {
+      "nr": 17,
+      "navn": "Lille Vildmose, Tofte Skov og Høstemark Skov",
+      "omraadekoder": "H18, F7"
+    },
+    {
+      "nr": 18,
+      "navn": "Rold Skov, Lindenborg Ådal og Madum Sø",
+      "omraadekoder": "H20, F3, F4"
+    },
+    {
+      "nr": 19,
+      "navn": "Lundby Hede, Oudrup Østerhede og Vindblæs Hede",
+      "omraadekoder": "H21"
+    },
+    {
+      "nr": 20,
+      "navn": "Havet omkring Nordre Rønner",
+      "omraadekoder": "H176, F9, R9"
+    },
+    {
+      "nr": 21,
+      "navn": "Ejstrup Klit, Egvands Bakker og Lien med Underlien",
+      "omraadekoder": "H193, H219"
+    },
+    {
+      "nr": 22,
+      "navn": "Kielstrup Sø",
+      "omraadekoder": "H22"
+    },
+    {
+      "nr": 23,
+      "navn": "Vullum Sø",
+      "omraadekoder": "H23"
+    },
+    {
+      "nr": 24,
+      "navn": "Hanstholm-reservatet, Hanstholm Knuden, Nors Sø og Vandet Sø (Se også Nationalpark Thy)",
+      "omraadekoder": "H24, H220, F22"
+    },
+    {
+      "nr": 25,
+      "navn": "Vangså Hede",
+      "omraadekoder": "H25, F18"
+    },
+    {
+      "nr": 26,
+      "navn": "Ålvand Klithede og Førby Sø",
+      "omraadekoder": "H26, F17"
+    },
+    {
+      "nr": 27,
+      "navn": "Hvidbjerg Å, Ove Sø og Ørum Sø",
+      "omraadekoder": "H27, F21"
+    },
+    {
+      "nr": 28,
+      "navn": "Agger Tange, Nissum Bredning, Skibsted Fjord og Agerø",
+      "omraadekoder": "H28, F23, F27, F28, F39, R5"
+    },
+    {
+      "nr": 29,
+      "navn": "Dråby Vig",
+      "omraadekoder": "H29, F26"
+    },
+    {
+      "nr": 30,
+      "navn": "Lovns Bredning, Hjarbæk Fjord og Skals Ådal",
+      "omraadekoder": "H30, F14, F24"
+    },
+    {
+      "nr": 31,
+      "navn": "Kås Hoved",
+      "omraadekoder": "H31"
+    },
+    {
+      "nr": 32,
+      "navn": "Sønder Lem Vig og Geddal Strandenge",
+      "omraadekoder": "H32"
+    },
+    {
+      "nr": 33,
+      "navn": "Tjele Langsø og Vinge Møllebæk",
+      "omraadekoder": "H33, F16"
+    },
+    {
+      "nr": 34,
+      "navn": "Brandstrup Mose",
+      "omraadekoder": "H34"
+    },
+    {
+      "nr": 35,
+      "navn": "Hald Ege, Stanghede og Dollerup Bakker",
+      "omraadekoder": "H35"
+    },
+    {
+      "nr": 36,
+      "navn": "Nipgård Sø",
+      "omraadekoder": "H36"
+    },
+    {
+      "nr": 37,
+      "navn": "Rosborg Sø",
+      "omraadekoder": "H37"
+    },
+    {
+      "nr": 38,
+      "navn": "Bredsgård Sø",
+      "omraadekoder": "H38"
+    },
+    {
+      "nr": 39,
+      "navn": "Mønsted og Daugbjerg Kalkgruber og Mønsted Ådal",
+      "omraadekoder": "H39"
+    },
+    {
+      "nr": 40,
+      "navn": "Karup Å, Kongenshus og Hessellund Heder",
+      "omraadekoder": "H40, H226, H227"
+    },
+    {
+      "nr": 41,
+      "navn": "Hjelm Hede, Flyndersø og Stubbergård Sø",
+      "omraadekoder": "H41, F29"
+    },
+    {
+      "nr": 42,
+      "navn": "Mågerodde og Karby Odde",
+      "omraadekoder": "H177, F25"
+    },
+    {
+      "nr": 43,
+      "navn": "Klitheder mellem Stenbjerg og Lodbjerg",
+      "omraadekoder": "H184"
+    },
+    {
+      "nr": 44,
+      "navn": "Lild Strand og Lild Strandkær",
+      "omraadekoder": "H185"
+    },
+    {
+      "nr": 45,
+      "navn": "Korsø Knude",
+      "omraadekoder": "H187"
+    },
+    {
+      "nr": 46,
+      "navn": "Anholt og havet nord for",
+      "omraadekoder": "H42, F32, R12"
+    },
+    {
+      "nr": 47,
+      "navn": "Eldrup Skov og søer og moser i Løvenholm Skov",
+      "omraadekoder": "H43"
+    },
+    {
+      "nr": 48,
+      "navn": "Stubbe Sø",
+      "omraadekoder": "H44"
+    },
+    {
+      "nr": 49,
+      "navn": "Gudenå og Gjern Bakker",
+      "omraadekoder": "H45"
+    },
+    {
+      "nr": 50,
+      "navn": "Tved Kær",
+      "omraadekoder": "H46"
+    },
+    {
+      "nr": 51,
+      "navn": "Begtrup Vig og kystområder ved Helgenæs",
+      "omraadekoder": "H47"
+    },
+    {
+      "nr": 52,
+      "navn": "Salten Å, Salten Langsø, Mossø og søer syd for Salten Langsø og dele af Gudenå",
+      "omraadekoder": "H48, F33, F35"
+    },
+    {
+      "nr": 53,
+      "navn": "Sepstrup Sande, Vrads Sande, Velling Skov og Palsgård Skov",
+      "omraadekoder": "H49, F34"
+    },
+    {
+      "nr": 54,
+      "navn": "Yding Skov og Ejer Skov",
+      "omraadekoder": "H50"
+    },
+    {
+      "nr": 55,
+      "navn": "Stavns Fjord, Samsø Østerflak og Nordby Hede",
+      "omraadekoder": "H51, F31, R14"
+    },
+    {
+      "nr": 56,
+      "navn": "Horsens Fjord, havet øst for og Endelave",
+      "omraadekoder": "H52, F36, R13"
+    },
+    {
+      "nr": 57,
+      "navn": "Silkeborgskovene",
+      "omraadekoder": "H181"
+    },
+    {
+      "nr": 58,
+      "navn": "Nordby Bakker",
+      "omraadekoder": "H182"
+    },
+    {
+      "nr": 59,
+      "navn": "Kysing Fjord",
+      "omraadekoder": "F30"
+    },
+    {
+      "nr": 60,
+      "navn": "Skørsø",
+      "omraadekoder": "H53"
+    },
+    {
+      "nr": 61,
+      "navn": "Skånsø og Tranemose",
+      "omraadekoder": "H54"
+    },
+    {
+      "nr": 62,
+      "navn": "Venø, Venø Sund",
+      "omraadekoder": "H55, F40"
+    },
+    {
+      "nr": 63,
+      "navn": "Sønder Feldborg Plantage",
+      "omraadekoder": "H56, F42"
+    },
+    {
+      "nr": 64,
+      "navn": "Heder og klitter på Skovbjerg Bakkeø, Idom Å og Ormstrup Hede",
+      "omraadekoder": "H57, H225"
+    },
+    {
+      "nr": 65,
+      "navn": "Nissum Fjord",
+      "omraadekoder": "H58, F38, R4"
+    },
+    {
+      "nr": 66,
+      "navn": "Stadil Fjord og Vest Stadil Fjord",
+      "omraadekoder": "H59, F41, R3"
+    },
+    {
+      "nr": 67,
+      "navn": "Borris Hede",
+      "omraadekoder": "H60, F37"
+    },
+    {
+      "nr": 68,
+      "navn": "Skjern Å",
+      "omraadekoder": ""
+    },
+    {
+      "nr": 69,
+      "navn": "Ringkøbing Fjord og Nymindestrømmen",
+      "omraadekoder": "H61, H62, F43, R2"
+    },
+    {
+      "nr": 70,
+      "navn": "Mose ved Karstoft Å",
+      "omraadekoder": "H63"
+    },
+    {
+      "nr": 71,
+      "navn": "Kimmelkær Landkanal",
+      "omraadekoder": "H178"
+    },
+    {
+      "nr": 72,
+      "navn": "Husby Sø og Nørresø",
+      "omraadekoder": "H188"
+    },
+    {
+      "nr": 73,
+      "navn": "Lønborg Hede",
+      "omraadekoder": "H196"
+    },
+    {
+      "nr": 74,
+      "navn": "Husby Klit",
+      "omraadekoder": "H197"
+    },
+    {
+      "nr": 75,
+      "navn": "Harrild Hede, Ulvemosen og heder i Nørlund Plantage",
+      "omraadekoder": "H64"
+    },
+    {
+      "nr": 76,
+      "navn": "Store Vandskel, Rørbæk Sø, Tinnet Krat og Holtum Ådal øvre del",
+      "omraadekoder": "H65, H235"
+    },
+    {
+      "nr": 77,
+      "navn": "Uldum Kær, Tørring Kær og Ølholm Kær",
+      "omraadekoder": "H66, F44"
+    },
+    {
+      "nr": 78,
+      "navn": "Skove langs nordsiden af Vejle Fjord",
+      "omraadekoder": "H67, F45"
+    },
+    {
+      "nr": 79,
+      "navn": "Munkebjerg Strandskov",
+      "omraadekoder": "H68"
+    },
+    {
+      "nr": 80,
+      "navn": "Højen Bæk",
+      "omraadekoder": "H69"
+    },
+    {
+      "nr": 81,
+      "navn": "Øvre Grejs Ådal",
+      "omraadekoder": "H70"
+    },
+    {
+      "nr": 82,
+      "navn": "Randbøl Hede og klitter i Frederikshåb Plantage",
+      "omraadekoder": "H71, F46"
+    },
+    {
+      "nr": 83,
+      "navn": "Blåbjerg Egekrat, Lyngbos Hede og Hennegårds Klitter",
+      "omraadekoder": "H72"
+    },
+    {
+      "nr": 84,
+      "navn": "Kallesmærsk Hede, Grærup Langsø, Fiilsø og Kærgård Klitplantage",
+      "omraadekoder": "H73, F50, F56, R1"
+    },
+    {
+      "nr": 85,
+      "navn": "Hedeområder ved Store Råbjerg",
+      "omraadekoder": "H74, F48"
+    },
+    {
+      "nr": 86,
+      "navn": "Vejen Mose",
+      "omraadekoder": "H75, F54"
+    },
+    {
+      "nr": 87,
+      "navn": "Nørrebæk ved Tvilho",
+      "omraadekoder": "H76"
+    },
+    {
+      "nr": 88,
+      "navn": "Nørholm Hede, Nørholm Skov og Varde Å øst for Varde",
+      "omraadekoder": "H77"
+    },
+    {
+      "nr": 89,
+      "navn": "Vadehavet",
+      "omraadekoder": "H78, H86, H90, H239, F49, F51, F52, F53, F55, F57, F60, F65, F67, R27"
+    },
+    {
+      "nr": 90,
+      "navn": "Sneum Å og Holsted Å",
+      "omraadekoder": "H79"
+    },
+    {
+      "nr": 91,
+      "navn": "Kongeå",
+      "omraadekoder": "H80"
+    },
+    {
+      "nr": 92,
+      "navn": "Pamhule Skov og Stevning Dam",
+      "omraadekoder": "H81, F59"
+    },
+    {
+      "nr": 93,
+      "navn": "Lindet Skov, Hønning Mose, Hønning Plantage og Lovrup Skov",
+      "omraadekoder": "H82, F66"
+    },
+    {
+      "nr": 94,
+      "navn": "Rinkenæs Skov, Dyrehaven og Rode Skov",
+      "omraadekoder": "H83, F68"
+    },
+    {
+      "nr": 95,
+      "navn": "Hostrup Sø, Assenholm Mose og Felsted Vestermark",
+      "omraadekoder": "H84, F58"
+    },
+    {
+      "nr": 96,
+      "navn": "Bolderslev Skov og Uge Skov",
+      "omraadekoder": "H85"
+    },
+    {
+      "nr": 97,
+      "navn": "Frøslev Mose",
+      "omraadekoder": "H87, F70"
+    },
+    {
+      "nr": 98,
+      "navn": "Tinglev Sø og Mose, Ulvemose og Terkelsbøl Mose",
+      "omraadekoder": "F62"
+    },
+    {
+      "nr": 99,
+      "navn": "Kongens Mose og Draved Skov",
+      "omraadekoder": "H88, F61"
+    },
+    {
+      "nr": 100,
+      "navn": "Sølsted Mose",
+      "omraadekoder": "H89"
+    },
+    {
+      "nr": 101,
+      "navn": "Sønder Ådal",
+      "omraadekoder": "F63"
+    },
+    {
+      "nr": 103,
+      "navn": "Kogsbøl og Skast Mose",
+      "omraadekoder": "F69"
+    },
+    {
+      "nr": 104,
+      "navn": "Lilleskov og Troldsmose",
+      "omraadekoder": "H189"
+    },
+    {
+      "nr": 105,
+      "navn": "Augustenborg Skov",
+      "omraadekoder": "H200"
+    },
+    {
+      "nr": 106,
+      "navn": "Mandbjerg Skov",
+      "omraadekoder": "H201"
+    },
+    {
+      "nr": 107,
+      "navn": "Fyns Hoved, Lillegrund og Lillestrand",
+      "omraadekoder": "H91"
+    },
+    {
+      "nr": 108,
+      "navn": "Æbelø, havet syd for og Nærå",
+      "omraadekoder": "H92, F76, R16"
+    },
+    {
+      "nr": 109,
+      "navn": "Havet mellem Romsø og Hindsholm samt Romsø",
+      "omraadekoder": "H93, F77"
+    },
+    {
+      "nr": 110,
+      "navn": "Odense Fjord",
+      "omraadekoder": "H94, F75"
+    },
+    {
+      "nr": 111,
+      "navn": "Røjle Klint og Kasmose Skov",
+      "omraadekoder": "H95"
+    },
+    {
+      "nr": 112,
+      "navn": "Lillebælt",
+      "omraadekoder": "H96, F47, R15"
+    },
+    {
+      "nr": 113,
+      "navn": "Urup Dam, Brabæk Mose, Birkende Mose og Illemose",
+      "omraadekoder": "H97"
+    },
+    {
+      "nr": 114,
+      "navn": "Odense Å med Hågerup Å, Sallinge Å og Lindved Å",
+      "omraadekoder": "H98"
+    },
+    {
+      "nr": 115,
+      "navn": "Østerø Sø",
+      "omraadekoder": "H99"
+    },
+    {
+      "nr": 116,
+      "navn": "Centrale Storebælt og Vresen",
+      "omraadekoder": "H100, F73 F98"
+    },
+    {
+      "nr": 117,
+      "navn": "Kajbjerg Skov",
+      "omraadekoder": "H101"
+    },
+    {
+      "nr": 118,
+      "navn": "Søer ved Tårup og Klintholm (Nyborg Kommune)",
+      "omraadekoder": "H102"
+    },
+    {
+      "nr": 119,
+      "navn": "Storelung",
+      "omraadekoder": "H103"
+    },
+    {
+      "nr": 120,
+      "navn": "Skove og søer syd for Brahetrolleborg",
+      "omraadekoder": "H104, F74"
+    },
+    {
+      "nr": 121,
+      "navn": "Arreskov Sø",
+      "omraadekoder": "H105, F78"
+    },
+    {
+      "nr": 122,
+      "navn": "Store Øresø, Sortesø og Iglesø",
+      "omraadekoder": "H106"
+    },
+    {
+      "nr": 123,
+      "navn": "Bøjden Nor",
+      "omraadekoder": "H107"
+    },
+    {
+      "nr": 124,
+      "navn": "Maden på Helnæs og havet vest for",
+      "omraadekoder": "H108"
+    },
+    {
+      "nr": 125,
+      "navn": "Vestlige del af Avernakø",
+      "omraadekoder": "H109"
+    },
+    {
+      "nr": 126,
+      "navn": "Stenrev sydøst for Langeland",
+      "omraadekoder": "H110"
+    },
+    {
+      "nr": 127,
+      "navn": "Sydfynske Øhav",
+      "omraadekoder": "H111, F71, F72, R17"
+    },
+    {
+      "nr": 128,
+      "navn": "Hesselø med omliggende stenrev",
+      "omraadekoder": "H112"
+    },
+    {
+      "nr": 129,
+      "navn": "Gilbjerg Hoved",
+      "omraadekoder": "H113"
+    },
+    {
+      "nr": 130,
+      "navn": "Teglstrup Hegn og Hammermølle Skov",
+      "omraadekoder": "H114"
+    },
+    {
+      "nr": 131,
+      "navn": "Gurre Sø",
+      "omraadekoder": "H115"
+    },
+    {
+      "nr": 132,
+      "navn": "Rusland",
+      "omraadekoder": "H116"
+    },
+    {
+      "nr": 133,
+      "navn": "Gribskov, Esrum Sø, Esrum Å og Snævret Skov",
+      "omraadekoder": "H190, H117, F108"
+    },
+    {
+      "nr": 134,
+      "navn": "Arresø, Ellemose og Lille Lyngby Mose",
+      "omraadekoder": "H118, F106"
+    },
+    {
+      "nr": 135,
+      "navn": "Tisvilde Hegn og Melby Overdrev",
+      "omraadekoder": "H119"
+    },
+    {
+      "nr": 136,
+      "navn": "Roskilde Fjord og Jægerspris Nordskov",
+      "omraadekoder": "H120, H199, F105, F107"
+    },
+    {
+      "nr": 137,
+      "navn": "Kattehale Mose",
+      "omraadekoder": "H121"
+    },
+    {
+      "nr": 138,
+      "navn": "Bøllemose",
+      "omraadekoder": "H122"
+    },
+    {
+      "nr": 139,
+      "navn": "Øvre Mølleådal, Furesø og Frederiksdal Skov",
+      "omraadekoder": "H123, F109"
+    },
+    {
+      "nr": 140,
+      "navn": "Vasby Mose og Sengeløse Mose",
+      "omraadekoder": "H124"
+    },
+    {
+      "nr": 141,
+      "navn": "Brobæk Mose og Gentofte Sø",
+      "omraadekoder": "H125"
+    },
+    {
+      "nr": 142,
+      "navn": "Saltholm og omliggende hav",
+      "omraadekoder": "H126, F110"
+    },
+    {
+      "nr": 143,
+      "navn": "Vestamager og havet syd for",
+      "omraadekoder": "H127, F111"
+    },
+    {
+      "nr": 144,
+      "navn": "Nedre Mølleådal og Jægersborg Dyrehave",
+      "omraadekoder": "H191, H251"
+    },
+    {
+      "nr": 145,
+      "navn": "Ejby Ådal og omliggende kystskrænter",
+      "omraadekoder": "H128"
+    },
+    {
+      "nr": 146,
+      "navn": "Hejede Overdrev, Valborup Skov og Valsølille Sø",
+      "omraadekoder": "H129"
+    },
+    {
+      "nr": 147,
+      "navn": "Ølsemagle Strand og Staunings Ø",
+      "omraadekoder": "H130"
+    },
+    {
+      "nr": 148,
+      "navn": "Køge Å",
+      "omraadekoder": "H131"
+    },
+    {
+      "nr": 149,
+      "navn": "Tryggevælde Ådal",
+      "omraadekoder": "H132"
+    },
+    {
+      "nr": 150,
+      "navn": "Gammel Havdrup Mose",
+      "omraadekoder": "F103"
+    },
+    {
+      "nr": 151,
+      "navn": "Ramsø Mose",
+      "omraadekoder": "F104"
+    },
+    {
+      "nr": 152,
+      "navn": "Vallø Dyrehave",
+      "omraadekoder": "H198"
+    },
+    {
+      "nr": 153,
+      "navn": "Havet og kysten mellem Hundested og Rørvig",
+      "omraadekoder": "H134, F102"
+    },
+    {
+      "nr": 154,
+      "navn": "Sejerø Bugt, Saltbæk Vig, Bjergene, Diesebjerg og Bollinge Bakke",
+      "omraadekoder": "H135, H244, F94, F99, R18"
+    },
+    {
+      "nr": 155,
+      "navn": "Udby Vig",
+      "omraadekoder": "H136"
+    },
+    {
+      "nr": 156,
+      "navn": "Store Åmose, Skarresø og Bregninge Å",
+      "omraadekoder": "H137"
+    },
+    {
+      "nr": 157,
+      "navn": "Åmose, Tissø, Halleby Å og Flasken",
+      "omraadekoder": "H138, F100"
+    },
+    {
+      "nr": 158,
+      "navn": "Allindelille Fredskov",
+      "omraadekoder": "H139"
+    },
+    {
+      "nr": 159,
+      "navn": "Bagholt Mose",
+      "omraadekoder": "H140"
+    },
+    {
+      "nr": 160,
+      "navn": "Nordlige del af Sorø Sønderskov",
+      "omraadekoder": "H141"
+    },
+    {
+      "nr": 161,
+      "navn": "Søer ved Bregentved og Gisselfeld",
+      "omraadekoder": "H142, F101"
+    },
+    {
+      "nr": 162,
+      "navn": "Skælskør Fjord og havet og kysten mellem Agersø og Glænø",
+      "omraadekoder": "H143, F95, F96, R19"
+    },
+    {
+      "nr": 163,
+      "navn": "Suså, Tystrup-Bavelse Sø, Slagmosen, Holmegårds Mose og Porsmose",
+      "omraadekoder": "H145, H146, H194, F91, F93"
+    },
+    {
+      "nr": 164,
+      "navn": "Hov Vig",
+      "omraadekoder": "F97"
+    },
+    {
+      "nr": 166,
+      "navn": "Røsnæs, Røsnæs Rev og Kalundborg Fjord",
+      "omraadekoder": "H195"
+    },
+    {
+      "nr": 167,
+      "navn": "Skove ved Vemmetofte",
+      "omraadekoder": "H144, F92"
+    },
+    {
+      "nr": 168,
+      "navn": "Havet og kysten mellem Præstø Fjord og Grønsund",
+      "omraadekoder": "H147, F84, F89, R22"
+    },
+    {
+      "nr": 169,
+      "navn": "Havet og kysten mellem Karrebæk Fjord og Knudshoved Odde",
+      "omraadekoder": "H148, F81, R20"
+    },
+    {
+      "nr": 170,
+      "navn": "Kirkegrund",
+      "omraadekoder": "H149"
+    },
+    {
+      "nr": 171,
+      "navn": "Klinteskoven og Klinteskov kalkgrund",
+      "omraadekoder": "H150, H207, F90"
+    },
+    {
+      "nr": 172,
+      "navn": "Lekkende Dyrehave",
+      "omraadekoder": "H151"
+    },
+    {
+      "nr": 173,
+      "navn": "Smålandsfarvandet nord for Lolland, Guldborg Sund, Bøtø Nor og Hyllekrog-Rødsand",
+      "omraadekoder": "H152, F82, F83, F85, F86, R21, R25"
+    },
+    {
+      "nr": 174,
+      "navn": "Maltrup Skov",
+      "omraadekoder": "H153"
+    },
+    {
+      "nr": 175,
+      "navn": "Horreby Lyng og Listrup Lyng",
+      "omraadekoder": "H154, H252"
+    },
+    {
+      "nr": 176,
+      "navn": "Krenkerup Haveskov",
+      "omraadekoder": "H155"
+    },
+    {
+      "nr": 177,
+      "navn": "Maribosøerne",
+      "omraadekoder": "H156, F87, R24"
+    },
+    {
+      "nr": 178,
+      "navn": "Halsted Kloster Dyrehave",
+      "omraadekoder": "H157"
+    },
+    {
+      "nr": 179,
+      "navn": "Nakskov Fjord og Inderfjord",
+      "omraadekoder": "H158, F88, R23"
+    },
+    {
+      "nr": 180,
+      "navn": "Stege Nor",
+      "omraadekoder": "H179"
+    },
+    {
+      "nr": 181,
+      "navn": "Oreby Skov",
+      "omraadekoder": "H180"
+    },
+    {
+      "nr": 182,
+      "navn": "Holtug Kridtbrud",
+      "omraadekoder": "H183"
+    },
+    {
+      "nr": 183,
+      "navn": "Busemarke Mose og Råby Sø",
+      "omraadekoder": "H192"
+    },
+    {
+      "nr": 184,
+      "navn": "Hammeren og Slotslyngen",
+      "omraadekoder": "H160"
+    },
+    {
+      "nr": 185,
+      "navn": "Gyldenså",
+      "omraadekoder": "H161"
+    },
+    {
+      "nr": 186,
+      "navn": "Almindingen, Ølene og Paradisbakkerne",
+      "omraadekoder": "H162, F80"
+    },
+    {
+      "nr": 187,
+      "navn": "Kystskrænter ved Arnager Bugt",
+      "omraadekoder": "H163"
+    },
+    {
+      "nr": 188,
+      "navn": "Dueodde",
+      "omraadekoder": "H164"
+    },
+    {
+      "nr": 189,
+      "navn": "Ertholmene",
+      "omraadekoder": "H210, F79, R26"
+    },
+    {
+      "nr": 190,
+      "navn": "Kims Ryg",
+      "omraadekoder": "H165"
+    },
+    {
+      "nr": 191,
+      "navn": "Herthas Flak",
+      "omraadekoder": "H166"
+    },
+    {
+      "nr": 192,
+      "navn": "Læsø Trindel og Tønneberg Banke",
+      "omraadekoder": "H168"
+    },
+    {
+      "nr": 193,
+      "navn": "Store Middelgrund",
+      "omraadekoder": "H169"
+    },
+    {
+      "nr": 194,
+      "navn": "Briseis Flak",
+      "omraadekoder": "H170"
+    },
+    {
+      "nr": 195,
+      "navn": "Schultz Grund",
+      "omraadekoder": "H171"
+    },
+    {
+      "nr": 196,
+      "navn": "Ryggen",
+      "omraadekoder": "H172"
+    },
+    {
+      "nr": 197,
+      "navn": "Bredgrund",
+      "omraadekoder": "H173"
+    },
+    {
+      "nr": 198,
+      "navn": "Hatter Barn",
+      "omraadekoder": "H174"
+    },
+    {
+      "nr": 199,
+      "navn": "Broen",
+      "omraadekoder": "H175"
+    },
+    {
+      "nr": 200,
+      "navn": "Navnsø med hede",
+      "omraadekoder": "H17"
+    },
+    {
+      "nr": 201,
+      "navn": "Øster Lovnkær",
+      "omraadekoder": "H19"
+    },
+    {
+      "nr": 202,
+      "navn": "Lønstrup Rødgrund",
+      "omraadekoder": "H202"
+    },
+    {
+      "nr": 203,
+      "navn": "Knudegrund",
+      "omraadekoder": "H203"
+    },
+    {
+      "nr": 204,
+      "navn": "Hastens Grund",
+      "omraadekoder": "H204"
+    },
+    {
+      "nr": 205,
+      "navn": "Munkegrunde",
+      "omraadekoder": "H205"
+    },
+    {
+      "nr": 206,
+      "navn": "Stevns Rev",
+      "omraadekoder": "H206"
+    },
+    {
+      "nr": 207,
+      "navn": "Lysegrund",
+      "omraadekoder": "H167"
+    },
+    {
+      "nr": 208,
+      "navn": "Bøchers Grund",
+      "omraadekoder": "H208"
+    },
+    {
+      "nr": 209,
+      "navn": "Davids Banke",
+      "omraadekoder": "H209"
+    },
+    {
+      "nr": 210,
+      "navn": "Spællinge Ådal, Døndal og Helligdomsklipperne",
+      "omraadekoder": "H159"
+    },
+    {
+      "nr": 211,
+      "navn": "Hvideodde Rev",
+      "omraadekoder": "H211"
+    },
+    {
+      "nr": 212,
+      "navn": "Bakkebrædt og Bakkegrund",
+      "omraadekoder": "H212"
+    },
+    {
+      "nr": 213,
+      "navn": "Randkløve Skår",
+      "omraadekoder": "H213"
+    },
+    {
+      "nr": 214,
+      "navn": "Tolne Bakker",
+      "omraadekoder": "H214"
+    },
+    {
+      "nr": 215,
+      "navn": "Tislum Møllebæk",
+      "omraadekoder": "H215"
+    },
+    {
+      "nr": 216,
+      "navn": "Saltum Bjerge",
+      "omraadekoder": "H248"
+    },
+    {
+      "nr": 217,
+      "navn": "Nymølle Bæk og Nejsum Hede",
+      "omraadekoder": "H217"
+    },
+    {
+      "nr": 218,
+      "navn": "Hammer Bakker, østlig del",
+      "omraadekoder": "H218"
+    },
+    {
+      "nr": 219,
+      "navn": "Sandbanker ud for Thyborøn",
+      "omraadekoder": "H253"
+    },
+    {
+      "nr": 220,
+      "navn": "Sandbanker ud for Thorsminde",
+      "omraadekoder": "H254"
+    },
+    {
+      "nr": 221,
+      "navn": "Risum Enge og Selde Vig",
+      "omraadekoder": "H221"
+    },
+    {
+      "nr": 222,
+      "navn": "Villestrup Ådal",
+      "omraadekoder": "H222"
+    },
+    {
+      "nr": 223,
+      "navn": "Kastbjerg Ådal",
+      "omraadekoder": "H223"
+    },
+    {
+      "nr": 224,
+      "navn": "Flynder Å og heder i Klosterhede Plantage",
+      "omraadekoder": "H224"
+    },
+    {
+      "nr": 225,
+      "navn": "Ovstrup Hede med Røjen Bæk",
+      "omraadekoder": "H249"
+    },
+    {
+      "nr": 226,
+      "navn": "Svanemose",
+      "omraadekoder": "H250"
+    },
+    {
+      "nr": 227,
+      "navn": "Mols Bjerge med kystvande",
+      "omraadekoder": "H186"
+    },
+    {
+      "nr": 228,
+      "navn": "Stenholt Skov og Stenholt Mose",
+      "omraadekoder": "H228"
+    },
+    {
+      "nr": 229,
+      "navn": "Bjerre Skov og Haslund Skov",
+      "omraadekoder": "H229"
+    },
+    {
+      "nr": 230,
+      "navn": "Kaløskovene og Kaløvig",
+      "omraadekoder": "H230"
+    },
+    {
+      "nr": 231,
+      "navn": "Kobberhage kystarealer",
+      "omraadekoder": "H231"
+    },
+    {
+      "nr": 232,
+      "navn": "Lillering Skov, Stjær Skov, Tåstrup Sø og Tåstrup Mose",
+      "omraadekoder": "H232"
+    },
+    {
+      "nr": 233,
+      "navn": "Brabrand Sø med omgivelser",
+      "omraadekoder": "H233"
+    },
+    {
+      "nr": 234,
+      "navn": "Giber Å, Enemærket og Skåde Havbakker",
+      "omraadekoder": "H234"
+    },
+    {
+      "nr": 235,
+      "navn": "Jægerspris Skydeterræn",
+      "omraadekoder": "H133"
+    },
+    {
+      "nr": 236,
+      "navn": "Bygholm Ådal",
+      "omraadekoder": "H236"
+    },
+    {
+      "nr": 237,
+      "navn": "Ringive Kommuneplantage",
+      "omraadekoder": "H237"
+    },
+    {
+      "nr": 238,
+      "navn": "Egtved Ådal",
+      "omraadekoder": "H238"
+    },
+    {
+      "nr": 239,
+      "navn": "Ryegård Dyrehave, Bramsnæs og Garveriskov og Egernæs med holme og Fuglsø",
+      "omraadekoder": "H246, H247"
+    },
+    {
+      "nr": 240,
+      "navn": "Svanninge Bakker",
+      "omraadekoder": "H240"
+    },
+    {
+      "nr": 241,
+      "navn": "Rødme Svinehaver",
+      "omraadekoder": "H241"
+    },
+    {
+      "nr": 242,
+      "navn": "Thurø Rev",
+      "omraadekoder": "H242"
+    },
+    {
+      "nr": 243,
+      "navn": "Ebbeløkke Rev",
+      "omraadekoder": "H243"
+    },
+    {
+      "nr": 244,
+      "navn": "Kyndby Kyst",
+      "omraadekoder": "H245"
+    },
+    {
+      "nr": 245,
+      "navn": "Ålborg Bugt, østlige del",
+      "omraadekoder": "F112"
+    },
+    {
+      "nr": 246,
+      "navn": "Sydlige del af Nordsøen",
+      "omraadekoder": "F113"
+    },
+    {
+      "nr": 247,
+      "navn": "Thyborøn Stenvolde",
+      "omraadekoder": "H256"
+    },
+    {
+      "nr": 248,
+      "navn": "Jyske Rev, Lillefiskerbanke",
+      "omraadekoder": "H257"
+    },
+    {
+      "nr": 249,
+      "navn": "Store Rev 2010",
+      "omraadekoder": "H258"
+    },
+    {
+      "nr": 250,
+      "navn": "Gule Rev",
+      "omraadekoder": "H259"
+    },
+    {
+      "nr": 251,
+      "navn": "Femern Bælt",
+      "omraadekoder": "H260"
+    },
+    {
+      "nr": 252,
+      "navn": "Adler Grund og Rønne Banke",
+      "omraadekoder": "H261"
+    },
+    {
+      "nr": 253,
+      "navn": "Stensbæk Plantage og Heder",
+      "omraadekoder": ""
+    },
+    {
+      "nr": 254,
+      "navn": "Sønderskoven og Lambjerg Indtægt",
+      "omraadekoder": ""
+    },
+    {
+      "nr": 255,
+      "navn": "Stigtehave, Bræmlevænge og Mørkholm Skov på Nordlangeland",
+      "omraadekoder": ""
+    },
+    {
+      "nr": 256,
+      "navn": "Bangsebro Skov og Sønder Kohave",
+      "omraadekoder": ""
+    },
+    {
+      "nr": 257,
+      "navn": "Halskov Vænge",
+      "omraadekoder": ""
+    },
+    {
+      "nr": 258,
+      "navn": "Rude Skov",
+      "omraadekoder": ""
+    },
+    {
+      "nr": 259,
+      "navn": "Folehave Skov",
+      "omraadekoder": ""
+    },
+    {
+      "nr": 260,
+      "navn": "Tokkekøb Hegn, Grønholt Hegn og Ny Hammersholt",
+      "omraadekoder": ""
+    },
+    {
+      "nr": 261,
+      "navn": "Freerslev Hegn",
+      "omraadekoder": ""
+    },
+    {
+      "nr": 262,
+      "navn": "Annebjerg Skov og Ulkerup Skov",
+      "omraadekoder": ""
+    }
+  ],
+  "meta": {
+    "title": "Internationale naturbeskyttelsesområder i Danmark (Natura 2000) - Free Download",
+    "description": "Natura 2000-områder i Danmark med områdenummer, navn og koder for habitatområder (H), fuglebeskyttelsesområder (F) og Ramsarområder (R). Contains 260 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Internationale naturbeskyttelsesområder i Danmark (Natura 2000) | ListBase",
+    "seo_description": "Download Internationale naturbeskyttelsesområder i Danmark (Natura 2000) — 260 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 260 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

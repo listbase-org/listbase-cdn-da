@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-23T02:21:24.775Z",
-  "total_datasets": 600,
-  "total_records": 251278,
+  "generated": "2026-12-23T02:21:34.074Z",
+  "total_datasets": 601,
+  "total_records": 251538,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "finance",
@@ -3188,6 +3188,30 @@
         "xlsx": {
           "name": "da-maaleenheder-temperature_DA.xlsx",
           "size": 7071
+        }
+      }
+    },
+    {
+      "id": "da-natura-2000-omraader",
+      "name": "Internationale naturbeskyttelsesområder i Danmark (Natura 2000)",
+      "category": "environment",
+      "record_count": 260,
+      "columns": [
+        "nr",
+        "navn",
+        "omraadekoder"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 29099,
+      "files": {
+        "csv": {
+          "name": "da-natura-2000-omraader_DA.csv",
+          "size": 11750
+        },
+        "xlsx": {
+          "name": "da-natura-2000-omraader_DA.xlsx",
+          "size": 16225
         }
       }
     },
