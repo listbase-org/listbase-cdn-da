@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-23T02:21:34.074Z",
-  "total_datasets": 601,
-  "total_records": 251538,
+  "generated": "2026-12-24T02:41:35.822Z",
+  "total_datasets": 602,
+  "total_records": 251567,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -5715,6 +5715,30 @@
         "xlsx": {
           "name": "da-aarets-ord_DA.xlsx",
           "size": 7616
+        }
+      }
+    },
+    {
+      "id": "da-dansk-norske-alfabet",
+      "name": "Det dansk-norske alfabet",
+      "category": "language",
+      "record_count": 29,
+      "columns": [
+        "position",
+        "uppercase",
+        "lowercase"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Det_dansk-norske_alfabet",
+      "updated": "2026-12",
+      "size": 3819,
+      "files": {
+        "csv": {
+          "name": "da-dansk-norske-alfabet_DA.csv",
+          "size": 411
+        },
+        "xlsx": {
+          "name": "da-dansk-norske-alfabet_DA.xlsx",
+          "size": 7379
         }
       }
     },
