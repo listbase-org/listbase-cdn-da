@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-24T02:41:44.368Z",
-  "total_datasets": 603,
-  "total_records": 251588,
+  "generated": "2026-12-24T02:41:52.380Z",
+  "total_datasets": 604,
+  "total_records": 251606,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -6122,6 +6122,30 @@
         "xlsx": {
           "name": "da-byretter_DA.xlsx",
           "size": 7322
+        }
+      }
+    },
+    {
+      "id": "da-danske-lov-bestemmelser",
+      "name": "Danske Lov – bestemmelser med fortsat betydning",
+      "category": "law",
+      "record_count": 18,
+      "columns": [
+        "provision",
+        "subject",
+        "meaning"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Danske_Lov",
+      "updated": "2026-12",
+      "size": 4706,
+      "files": {
+        "csv": {
+          "name": "da-danske-lov-bestemmelser_DA.csv",
+          "size": 1911
+        },
+        "xlsx": {
+          "name": "da-danske-lov-bestemmelser_DA.xlsx",
+          "size": 7802
         }
       }
     },
