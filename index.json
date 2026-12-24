@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-24T02:41:35.822Z",
-  "total_datasets": 602,
-  "total_records": 251567,
+  "generated": "2026-12-24T02:41:44.368Z",
+  "total_datasets": 603,
+  "total_records": 251588,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -3983,6 +3983,28 @@
         "xlsx": {
           "name": "da-slagtere_DA.xlsx",
           "size": 32744
+        }
+      }
+    },
+    {
+      "id": "da-smoerrebroed-klassikere",
+      "name": "Klassiske danske smørrebrød",
+      "category": "food",
+      "record_count": 21,
+      "columns": [
+        "smorrebrod"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Sm%C3%B8rrebr%C3%B8d",
+      "updated": "2026-12",
+      "size": 4658,
+      "files": {
+        "csv": {
+          "name": "da-smoerrebroed-klassikere_DA.csv",
+          "size": 2748
+        },
+        "xlsx": {
+          "name": "da-smoerrebroed-klassikere_DA.xlsx",
+          "size": 8022
         }
       }
     },
