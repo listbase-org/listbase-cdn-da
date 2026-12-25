@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-24T02:41:52.380Z",
-  "total_datasets": 604,
-  "total_records": 251606,
+  "generated": "2026-12-25T02:31:01.906Z",
+  "total_datasets": 605,
+  "total_records": 251614,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -5935,6 +5935,34 @@
         "xlsx": {
           "name": "da-peder-laales-ordsprog_DA.xlsx",
           "size": 7166
+        }
+      }
+    },
+    {
+      "id": "da-personlige-pronominer",
+      "name": "Personlige pronominer i dansk",
+      "category": "language",
+      "record_count": 8,
+      "columns": [
+        "person",
+        "type",
+        "gender_or_form",
+        "singular_nominative",
+        "singular_oblique",
+        "plural_nominative",
+        "plural_oblique"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Pronominer_i_dansk",
+      "updated": "2026-12",
+      "size": 3744,
+      "files": {
+        "csv": {
+          "name": "da-personlige-pronominer_DA.csv",
+          "size": 629
+        },
+        "xlsx": {
+          "name": "da-personlige-pronominer_DA.xlsx",
+          "size": 7162
         }
       }
     },

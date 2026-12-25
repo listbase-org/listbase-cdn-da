@@ -1,0 +1,133 @@
+{
+  "id": "da-personlige-pronominer",
+  "name": "Personlige pronominer i dansk",
+  "title": "Personlige pronominer i dansk",
+  "description": "Personlige pronominer i dansk fordelt på person, type og kasus i singularis og pluralis.",
+  "category": "language",
+  "source": "https://da.wikipedia.org/wiki/Pronominer_i_dansk",
+  "source_url": "https://da.wikipedia.org/wiki/Pronominer_i_dansk",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "person",
+      "label": "Person",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "gender_or_form",
+      "label": "Gender Or Form",
+      "type": "string"
+    },
+    {
+      "key": "singular_nominative",
+      "label": "Singular Nominative",
+      "type": "string"
+    },
+    {
+      "key": "singular_oblique",
+      "label": "Singular Oblique",
+      "type": "string"
+    },
+    {
+      "key": "plural_nominative",
+      "label": "Plural Nominative",
+      "type": "string"
+    },
+    {
+      "key": "plural_oblique",
+      "label": "Plural Oblique",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "person": "første person",
+      "type": "første person",
+      "gender_or_form": "første person",
+      "singular_nominative": "jeg",
+      "singular_oblique": "mig",
+      "plural_nominative": "vi",
+      "plural_oblique": "os"
+    },
+    {
+      "person": "anden person",
+      "type": "anden person",
+      "gender_or_form": "",
+      "singular_nominative": "du",
+      "singular_oblique": "dig",
+      "plural_nominative": "I",
+      "plural_oblique": "jer"
+    },
+    {
+      "person": "anden person",
+      "type": "anden person",
+      "gender_or_form": "høflig",
+      "singular_nominative": "De",
+      "singular_oblique": "Dem",
+      "plural_nominative": "De",
+      "plural_oblique": "Dem"
+    },
+    {
+      "person": "tredje person",
+      "type": "menneskelig",
+      "gender_or_form": "maskulinum",
+      "singular_nominative": "han",
+      "singular_oblique": "ham",
+      "plural_nominative": "de",
+      "plural_oblique": "dem"
+    },
+    {
+      "person": "tredje person",
+      "type": "menneskelig",
+      "gender_or_form": "femininum",
+      "singular_nominative": "hun",
+      "singular_oblique": "hende",
+      "plural_nominative": "de",
+      "plural_oblique": "dem"
+    },
+    {
+      "person": "tredje person",
+      "type": "ikke-menneskelig",
+      "gender_or_form": "utrum",
+      "singular_nominative": "den",
+      "singular_oblique": "den",
+      "plural_nominative": "de",
+      "plural_oblique": "dem"
+    },
+    {
+      "person": "tredje person",
+      "type": "ikke-menneskelig",
+      "gender_or_form": "neutrum",
+      "singular_nominative": "det",
+      "singular_oblique": "det",
+      "plural_nominative": "de",
+      "plural_oblique": "dem"
+    },
+    {
+      "person": "tredje person",
+      "type": "refleksiv",
+      "gender_or_form": "refleksiv",
+      "singular_nominative": "-",
+      "singular_oblique": "sig",
+      "plural_nominative": "-",
+      "plural_oblique": "sig"
+    }
+  ],
+  "meta": {
+    "title": "Personlige pronominer i dansk - Free Download",
+    "description": "Personlige pronominer i dansk fordelt på person, type og kasus i singularis og pluralis. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Personlige pronominer i dansk | ListBase",
+    "seo_description": "Download Personlige pronominer i dansk — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Pronominer_i_dansk"
+    ]
+  }
+}
