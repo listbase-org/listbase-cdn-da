@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-25T02:31:01.906Z",
-  "total_datasets": 605,
-  "total_records": 251614,
+  "generated": "2026-12-25T02:31:11.182Z",
+  "total_datasets": 606,
+  "total_records": 251634,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -6459,6 +6459,40 @@
         "xlsx": {
           "name": "da-aarets-mest-populaere-single_DA.xlsx",
           "size": 7886
+        }
+      }
+    },
+    {
+      "id": "da-aarets-steppeulv-vindere",
+      "name": "Årets Steppeulv – prismodtagere efter år",
+      "category": "music",
+      "record_count": 20,
+      "columns": [
+        "year",
+        "album_of_the_year",
+        "song_of_the_year",
+        "band_of_the_year",
+        "live_act_of_the_year",
+        "hope_of_the_year",
+        "vocalist_of_the_year",
+        "musician_of_the_year",
+        "lyricist_of_the_year",
+        "composer_of_the_year",
+        "producer_of_the_year",
+        "initiative_award",
+        "pioneer_award"
+      ],
+      "source": "https://da.wikipedia.org/wiki/%C3%85rets_Steppeulv",
+      "updated": "2026-12",
+      "size": 15167,
+      "files": {
+        "csv": {
+          "name": "da-aarets-steppeulv-vindere_DA.csv",
+          "size": 5450
+        },
+        "xlsx": {
+          "name": "da-aarets-steppeulv-vindere_DA.xlsx",
+          "size": 10309
         }
       }
     },

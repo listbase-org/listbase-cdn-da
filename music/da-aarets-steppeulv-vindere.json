@@ -1,0 +1,391 @@
+{
+  "id": "da-aarets-steppeulv-vindere",
+  "name": "Årets Steppeulv – prismodtagere efter år",
+  "title": "Årets Steppeulv – prismodtagere efter år",
+  "description": "Vindere af musikprisen Årets Steppeulv efter år og kategori.",
+  "category": "music",
+  "source": "https://da.wikipedia.org/wiki/%C3%85rets_Steppeulv",
+  "source_url": "https://da.wikipedia.org/wiki/%C3%85rets_Steppeulv",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "album_of_the_year",
+      "label": "Album Of The Year",
+      "type": "string"
+    },
+    {
+      "key": "song_of_the_year",
+      "label": "Song Of The Year",
+      "type": "string"
+    },
+    {
+      "key": "band_of_the_year",
+      "label": "Band Of The Year",
+      "type": "string"
+    },
+    {
+      "key": "live_act_of_the_year",
+      "label": "Live Act Of The Year",
+      "type": "string"
+    },
+    {
+      "key": "hope_of_the_year",
+      "label": "Hope Of The Year",
+      "type": "string"
+    },
+    {
+      "key": "vocalist_of_the_year",
+      "label": "Vocalist Of The Year",
+      "type": "string"
+    },
+    {
+      "key": "musician_of_the_year",
+      "label": "Musician Of The Year",
+      "type": "string"
+    },
+    {
+      "key": "lyricist_of_the_year",
+      "label": "Lyricist Of The Year",
+      "type": "string"
+    },
+    {
+      "key": "composer_of_the_year",
+      "label": "Composer Of The Year",
+      "type": "string"
+    },
+    {
+      "key": "producer_of_the_year",
+      "label": "Producer Of The Year",
+      "type": "string"
+    },
+    {
+      "key": "initiative_award",
+      "label": "Initiative Award",
+      "type": "string"
+    },
+    {
+      "key": "pioneer_award",
+      "label": "Pioneer Award",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2003",
+      "album_of_the_year": "Malk de Koijn",
+      "song_of_the_year": "–",
+      "band_of_the_year": "Malk de Koijn",
+      "live_act_of_the_year": "Allan Olsen",
+      "hope_of_the_year": "Mikael Simpson",
+      "vocalist_of_the_year": "Isam Bachiri ( Outlandish )",
+      "musician_of_the_year": "Sune Wagner ( The Raveonettes )",
+      "lyricist_of_the_year": "Niels Skousen",
+      "composer_of_the_year": "Niels Skousen",
+      "producer_of_the_year": "–",
+      "initiative_award": "Else Marie Pade",
+      "pioneer_award": "–"
+    },
+    {
+      "year": "2004",
+      "album_of_the_year": "Frengers – Mew",
+      "song_of_the_year": "\"Havnen\" – Jokeren",
+      "band_of_the_year": "Mew",
+      "live_act_of_the_year": "Love Shop",
+      "hope_of_the_year": "Tiger Tunes",
+      "vocalist_of_the_year": "Jokeren",
+      "musician_of_the_year": "Tomas Ortved",
+      "lyricist_of_the_year": "Jens Unmack",
+      "composer_of_the_year": "Tina Dickow",
+      "producer_of_the_year": "Thomas Troelsen",
+      "initiative_award": "Copenhagen Screaming!",
+      "pioneer_award": "Dansk Rocksamråd (ROSA)"
+    },
+    {
+      "year": "2005",
+      "album_of_the_year": "De Ti Skud – Mikael Simpson",
+      "song_of_the_year": "\"Man binder os på mund og hånd\" – Outlandish",
+      "band_of_the_year": "Nephew",
+      "live_act_of_the_year": "Nephew",
+      "hope_of_the_year": "Bikstok Røgsystem",
+      "vocalist_of_the_year": "Claus Hempler",
+      "musician_of_the_year": "Kresten Osgood",
+      "lyricist_of_the_year": "Martin Ryum",
+      "composer_of_the_year": "Mikael Simpson",
+      "producer_of_the_year": "Tobias Wilner & Bo Rande ( Blue Foundation )",
+      "initiative_award": "\"På danske læber\" – dansk hyldest til Leonard Cohen",
+      "pioneer_award": "Povl Dissing"
+    },
+    {
+      "year": "2006",
+      "album_of_the_year": "And the Glass Handed Kites – Mew",
+      "song_of_the_year": "\"Fabrik\" – Bikstok Røgsystem feat. Erik Clausen",
+      "band_of_the_year": "Bikstok Røgsystem",
+      "live_act_of_the_year": "Kashmir",
+      "hope_of_the_year": "Volbeat",
+      "vocalist_of_the_year": "L.O.C.",
+      "musician_of_the_year": "Tue Track",
+      "lyricist_of_the_year": "Jens Unmack",
+      "composer_of_the_year": "Mew",
+      "producer_of_the_year": "Nikolaj Nørlund",
+      "initiative_award": "\"Den Nye Sangskat\"",
+      "pioneer_award": "Kliché"
+    },
+    {
+      "year": "2007",
+      "album_of_the_year": "Stille & Uroligt – Mikael Simpson",
+      "song_of_the_year": "\"Vi 2\" – Mikael Simpson",
+      "band_of_the_year": "Moi Caprice",
+      "live_act_of_the_year": "Under Byen",
+      "hope_of_the_year": "Band Ane",
+      "vocalist_of_the_year": "Henriette Sennenvaldt",
+      "musician_of_the_year": "Rune Kjeldsen",
+      "lyricist_of_the_year": "Peter Sommer",
+      "composer_of_the_year": "Anders Trentemøller",
+      "producer_of_the_year": "Rune Rask & Troo.L.S.",
+      "initiative_award": "–",
+      "pioneer_award": "The Savage Rose"
+    },
+    {
+      "year": "2008",
+      "album_of_the_year": "Parades – Efterklang",
+      "song_of_the_year": "\"Giv Mig Danmark tilbage\" – Natasja",
+      "band_of_the_year": "Efterklang",
+      "live_act_of_the_year": "Trentemøller",
+      "hope_of_the_year": "Choir Of Young Believers",
+      "vocalist_of_the_year": "Ane Trolle",
+      "musician_of_the_year": "Peder",
+      "lyricist_of_the_year": "Natasja",
+      "composer_of_the_year": "Efterklang",
+      "producer_of_the_year": "Troels Abrahamsen",
+      "initiative_award": "–",
+      "pioneer_award": "Sebastian"
+    },
+    {
+      "year": "2009",
+      "album_of_the_year": "Til Rotterne, Til Kragerne, Til Hundene – Peter Sommer",
+      "song_of_the_year": "\"Vi falder først den dag vi kigger ned\" – Peter Sommer",
+      "band_of_the_year": "Marybell Katastrophy",
+      "live_act_of_the_year": "L.O.C.",
+      "hope_of_the_year": "Annika Aakjær",
+      "vocalist_of_the_year": "L.O.C.",
+      "musician_of_the_year": "Jannis Noya Makrigiannis ( Choir Of Young Believers )",
+      "lyricist_of_the_year": "Peter Sommer",
+      "composer_of_the_year": "Jannis Noya Makrigiannis ( Choir Of Young Believers )",
+      "producer_of_the_year": "Henrik Balling",
+      "initiative_award": "–",
+      "pioneer_award": "CV Jørgensen"
+    },
+    {
+      "year": "2010",
+      "album_of_the_year": "–",
+      "song_of_the_year": "–",
+      "band_of_the_year": "–",
+      "live_act_of_the_year": "–",
+      "hope_of_the_year": "Marie Fisker",
+      "vocalist_of_the_year": "–",
+      "musician_of_the_year": "–",
+      "lyricist_of_the_year": "–",
+      "composer_of_the_year": "–",
+      "producer_of_the_year": "–",
+      "initiative_award": "–",
+      "pioneer_award": "–"
+    },
+    {
+      "year": "2011",
+      "album_of_the_year": "–",
+      "song_of_the_year": "–",
+      "band_of_the_year": "–",
+      "live_act_of_the_year": "–",
+      "hope_of_the_year": "–",
+      "vocalist_of_the_year": "–",
+      "musician_of_the_year": "–",
+      "lyricist_of_the_year": "–",
+      "composer_of_the_year": "–",
+      "producer_of_the_year": "–",
+      "initiative_award": "–",
+      "pioneer_award": "–"
+    },
+    {
+      "year": "2012",
+      "album_of_the_year": "Toback to the Fromtime – Malk de Koijn",
+      "song_of_the_year": "\"København\" – Ulige Numre",
+      "band_of_the_year": "Malk de Koijn",
+      "live_act_of_the_year": "Love Shop",
+      "hope_of_the_year": "Iceage",
+      "vocalist_of_the_year": "Jacob Bellens ( I Got You On Tape og Murder )",
+      "musician_of_the_year": "Bo Rande",
+      "lyricist_of_the_year": "Malk de Koijn",
+      "composer_of_the_year": "Michael Møller",
+      "producer_of_the_year": "When Saints Go Machine",
+      "initiative_award": "–",
+      "pioneer_award": "MC Einar"
+    },
+    {
+      "year": "2013",
+      "album_of_the_year": "Piramida – Efterklang",
+      "song_of_the_year": "\"Kugledans\" – EaggerStunn feat. Geolo G",
+      "band_of_the_year": "Choir of Young Believers",
+      "live_act_of_the_year": "Klumben & Raske Penge",
+      "hope_of_the_year": "Synd og Skam",
+      "vocalist_of_the_year": "Christian Hjelm",
+      "musician_of_the_year": "Peter Peter",
+      "lyricist_of_the_year": "Marie Key",
+      "composer_of_the_year": "Mads Brauer og Casper Clausen ( Efterklang )",
+      "producer_of_the_year": "Aske Zidore",
+      "initiative_award": "–",
+      "pioneer_award": "Jørgen Ingmann"
+    },
+    {
+      "year": "2014",
+      "album_of_the_year": "When We Were Gentle – Kira Skov",
+      "song_of_the_year": "\"Hey Love\" – Quadron",
+      "band_of_the_year": "When Saints Go Machine",
+      "live_act_of_the_year": "MØ",
+      "hope_of_the_year": "Baby In Vain",
+      "vocalist_of_the_year": "Kira Skov",
+      "musician_of_the_year": "Palle Hjorth",
+      "lyricist_of_the_year": "Allan Olsen",
+      "composer_of_the_year": "Den Sorte Skole",
+      "producer_of_the_year": "Robin Hannibal ( Quadron , Rhye )",
+      "initiative_award": "–",
+      "pioneer_award": "Future 3"
+    },
+    {
+      "year": "2015",
+      "album_of_the_year": "No Mythologies to Follow – MØ",
+      "song_of_the_year": "\"Det er Knud som er død\" – The Minds of 99",
+      "band_of_the_year": "Spids Nøgenhat",
+      "live_act_of_the_year": "Spids Nøgenhat",
+      "hope_of_the_year": "Broken Twin",
+      "vocalist_of_the_year": "Majke Voss Romme ( Broken Twin )",
+      "musician_of_the_year": "Maggie Björklund",
+      "lyricist_of_the_year": "Niels Skousen",
+      "composer_of_the_year": "MØ og Ronni Vindahl",
+      "producer_of_the_year": "Rune Rask ( Suspekt )",
+      "initiative_award": "–",
+      "pioneer_award": "Steppeulvene"
+    },
+    {
+      "year": "2016",
+      "album_of_the_year": "Liber – The Minds of 99",
+      "song_of_the_year": "\"Frit Land\" – Ulige Numre",
+      "band_of_the_year": "The Minds of 99",
+      "live_act_of_the_year": "Lars H.U.G.",
+      "hope_of_the_year": "Liss",
+      "vocalist_of_the_year": "Amalie Bruun ( Myrkur )",
+      "musician_of_the_year": "Oliver Hoiness",
+      "lyricist_of_the_year": "Carl Emil Petersen ( Ulige Numre )",
+      "composer_of_the_year": "Mikael R. Andreasen (Kloster)",
+      "producer_of_the_year": "Av Av Av ( Eloq , Unkwon , DJ Er Du Dum Eller Hvad)",
+      "initiative_award": "–",
+      "pioneer_award": "Sods / Sort Sol"
+    },
+    {
+      "year": "2017",
+      "album_of_the_year": "Højlandet – Bisse",
+      "song_of_the_year": "\"Seks Hjerter\" – Bisse",
+      "band_of_the_year": "Liss",
+      "live_act_of_the_year": "Mø",
+      "hope_of_the_year": "Katinka",
+      "vocalist_of_the_year": "Thorbjørn Radisch Bredkjær ( Bisse )",
+      "musician_of_the_year": "Adi Zukanovic ( Bisse , Niels Skousen , Irah , Den Magnetiske Ørn )",
+      "lyricist_of_the_year": "Thorbjørn Radisch Bredkjær ( Bisse )",
+      "composer_of_the_year": "Thorbjørn Radisch Bredkjær ( Bisse )",
+      "producer_of_the_year": "Aske Zidore ( CTM , Choir of Young Believers )",
+      "initiative_award": "–",
+      "pioneer_award": "Mercyful Fate"
+    },
+    {
+      "year": "2018",
+      "album_of_the_year": "MidtlivsVisen – Søren Huss",
+      "song_of_the_year": "\"Habibi Aiwa\" – Gilli",
+      "band_of_the_year": "–",
+      "live_act_of_the_year": "The Minds of 99",
+      "hope_of_the_year": "ML Buch",
+      "vocalist_of_the_year": "Annisette ( The Savage Rose )",
+      "musician_of_the_year": "Sonja LaBianca ( Choir of Young Believers )",
+      "lyricist_of_the_year": "Marvelous Mosell",
+      "composer_of_the_year": "Kira Skov og Maria Faust",
+      "producer_of_the_year": "Hennedub ( Gilli , Kesi , Christopher , Lukas Graham , Brandon Beal )",
+      "initiative_award": "–",
+      "pioneer_award": "Anne Linnet"
+    },
+    {
+      "year": "2019",
+      "album_of_the_year": "Elskede at drømme, drømmer om at elske – Peter Sommer",
+      "song_of_the_year": "\"Keep Cool\" – Jada",
+      "band_of_the_year": "–",
+      "live_act_of_the_year": "The Minds of 99",
+      "hope_of_the_year": "Jada",
+      "vocalist_of_the_year": "Niels Brandt ( The Minds of 99 )",
+      "musician_of_the_year": "Anja Jacobsen ( Frk Jacobsen , Selvhenter , Valby Vokalgruppe )",
+      "lyricist_of_the_year": "Peter Sommer",
+      "composer_of_the_year": "Peter Sommer",
+      "producer_of_the_year": "Nis Bysted ( Iceage , Speaker Bite Me )",
+      "initiative_award": "Najaraaq Nicoline Vestbirk aka. Courtesy",
+      "pioneer_award": "Laid Back"
+    },
+    {
+      "year": "2020",
+      "album_of_the_year": "Kuffert fuld af mursten – Claus Hempler",
+      "song_of_the_year": "\"Olympisk\" – Ganger",
+      "band_of_the_year": "–",
+      "live_act_of_the_year": "Jada",
+      "hope_of_the_year": "Ganger",
+      "vocalist_of_the_year": "Emilie Molsted Nørgaard ( Jada )",
+      "musician_of_the_year": "Jonathan Bremer ( Bremer/McCoy )",
+      "lyricist_of_the_year": "Claus Hempler",
+      "composer_of_the_year": "Astrid Sonne",
+      "producer_of_the_year": "Anders Boll ( Ganger , Lowly )",
+      "initiative_award": "Onkel Rejes Heavyband",
+      "pioneer_award": "Gnags"
+    },
+    {
+      "year": "2021",
+      "album_of_the_year": "Tro – Ganger",
+      "song_of_the_year": "\"Til banken\" – Natasja , Tessa & Karen Mukupa",
+      "band_of_the_year": "–",
+      "live_act_of_the_year": "–",
+      "hope_of_the_year": "Joyce",
+      "vocalist_of_the_year": "Ninna Lundberg , Mille Mejer Djernæs Christensen og Thomas Bach Skaarup ( Ganger )",
+      "musician_of_the_year": "–",
+      "lyricist_of_the_year": "Thomas Bach Skaarup ( Ganger )",
+      "composer_of_the_year": "Henriette Sennenvaldt",
+      "producer_of_the_year": "Astrid Engberg",
+      "initiative_award": "Foreningen Musikbevægelsen af 2019",
+      "pioneer_award": "Lars Lilholt"
+    },
+    {
+      "year": "2022",
+      "album_of_the_year": "Dem, vi plejede at være – Guldimund",
+      "song_of_the_year": "\"I morgen er der også en dag\" – Andreas Odbjerg",
+      "band_of_the_year": "–",
+      "live_act_of_the_year": "The Minds of 99",
+      "hope_of_the_year": "Barbro",
+      "vocalist_of_the_year": "Selma Judith",
+      "musician_of_the_year": "Asger Nordtorp Pedersen ( Guldimund )",
+      "lyricist_of_the_year": "Asger Nordtorp Pedersen ( Guldimund )",
+      "composer_of_the_year": "Iceage",
+      "producer_of_the_year": "Nis Bysted , Sonic Boom & Iceage for Seek Shelter",
+      "initiative_award": "Foreningen Another Life",
+      "pioneer_award": "Kenneth Bager"
+    }
+  ],
+  "meta": {
+    "title": "Årets Steppeulv – prismodtagere efter år - Free Download",
+    "description": "Vindere af musikprisen Årets Steppeulv efter år og kategori. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Årets Steppeulv – prismodtagere efter år | ListBase",
+    "seo_description": "Download Årets Steppeulv – prismodtagere efter år — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 13 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/%C3%85rets_Steppeulv"
+    ]
+  }
+}
