@@ -1,0 +1,486 @@
+{
+  "id": "da-jernbane-stationsforkortelser",
+  "name": "Stationsforkortelser på det danske jernbanenet",
+  "title": "Stationsforkortelser på det danske jernbanenet",
+  "description": "Forkortelser for stationer på det danske jernbanenet med stationsnavn og bemærkninger.",
+  "category": "transport",
+  "source": "https://da.wikipedia.org/wiki/Liste_over_stationsforkortelser_p%C3%A5_det_danske_jernbanenet",
+  "source_url": "https://da.wikipedia.org/wiki/Liste_over_stationsforkortelser_p%C3%A5_det_danske_jernbanenet",
+  "updated": "2026-12",
+  "record_count": 89,
+  "columns": [
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "station",
+      "label": "Station",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "abbreviation": "Ab",
+      "station": "Aalborg",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Abh",
+      "station": "Aalborg Havn",
+      "notes": "Havnestation"
+    },
+    {
+      "abbreviation": "Abl",
+      "station": "Aalborg Lufthavn",
+      "notes": "Projekteret station"
+    },
+    {
+      "abbreviation": "Abv",
+      "station": "Aalborg Vestby",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Ad",
+      "station": "Arden",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Ada",
+      "station": "Adamshøj",
+      "notes": "Teknisk station"
+    },
+    {
+      "abbreviation": "Aev",
+      "station": "Anker Engelunds Vej",
+      "notes": "Projekteret station på Ring 3 Letbane"
+    },
+    {
+      "abbreviation": "Afv",
+      "station": "Amagerfælledvej",
+      "notes": "Nødtrappe på Københavns Metro"
+    },
+    {
+      "abbreviation": "Ahv",
+      "station": "Aarhus Havnestation",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Ak",
+      "station": "Alken",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Akv",
+      "station": "Akademivej",
+      "notes": "Projekteret station på Ring 3 Letbane"
+    },
+    {
+      "abbreviation": "Alb",
+      "station": "Albertslund",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Am",
+      "station": "Hammersholt",
+      "notes": "Teknisk station"
+    },
+    {
+      "abbreviation": "Amb",
+      "station": "Amagerbro",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Amh",
+      "station": "Aksel Møllers Have",
+      "notes": "Station på Metro Cityringen"
+    },
+    {
+      "abbreviation": "Ams",
+      "station": "Amager Strand",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Amt",
+      "station": "Amstrup",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Ang",
+      "station": "Vangede",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Ap",
+      "station": "Aarup",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Ar",
+      "station": "Aarhus H",
+      "notes": ""
+    },
+    {
+      "abbreviation": "ArmbA",
+      "station": "Armose",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Arn",
+      "station": "Arnbjerg",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Asn",
+      "station": "Asnæs",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Asd",
+      "station": "Assedrup",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Au",
+      "station": "Avnsøgård",
+      "notes": "Sidespor"
+    },
+    {
+      "abbreviation": "Auh",
+      "station": "Aarhus Universitetshospital",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Avd",
+      "station": "Avnede",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Avh",
+      "station": "Avedøre Havnevej",
+      "notes": "Teknisk station"
+    },
+    {
+      "abbreviation": "Avø",
+      "station": "Avedøre",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Ba",
+      "station": "Ballerup",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bah",
+      "station": "Baunhøj",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bak",
+      "station": "Skolebakken",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Ban",
+      "station": "Bavnehøj",
+      "notes": "Teknisk station"
+    },
+    {
+      "abbreviation": "Bat",
+      "station": "Balleby",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bav",
+      "station": "Bagsværd",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bb",
+      "station": "Brande",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bc",
+      "station": "Bella Center",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bd",
+      "station": "Bred",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bdh",
+      "station": "Bandholm",
+      "notes": "Veteranbanestation"
+    },
+    {
+      "abbreviation": "Bed",
+      "station": "Beder",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bet",
+      "station": "Brejning",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bft",
+      "station": "Bernstorffsvej",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bg",
+      "station": "Bording",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bi",
+      "station": "Birkerød",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bic",
+      "station": "Birk Centerpark",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bim",
+      "station": "Billum",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bit",
+      "station": "Bispebjerg",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bj",
+      "station": "Bjerringbro",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bjs",
+      "station": "Bjæverskov",
+      "notes": "Teknisk station"
+    },
+    {
+      "abbreviation": "Bk",
+      "station": "Børkop",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bkm",
+      "station": "Bækmarksbro",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bl",
+      "station": "Brønderslev",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bm",
+      "station": "Bramming",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bmt",
+      "station": "Bagmarken",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bn",
+      "station": "Bedsted Thy",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bnt",
+      "station": "Bonnet",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bo",
+      "station": "Borup",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bot",
+      "station": "Boulevarden",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bp",
+      "station": "Brørup",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bpt",
+      "station": "Bistrup",
+      "notes": "Teknisk station"
+    },
+    {
+      "abbreviation": "Br",
+      "station": "Brabrand",
+      "notes": "Teknisk station"
+    },
+    {
+      "abbreviation": "Bre",
+      "station": "Brede",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Brr",
+      "station": "Brøns",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bs",
+      "station": "Borris",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bsa",
+      "station": "Brøndby Strand",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bsk",
+      "station": "Brødeskov",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bu",
+      "station": "Bur",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bud",
+      "station": "Buddinge",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Buk",
+      "station": "Bunken",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Buv",
+      "station": "Otto Busses Vej",
+      "notes": "Teknisk station"
+    },
+    {
+      "abbreviation": "Bw",
+      "station": "Bredebro",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Bøt",
+      "station": "Brøndbyøster",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Cb",
+      "station": "Carlsberg",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Ch",
+      "station": "Charlottenlund",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Cph",
+      "station": "Københavns Lufthavn Kastrup",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Cth",
+      "station": "Containerhavnen",
+      "notes": "Sidespor"
+    },
+    {
+      "abbreviation": "Dah",
+      "station": "Danshøj",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Dbt",
+      "station": "Dybbølsbro",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Dep",
+      "station": "Delta Park",
+      "notes": "Kommende station på Hovedstadens Letbane"
+    },
+    {
+      "abbreviation": "Df",
+      "station": "Døllefjelde-Musse",
+      "notes": "Midlertidig station, der benyttes ved Døllefjelde-Musse-markedet"
+    },
+    {
+      "abbreviation": "Dia",
+      "station": "Dianalund",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Dok",
+      "station": "Dokk1",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Drm",
+      "station": "Dronningmølle",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Ds",
+      "station": "Døstrup Sønderjylland",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Dsk",
+      "station": "Dyssekilde",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Dug",
+      "station": "Duemose",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Dy",
+      "station": "Dyreby",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Dyt",
+      "station": "Dyssegård",
+      "notes": ""
+    },
+    {
+      "abbreviation": "Dyv",
+      "station": "Dynamovej",
+      "notes": "Kommende station på Hovedstadens Letbane"
+    }
+  ],
+  "meta": {
+    "title": "Stationsforkortelser på det danske jernbanenet - Free Download",
+    "description": "Forkortelser for stationer på det danske jernbanenet med stationsnavn og bemærkninger. Contains 89 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Stationsforkortelser på det danske jernbanenet | ListBase",
+    "seo_description": "Download Stationsforkortelser på det danske jernbanenet — 89 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 89 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Liste_over_stationsforkortelser_p%C3%A5_det_danske_jernbanenet"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-25T02:31:11.182Z",
-  "total_datasets": 606,
-  "total_records": 251634,
+  "generated": "2026-12-25T02:31:18.926Z",
+  "total_datasets": 607,
+  "total_records": 251723,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "units",
@@ -17019,6 +17019,30 @@
         "xlsx": {
           "name": "da-iata-icao-lufthavne_DA.xlsx",
           "size": 10699
+        }
+      }
+    },
+    {
+      "id": "da-jernbane-stationsforkortelser",
+      "name": "Stationsforkortelser på det danske jernbanenet",
+      "category": "transport",
+      "record_count": 89,
+      "columns": [
+        "abbreviation",
+        "station",
+        "notes"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Liste_over_stationsforkortelser_p%C3%A5_det_danske_jernbanenet",
+      "updated": "2026-12",
+      "size": 10163,
+      "files": {
+        "csv": {
+          "name": "da-jernbane-stationsforkortelser_DA.csv",
+          "size": 2448
+        },
+        "xlsx": {
+          "name": "da-jernbane-stationsforkortelser_DA.xlsx",
+          "size": 9075
         }
       }
     },
