@@ -1,0 +1,88 @@
+{
+  "id": "da-tvaergaaende-pensionskasser",
+  "name": "Tværgående danske pensionskasser",
+  "title": "Tværgående danske pensionskasser",
+  "description": "Liste over tværgående pensionskasser i Danmark med bemærkninger om administrationsfællesskaber og medlemsgrupper.",
+  "category": "finance",
+  "source": "https://da.wikipedia.org/wiki/Pensionskasse",
+  "source_url": "https://da.wikipedia.org/wiki/Pensionskasse",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "pensionskasse",
+      "label": "Pensionskasse",
+      "type": "string"
+    },
+    {
+      "key": "bemaerkning",
+      "label": "Bemaerkning",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "pensionskasse": "Arkitekternes Pensionskasse",
+      "bemaerkning": "del af administrationsfællesskabet Sampension"
+    },
+    {
+      "pensionskasse": "P+ - Pensionskassen for Akademikere",
+      "bemaerkning": ""
+    },
+    {
+      "pensionskasse": "Lægernes Pension",
+      "bemaerkning": ""
+    },
+    {
+      "pensionskasse": "Akademikerpension",
+      "bemaerkning": ""
+    },
+    {
+      "pensionskasse": "Pensionskassen for Socialrådgivere, Socialpædagoger og Kontorpersonale",
+      "bemaerkning": "del af administrationsfællesskabet PKA"
+    },
+    {
+      "pensionskasse": "PenSam",
+      "bemaerkning": "for FOAs faggrupper"
+    },
+    {
+      "pensionskasse": "Pensionskassen for Farmakonomer",
+      "bemaerkning": "del af administrationsfællesskabet PKA"
+    },
+    {
+      "pensionskasse": "Pensionskassen for Jordbrugsakademikere og Dyrlæger",
+      "bemaerkning": "del af administrationsfællesskabet Sampension"
+    },
+    {
+      "pensionskasse": "Pensionskassen for Sundhedsfaglige",
+      "bemaerkning": "del af administrationsfællesskabet PKA"
+    },
+    {
+      "pensionskasse": "Pensionskassen for Sygeplejersker og Lægesekretærer",
+      "bemaerkning": "del af administrationsfællesskabet PKA"
+    },
+    {
+      "pensionskasse": "Pensionskassen for teknikum- og diplomingeniører (ISP)",
+      "bemaerkning": "del af administrationsfællesskabet Sampension"
+    },
+    {
+      "pensionskasse": "Pædagogernes Pensionskasse",
+      "bemaerkning": ""
+    },
+    {
+      "pensionskasse": "Arbejdstagernes Pensionskasse (SISA)",
+      "bemaerkning": "grønlandsk pensionskasse"
+    }
+  ],
+  "meta": {
+    "title": "Tværgående danske pensionskasser - Free Download",
+    "description": "Liste over tværgående pensionskasser i Danmark med bemærkninger om administrationsfællesskaber og medlemsgrupper. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tværgående danske pensionskasser | ListBase",
+    "seo_description": "Download Tværgående danske pensionskasser — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Pensionskasse"
+    ]
+  }
+}

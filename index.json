@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-26T02:30:28.052Z",
-  "total_datasets": 608,
-  "total_records": 252060,
+  "generated": "2026-12-26T02:30:37.706Z",
+  "total_datasets": 609,
+  "total_records": 252073,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "food",
@@ -3651,6 +3651,29 @@
         "xlsx": {
           "name": "da-temamoenter_DA.xlsx",
           "size": 8008
+        }
+      }
+    },
+    {
+      "id": "da-tvaergaaende-pensionskasser",
+      "name": "Tværgående danske pensionskasser",
+      "category": "finance",
+      "record_count": 13,
+      "columns": [
+        "pensionskasse",
+        "bemaerkning"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Pensionskasse",
+      "updated": "2026-12",
+      "size": 3011,
+      "files": {
+        "csv": {
+          "name": "da-tvaergaaende-pensionskasser_DA.csv",
+          "size": 910
+        },
+        "xlsx": {
+          "name": "da-tvaergaaende-pensionskasser_DA.xlsx",
+          "size": 7112
         }
       }
     },
