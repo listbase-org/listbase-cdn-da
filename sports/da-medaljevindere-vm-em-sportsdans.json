@@ -1,0 +1,904 @@
+{
+  "id": "da-medaljevindere-vm-em-sportsdans",
+  "name": "Danske medaljevindere ved VM og EM i sportsdans",
+  "title": "Danske medaljevindere ved VM og EM i sportsdans",
+  "description": "Danske pars medaljer ved verdensmesterskaber og europamesterskaber i sportsdans, med medalje, stævne, disciplin, år og forbund.",
+  "category": "sports",
+  "source": "https://da.wikipedia.org/wiki/Danske_medaljevindere_ved_VM_og_EM_i_sportsdans",
+  "source_url": "https://da.wikipedia.org/wiki/Danske_medaljevindere_ved_VM_og_EM_i_sportsdans",
+  "updated": "2026-12",
+  "record_count": 106,
+  "columns": [
+    {
+      "key": "medalje",
+      "label": "Medalje",
+      "type": "string"
+    },
+    {
+      "key": "par",
+      "label": "Par",
+      "type": "string"
+    },
+    {
+      "key": "staevne",
+      "label": "Staevne",
+      "type": "string"
+    },
+    {
+      "key": "disciplin",
+      "label": "Disciplin",
+      "type": "string"
+    },
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "forbund",
+      "label": "Forbund",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "medalje": "Guld",
+      "par": "Bjørn Bitsch / Ashli Williamson",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10-dans",
+      "aar": "2017",
+      "forbund": "Professionel (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Bjørn Bitsch / Ashli Williamson",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard Showdance",
+      "aar": "2017",
+      "forbund": "Professionel (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Bjørn Bitsch / Ashli Williamson",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "2017",
+      "forbund": "Professionel (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Nikolaj Lund / Marta Maria Kocik",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-dans",
+      "aar": "2017",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Morten Løwe / Roselina Doneva",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2016",
+      "forbund": "Amatør (WDC)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Morten Løwe / Roselina Doneva",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "2016",
+      "forbund": "Amatør (WDC)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "2016",
+      "forbund": "Professionel (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "2015",
+      "forbund": "Professionel (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Morten Løwe / Roselina Doneva",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2015",
+      "forbund": "Amatør (WDC)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Troels Bager / Ina Jeliazkova",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2014",
+      "forbund": "Amatør (WDC)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "2014",
+      "forbund": "Professionel (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "2014",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Morten Løwe / Roselina Doneva",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2014",
+      "forbund": "Amatør (WDC)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "2013",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Troels Bager / Ina Jeliazkova",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2013",
+      "forbund": "Amatør (WDC)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Martino Zanibellato / Michelle Abildtrup",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2013",
+      "forbund": "Professionel (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Bjørn Bitsch / Ashli Williamson",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10-dans",
+      "aar": "2013",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Troels Bager / Ina Jeliazkova",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2012",
+      "forbund": "Amatør (WDC)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Bjørn Bitsch / Ashli Williamson",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10-dans",
+      "aar": "2012",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "2011",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Bjørn Bitsch / Ashli Williamson",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10-dans",
+      "aar": "2011",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Bjørn Bitsch / Ashli Williamson",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10-dans",
+      "aar": "2010",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10-dans",
+      "aar": "2000",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Holger Nitsche / Charlotte Egstrand",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "1997",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Jens Werner / Charlotte Jørgensen",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1994",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Bo Loft Jensen / Helle Loft Jensen",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10-dans",
+      "aar": "1994",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Allan Tornsberg / Vibeke Toft",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "1992",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Glenn Weis / Gillian Thickett",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1985",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Glenn Weis / Gillian Thickett",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1984",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Colin James / Lene Mikkelsen",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "1984",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Hans Henrik Laxholm / Anne-Margrethe Laxholm",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1980",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Hans Henrik Laxholm / Anne-Margrethe Laxholm",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1979",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "2012",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "2010",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Klaus Kongsdal / Viktoria Franova",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2005",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Klaus Kongsdal / Viktoria Franova",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2004",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Klaus Kongsdal / Viktoria Franova",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2002",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Brian Eriksen / Marianne Eihilt",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10-danse",
+      "aar": "1996",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Jens Werner / Charlotte Jørgensen",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1993",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Allan Tornsberg / Vibeke Toft",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "1991",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Hans-Henrik Laxholm / Anne-Margrethe Laxholm",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1987",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Hans-Henrik Laxholm / Anne-Margrethe Laxholm",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1986",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Glenn Weiss / Gillian Tichett",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1983",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Colin James / Lene Mikkelsen",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "1982",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Hans-Henrik Laxholm / Anne-Margrethe Laxholm",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1978",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Martino Zanibellato / Michelle Abildtrup",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2012",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "2009",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2004",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Klaus Kongsdal / Viktoria Franova",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "2003",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "2001",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10-dans",
+      "aar": "1999",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10-dans",
+      "aar": "1998",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Holger Nitsche / Charlotte Egstrand",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "1996",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Jens Werner / Charlotte Jørgensen",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1992",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Bo Loft Jensen / Helle Loft Jensen",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10 Dans",
+      "aar": "1992",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Allan Tornsberg / Vibeke Toft",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "1990",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Jens Werner / Charlotte Jørgensen",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "10-dans",
+      "aar": "1990",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Hans-Henrik Laxholm / Anne-Margrethe Laxholm",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1984",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Colin James / Lene Mikkelsen",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Latin",
+      "aar": "1983",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Hans-Henrik Laxholm / Anne-Margrethe Laxholm",
+      "staevne": "Verdensmesterskab",
+      "disciplin": "Standard",
+      "aar": "1983",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "2013",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "2007",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "2006",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Klaus Kongsdal / Viktoria Franova",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "2005",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-dans",
+      "aar": "2000",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Holger Nitsche / Charlotte Egstrand",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "1998",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Holger Nitsche / Charlotte Egstrand",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "1997",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Jens Werner / Charlotte Jørgensen",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "1993",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Allan Tornsberg / Vibeke Toft",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "1992",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Allan Tornsberg / Vibeke Toft",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "1991",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Hans-Henrik Laxholm / Anne-Margrethe Laxholm",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "1985",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Glenn Weiss / Gillian Thickett",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "1985",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Glenn Weiss / Gillian Thickett",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "1984",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Colin James / Lene Mikkelsen",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "1983",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Guld",
+      "par": "Hans Henrik Laxholm / Anne-Margrethe Laxholm",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "1979",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "2012",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "2011",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Bjørn Bitsch / Ashli Williamson",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-dans",
+      "aar": "2011",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "2009",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Klaus Kongsdal / Viktoria Franova",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "2004",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Klaus Kongsdal / Viktoria Franova",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "2003",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Brian Eriksen / Marianne Eihilt",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "2002",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-danse",
+      "aar": "1999",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-danse",
+      "aar": "1998",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-danse",
+      "aar": "1997",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Holger Nitsche / Charlotte Egstrand",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-danse",
+      "aar": "1996",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Brian Eriksen / Marianne Eihilt",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-danse",
+      "aar": "1996",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Allan Tornsberg / Vibeke Toft",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "1995",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Jens Werner / Charlotte Jørgensen",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "1994",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Bo Loft Jensen / Helle Loft Jensen",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-dans",
+      "aar": "1994",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Bo Loft Jensen / Helle Loft Jensen",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-dans",
+      "aar": "1993",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Bo Loft Jensen / Helle Loft Jensen",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-dans",
+      "aar": "1992",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Jens Werner / Charlotte Jørgensen",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "1991",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Sølv",
+      "par": "Glenn Weiss / Gillian Tickett",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "1983",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Emanuel Valeri / Tania Kehlet",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "2009",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Peter Stokkebroe / Kristina Juel Stokkebroe",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "2004",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Brian Eriksen / Marianne Eihilt",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "2001",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Martino Zanibellato / Michelle Abildtrup",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "2012",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Jens Werner / Charlotte Jørgensen",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "1992",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Jens Werner / Charlotte Jørgensen",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-dans",
+      "aar": "1992",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Jens Werner / Charlotte Jørgensen",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-dans",
+      "aar": "1991",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Allan Tornsberg / Vibeke Toft",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "1990",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Bo Loft Jensen / Helle Loft Jensen",
+      "staevne": "Europamesterskab",
+      "disciplin": "10-dans",
+      "aar": "1988",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Hans-Henrik Laxholm / Anne-Margrethe Laxholm",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "1987",
+      "forbund": "Professionel (WDC)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Colin James / Lene Mikkelsen",
+      "staevne": "Europamesterskab",
+      "disciplin": "Latin",
+      "aar": "1982",
+      "forbund": "Amatør (WDSF)"
+    },
+    {
+      "medalje": "Bronze",
+      "par": "Hans-Henrik Laxholm / Anne-Margrethe Laxholm",
+      "staevne": "Europamesterskab",
+      "disciplin": "Standard",
+      "aar": "1977",
+      "forbund": "Amatør (WDSF)"
+    }
+  ],
+  "meta": {
+    "title": "Danske medaljevindere ved VM og EM i sportsdans - Free Download",
+    "description": "Danske pars medaljer ved verdensmesterskaber og europamesterskaber i sportsdans, med medalje, stævne, disciplin, år og forbund. Contains 106 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske medaljevindere ved VM og EM i sportsdans | ListBase",
+    "seo_description": "Download Danske medaljevindere ved VM og EM i sportsdans — 106 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 106 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Danske_medaljevindere_ved_VM_og_EM_i_sportsdans"
+    ]
+  }
+}

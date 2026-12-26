@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-26T02:30:37.706Z",
-  "total_datasets": 609,
-  "total_records": 252073,
+  "generated": "2026-12-26T02:30:46.220Z",
+  "total_datasets": 610,
+  "total_records": 252179,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tech",
@@ -15175,6 +15175,33 @@
         "xlsx": {
           "name": "da-kvindehaandboldlandsholdet-vm-em-resultater_DA.xlsx",
           "size": 8763
+        }
+      }
+    },
+    {
+      "id": "da-medaljevindere-vm-em-sportsdans",
+      "name": "Danske medaljevindere ved VM og EM i sportsdans",
+      "category": "sports",
+      "record_count": 106,
+      "columns": [
+        "medalje",
+        "par",
+        "staevne",
+        "disciplin",
+        "aar",
+        "forbund"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Danske_medaljevindere_ved_VM_og_EM_i_sportsdans",
+      "updated": "2026-12",
+      "size": 24493,
+      "files": {
+        "csv": {
+          "name": "da-medaljevindere-vm-em-sportsdans_DA.csv",
+          "size": 10576
+        },
+        "xlsx": {
+          "name": "da-medaljevindere-vm-em-sportsdans_DA.xlsx",
+          "size": 9851
         }
       }
     },
