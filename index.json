@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-25T02:31:18.926Z",
-  "total_datasets": 607,
-  "total_records": 251723,
+  "generated": "2026-12-26T02:30:28.052Z",
+  "total_datasets": 608,
+  "total_records": 252060,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -14366,6 +14366,34 @@
         "xlsx": {
           "name": "da-kritisk-truede-fuglearter_DA.xlsx",
           "size": 7490
+        }
+      }
+    },
+    {
+      "id": "da-medlemmer-af-videnskabernes-selskab",
+      "name": "Medlemmer af Det Kongelige Danske Videnskabernes Selskab",
+      "category": "science",
+      "record_count": 337,
+      "columns": [
+        "navn",
+        "indvalgt",
+        "nummer",
+        "klasse",
+        "fodt",
+        "dod",
+        "fagomraade"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Medlemmer_af_Videnskabernes_Selskab",
+      "updated": "2026-12",
+      "size": 75392,
+      "files": {
+        "csv": {
+          "name": "da-medlemmer-af-videnskabernes-selskab_DA.csv",
+          "size": 29641
+        },
+        "xlsx": {
+          "name": "da-medlemmer-af-videnskabernes-selskab_DA.xlsx",
+          "size": 26988
         }
       }
     },

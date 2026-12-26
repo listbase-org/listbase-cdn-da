@@ -1,0 +1,3094 @@
+{
+  "id": "da-medlemmer-af-videnskabernes-selskab",
+  "name": "Medlemmer af Det Kongelige Danske Videnskabernes Selskab",
+  "title": "Medlemmer af Det Kongelige Danske Videnskabernes Selskab",
+  "description": "Medlemmer af Det Kongelige Danske Videnskabernes Selskab med år for indvalg, medlemsnummer, klasse, fødsels- og dødsår samt fagområde.",
+  "category": "science",
+  "source": "https://da.wikipedia.org/wiki/Medlemmer_af_Videnskabernes_Selskab",
+  "source_url": "https://da.wikipedia.org/wiki/Medlemmer_af_Videnskabernes_Selskab",
+  "updated": "2026-12",
+  "record_count": 337,
+  "columns": [
+    {
+      "key": "navn",
+      "label": "Navn",
+      "type": "string"
+    },
+    {
+      "key": "indvalgt",
+      "label": "Indvalgt",
+      "type": "number"
+    },
+    {
+      "key": "nummer",
+      "label": "Nummer",
+      "type": "number"
+    },
+    {
+      "key": "klasse",
+      "label": "Klasse",
+      "type": "string"
+    },
+    {
+      "key": "fodt",
+      "label": "Fodt",
+      "type": "number"
+    },
+    {
+      "key": "dod",
+      "label": "Dod",
+      "type": "number"
+    },
+    {
+      "key": "fagomraade",
+      "label": "Fagomraade",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "navn": "Jens Als-Nielsen",
+      "indvalgt": "1981",
+      "nummer": "650",
+      "klasse": "Nmf",
+      "fodt": "1937",
+      "dod": "",
+      "fagomraade": "Fysik, synkrotronstråling, neutrondiffraktion, overfladestrukturer, faststoffysik"
+    },
+    {
+      "navn": "Einar Anton Andersen",
+      "indvalgt": "1958",
+      "nummer": "468",
+      "klasse": "",
+      "fodt": "1905",
+      "dod": "1987",
+      "fagomraade": "Geodæsi"
+    },
+    {
+      "navn": "Ellen Andersen",
+      "indvalgt": "1984",
+      "nummer": "675",
+      "klasse": "H",
+      "fodt": "1937",
+      "dod": "2018",
+      "fagomraade": "Økonometri, makroøkonomiske modeller."
+    },
+    {
+      "navn": "Erik Albrecht Sparre Andersen",
+      "indvalgt": "1962",
+      "nummer": "498",
+      "klasse": "",
+      "fodt": "1919",
+      "dod": "2003",
+      "fagomraade": "Matematik"
+    },
+    {
+      "navn": "Jens Ulrik Andersen",
+      "indvalgt": "1982",
+      "nummer": "660",
+      "klasse": "Nmf",
+      "fodt": "1941",
+      "dod": "2019",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Poul Max Henrik Andersen",
+      "indvalgt": "1968",
+      "nummer": "522",
+      "klasse": "",
+      "fodt": "1901",
+      "dod": "1985",
+      "fagomraade": "Dansk dialektologi"
+    },
+    {
+      "navn": "Svend Olav Andersen",
+      "indvalgt": "1977",
+      "nummer": "586",
+      "klasse": "Nb",
+      "fodt": "1929",
+      "dod": "",
+      "fagomraade": "Biokemi, zoofysiologi"
+    },
+    {
+      "navn": "Svend Thorkild Andersen",
+      "indvalgt": "1974",
+      "nummer": "558",
+      "klasse": "Nb",
+      "fodt": "1926",
+      "dod": "2009",
+      "fagomraade": "Statsgeolog ved Danmarks Geologiske Undersøgelse"
+    },
+    {
+      "navn": "Torkild Andersen",
+      "indvalgt": "1979",
+      "nummer": "624",
+      "klasse": "Nmf",
+      "fodt": "1934",
+      "dod": "",
+      "fagomraade": "Fysik, atomfysik, molekylfysik, optisk fysik"
+    },
+    {
+      "navn": "Arthur Arnholtz",
+      "indvalgt": "1965",
+      "nummer": "510",
+      "klasse": "",
+      "fodt": "1901",
+      "dod": "1973",
+      "fagomraade": "Foredragslære og metrik"
+    },
+    {
+      "navn": "Erling Asmussen",
+      "indvalgt": "1962",
+      "nummer": "499",
+      "klasse": "",
+      "fodt": "1907",
+      "dod": "1991",
+      "fagomraade": "Gymnastikteori"
+    },
+    {
+      "navn": "Jes Peter Asmussen",
+      "indvalgt": "1973",
+      "nummer": "556",
+      "klasse": "",
+      "fodt": "1928",
+      "dod": "2002",
+      "fagomraade": "Iransk filologi"
+    },
+    {
+      "navn": "Johannes Robert Wirenfeldt Asmussen",
+      "indvalgt": "1962",
+      "nummer": "500",
+      "klasse": "",
+      "fodt": "1903",
+      "dod": "1984",
+      "fagomraade": "Kemi"
+    },
+    {
+      "navn": "Peter Heinrich Nielsen Bach",
+      "indvalgt": "1974",
+      "nummer": "559",
+      "klasse": "",
+      "fodt": "1905",
+      "dod": "1984",
+      "fagomraade": "Germansk filologi"
+    },
+    {
+      "navn": "Povl Bagge",
+      "indvalgt": "1962",
+      "nummer": "501",
+      "klasse": "",
+      "fodt": "1902",
+      "dod": "1991",
+      "fagomraade": "Historie"
+    },
+    {
+      "navn": "Børge Nielsen Bak",
+      "indvalgt": "1958",
+      "nummer": "469",
+      "klasse": "",
+      "fodt": "1912",
+      "dod": "1990",
+      "fagomraade": "Molekylspektroskopi"
+    },
+    {
+      "navn": "Thor Anders Bak",
+      "indvalgt": "1965",
+      "nummer": "511",
+      "klasse": "Nmf",
+      "fodt": "1929",
+      "dod": "2017",
+      "fagomraade": "Kemi, kinetik, statistisk mekanik, termodynamik, matematiske modeller"
+    },
+    {
+      "navn": "Carl Johan Ballhausen",
+      "indvalgt": "1965",
+      "nummer": "512",
+      "klasse": "Nmf",
+      "fodt": "1926",
+      "dod": "2010",
+      "fagomraade": "Kemi"
+    },
+    {
+      "navn": "Jakob Leth Balling",
+      "indvalgt": "1989",
+      "nummer": "711",
+      "klasse": "H",
+      "fodt": "1928",
+      "dod": "2012",
+      "fagomraade": "Kirkehistorie, oldtidens og ældre europæisk kristendomshistorie, grænseområder mellem teologi- og litteraturhistorie"
+    },
+    {
+      "navn": "Thøger Sophus Vilhelm Bang",
+      "indvalgt": "1943",
+      "nummer": "456",
+      "klasse": "",
+      "fodt": "1917",
+      "dod": "1997",
+      "fagomraade": "Matematik"
+    },
+    {
+      "navn": "Kaj Barr",
+      "indvalgt": "1945",
+      "nummer": "413",
+      "klasse": "",
+      "fodt": "1896",
+      "dod": "1970",
+      "fagomraade": "Klassisk og iransk filologi"
+    },
+    {
+      "navn": "Ole Barndorff-Nielsen",
+      "indvalgt": "1980",
+      "nummer": "636",
+      "klasse": "Nmf",
+      "fodt": "1935",
+      "dod": "",
+      "fagomraade": "Matematik, matematisk statistik, stokastik"
+    },
+    {
+      "navn": "Hans Basbøll",
+      "indvalgt": "1991",
+      "nummer": "726",
+      "klasse": "H",
+      "fodt": "1943",
+      "dod": "",
+      "fagomraade": "Nordiske sprog med særligt henblik på dansk sprog og nyere lingvistiske studieområder."
+    },
+    {
+      "navn": "Gunnar Bech",
+      "indvalgt": "1962",
+      "nummer": "502",
+      "klasse": "",
+      "fodt": "1920",
+      "dod": "1981",
+      "fagomraade": "Tysk sprog, sammenlignende sprogvidenskab, germansk filologi"
+    },
+    {
+      "navn": "Klaus Bechgaard",
+      "indvalgt": "1984",
+      "nummer": "676",
+      "klasse": "Nmf",
+      "fodt": "1945",
+      "dod": "2017",
+      "fagomraade": "Organisk kemi, almen kemi, faststoffysik, superledning, materialekemi"
+    },
+    {
+      "navn": "Carl Johan Becker",
+      "indvalgt": "1961",
+      "nummer": "488",
+      "klasse": "",
+      "fodt": "1915",
+      "dod": "2001",
+      "fagomraade": "Nordisk arkæologi, europæisk forhistorie"
+    },
+    {
+      "navn": "Olav Behnke",
+      "indvalgt": "1974",
+      "nummer": "560",
+      "klasse": "",
+      "fodt": "1929",
+      "dod": "1995",
+      "fagomraade": "Cytologi"
+    },
+    {
+      "navn": "Christian Berg",
+      "indvalgt": "1982",
+      "nummer": "661",
+      "klasse": "",
+      "fodt": "1944",
+      "dod": "",
+      "fagomraade": "Matematik, potentialteori, harmonisk analyse, momentproblemer."
+    },
+    {
+      "navn": "Kaj Berg",
+      "indvalgt": "1954",
+      "nummer": "447",
+      "klasse": "",
+      "fodt": "1899",
+      "dod": "1972",
+      "fagomraade": "Ferskvandsbiologi"
+    },
+    {
+      "navn": "John Dagfinn Bergsagel",
+      "indvalgt": "1985",
+      "nummer": "685",
+      "klasse": "H",
+      "fodt": "1928",
+      "dod": "",
+      "fagomraade": "Musikhistorie, musik i middelalderen og renæssancen, engelsk musik, amerikansk musik (indtil 1950), norsk musik (overført fra udenl. medlem nr. 1089)"
+    },
+    {
+      "navn": "Asger Berthelsen",
+      "indvalgt": "1977",
+      "nummer": "587",
+      "klasse": "Nmf",
+      "fodt": "1928",
+      "dod": "2011",
+      "fagomraade": "Geologi"
+    },
+    {
+      "navn": "Ole Berthelsen",
+      "indvalgt": "1979",
+      "nummer": "625",
+      "klasse": "",
+      "fodt": "1919",
+      "dod": "2003",
+      "fagomraade": "Geologi"
+    },
+    {
+      "navn": "Gert Due Billing",
+      "indvalgt": "1990",
+      "nummer": "717",
+      "klasse": "",
+      "fodt": "1946",
+      "dod": "2002",
+      "fagomraade": "Kemi"
+    },
+    {
+      "navn": "Tove Birkelund",
+      "indvalgt": "1971",
+      "nummer": "540",
+      "klasse": "Nmf",
+      "fodt": "1928",
+      "dod": "1986",
+      "fagomraade": "Historisk geologi (sammen med Bodil Jerslev Lund det første kvindelige medlem af den Naturvidenskabelige Klasse)"
+    },
+    {
+      "navn": "Kaj Birket-Smith",
+      "indvalgt": "1951",
+      "nummer": "433",
+      "klasse": "",
+      "fodt": "1893",
+      "dod": "1977",
+      "fagomraade": "Etnografi"
+    },
+    {
+      "navn": "Anders Poulsen Bjerrum",
+      "indvalgt": "1971",
+      "nummer": "541",
+      "klasse": "",
+      "fodt": "1903",
+      "dod": "1984",
+      "fagomraade": "Dansk sprog"
+    },
+    {
+      "navn": "Jannik Bjerrum",
+      "indvalgt": "1948",
+      "nummer": "418",
+      "klasse": "",
+      "fodt": "1909",
+      "dod": "1992",
+      "fagomraade": "Kemi"
+    },
+    {
+      "navn": "Erling Bjøl",
+      "indvalgt": "1974",
+      "nummer": "561",
+      "klasse": "",
+      "fodt": "1918",
+      "dod": "",
+      "fagomraade": "Statskundskab (overført til udenl. medlem 1984 nr. 1143)"
+    },
+    {
+      "navn": "Sven Bjørnholm",
+      "indvalgt": "1977",
+      "nummer": "588",
+      "klasse": "Nmf",
+      "fodt": "1927",
+      "dod": "2020",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Franz Blatt",
+      "indvalgt": "1949",
+      "nummer": "430",
+      "klasse": "",
+      "fodt": "1903",
+      "dod": "1979",
+      "fagomraade": "Klassisk filologi"
+    },
+    {
+      "navn": "Mogens Blegvad",
+      "indvalgt": "1973",
+      "nummer": "557",
+      "klasse": "",
+      "fodt": "1917",
+      "dod": "2001",
+      "fagomraade": "Filosofi"
+    },
+    {
+      "navn": "Andreas Peter Damsgaard Blinkenberg",
+      "indvalgt": "1944",
+      "nummer": "408",
+      "klasse": "",
+      "fodt": "1893",
+      "dod": "1982",
+      "fagomraade": "Romansk filologi"
+    },
+    {
+      "navn": "Klaus Bock",
+      "indvalgt": "1990",
+      "nummer": "718",
+      "klasse": "Nmf",
+      "fodt": "1944",
+      "dod": "",
+      "fagomraade": "Organisk kemi, kulhydratkemi, NMR-spektroskopi, kulhydrat-proteininteraktioner, glykopeptider"
+    },
+    {
+      "navn": "Aage Niels Bohr",
+      "indvalgt": "1955",
+      "nummer": "457",
+      "klasse": "Nmf",
+      "fodt": "1922",
+      "dod": "2009",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Frithiof Brandt",
+      "indvalgt": "1948",
+      "nummer": "419",
+      "klasse": "",
+      "fodt": "1892",
+      "dod": "1968",
+      "fagomraade": "Filosofi"
+    },
+    {
+      "navn": "Elias Lunn Bredsdorff",
+      "indvalgt": "1980",
+      "nummer": "637",
+      "klasse": "",
+      "fodt": "1912",
+      "dod": "2002",
+      "fagomraade": "Litteraturhistorie"
+    },
+    {
+      "navn": "Henrik Breuning-Madsen",
+      "indvalgt": "1992",
+      "nummer": "732",
+      "klasse": "Nmf",
+      "fodt": "1949",
+      "dod": "2018",
+      "fagomraade": "Naturgeografi"
+    },
+    {
+      "navn": "Claus Tycho Bræstrup",
+      "indvalgt": "1984",
+      "nummer": "677",
+      "klasse": "Nb",
+      "fodt": "1945",
+      "dod": "",
+      "fagomraade": "Lægemiddeldesign"
+    },
+    {
+      "navn": "Mogens Holger Brøndsted",
+      "indvalgt": "1978",
+      "nummer": "606",
+      "klasse": "",
+      "fodt": "1918",
+      "dod": "2006",
+      "fagomraade": "Nordisk litteratur"
+    },
+    {
+      "navn": "Fritz Buchthal",
+      "indvalgt": "1947",
+      "nummer": "416",
+      "klasse": "",
+      "fodt": "1907",
+      "dod": "2003",
+      "fagomraade": "Neurofysiologi (overført fra udenl. medl. 1947, overført til udenl. medlem 1986 nr. 667)"
+    },
+    {
+      "navn": "Vagn Fabritius Buchwald",
+      "indvalgt": "1979",
+      "nummer": "626",
+      "klasse": "Nmf",
+      "fodt": "1919",
+      "dod": "",
+      "fagomraade": "Metallære, metallurgi, arkæometallurgi, specielt bronze og jern i Danmarks oldtid og middelalder, meteoritter"
+    },
+    {
+      "navn": "Else Marie Bukdahl",
+      "indvalgt": "1985",
+      "nummer": "686",
+      "klasse": "H",
+      "fodt": "1937",
+      "dod": "",
+      "fagomraade": "Kunsthistorie, det 18. og 20. årh. kunstæstetik, kunstkritik, kunst og filosofi"
+    },
+    {
+      "navn": "Tyge Wittrock Böcher",
+      "indvalgt": "1971",
+      "nummer": "542",
+      "klasse": "",
+      "fodt": "1909",
+      "dod": "1983",
+      "fagomraade": "Botanik"
+    },
+    {
+      "navn": "Jørgen Kruse Bøggild",
+      "indvalgt": "1954",
+      "nummer": "448",
+      "klasse": "",
+      "fodt": "1903",
+      "dod": "1982",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Carl Olaf Bøggild-Andersen",
+      "indvalgt": "1948",
+      "nummer": "420",
+      "klasse": "",
+      "fodt": "1898",
+      "dod": "1967",
+      "fagomraade": "Historie"
+    },
+    {
+      "navn": "Aksel Erhard Christensen",
+      "indvalgt": "1968",
+      "nummer": "523",
+      "klasse": "",
+      "fodt": "1906",
+      "dod": "1981",
+      "fagomraade": "Historie"
+    },
+    {
+      "navn": "Bent Christensen",
+      "indvalgt": "1982",
+      "nummer": "662",
+      "klasse": "",
+      "fodt": "1921",
+      "dod": "1998",
+      "fagomraade": "Retsvidenskab"
+    },
+    {
+      "navn": "Bent Christensen",
+      "indvalgt": "1971",
+      "nummer": "543",
+      "klasse": "Nb",
+      "fodt": "1930",
+      "dod": "2019",
+      "fagomraade": "Evolutionsbiologi, oligochætsystematik, kromosom-evolution, molekylær evolution"
+    },
+    {
+      "navn": "Christen Torben Christensen",
+      "indvalgt": "1978",
+      "nummer": "607",
+      "klasse": "",
+      "fodt": "1921",
+      "dod": "1983",
+      "fagomraade": "Kirke- og dogmehistorie"
+    },
+    {
+      "navn": "Johnny Carl Christensen",
+      "indvalgt": "1979",
+      "nummer": "627",
+      "klasse": "H",
+      "fodt": "1930",
+      "dod": "2018",
+      "fagomraade": "Klassisk filologi, antik litteratur og filosofi, græsk og latin og deres indflydelse på de europæiske sprog"
+    },
+    {
+      "navn": "Jørgen Christensen-Dalsgaard",
+      "indvalgt": "1990",
+      "nummer": "719",
+      "klasse": "Nmf",
+      "fodt": "1950",
+      "dod": "",
+      "fagomraade": "Stjerners struktur og udvikling, helio- og asteroseismologi"
+    },
+    {
+      "navn": "Freddy Bugge Christiansen",
+      "indvalgt": "1988",
+      "nummer": "704",
+      "klasse": "Nb",
+      "fodt": "1946",
+      "dod": "2021",
+      "fagomraade": "Genetik, populationsgenetik, populationsøkologi, evolutionsmekanismer"
+    },
+    {
+      "navn": "Sofus Emil Christiansen",
+      "indvalgt": "1979",
+      "nummer": "628",
+      "klasse": "H",
+      "fodt": "1930",
+      "dod": "2007",
+      "fagomraade": "Kulturgeografi, landbrugsgeografi"
+    },
+    {
+      "navn": "Rodney M. J. Cotterill",
+      "indvalgt": "1984",
+      "nummer": "678",
+      "klasse": "",
+      "fodt": "1933",
+      "dod": "2007",
+      "fagomraade": "Fysisk metallære"
+    },
+    {
+      "navn": "Ulrik Christian Crone",
+      "indvalgt": "1968",
+      "nummer": "524",
+      "klasse": "",
+      "fodt": "1926",
+      "dod": "1990",
+      "fagomraade": "Fysiologi"
+    },
+    {
+      "navn": "Predrag Cvitanovic",
+      "indvalgt": "1992",
+      "nummer": "733",
+      "klasse": "Nmf",
+      "fodt": "1946",
+      "dod": "",
+      "fagomraade": "Fysik (overført til udenl. medlem 2002 nr. 1291)"
+    },
+    {
+      "navn": "Jens Peder Jensen Dahl",
+      "indvalgt": "1978",
+      "nummer": "608",
+      "klasse": "Nmf",
+      "fodt": "1934",
+      "dod": "2016",
+      "fagomraade": "Teoretisk kemi, kvantekemi, atom- og molekylfysik"
+    },
+    {
+      "navn": "Troels Dahlerup",
+      "indvalgt": "1983",
+      "nummer": "672",
+      "klasse": "",
+      "fodt": "1925",
+      "dod": "2006",
+      "fagomraade": "Nyere historie"
+    },
+    {
+      "navn": "Per Johan Erik Dal",
+      "indvalgt": "1971",
+      "nummer": "544",
+      "klasse": "",
+      "fodt": "1922",
+      "dod": "2006",
+      "fagomraade": "Fysiologi"
+    },
+    {
+      "navn": "Sune Bysted Dalgård",
+      "indvalgt": "1974",
+      "nummer": "562",
+      "klasse": "H",
+      "fodt": "1922",
+      "dod": "2007",
+      "fagomraade": "Historie, arktiske erhvervsforhold, fremmedpolitik, tidlig merkantilistisk erhvervspolitik"
+    },
+    {
+      "navn": "Carl Henrik Peter Dam",
+      "indvalgt": "1948",
+      "nummer": "421",
+      "klasse": "",
+      "fodt": "1895",
+      "dod": "1976",
+      "fagomraade": "Biokemi og ernæring"
+    },
+    {
+      "navn": "Sven Danø",
+      "indvalgt": "1983",
+      "nummer": "673",
+      "klasse": "",
+      "fodt": "1922",
+      "dod": "1998",
+      "fagomraade": "Driftsøkonomi"
+    },
+    {
+      "navn": "Willi Dansgaard",
+      "indvalgt": "1981",
+      "nummer": "589",
+      "klasse": "Nmf",
+      "fodt": "1922",
+      "dod": "2007",
+      "fagomraade": "Geofysik, klimaforskning, glaciologi, massespektrometri"
+    },
+    {
+      "navn": "Magnus Anton Degerbøl",
+      "indvalgt": "1948",
+      "nummer": "422",
+      "klasse": "",
+      "fodt": "1895",
+      "dod": "1977",
+      "fagomraade": "Kvartærzoologi"
+    },
+    {
+      "navn": "Paul Henrik Krag Diderichsen",
+      "indvalgt": "1958",
+      "nummer": "470",
+      "klasse": "",
+      "fodt": "1905",
+      "dod": "1964",
+      "fagomraade": "Dansk sprog"
+    },
+    {
+      "navn": "Sten Ebbesen",
+      "indvalgt": "1989",
+      "nummer": "712",
+      "klasse": "H",
+      "fodt": "1946",
+      "dod": "",
+      "fagomraade": "Senantik og middelalderlig filosofi, græsk, latin"
+    },
+    {
+      "navn": "Søren Christian Egerod",
+      "indvalgt": "1971",
+      "nummer": "545",
+      "klasse": "",
+      "fodt": "1923",
+      "dod": "1995",
+      "fagomraade": "Østasiatisk sprog med særligt henblik på kinesisk"
+    },
+    {
+      "navn": "Lárus Einarson",
+      "indvalgt": "1954",
+      "nummer": "449",
+      "klasse": "",
+      "fodt": "1902",
+      "dod": "1969",
+      "fagomraade": "Anatomi"
+    },
+    {
+      "navn": "Inger Ejskjær",
+      "indvalgt": "1981",
+      "nummer": "651",
+      "klasse": "H",
+      "fodt": "1926",
+      "dod": "2015",
+      "fagomraade": "Danske dialekter, nordisk filologi, dialektgeografi"
+    },
+    {
+      "navn": "Erik Eliasen",
+      "indvalgt": "1981",
+      "nummer": "652",
+      "klasse": "Nmf",
+      "fodt": "1922",
+      "dod": "2008",
+      "fagomraade": "Dynamisk meteorologi, klimaforskning"
+    },
+    {
+      "navn": "Svend Aage Jensen Ellehøj",
+      "indvalgt": "1970",
+      "nummer": "538",
+      "klasse": "",
+      "fodt": "1924",
+      "dod": "1988",
+      "fagomraade": "Historie"
+    },
+    {
+      "navn": "Povl Henrik Eller",
+      "indvalgt": "1982",
+      "nummer": "663",
+      "klasse": "",
+      "fodt": "1925",
+      "dod": "1989",
+      "fagomraade": "Historie"
+    },
+    {
+      "navn": "Christian Thorvald Elling",
+      "indvalgt": "1948",
+      "nummer": "423",
+      "klasse": "",
+      "fodt": "1901",
+      "dod": "1974",
+      "fagomraade": "Kunsthistorie"
+    },
+    {
+      "navn": "Knud Ellitsgaard-Rasmussen",
+      "indvalgt": "1974",
+      "nummer": "563",
+      "klasse": "Nmf",
+      "fodt": "1923",
+      "dod": "2009",
+      "fagomraade": "Geokemi, økonomisk geologi, geologi"
+    },
+    {
+      "navn": "Ingemar Engberg",
+      "indvalgt": "1977",
+      "nummer": "590",
+      "klasse": "",
+      "fodt": "1935",
+      "dod": "2005",
+      "fagomraade": "Fysiologi"
+    },
+    {
+      "navn": "Julius Engelbreth-Holm",
+      "indvalgt": "1957",
+      "nummer": "464",
+      "klasse": "",
+      "fodt": "1904",
+      "dod": "1961",
+      "fagomraade": "Patologisk anatomi"
+    },
+    {
+      "navn": "Wolja Christian Erichsen",
+      "indvalgt": "1955",
+      "nummer": "458",
+      "klasse": "",
+      "fodt": "1890",
+      "dod": "1966",
+      "fagomraade": "Koptisk"
+    },
+    {
+      "navn": "Hector Estrup",
+      "indvalgt": "1980",
+      "nummer": "638",
+      "klasse": "H",
+      "fodt": "1934",
+      "dod": "2016",
+      "fagomraade": "Økonomi, økonomisk teoris historie"
+    },
+    {
+      "navn": "Theodor Carl Faurholdt",
+      "indvalgt": "1953",
+      "nummer": "442",
+      "klasse": "",
+      "fodt": "1890",
+      "dod": "1972",
+      "fagomraade": "Kemi"
+    },
+    {
+      "navn": "David Cornaby Favrholdt",
+      "indvalgt": "1976",
+      "nummer": "580",
+      "klasse": "H",
+      "fodt": "1931",
+      "dod": "2012",
+      "fagomraade": "Filosofi, videnskabshistorie, Niels Bohrs erkendelsesteori, æstetik"
+    },
+    {
+      "navn": "Ole Feldbæk",
+      "indvalgt": "1987",
+      "nummer": "700",
+      "klasse": "H",
+      "fodt": "1936",
+      "dod": "2015",
+      "fagomraade": "Historie 1500-1900"
+    },
+    {
+      "navn": "Moritz Werner Fenchel",
+      "indvalgt": "1948",
+      "nummer": "424",
+      "klasse": "",
+      "fodt": "1905",
+      "dod": "1988",
+      "fagomraade": "Matematik, rationel mekanik (overført fra udenl. medlem nr. 670)"
+    },
+    {
+      "navn": "Tom Michael Fenchel",
+      "indvalgt": "1977",
+      "nummer": "591",
+      "klasse": "Nb",
+      "fodt": "1940",
+      "dod": "",
+      "fagomraade": "Marinbiologi, zoologi med særligt henblik på økologi, evolutionsbiologi"
+    },
+    {
+      "navn": "Ole Fenger",
+      "indvalgt": "1986",
+      "nummer": "689",
+      "klasse": "",
+      "fodt": "1931",
+      "dod": "2003",
+      "fagomraade": "Retshistorie"
+    },
+    {
+      "navn": "Niels Peter Fiil",
+      "indvalgt": "1982",
+      "nummer": "664",
+      "klasse": "Nb",
+      "fodt": "1941",
+      "dod": "2012",
+      "fagomraade": "Bioteknologi, molekylær genetik, molekylærbiologi"
+    },
+    {
+      "navn": "Troels Marstrand Trier Fink",
+      "indvalgt": "1977",
+      "nummer": "592",
+      "klasse": "",
+      "fodt": "1912",
+      "dod": "1999",
+      "fagomraade": "Historie (overført fra udenl. medlem nr. 1018)"
+    },
+    {
+      "navn": "Albert Fischer",
+      "indvalgt": "1944",
+      "nummer": "409",
+      "klasse": "",
+      "fodt": "1891",
+      "dod": "1956",
+      "fagomraade": "Carlsbergfondets Biologiske Institut"
+    },
+    {
+      "navn": "Erik Fischer",
+      "indvalgt": "1977",
+      "nummer": "593",
+      "klasse": "H",
+      "fodt": "1920",
+      "dod": "2011",
+      "fagomraade": "Kunsthistorie"
+    },
+    {
+      "navn": "Eli Fischer-Jørgensen",
+      "indvalgt": "1968",
+      "nummer": "525",
+      "klasse": "H",
+      "fodt": "1911",
+      "dod": "2010",
+      "fagomraade": "Fonetik, almen sprogvidenskab (det første kvindelige medlem af Videnskabernes Selskab)"
+    },
+    {
+      "navn": "Mogens Flensted-Jensen",
+      "indvalgt": "1992",
+      "nummer": "734",
+      "klasse": "Nmf",
+      "fodt": "1942",
+      "dod": "2020",
+      "fagomraade": "Matematik"
+    },
+    {
+      "navn": "Jes Forchhammer",
+      "indvalgt": "1980",
+      "nummer": "639",
+      "klasse": "Nb",
+      "fodt": "1934",
+      "dod": "",
+      "fagomraade": "Kræftforskning, RNA-tumorvirus, molekylærbiologi, onkogener, suppressorgener"
+    },
+    {
+      "navn": "Ib Friis",
+      "indvalgt": "1990",
+      "nummer": "720",
+      "klasse": "Nb",
+      "fodt": "1945",
+      "dod": "",
+      "fagomraade": "Botanik, systematik, plantegeografi, diversitet, tropisk vegetation, afrikansk flora, botanikkens historie"
+    },
+    {
+      "navn": "Franz Gustav From",
+      "indvalgt": "1974",
+      "nummer": "564",
+      "klasse": "",
+      "fodt": "1914",
+      "dod": "2012",
+      "fagomraade": "Psykologi"
+    },
+    {
+      "navn": "Ove Frydenberg",
+      "indvalgt": "1968",
+      "nummer": "526",
+      "klasse": "",
+      "fodt": "1929",
+      "dod": "1975",
+      "fagomraade": "Genetik"
+    },
+    {
+      "navn": "Bent Fuglede",
+      "indvalgt": "1968",
+      "nummer": "527",
+      "klasse": "Nmf",
+      "fodt": "1925",
+      "dod": "",
+      "fagomraade": "Matematik"
+    },
+    {
+      "navn": "Jørgen Henrik Gelting",
+      "indvalgt": "1975",
+      "nummer": "573",
+      "klasse": "",
+      "fodt": "1912",
+      "dod": "1994",
+      "fagomraade": "Nationaløkonomi"
+    },
+    {
+      "navn": "Søren Giversen",
+      "indvalgt": "1991",
+      "nummer": "727",
+      "klasse": "H",
+      "fodt": "1928",
+      "dod": "2009",
+      "fagomraade": "Koptologi, håndskriftstudier, urkristendommens historie"
+    },
+    {
+      "navn": "Mogens Gjødesen",
+      "indvalgt": "1978",
+      "nummer": "609",
+      "klasse": "",
+      "fodt": "1915",
+      "dod": "1989",
+      "fagomraade": "Ny Carlsberg Glyptotek"
+    },
+    {
+      "navn": "Henrik Glahn",
+      "indvalgt": "1972",
+      "nummer": "555",
+      "klasse": "",
+      "fodt": "1919",
+      "dod": "2006",
+      "fagomraade": "Musikvidenskab"
+    },
+    {
+      "navn": "Kristof Glamann",
+      "indvalgt": "1968",
+      "nummer": "528",
+      "klasse": "H",
+      "fodt": "1923",
+      "dod": "2014",
+      "fagomraade": "Historie"
+    },
+    {
+      "navn": "Peter Vilhelm Glob",
+      "indvalgt": "1961",
+      "nummer": "489",
+      "klasse": "",
+      "fodt": "1911",
+      "dod": "1985",
+      "fagomraade": "Nordisk arkæologi og europæisk forhistorie"
+    },
+    {
+      "navn": "Bernhard Gomard",
+      "indvalgt": "1975",
+      "nummer": "574",
+      "klasse": "H",
+      "fodt": "1926",
+      "dod": "2020",
+      "fagomraade": "Retsvidenskab, navnlig obligationsret, selskabsret, civiIproces"
+    },
+    {
+      "navn": "Leif Grane",
+      "indvalgt": "1981",
+      "nummer": "653",
+      "klasse": "",
+      "fodt": "1928",
+      "dod": "2000",
+      "fagomraade": "Teologi, kirke- og dogmehistorie, særligt Nordens kirkehistorie"
+    },
+    {
+      "navn": "Kaare Grønbech",
+      "indvalgt": "1943",
+      "nummer": "403",
+      "klasse": "",
+      "fodt": "1901",
+      "dod": "1957",
+      "fagomraade": "Centralasiatiske sprog med særligt hensyn til tyrkisk"
+    },
+    {
+      "navn": "Uffe Valentin Haagerup",
+      "indvalgt": "1986",
+      "nummer": "691",
+      "klasse": "Nmf",
+      "fodt": "1949",
+      "dod": "2015",
+      "fagomraade": "Matematik, funktionalanalyse, operatoralgebra"
+    },
+    {
+      "navn": "Anders Hjorth Hald",
+      "indvalgt": "1961",
+      "nummer": "490",
+      "klasse": "",
+      "fodt": "1913",
+      "dod": "1969",
+      "fagomraade": "Matematisk statistik"
+    },
+    {
+      "navn": "Kristian Hald",
+      "indvalgt": "1961",
+      "nummer": "491",
+      "klasse": "",
+      "fodt": "1904",
+      "dod": "1985",
+      "fagomraade": "Nordiske sprog"
+    },
+    {
+      "navn": "Claus Hammer",
+      "indvalgt": "1988",
+      "nummer": "705",
+      "klasse": "Nmf",
+      "fodt": "1945",
+      "dod": "",
+      "fagomraade": "Polarforskning, klima, atmosfærekemi, vulkanisme"
+    },
+    {
+      "navn": "Erling Hammershaimb",
+      "indvalgt": "1966",
+      "nummer": "520",
+      "klasse": "",
+      "fodt": "1904",
+      "dod": "1994",
+      "fagomraade": "Semitisk filologi"
+    },
+    {
+      "navn": "Lise Hannestad",
+      "indvalgt": "1991",
+      "nummer": "728",
+      "klasse": "H",
+      "fodt": "1943",
+      "dod": "",
+      "fagomraade": "Klassisk arkæologi"
+    },
+    {
+      "navn": "Hans Jørgen Steen Hansen",
+      "indvalgt": "1978",
+      "nummer": "610",
+      "klasse": "Nb",
+      "fodt": "1939",
+      "dod": "",
+      "fagomraade": "Historisk geologi, palæontologi"
+    },
+    {
+      "navn": "Hans Marius Hansen",
+      "indvalgt": "1950",
+      "nummer": "432",
+      "klasse": "",
+      "fodt": "1886",
+      "dod": "1956",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Mogens Herman Hansen",
+      "indvalgt": "1987",
+      "nummer": "701",
+      "klasse": "H",
+      "fodt": "1940",
+      "dod": "",
+      "fagomraade": "Klassisk filologi, historie, demografi, politologi"
+    },
+    {
+      "navn": "Peder Gregers Hansen",
+      "indvalgt": "1986",
+      "nummer": "690",
+      "klasse": "",
+      "fodt": "1933",
+      "dod": "2005",
+      "fagomraade": "Eksperimentalfysik"
+    },
+    {
+      "navn": "Svend Aage Hansen",
+      "indvalgt": "1981",
+      "nummer": "654",
+      "klasse": "H",
+      "fodt": "1919",
+      "dod": "2009",
+      "fagomraade": "Retsvidenskab, navnlig obligationsret, selskabsret, civilproces"
+    },
+    {
+      "navn": "Aage Kristian Hansen",
+      "indvalgt": "1958",
+      "nummer": "471",
+      "klasse": "",
+      "fodt": "1894",
+      "dod": "1983",
+      "fagomraade": "Ordbogsredaktør"
+    },
+    {
+      "navn": "Jón Helgason",
+      "indvalgt": "1954",
+      "nummer": "450",
+      "klasse": "",
+      "fodt": "1899",
+      "dod": "1986",
+      "fagomraade": "Islandsk sprog og litteratur"
+    },
+    {
+      "navn": "Hans Frederik Hendriksen",
+      "indvalgt": "1977",
+      "nummer": "594",
+      "klasse": "",
+      "fodt": "1899",
+      "dod": "1989",
+      "fagomraade": "Indisk-østerlandsk filologi"
+    },
+    {
+      "navn": "Holger Hjelholt",
+      "indvalgt": "1952",
+      "nummer": "438",
+      "klasse": "",
+      "fodt": "1887",
+      "dod": "1977",
+      "fagomraade": "Rigsarkivet"
+    },
+    {
+      "navn": "Louis Trolle Hjemslev",
+      "indvalgt": "1946",
+      "nummer": "414",
+      "klasse": "",
+      "fodt": "1899",
+      "dod": "1965",
+      "fagomraade": "Sammenlignende sprogvidenskab"
+    },
+    {
+      "navn": "Poul Valdemar Lindegård Hjorth",
+      "indvalgt": "1974",
+      "nummer": "565",
+      "klasse": "",
+      "fodt": "1927",
+      "dod": "1998",
+      "fagomraade": "Dansk sprog"
+    },
+    {
+      "navn": "Else Kay Hoffmann",
+      "indvalgt": "1988",
+      "nummer": "706",
+      "klasse": "Nb",
+      "fodt": "1942",
+      "dod": "",
+      "fagomraade": "Cellefysiologi, signaltransduktion, cellulær kommunikation, membranfysiologi, biokemi"
+    },
+    {
+      "navn": "Erik Holmsgaard",
+      "indvalgt": "1977",
+      "nummer": "595",
+      "klasse": "Nb",
+      "fodt": "1921",
+      "dod": "2009",
+      "fagomraade": "Skovbrugsvidenskab"
+    },
+    {
+      "navn": "Helge Holstener-Jørgensen",
+      "indvalgt": "1980",
+      "nummer": "640",
+      "klasse": "Nb",
+      "fodt": "1924",
+      "dod": "2010",
+      "fagomraade": "Skovbrug, jordbund, planteernæring, vandbalance"
+    },
+    {
+      "navn": "Heinz Alois Alfred Friedrich Holter",
+      "indvalgt": "1944",
+      "nummer": "410",
+      "klasse": "",
+      "fodt": "1904",
+      "dod": "1993",
+      "fagomraade": "Carlsberg Laboratoriets Cytokemiske Underafdeling"
+    },
+    {
+      "navn": "Hans Hultborn",
+      "indvalgt": "1990",
+      "nummer": "721",
+      "klasse": "Nb",
+      "fodt": "1943",
+      "dod": "",
+      "fagomraade": "Fysiologi, neurobiologi"
+    },
+    {
+      "navn": "Torben Huus",
+      "indvalgt": "1961",
+      "nummer": "492",
+      "klasse": "",
+      "fodt": "1919",
+      "dod": "2006",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Anton Poul Arild Peter Hvidtfeldt",
+      "indvalgt": "1975",
+      "nummer": "575",
+      "klasse": "",
+      "fodt": "1915",
+      "dod": "1999",
+      "fagomraade": "Religionssociologi"
+    },
+    {
+      "navn": "Stig Asgerssøn Iuul",
+      "indvalgt": "1954",
+      "nummer": "451",
+      "klasse": "",
+      "fodt": "1907",
+      "dod": "1969",
+      "fagomraade": "Retsvidenskab"
+    },
+    {
+      "navn": "Johannes Iversen",
+      "indvalgt": "1953",
+      "nummer": "443",
+      "klasse": "",
+      "fodt": "1904",
+      "dod": "1971",
+      "fagomraade": "Pollenanalyse, kvartær florahistorie"
+    },
+    {
+      "navn": "Eric August Jacobsen",
+      "indvalgt": "1971",
+      "nummer": "546",
+      "klasse": "H",
+      "fodt": "1923",
+      "dod": "2020",
+      "fagomraade": "Engelsk sprog og litteratur"
+    },
+    {
+      "navn": "Jacob Christian Georg Jakobsen",
+      "indvalgt": "1943",
+      "nummer": "404",
+      "klasse": "",
+      "fodt": "1895",
+      "dod": "1965",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Frederik Julius Billeskov Jansen",
+      "indvalgt": "1957",
+      "nummer": "465",
+      "klasse": "",
+      "fodt": "1907",
+      "dod": "2002",
+      "fagomraade": "Dansk litteratur"
+    },
+    {
+      "navn": "Aksel Tovborg Jensen",
+      "indvalgt": "1952",
+      "nummer": "439",
+      "klasse": "",
+      "fodt": "1911",
+      "dod": "1981",
+      "fagomraade": "Kemi"
+    },
+    {
+      "navn": "Henning Højgaard Jensen",
+      "indvalgt": "1974",
+      "nummer": "566",
+      "klasse": "",
+      "fodt": "1918",
+      "dod": "2001",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Jørgen Jensen",
+      "indvalgt": "1989",
+      "nummer": "714",
+      "klasse": "",
+      "fodt": "1936",
+      "dod": "2008",
+      "fagomraade": "Arkæologi"
+    },
+    {
+      "navn": "Kai Arne Jensen",
+      "indvalgt": "1948",
+      "nummer": "425",
+      "klasse": "",
+      "fodt": "1908",
+      "dod": "1992",
+      "fagomraade": "Kemi"
+    },
+    {
+      "navn": "Kaj Adolf Jensen",
+      "indvalgt": "1946",
+      "nummer": "415",
+      "klasse": "",
+      "fodt": "1894",
+      "dod": "1971",
+      "fagomraade": "Almindelig patologi"
+    },
+    {
+      "navn": "Povl Johannes Jensen",
+      "indvalgt": "1962",
+      "nummer": "503",
+      "klasse": "",
+      "fodt": "1911",
+      "dod": "1985",
+      "fagomraade": "Klassisk filologi"
+    },
+    {
+      "navn": "Knud Christian Jeppesen",
+      "indvalgt": "1943",
+      "nummer": "405",
+      "klasse": "",
+      "fodt": "1892",
+      "dod": "1974",
+      "fagomraade": "Musikvidenskab"
+    },
+    {
+      "navn": "Hans Christian Johansen",
+      "indvalgt": "1984",
+      "nummer": "679",
+      "klasse": "H",
+      "fodt": "1935",
+      "dod": "",
+      "fagomraade": "Økonomisk historie"
+    },
+    {
+      "navn": "Holger Friis Johansen",
+      "indvalgt": "1977",
+      "nummer": "596",
+      "klasse": "",
+      "fodt": "1927",
+      "dod": "1996",
+      "fagomraade": "Klassisk filologi"
+    },
+    {
+      "navn": "Karsten Friis Johansen",
+      "indvalgt": "1978",
+      "nummer": "611",
+      "klasse": "H",
+      "fodt": "1930",
+      "dod": "2010",
+      "fagomraade": "Antik og middelalderlig filosofi"
+    },
+    {
+      "navn": "Peter Johansen",
+      "indvalgt": "1984",
+      "nummer": "680",
+      "klasse": "Nmf",
+      "fodt": "1938",
+      "dod": "",
+      "fagomraade": "Datalogi, digital billedbehandling, mønstergenkendelse, datamatsyn, informationsteori, datakompression"
+    },
+    {
+      "navn": "Pétur Mikkel Jónasson",
+      "indvalgt": "1980",
+      "nummer": "641",
+      "klasse": "Nb",
+      "fodt": "1920",
+      "dod": "2020",
+      "fagomraade": "Ferskvandsbiologi, miljø, subarktis, environmental conservation, fredning."
+    },
+    {
+      "navn": "Bo Barker Jørgensen",
+      "indvalgt": "1984",
+      "nummer": "681",
+      "klasse": "Nb",
+      "fodt": "1946",
+      "dod": "",
+      "fagomraade": "Mikrobiel økologi, marin bio-geokemi og mikrobiologi, processer i havbunden"
+    },
+    {
+      "navn": "Carl Adolf Jørgensen",
+      "indvalgt": "1948",
+      "nummer": "426",
+      "klasse": "",
+      "fodt": "1899",
+      "dod": "1968",
+      "fagomraade": "Arvelighedslære"
+    },
+    {
+      "navn": "Carl Christian Barker Jørgensen",
+      "indvalgt": "1965",
+      "nummer": "513",
+      "klasse": "",
+      "fodt": "1915",
+      "dod": "2007",
+      "fagomraade": "Zoologi, sammenlignende fysiologi"
+    },
+    {
+      "navn": "Peter Jørgensen",
+      "indvalgt": "1954",
+      "nummer": "452",
+      "klasse": "",
+      "fodt": "1899",
+      "dod": "1970",
+      "fagomraade": "Germansk filologi"
+    },
+    {
+      "navn": "Peter Leth Jørgensen",
+      "indvalgt": "1990",
+      "nummer": "722",
+      "klasse": "Nb",
+      "fodt": "1938",
+      "dod": "2018",
+      "fagomraade": "Fysiologi, biologi"
+    },
+    {
+      "navn": "Svend-Aage Jørgensen",
+      "indvalgt": "1986",
+      "nummer": "692",
+      "klasse": "H",
+      "fodt": "1929",
+      "dod": "",
+      "fagomraade": "Tysk litteratur 18. og 19. århundrede, litterære utopier, tysk og dansk litteratur i vekselvirkning"
+    },
+    {
+      "navn": "Tage Holst Kaarsted",
+      "indvalgt": "1986",
+      "nummer": "694",
+      "klasse": "",
+      "fodt": "1928",
+      "dod": "1994",
+      "fagomraade": "Moderne historie"
+    },
+    {
+      "navn": "Aage Nicolai Kabell",
+      "indvalgt": "1974",
+      "nummer": "567",
+      "klasse": "",
+      "fodt": "1920",
+      "dod": "1981",
+      "fagomraade": "Nordisk litteratur"
+    },
+    {
+      "navn": "Herman Moritz Kalckar",
+      "indvalgt": "1948",
+      "nummer": "427",
+      "klasse": "",
+      "fodt": "1908",
+      "dod": "1991",
+      "fagomraade": "Biokemi, vævsenzymologi"
+    },
+    {
+      "navn": "Fritz Josua Kauffmann",
+      "indvalgt": "1962",
+      "nummer": "504",
+      "klasse": "",
+      "fodt": "1899",
+      "dod": "1978",
+      "fagomraade": "Statens Seruminstitut"
+    },
+    {
+      "navn": "Tage Kemp",
+      "indvalgt": "1953",
+      "nummer": "444",
+      "klasse": "",
+      "fodt": "1896",
+      "dod": "1964",
+      "fagomraade": "Human arvebiologi"
+    },
+    {
+      "navn": "Niels Ole Kjeldgaard",
+      "indvalgt": "1971",
+      "nummer": "547",
+      "klasse": "",
+      "fodt": "1926",
+      "dod": "2006",
+      "fagomraade": "Molekylær biologi"
+    },
+    {
+      "navn": "Anders Clausen Kjær",
+      "indvalgt": "1962",
+      "nummer": "505",
+      "klasse": "Nmf",
+      "fodt": "1919",
+      "dod": "2012",
+      "fagomraade": "Organisk kemi, naturstofkemi, stereokemi, svovlkemi, syntese"
+    },
+    {
+      "navn": "Hans Klenow",
+      "indvalgt": "1975",
+      "nummer": "576",
+      "klasse": "Nb",
+      "fodt": "1923",
+      "dod": "2009",
+      "fagomraade": "Biokemi"
+    },
+    {
+      "navn": "Hans Harald (Hal) Koch",
+      "indvalgt": "1958",
+      "nummer": "472",
+      "klasse": "",
+      "fodt": "1904",
+      "dod": "1963",
+      "fagomraade": "Teologi, kirke- og dogmehistorie, særlig Nordens kirkehistorie"
+    },
+    {
+      "navn": "Otto Mogens Kofoed-Hansen",
+      "indvalgt": "1965",
+      "nummer": "514",
+      "klasse": "",
+      "fodt": "1921",
+      "dod": "1990",
+      "fagomraade": "Reaktorfysik"
+    },
+    {
+      "navn": "Bjørn Stisgaard Kornerup",
+      "indvalgt": "1952",
+      "nummer": "440",
+      "klasse": "",
+      "fodt": "1896",
+      "dod": "1957",
+      "fagomraade": "Ordenshistoriografi, Rigsarkivet"
+    },
+    {
+      "navn": "Leif Kristensen",
+      "indvalgt": "1971",
+      "nummer": "548",
+      "klasse": "Nmf",
+      "fodt": "1934",
+      "dod": "2011",
+      "fagomraade": "Matematik, algebraisk topologi, homologisk algebra"
+    },
+    {
+      "navn": "Niels Peder Kristensen",
+      "indvalgt": "1988",
+      "nummer": "707",
+      "klasse": "Nb",
+      "fodt": "1943",
+      "dod": "2014",
+      "fagomraade": "Zoologi, entomologi, evolutionsbiologi, insektanatomi, insektfylogeni"
+    },
+    {
+      "navn": "Torben Thorberg Krogh",
+      "indvalgt": "1951",
+      "nummer": "434",
+      "klasse": "",
+      "fodt": "1895",
+      "dod": "1970",
+      "fagomraade": "Operaen og teatrets æstetik og historie"
+    },
+    {
+      "navn": "Povl Krogsgaard-Larsen",
+      "indvalgt": "1986",
+      "nummer": "693",
+      "klasse": "Nmf",
+      "fodt": "1941",
+      "dod": "",
+      "fagomraade": "Medicinalkemi, lægemiddelkemi, molekylær farmakologi"
+    },
+    {
+      "navn": "Poul Weber Kruhøffer",
+      "indvalgt": "1971",
+      "nummer": "549",
+      "klasse": "",
+      "fodt": "1914",
+      "dod": "2006",
+      "fagomraade": "Fysiologi"
+    },
+    {
+      "navn": "Paul Krüger",
+      "indvalgt": "1959",
+      "nummer": "478",
+      "klasse": "",
+      "fodt": "1897",
+      "dod": "1965",
+      "fagomraade": "Almindelig litteraturvidenskab"
+    },
+    {
+      "navn": "Gunnar Kullenberg",
+      "indvalgt": "1980",
+      "nummer": "642",
+      "klasse": "",
+      "fodt": "1938",
+      "dod": "",
+      "fagomraade": "Fysisk oceanografi, oceanologi (overført til udenl. medlem 1992 nr. 1213)"
+    },
+    {
+      "navn": "Carl Syrach Larsen",
+      "indvalgt": "1962",
+      "nummer": "506",
+      "klasse": "",
+      "fodt": "1898",
+      "dod": "1979",
+      "fagomraade": "Arboretforstander"
+    },
+    {
+      "navn": "Erik Hviid Larsen",
+      "indvalgt": "1992",
+      "nummer": "735",
+      "klasse": "Nb",
+      "fodt": "1940",
+      "dod": "",
+      "fagomraade": "Biologi, fysiologi, biofysik"
+    },
+    {
+      "navn": "Jens Peter Larsen",
+      "indvalgt": "1960",
+      "nummer": "483",
+      "klasse": "",
+      "fodt": "1902",
+      "dod": "1988",
+      "fagomraade": "Musikvidenskab"
+    },
+    {
+      "navn": "Kai Larsen",
+      "indvalgt": "1979",
+      "nummer": "629",
+      "klasse": "Nb",
+      "fodt": "1926",
+      "dod": "2012",
+      "fagomraade": "Botanik, tropisk plantegeografi, taksonomi af højere planter"
+    },
+    {
+      "navn": "Peder Olesen Larsen",
+      "indvalgt": "1976",
+      "nummer": "581",
+      "klasse": "Nb",
+      "fodt": "1934",
+      "dod": "2021",
+      "fagomraade": "Organisk kemi, biokemi, forskningspolitik"
+    },
+    {
+      "navn": "Poul Lauritz Larsen",
+      "indvalgt": "1968",
+      "nummer": "529",
+      "klasse": "",
+      "fodt": "1909",
+      "dod": "1976",
+      "fagomraade": "Plantefysiologi"
+    },
+    {
+      "navn": "Niels Alexander Lassen",
+      "indvalgt": "1978",
+      "nummer": "612",
+      "klasse": "",
+      "fodt": "1926",
+      "dod": "1997",
+      "fagomraade": "Neurovidenskab"
+    },
+    {
+      "navn": "Niels Ove Lassen",
+      "indvalgt": "1958",
+      "nummer": "473",
+      "klasse": "",
+      "fodt": "1914",
+      "dod": "2008",
+      "fagomraade": "Eksperimentalfysik"
+    },
+    {
+      "navn": "Ulrik Vilhelm Lassen",
+      "indvalgt": "1974",
+      "nummer": "568",
+      "klasse": "Nb",
+      "fodt": "1930",
+      "dod": "",
+      "fagomraade": "Zoofysiologi med særligt henblik på almen fysiologi, industriel forskning, samarbejde mellem offentlig og privat forskning, bioteknologi, lægemidler"
+    },
+    {
+      "navn": "Olof Lidin",
+      "indvalgt": "1980",
+      "nummer": "643",
+      "klasse": "H",
+      "fodt": "1926",
+      "dod": "2018",
+      "fagomraade": "Japansk idéhistorie, japansk historie, japansk litteratur, japansk sproghistorie"
+    },
+    {
+      "navn": "Jan Linderberg",
+      "indvalgt": "1982",
+      "nummer": "665",
+      "klasse": "Nmf",
+      "fodt": "1934",
+      "dod": "",
+      "fagomraade": "Teoretisk kemi"
+    },
+    {
+      "navn": "Jens Lindhard",
+      "indvalgt": "1962",
+      "nummer": "507",
+      "klasse": "",
+      "fodt": "1922",
+      "dod": "1997",
+      "fagomraade": "Teoretisk fysik"
+    },
+    {
+      "navn": "Ebba Lund",
+      "indvalgt": "1978",
+      "nummer": "613",
+      "klasse": "",
+      "fodt": "1923",
+      "dod": "1999",
+      "fagomraade": "Veterinærmedicinsk virologi og immunologi (det femte kvindelige medlem af Videnskabernes Selskab)"
+    },
+    {
+      "navn": "Bodil Vibeke Jerslev Lund",
+      "indvalgt": "1971",
+      "nummer": "550",
+      "klasse": "Nmf",
+      "fodt": "1919",
+      "dod": "2005",
+      "fagomraade": "Kemi (sammen med Tove Birkelund det første kvindelige medlem af den Naturvidenskabelige Klasse)"
+    },
+    {
+      "navn": "Hakon Lund",
+      "indvalgt": "1959",
+      "nummer": "479",
+      "klasse": "",
+      "fodt": "1898",
+      "dod": "1979",
+      "fagomraade": "Kemi"
+    },
+    {
+      "navn": "Henning Lund",
+      "indvalgt": "1979",
+      "nummer": "630",
+      "klasse": "Nmf",
+      "fodt": "1929",
+      "dod": "2021",
+      "fagomraade": "Kemi"
+    },
+    {
+      "navn": "Flemming Lundgreen-Nielsen",
+      "indvalgt": "1989",
+      "nummer": "715",
+      "klasse": "H",
+      "fodt": "1937",
+      "dod": "",
+      "fagomraade": "Dansk og nordisk litteratur og litteraturhistorie. Grundtvig"
+    },
+    {
+      "navn": "Frank Lundquist",
+      "indvalgt": "1977",
+      "nummer": "597",
+      "klasse": "",
+      "fodt": "1916",
+      "dod": "2008",
+      "fagomraade": "Biokemi"
+    },
+    {
+      "navn": "Jørgen Læssøe",
+      "indvalgt": "1970",
+      "nummer": "539",
+      "klasse": "",
+      "fodt": "1924",
+      "dod": "1993",
+      "fagomraade": "Assyriologi"
+    },
+    {
+      "navn": "Ole Urban Maaløe",
+      "indvalgt": "1960",
+      "nummer": "484",
+      "klasse": "",
+      "fodt": "1914",
+      "dod": "1988",
+      "fagomraade": "Mikrobiologi"
+    },
+    {
+      "navn": "Allan Roy Mackintosh",
+      "indvalgt": "1977",
+      "nummer": "598",
+      "klasse": "",
+      "fodt": "1936",
+      "dod": "1995",
+      "fagomraade": "Eksperimentel faststoffysik"
+    },
+    {
+      "navn": "Ib Henning Madsen",
+      "indvalgt": "1978",
+      "nummer": "614",
+      "klasse": "",
+      "fodt": "1942",
+      "dod": "",
+      "fagomraade": "Matematik"
+    },
+    {
+      "navn": "Jan Carl Christian Maegaard",
+      "indvalgt": "1986",
+      "nummer": "695",
+      "klasse": "H",
+      "fodt": "1926",
+      "dod": "2012",
+      "fagomraade": "Musikvidenskab"
+    },
+    {
+      "navn": "Kjeld Adrian Marcker",
+      "indvalgt": "1976",
+      "nummer": "582",
+      "klasse": "Nb",
+      "fodt": "1932",
+      "dod": "2018",
+      "fagomraade": "Molekylærbiologi, bioteknologi"
+    },
+    {
+      "navn": "Therkel Mathiassen",
+      "indvalgt": "1957",
+      "nummer": "466",
+      "klasse": "",
+      "fodt": "1892",
+      "dod": "1967",
+      "fagomraade": "Nationalmuseet"
+    },
+    {
+      "navn": "Hugo Albert Matthiessen",
+      "indvalgt": "1948",
+      "nummer": "428",
+      "klasse": "",
+      "fodt": "1881",
+      "dod": "1957",
+      "fagomraade": "Nationalmuseet"
+    },
+    {
+      "navn": "Poul Christian Matthiesen",
+      "indvalgt": "1982",
+      "nummer": "666",
+      "klasse": "",
+      "fodt": "1933",
+      "dod": "H",
+      "fagomraade": "Demografi"
+    },
+    {
+      "navn": "Arvid Bernhard Maunsbach",
+      "indvalgt": "1977",
+      "nummer": "599",
+      "klasse": "Nb",
+      "fodt": "1937",
+      "dod": "",
+      "fagomraade": "Cellebiologi, elektronmikroskopi, biomembraner, Na,K-ATPase, eksperimentel nyreforskning"
+    },
+    {
+      "navn": "Axel Albert Michelsen",
+      "indvalgt": "1979",
+      "nummer": "631",
+      "klasse": "Nb",
+      "fodt": "1940",
+      "dod": "",
+      "fagomraade": "Fysiologi, biofysik, adfærd"
+    },
+    {
+      "navn": "Øjvind Moestrup",
+      "indvalgt": "1992",
+      "nummer": "736",
+      "klasse": "Nb",
+      "fodt": "1941",
+      "dod": "",
+      "fagomraade": "Botanik med særligt henblik på alger"
+    },
+    {
+      "navn": "Jan Gunnar Faye Mohr",
+      "indvalgt": "1968",
+      "nummer": "531",
+      "klasse": "",
+      "fodt": "1921",
+      "dod": "2009",
+      "fagomraade": "Medicinsk genetik"
+    },
+    {
+      "navn": "Søren Molin",
+      "indvalgt": "1986",
+      "nummer": "696",
+      "klasse": "Nb",
+      "fodt": "1947",
+      "dod": "",
+      "fagomraade": "Anvendt mikrobiel genetik, molekylær mikrobiologi, infektionsmikrobiologi, bakteriel bioteknologi"
+    },
+    {
+      "navn": "Torben Axel Monberg",
+      "indvalgt": "1975",
+      "nummer": "577",
+      "klasse": "",
+      "fodt": "1929",
+      "dod": "2007",
+      "fagomraade": "Kultursociologi"
+    },
+    {
+      "navn": "Ben Roy Mottelson",
+      "indvalgt": "1968",
+      "nummer": "569",
+      "klasse": "",
+      "fodt": "1926",
+      "dod": "",
+      "fagomraade": "Teoretisk fysik, atomkernefysik (overført fra udenl. medlem 1974 nr. 843)."
+    },
+    {
+      "navn": "Ib Kristian Moustgaard",
+      "indvalgt": "1979",
+      "nummer": "632",
+      "klasse": "",
+      "fodt": "1926",
+      "dod": "1997",
+      "fagomraade": "Psykologi"
+    },
+    {
+      "navn": "Inger Agnete Munch-Petersen",
+      "indvalgt": "1978",
+      "nummer": "615",
+      "klasse": "",
+      "fodt": "1917",
+      "dod": "2004",
+      "fagomraade": "Biologisk kemi"
+    },
+    {
+      "navn": "Christian Møller",
+      "indvalgt": "1943",
+      "nummer": "406",
+      "klasse": "",
+      "fodt": "1904",
+      "dod": "1980",
+      "fagomraade": "Matematisk fysik"
+    },
+    {
+      "navn": "Christian Knakkergård Møller",
+      "indvalgt": "1968",
+      "nummer": "532",
+      "klasse": "",
+      "fodt": "1920",
+      "dod": "2003",
+      "fagomraade": "Kemi"
+    },
+    {
+      "navn": "Hans Bjerrum Møller",
+      "indvalgt": "1978",
+      "nummer": "616",
+      "klasse": "Nmf",
+      "fodt": "1932",
+      "dod": "2016",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Knud Ove Møller",
+      "indvalgt": "1962",
+      "nummer": "508",
+      "klasse": "",
+      "fodt": "1896",
+      "dod": "1973",
+      "fagomraade": "Farmakologi"
+    },
+    {
+      "navn": "Otto Mørkholm",
+      "indvalgt": "1983",
+      "nummer": "674",
+      "klasse": "",
+      "fodt": "1930",
+      "dod": "1983",
+      "fagomraade": "Den Kongelige Mønt- og Medaillesamling, Nationalmuseet."
+    },
+    {
+      "navn": "Peter Nansen",
+      "indvalgt": "1988",
+      "nummer": "708",
+      "klasse": "",
+      "fodt": "1938",
+      "dod": "1999",
+      "fagomraade": "Parasitologi, veterinær mikrobiologi og hygiejne"
+    },
+    {
+      "navn": "Ove Heymann Wandall Nathan",
+      "indvalgt": "1976",
+      "nummer": "583",
+      "klasse": "",
+      "fodt": "1926",
+      "dod": "2002",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Arne Johannes Nicolaisen",
+      "indvalgt": "1971",
+      "nummer": "551",
+      "klasse": "",
+      "fodt": "1921",
+      "dod": "1980",
+      "fagomraade": "Etnografi"
+    },
+    {
+      "navn": "Aksel Christopher Wiin Nielsen",
+      "indvalgt": "1986",
+      "nummer": "697",
+      "klasse": "Nmf",
+      "fodt": "1924",
+      "dod": "2010",
+      "fagomraade": "Fysik med særligt henblik på dynamisk meteorologi"
+    },
+    {
+      "navn": "Christian Overgaard Nielsen",
+      "indvalgt": "1961",
+      "nummer": "493",
+      "klasse": "",
+      "fodt": "1918",
+      "dod": "1999",
+      "fagomraade": "Eksperimentel zoologi, jordbundsbiologi"
+    },
+    {
+      "navn": "Eduard Mikael Vandborg Nielsen",
+      "indvalgt": "1981",
+      "nummer": "655",
+      "klasse": "H",
+      "fodt": "1923",
+      "dod": "2017",
+      "fagomraade": "Teologi, Gl. Testamente"
+    },
+    {
+      "navn": "Eigil Hans Aage Nielsen",
+      "indvalgt": "1965",
+      "nummer": "515",
+      "klasse": "",
+      "fodt": "1910",
+      "dod": "1968",
+      "fagomraade": "Vertebratpalæontologi"
+    },
+    {
+      "navn": "Halfdan Einer Steemann Nielsen",
+      "indvalgt": "1958",
+      "nummer": "474",
+      "klasse": "",
+      "fodt": "1907",
+      "dod": "1989",
+      "fagomraade": "Botanik, ferskvandsbiologi"
+    },
+    {
+      "navn": "Holger Frits Bech Nielsen",
+      "indvalgt": "1988",
+      "nummer": "709",
+      "klasse": "Nmf",
+      "fodt": "1941",
+      "dod": "",
+      "fagomraade": "Fysik, højenergifysik, teoretisk højenergifysik, kvantegravitation, fundamental fysik"
+    },
+    {
+      "navn": "Niels Nielsen",
+      "indvalgt": "1944",
+      "nummer": "411",
+      "klasse": "",
+      "fodt": "1893",
+      "dod": "1981",
+      "fagomraade": "Geografi"
+    },
+    {
+      "navn": "Thøger Nielsen",
+      "indvalgt": "1980",
+      "nummer": "644",
+      "klasse": "",
+      "fodt": "1919",
+      "dod": "1996",
+      "fagomraade": "Retsvidenskab (overført til udenl. medlem 1984 nr. 1148)"
+    },
+    {
+      "navn": "Jytte Reichstein Nilsson",
+      "indvalgt": "1984",
+      "nummer": "682",
+      "klasse": "Nb",
+      "fodt": "1932",
+      "dod": "2020",
+      "fagomraade": "Protozoologi"
+    },
+    {
+      "navn": "Poul Erik Nissen",
+      "indvalgt": "1979",
+      "nummer": "633",
+      "klasse": "Nmf",
+      "fodt": "1939",
+      "dod": "",
+      "fagomraade": "Astronomi, astrofysik"
+    },
+    {
+      "navn": "Arne Noe-Nygaard",
+      "indvalgt": "1954",
+      "nummer": "453",
+      "klasse": "",
+      "fodt": "1908",
+      "dod": "1991",
+      "fagomraade": "Geologi, mineralogi"
+    },
+    {
+      "navn": "Per Nykrog",
+      "indvalgt": "1975",
+      "nummer": "578",
+      "klasse": "",
+      "fodt": "1925",
+      "dod": "2014",
+      "fagomraade": "Romansk filologi (overført til udenl. medlem 1982 nr. 1133)"
+    },
+    {
+      "navn": "Morten Nøjgaard",
+      "indvalgt": "1982",
+      "nummer": "667",
+      "klasse": "H",
+      "fodt": "1934",
+      "dod": "",
+      "fagomraade": "Fransk og spansk litteraturvidenskab, moderne fransk syntaks, litteraturteori, græsk-romersk fabeldigtning, romansk filologi"
+    },
+    {
+      "navn": "Poul Olesen",
+      "indvalgt": "1980",
+      "nummer": "645",
+      "klasse": "Nmf",
+      "fodt": "1939",
+      "dod": "",
+      "fagomraade": "Teoretisk fysik, partikelfysik, grænseområdet mellem astrofysik og partikelfysik"
+    },
+    {
+      "navn": "Birger Munk Olsen",
+      "indvalgt": "1985",
+      "nummer": "687",
+      "klasse": "H",
+      "fodt": "1935",
+      "dod": "",
+      "fagomraade": "Middelalderfilologi, middelalderkultur, palæografi, bibliotekshistorie"
+    },
+    {
+      "navn": "Carsten Olsen",
+      "indvalgt": "1951",
+      "nummer": "435",
+      "klasse": "",
+      "fodt": "1891",
+      "dod": "1974",
+      "fagomraade": "Carlsberg Laboratoriet"
+    },
+    {
+      "navn": "Olaf Heymann Olsen",
+      "indvalgt": "1979",
+      "nummer": "634",
+      "klasse": "H",
+      "fodt": "1928",
+      "dod": "2015",
+      "fagomraade": "Middelalderarkæologi"
+    },
+    {
+      "navn": "Lennart Olsson",
+      "indvalgt": "1982",
+      "nummer": "668",
+      "klasse": "",
+      "fodt": "1949",
+      "dod": "",
+      "fagomraade": "Cancerbiologi, immunologi (overført til udenl. medlem 1994 nr. 1229)."
+    },
+    {
+      "navn": "Martin Ottesen",
+      "indvalgt": "1960",
+      "nummer": "485",
+      "klasse": "Nb",
+      "fodt": "1920",
+      "dod": "2018",
+      "fagomraade": "Proteinkemi"
+    },
+    {
+      "navn": "Benedikt Otzen",
+      "indvalgt": "1989",
+      "nummer": "716",
+      "klasse": "H",
+      "fodt": "1929",
+      "dod": "2017",
+      "fagomraade": "Gammeltestamentlig og senere jødisk litteratur, Israels klassiske og antikke historie og religion, hebraisk og aramæisk epigrafik"
+    },
+    {
+      "navn": "Gert Kjærgård Pedersen",
+      "indvalgt": "1977",
+      "nummer": "600",
+      "klasse": "",
+      "fodt": "1940",
+      "dod": "2004",
+      "fagomraade": "Matematik"
+    },
+    {
+      "navn": "Kai Julius Pedersen",
+      "indvalgt": "1951",
+      "nummer": "436",
+      "klasse": "",
+      "fodt": "1899",
+      "dod": "1984",
+      "fagomraade": "Kemi"
+    },
+    {
+      "navn": "Olaf Pedersen (videnskabshistoriker)",
+      "indvalgt": "1978",
+      "nummer": "617",
+      "klasse": "",
+      "fodt": "1920",
+      "dod": "1997",
+      "fagomraade": "De eksakte videnskabers historie"
+    },
+    {
+      "navn": "Bernard Peters",
+      "indvalgt": "1968",
+      "nummer": "533",
+      "klasse": "",
+      "fodt": "1910",
+      "dod": "1993",
+      "fagomraade": "Dansk Rumforskningsinstitut, Ionosfærelaboratoriet"
+    },
+    {
+      "navn": "Erling Ladewig Petersen",
+      "indvalgt": "1978",
+      "nummer": "618",
+      "klasse": "",
+      "fodt": "1929",
+      "dod": "2000",
+      "fagomraade": "Historie"
+    },
+    {
+      "navn": "Mogens Pihl",
+      "indvalgt": "1971",
+      "nummer": "552",
+      "klasse": "",
+      "fodt": "1907",
+      "dod": "1986",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Jan Pinborg",
+      "indvalgt": "1980",
+      "nummer": "646",
+      "klasse": "",
+      "fodt": "1937",
+      "dod": "1982",
+      "fagomraade": "Klassisk filologi"
+    },
+    {
+      "navn": "Christian Henrik Otto Poulsen",
+      "indvalgt": "1952",
+      "nummer": "441",
+      "klasse": "",
+      "fodt": "1896",
+      "dod": "1975",
+      "fagomraade": "Historisk geologi og palæontologi"
+    },
+    {
+      "navn": "Ove Poulsen",
+      "indvalgt": "1990",
+      "nummer": "723",
+      "klasse": "Nmf",
+      "fodt": "1946",
+      "dod": "",
+      "fagomraade": "Optisk fysik, mikroteknologier, energi, forskningspolicy"
+    },
+    {
+      "navn": "Vagn Häger Poulsen",
+      "indvalgt": "1954",
+      "nummer": "454",
+      "klasse": "",
+      "fodt": "1909",
+      "dod": "1970",
+      "fagomraade": "Ny Carlsberg Glyptotek"
+    },
+    {
+      "navn": "Valdemar Jules Poulsen",
+      "indvalgt": "1981",
+      "nummer": "656",
+      "klasse": "Nb",
+      "fodt": "1929",
+      "dod": "2010",
+      "fagomraade": "Geologi med særligt henblik på biostratigrafi"
+    },
+    {
+      "navn": "Jørgen Raasted",
+      "indvalgt": "1980",
+      "nummer": "647",
+      "klasse": "",
+      "fodt": "1927",
+      "dod": "1995",
+      "fagomraade": "Klassisk filologi"
+    },
+    {
+      "navn": "Ebbe Kjeld Rasmussen",
+      "indvalgt": "1951",
+      "nummer": "437",
+      "klasse": "",
+      "fodt": "1901",
+      "dod": "1959",
+      "fagomraade": "Fysik"
+    },
+    {
+      "navn": "Holger Rasmussen",
+      "indvalgt": "1978",
+      "nummer": "619",
+      "klasse": "H",
+      "fodt": "1915",
+      "dod": "2009",
+      "fagomraade": "Etnologi"
+    },
+    {
+      "navn": "Kaare Lund Rasmussen",
+      "indvalgt": "1992",
+      "nummer": "737",
+      "klasse": "Nmf",
+      "fodt": "1953",
+      "dod": "",
+      "fagomraade": "Kosmokemi, geokemi, arkæometri og naturvidenskabsdidaktik"
+    },
+    {
+      "navn": "Poul Nørregaard Rasmussen",
+      "indvalgt": "1974",
+      "nummer": "570",
+      "klasse": "",
+      "fodt": "1922",
+      "dod": "1998",
+      "fagomraade": "Nationaløkonomi"
+    },
+    {
+      "navn": "Svend Erik Rasmussen",
+      "indvalgt": "1981",
+      "nummer": "657",
+      "klasse": "Nmf",
+      "fodt": "1925",
+      "dod": "",
+      "fagomraade": "Uorganisk kemi, faststofkemi, krystallografi"
+    },
+    {
+      "navn": "Otto Emil Ravn",
+      "indvalgt": "1947",
+      "nummer": "417",
+      "klasse": "",
+      "fodt": "1881",
+      "dod": "1952",
+      "fagomraade": "Geografi"
+    },
+    {
+      "navn": "Poul Kristian Brandt Rehberg",
+      "indvalgt": "1944",
+      "nummer": "412",
+      "klasse": "",
+      "fodt": "1895",
+      "dod": "1989",
+      "fagomraade": "Zoofysiologi"
+    },
+    {
+      "navn": "Jens Rehfeld",
+      "indvalgt": "1981",
+      "nummer": "658",
+      "klasse": "Nb",
+      "fodt": "1941",
+      "dod": "",
+      "fagomraade": "Biologisk aktive peptider"
+    },
+    {
+      "navn": "Sven Anders Torsten Reiz",
+      "indvalgt": "1959",
+      "nummer": "480",
+      "klasse": "",
+      "fodt": "1915",
+      "dod": "2000",
+      "fagomraade": "Astronomi"
+    },
+    {
+      "navn": "Poul Jørgen Riis",
+      "indvalgt": "1953",
+      "nummer": "445",
+      "klasse": "H",
+      "fodt": "1910",
+      "dod": "2008",
+      "fagomraade": "Klassisk arkæologi"
+    },
+    {
+      "navn": "Jørgen Rischel",
+      "indvalgt": "1978",
+      "nummer": "620",
+      "klasse": "",
+      "fodt": "1934",
+      "dod": "2007",
+      "fagomraade": "Fonetik, lingvistik"
+    },
+    {
+      "navn": "Peter Roepstorff",
+      "indvalgt": "1990",
+      "nummer": "724",
+      "klasse": "Nb",
+      "fodt": "1942",
+      "dod": "",
+      "fagomraade": "Massespektrometri, molekylærbiologi, proteinkemi"
+    },
+    {
+      "navn": "Alfred Johannes Rosenkrantz",
+      "indvalgt": "1948",
+      "nummer": "429",
+      "klasse": "",
+      "fodt": "1898",
+      "dod": "1974",
+      "fagomraade": "Geologi"
+    },
+    {
+      "navn": "Edgar John Rubin",
+      "indvalgt": "1949",
+      "nummer": "431",
+      "klasse": "",
+      "fodt": "1886",
+      "dod": "1951",
+      "fagomraade": "Eksperimentel psykologi"
+    },
+    {
+      "navn": "Mogens Hegelund Rudkjøbing",
+      "indvalgt": "1961",
+      "nummer": "494",
+      "klasse": "",
+      "fodt": "1915",
+      "dod": "2007",
+      "fagomraade": "Astronomi"
+    },
+    {
+      "navn": "Constantin Emil Sander-Hansen",
+      "indvalgt": "1959",
+      "nummer": "481",
+      "klasse": "",
+      "fodt": "1905",
+      "dod": "1963",
+      "fagomraade": "Ægyptologi"
+    },
+    {
+      "navn": "Else Kai Sass",
+      "indvalgt": "1975",
+      "nummer": "579",
+      "klasse": "",
+      "fodt": "1905",
+      "dod": "1987",
+      "fagomraade": "Kunsthistorie"
+    },
+    {
+      "navn": "Nils Schiørring",
+      "indvalgt": "1962",
+      "nummer": "509",
+      "klasse": "",
+      "fodt": "1910",
+      "dod": "2001",
+      "fagomraade": "Musikvidenskab"
+    },
+    {
+      "navn": "Axel Villiam Schou",
+      "indvalgt": "1960",
+      "nummer": "486",
+      "klasse": "",
+      "fodt": "1902",
+      "dod": "1977",
+      "fagomraade": "Geografi"
+    },
+    {
+      "navn": "Claus Erik Schäffer",
+      "indvalgt": "1977",
+      "nummer": "601",
+      "klasse": "Nmf",
+      "fodt": "1930",
+      "dod": "2016",
+      "fagomraade": "Kemi, uorganisk kemi, koordinationskemi."
+    },
+    {
+      "navn": "Gunnar Seidenfaden",
+      "indvalgt": "1974",
+      "nummer": "571",
+      "klasse": "",
+      "fodt": "1908",
+      "dod": "2001",
+      "fagomraade": "Botanik, ambassadør, udenrigsråd"
+    },
+    {
+      "navn": "Peter Sigmund",
+      "indvalgt": "1988",
+      "nummer": "710",
+      "klasse": "",
+      "fodt": "1936",
+      "dod": "",
+      "fagomraade": "Fysik, partikel-stofvekselvirkning"
+    },
+    {
+      "navn": "Jørgen Christian Siim",
+      "indvalgt": "1960",
+      "nummer": "572",
+      "klasse": "Nb",
+      "fodt": "1915",
+      "dod": "",
+      "fagomraade": "Lægevidenskab, toxoplasma og toxoplasmose, international postgraduat uddannelse og lægevidenskabeligt samarbejde inden for WHO og EU"
+    },
+    {
+      "navn": "Morten Simonsen",
+      "indvalgt": "1968",
+      "nummer": "534",
+      "klasse": "",
+      "fodt": "1921",
+      "dod": "2002",
+      "fagomraade": "Transplantations- og immunbiologi (overført fra udenl. medlem nr. 907)"
+    },
+    {
+      "navn": "Jens Peter Andreas Skautrup",
+      "indvalgt": "1957",
+      "nummer": "467",
+      "klasse": "",
+      "fodt": "1896",
+      "dod": "1982",
+      "fagomraade": "Nordisk sprog"
+    },
+    {
+      "navn": "Jens Christian Skou",
+      "indvalgt": "1965",
+      "nummer": "516",
+      "klasse": "Nb",
+      "fodt": "1918",
+      "dod": "2018",
+      "fagomraade": "Biofysik, fysiologi"
+    },
+    {
+      "navn": "Fridlev Sørensen Skrubbeltrang",
+      "indvalgt": "1965",
+      "nummer": "517",
+      "klasse": "",
+      "fodt": "1900",
+      "dod": "1988",
+      "fagomraade": "Landbohistorie"
+    },
+    {
+      "navn": "Jens Erik Skydsgaard",
+      "indvalgt": "1984",
+      "nummer": "683",
+      "klasse": "H",
+      "fodt": "1932",
+      "dod": "2014",
+      "fagomraade": "Antikkens historie"
+    },
+    {
+      "navn": "Niels Holger Skyum-Nielsen",
+      "indvalgt": "1971",
+      "nummer": "553",
+      "klasse": "",
+      "fodt": "1921",
+      "dod": "1982",
+      "fagomraade": "Historie"
+    },
+    {
+      "navn": "Theodor Sorgenfrei",
+      "indvalgt": "1965",
+      "nummer": "518",
+      "klasse": "",
+      "fodt": "1915",
+      "dod": "1972",
+      "fagomraade": "Teoretisk geologi"
+    },
+    {
+      "navn": "Henning Spang-Hansen",
+      "indvalgt": "1977",
+      "nummer": "602",
+      "klasse": "",
+      "fodt": "1920",
+      "dod": "2002",
+      "fagomraade": "Anvendt og matematisk lingvistik"
+    },
+    {
+      "navn": "Ebbe Cato Spang-Hanssen",
+      "indvalgt": "1982",
+      "nummer": "669",
+      "klasse": "",
+      "fodt": "1928",
+      "dod": "2006",
+      "fagomraade": "Romansk filologi"
+    },
+    {
+      "navn": "Axel Steensberg",
+      "indvalgt": "1954",
+      "nummer": "455",
+      "klasse": "",
+      "fodt": "1906",
+      "dod": "1999",
+      "fagomraade": "Kulturhistorie (med særligt henblik på Norden), materiel folkekultur"
+    },
+    {
+      "navn": "Niels Steensgaard",
+      "indvalgt": "1982",
+      "nummer": "670",
+      "klasse": "H",
+      "fodt": "1932",
+      "dod": "2013",
+      "fagomraade": "Verdenshistorie ca. 1300-1800"
+    },
+    {
+      "navn": "Holger Konrad Sten",
+      "indvalgt": "1956",
+      "nummer": "463",
+      "klasse": "",
+      "fodt": "1907",
+      "dod": "1971",
+      "fagomraade": "Romansk sprog og litteratur"
+    },
+    {
+      "navn": "Adolf Stender-Pedersen",
+      "indvalgt": "1943",
+      "nummer": "407",
+      "klasse": "",
+      "fodt": "1893",
+      "dod": "1963",
+      "fagomraade": "Slavisk sprog og litteratur"
+    },
+    {
+      "navn": "Carl Stief",
+      "indvalgt": "1971",
+      "nummer": "554",
+      "klasse": "",
+      "fodt": "1914",
+      "dod": "1998",
+      "fagomraade": "Slavisk filologi"
+    },
+    {
+      "navn": "Bjarne Stoklund",
+      "indvalgt": "1991",
+      "nummer": "730",
+      "klasse": "H",
+      "fodt": "1928",
+      "dod": "2013",
+      "fagomraade": "Europæisk etnologi."
+    },
+    {
+      "navn": "Arne Krister Strid",
+      "indvalgt": "1976",
+      "nummer": "584",
+      "klasse": "Nmf",
+      "fodt": "1943",
+      "dod": "",
+      "fagomraade": "Botanik, systematisk botanik, plantegeografi, evolutionslære, Grækenlands flora"
+    },
+    {
+      "navn": "Bengt Georg Daniel Strömgren",
+      "indvalgt": "1968",
+      "nummer": "536",
+      "klasse": "",
+      "fodt": "1908",
+      "dod": "1987",
+      "fagomraade": "Astronomi, astrofysik (jvf. nr. 394,1939; overført til udenl. medlem (nr. 847), overført fra udenl. medlem 1968)"
+    },
+    {
+      "navn": "Holger Konrad Sten",
+      "indvalgt": "1956",
+      "nummer": "463",
+      "klasse": "",
+      "fodt": "1907",
+      "dod": "1971",
+      "fagomraade": "Romansk sprog og litteratur"
+    },
+    {
+      "navn": "Ove Sten-Knudsen",
+      "indvalgt": "1968",
+      "nummer": "535",
+      "klasse": "",
+      "fodt": "1919",
+      "dod": "2007",
+      "fagomraade": "Biofysik"
+    },
+    {
+      "navn": "Finn Surlyk",
+      "indvalgt": "1986",
+      "nummer": "698",
+      "klasse": "Nb",
+      "fodt": "1943",
+      "dod": "",
+      "fagomraade": "Geologi, sedimentologi, olie, stratigrafi, palæontologi"
+    },
+    {
+      "navn": "Gunnar O. Svane",
+      "indvalgt": "1979",
+      "nummer": "635",
+      "klasse": "H",
+      "fodt": "1927",
+      "dod": "2012",
+      "fagomraade": "Slavisk sprog og litteratur, albanologi, balkanlingvistik"
+    },
+    {
+      "navn": "Arne Svejgaard",
+      "indvalgt": "1980",
+      "nummer": "648",
+      "klasse": "Nb",
+      "fodt": "1937",
+      "dod": "2016",
+      "fagomraade": "Immunologi, genetik, medicin, transplantation, blod- og vævstyper"
+    },
+    {
+      "navn": "Morten Søndergaard Nielsen",
+      "indvalgt": "1992",
+      "nummer": "648",
+      "klasse": "Nb",
+      "fodt": "1948",
+      "dod": "2021",
+      "fagomraade": "Limnologi"
+    },
+    {
+      "navn": "Bengt Algot Sørensen",
+      "indvalgt": "1978",
+      "nummer": "621",
+      "klasse": "H",
+      "fodt": "1927",
+      "dod": "2008",
+      "fagomraade": "Tysk og nordisk litteratur."
+    },
+    {
+      "navn": "Henning Sørensen",
+      "indvalgt": "1978",
+      "nummer": "622",
+      "klasse": "Nmf",
+      "fodt": "1926",
+      "dod": "2013",
+      "fagomraade": "Geologi, geokemi, petrografi, petrologi, råstoffer, miljø"
+    },
+    {
+      "navn": "John Kousgård Sørensen",
+      "indvalgt": "1980",
+      "nummer": "649",
+      "klasse": "",
+      "fodt": "1925",
+      "dod": "1999",
+      "fagomraade": "Dansk sprog"
+    },
+    {
+      "navn": "Knud Oscar Sørensen",
+      "indvalgt": "1986",
+      "nummer": "699",
+      "klasse": "H",
+      "fodt": "1928",
+      "dod": "",
+      "fagomraade": "Engelsk sprog, anglicismer i dansk"
+    },
+    {
+      "navn": "Søren Ole Sørensen",
+      "indvalgt": "1977",
+      "nummer": "603",
+      "klasse": "",
+      "fodt": "1920",
+      "dod": "2001",
+      "fagomraade": "Musikvidenskab"
+    },
+    {
+      "navn": "Thorvald Julius Sørensen",
+      "indvalgt": "1958",
+      "nummer": "475",
+      "klasse": "",
+      "fodt": "1902",
+      "dod": "1973",
+      "fagomraade": "Botanik"
+    },
+    {
+      "navn": "Ditlev Tamm",
+      "indvalgt": "1987",
+      "nummer": "702",
+      "klasse": "H",
+      "fodt": "1946",
+      "dod": "",
+      "fagomraade": "Dansk og europæisk retshistorie, historie, romerret, kirkeret"
+    },
+    {
+      "navn": "Gunnar Teilum",
+      "indvalgt": "1958",
+      "nummer": "476",
+      "klasse": "",
+      "fodt": "1902",
+      "dod": "1980",
+      "fagomraade": "Patologisk anatomi"
+    },
+    {
+      "navn": "Jørn Christian Hess Thaysen",
+      "indvalgt": "1977",
+      "nummer": "604",
+      "klasse": "",
+      "fodt": "1921",
+      "dod": "1996",
+      "fagomraade": "Intern medicin"
+    },
+    {
+      "navn": "Carsten Thomassen",
+      "indvalgt": "1990",
+      "nummer": "725",
+      "klasse": "",
+      "fodt": "1948",
+      "dod": "",
+      "fagomraade": "Matematik"
+    },
+    {
+      "navn": "Niels Jørgen Thomsen",
+      "indvalgt": "1976",
+      "nummer": "585",
+      "klasse": "H",
+      "fodt": "1930",
+      "dod": "2011",
+      "fagomraade": "Nyere historie, økonomisk historie, dansk politik, pressevæsen, public opinion"
+    },
+    {
+      "navn": "Rudi Thomsen",
+      "indvalgt": "1967",
+      "nummer": "521",
+      "klasse": "",
+      "fodt": "1918",
+      "dod": "2004",
+      "fagomraade": "Oldtidens historie"
+    },
+    {
+      "navn": "Niels Anker Thorn",
+      "indvalgt": "1982",
+      "nummer": "671",
+      "klasse": "Nb",
+      "fodt": "1924",
+      "dod": "2014",
+      "fagomraade": "Fysiologi, neurobiologi, endokrinologi"
+    },
+    {
+      "navn": "Gunnar Axel Wright Thorson",
+      "indvalgt": "1955",
+      "nummer": "459",
+      "klasse": "",
+      "fodt": "1906",
+      "dod": "1971",
+      "fagomraade": "Marinbiologi, marin økologi"
+    },
+    {
+      "navn": "Anders Pontoppidan Thyssen",
+      "indvalgt": "1984",
+      "nummer": "684",
+      "klasse": "",
+      "fodt": "1921",
+      "dod": "2004<",
+      "fagomraade": "Kirkehistorie"
+    },
+    {
+      "navn": "Christian Thodberg",
+      "indvalgt": "1987",
+      "nummer": "703",
+      "klasse": "H",
+      "fodt": "1929",
+      "dod": "2020",
+      "fagomraade": "Byzantinsk musik, teologi, liturgi, hymnologi, Grundtvig"
+    },
+    {
+      "navn": "Knud Dag Nielsen Togeby",
+      "indvalgt": "1961",
+      "nummer": "495",
+      "klasse": "",
+      "fodt": "1896",
+      "dod": "1974",
+      "fagomraade": "Romansk sprog og litteratur"
+    },
+    {
+      "navn": "Helge Gottlieb Topsøe-Jensen",
+      "indvalgt": "1953",
+      "nummer": "446",
+      "klasse": "",
+      "fodt": "1896",
+      "dod": "1976",
+      "fagomraade": "Universitetsbibliotekar"
+    },
+    {
+      "navn": "Hans Marius Nielsen Tornehave",
+      "indvalgt": "1960",
+      "nummer": "487",
+      "klasse": "",
+      "fodt": "1915",
+      "dod": "1998",
+      "fagomraade": "Matematik"
+    },
+    {
+      "navn": "Jørgen Andreas Troels-Smith",
+      "indvalgt": "1961",
+      "nummer": "496",
+      "klasse": "",
+      "fodt": "1916",
+      "dod": "1991",
+      "fagomraade": "Mosegeologi"
+    },
+    {
+      "navn": "Niels Tygstrup",
+      "indvalgt": "1981",
+      "nummer": "659",
+      "klasse": "Nb",
+      "fodt": "1926",
+      "dod": "2009",
+      "fagomraade": "Hepatologi, intern medicin"
+    },
+    {
+      "navn": "Jens Ulstrup",
+      "indvalgt": "1992",
+      "nummer": "739",
+      "klasse": "Nmf",
+      "fodt": "1941",
+      "dod": "",
+      "fagomraade": "Uorganisk og teoretisk kemi, metallers kemi i biologiske systemer, nanoskalakemi"
+    },
+    {
+      "navn": "Hans Henriksen Ussing",
+      "indvalgt": "1955",
+      "nummer": "460",
+      "klasse": "",
+      "fodt": "1911",
+      "dod": "2000",
+      "fagomraade": "Zoofysiologi"
+    },
+    {
+      "navn": "Stig Erik Veibel",
+      "indvalgt": "1955",
+      "nummer": "461",
+      "klasse": "",
+      "fodt": "1898",
+      "dod": "1976",
+      "fagomraade": "Oeganisk kemi"
+    },
+    {
+      "navn": "Preben Christian Alexander von Magnus",
+      "indvalgt": "1968",
+      "nummer": "530",
+      "klasse": "",
+      "fodt": "1912",
+      "dod": "1973",
+      "fagomraade": "Statens Seruminstitut"
+    },
+    {
+      "navn": "Torkel Weis-Fogh",
+      "indvalgt": "1961",
+      "nummer": "497",
+      "klasse": "",
+      "fodt": "1922",
+      "dod": "1975",
+      "fagomraade": "Zoofysiologi, zoologi"
+    },
+    {
+      "navn": "Jens Knud Waaben",
+      "indvalgt": "1977",
+      "nummer": "605",
+      "klasse": "H",
+      "fodt": "1921",
+      "dod": "2008",
+      "fagomraade": "Retsvidenskab (strafferet)."
+    },
+    {
+      "navn": "Diter Holger von Wettstein",
+      "indvalgt": "1965",
+      "nummer": "519",
+      "klasse": "Nb",
+      "fodt": "1929",
+      "dod": "2017",
+      "fagomraade": "Genetik"
+    },
+    {
+      "navn": "Mogens Christian Wanning Westergaard",
+      "indvalgt": "1955",
+      "nummer": "462",
+      "klasse": "",
+      "fodt": "1912",
+      "dod": "1975",
+      "fagomraade": "Genetik"
+    },
+    {
+      "navn": "Ole Westergaard",
+      "indvalgt": "1992",
+      "nummer": "740",
+      "klasse": "Nb",
+      "fodt": "1940",
+      "dod": "1975",
+      "fagomraade": "Biokemi"
+    },
+    {
+      "navn": "Jens Otto Wieth",
+      "indvalgt": "1978",
+      "nummer": "623",
+      "klasse": "",
+      "fodt": "1932",
+      "dod": "1984",
+      "fagomraade": "Biofysik"
+    },
+    {
+      "navn": "Karl Georg Wingstrand",
+      "indvalgt": "1959",
+      "nummer": "482",
+      "klasse": "",
+      "fodt": "1919",
+      "dod": "1993",
+      "fagomraade": "Sammenlignende anatomi og fysiologi"
+    },
+    {
+      "navn": "Aage Finn Rahr Winther",
+      "indvalgt": "1968",
+      "nummer": "537",
+      "klasse": "Nmf",
+      "fodt": "1926",
+      "dod": "2011",
+      "fagomraade": "Teoretisk fysik"
+    },
+    {
+      "navn": "Erik Zeuthen",
+      "indvalgt": "1958",
+      "nummer": "477",
+      "klasse": "",
+      "fodt": "1914",
+      "dod": "1980",
+      "fagomraade": "Carlsbergfondets Biologiske Institut"
+    },
+    {
+      "navn": "Per Øhrgaard",
+      "indvalgt": "1991",
+      "nummer": "731",
+      "klasse": "H",
+      "fodt": "1944",
+      "dod": "",
+      "fagomraade": "Tysk (litteratur, samfund, historie), germansk filologi"
+    },
+    {
+      "navn": "Mogens Ørsnes",
+      "indvalgt": "1985",
+      "nummer": "688",
+      "klasse": "",
+      "fodt": "1925",
+      "dod": "1994",
+      "fagomraade": "Arkæologi"
+    }
+  ],
+  "meta": {
+    "title": "Medlemmer af Det Kongelige Danske Videnskabernes Selskab - Free Download",
+    "description": "Medlemmer af Det Kongelige Danske Videnskabernes Selskab med år for indvalg, medlemsnummer, klasse, fødsels- og dødsår samt fagområde. Contains 337 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Medlemmer af Det Kongelige Danske Videnskabernes Selskab | ListBase",
+    "seo_description": "Download Medlemmer af Det Kongelige Danske Videnskabernes Selskab — 337 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 337 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Medlemmer_af_Videnskabernes_Selskab"
+    ]
+  }
+}
