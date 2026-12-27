@@ -1,0 +1,471 @@
+{
+  "id": "da-naturtyper-habitatdirektivet",
+  "name": "Danske naturtyper beskyttet af habitatdirektivet",
+  "title": "Danske naturtyper beskyttet af habitatdirektivet",
+  "description": "Naturtyper i Danmark, der er beskyttet i kraft af EU's habitatdirektiv, med typenummer, autoriseret kort navn, fuldt navn i bekendtgørelse nr. 926 af 27. juni 2016 og angivelse af prioriterede naturtyper.",
+  "category": "science",
+  "source": "https://da.wikipedia.org/wiki/Liste_over_danske_naturtyper_beskyttet_af_Habitatdirektivet",
+  "source_url": "https://da.wikipedia.org/wiki/Liste_over_danske_naturtyper_beskyttet_af_Habitatdirektivet",
+  "updated": "2026-12",
+  "record_count": 60,
+  "columns": [
+    {
+      "key": "type_code",
+      "label": "Type Code",
+      "type": "number"
+    },
+    {
+      "key": "short_name",
+      "label": "Short Name",
+      "type": "string"
+    },
+    {
+      "key": "full_name",
+      "label": "Full Name",
+      "type": "string"
+    },
+    {
+      "key": "priority_habitat",
+      "label": "Priority Habitat",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "type_code": "1110",
+      "short_name": "Sandbanke",
+      "full_name": "Sandbanker med lavvandet vedvarende dække af havvand",
+      "priority_habitat": "nej",
+      "group": "Havnære naturtyper"
+    },
+    {
+      "type_code": "1130",
+      "short_name": "Flodmunding",
+      "full_name": "Flodmundinger",
+      "priority_habitat": "nej",
+      "group": "Havnære naturtyper"
+    },
+    {
+      "type_code": "1140",
+      "short_name": "Vadeflade",
+      "full_name": "Mudder- og sandflader blottet ved ebbe",
+      "priority_habitat": "nej",
+      "group": "Havnære naturtyper"
+    },
+    {
+      "type_code": "1150",
+      "short_name": "Lagune",
+      "full_name": "Kystlaguner og strandsøer",
+      "priority_habitat": "ja",
+      "group": "Havnære naturtyper"
+    },
+    {
+      "type_code": "1160",
+      "short_name": "Bugt",
+      "full_name": "Større lavvandede bugter og vige",
+      "priority_habitat": "nej",
+      "group": "Havnære naturtyper"
+    },
+    {
+      "type_code": "1170",
+      "short_name": "Rev",
+      "full_name": "Rev",
+      "priority_habitat": "nej",
+      "group": "Havnære naturtyper"
+    },
+    {
+      "type_code": "1180",
+      "short_name": "Boblerev",
+      "full_name": "Boblerev",
+      "priority_habitat": "nej",
+      "group": "Havnære naturtyper"
+    },
+    {
+      "type_code": "1210",
+      "short_name": "Strandvold med enårige planter",
+      "full_name": "Enårig vegetation på stenede strandvolde",
+      "priority_habitat": "nej",
+      "group": "Havklinter og stenede strande"
+    },
+    {
+      "type_code": "1220",
+      "short_name": "Strandvold med flerårige planter",
+      "full_name": "Flerårig vegetation på stenede strande",
+      "priority_habitat": "nej",
+      "group": "Havklinter og stenede strande"
+    },
+    {
+      "type_code": "1230",
+      "short_name": "Kystklint eller -klippe",
+      "full_name": "Klinter eller klipper ved kysten",
+      "priority_habitat": "nej",
+      "group": "Havklinter og stenede strande"
+    },
+    {
+      "type_code": "1310",
+      "short_name": "Enårig strandvegetation",
+      "full_name": "Vegetation af kveller eller andre enårige strandplanter, der koloniserer mudder og sand",
+      "priority_habitat": "nej",
+      "group": "Strandenge og marskkområder"
+    },
+    {
+      "type_code": "1320",
+      "short_name": "Vadegræssamfund",
+      "full_name": "Vadegræssamfund",
+      "priority_habitat": "nej",
+      "group": "Strandenge og marskkområder"
+    },
+    {
+      "type_code": "1330",
+      "short_name": "Strandeng",
+      "full_name": "Strandenge",
+      "priority_habitat": "nej",
+      "group": "Strandenge og marskkområder"
+    },
+    {
+      "type_code": "1340",
+      "short_name": "Indlandssalteng",
+      "full_name": "Indlandssaltenge",
+      "priority_habitat": "ja",
+      "group": "Strandenge og marskkområder"
+    },
+    {
+      "type_code": "2110",
+      "short_name": "Forklit",
+      "full_name": "Forstrand og begyndende klitdannelser",
+      "priority_habitat": "nej",
+      "group": "Kystklitter"
+    },
+    {
+      "type_code": "2120",
+      "short_name": "Hvid klit",
+      "full_name": "Hvide klitter og vandremiler",
+      "priority_habitat": "nej",
+      "group": "Kystklitter"
+    },
+    {
+      "type_code": "2130",
+      "short_name": "Grå/grøn klit",
+      "full_name": "Stabile kystklitter med urteagtig vegetation (grå klit og grønsværklit)",
+      "priority_habitat": "ja",
+      "group": "Kystklitter"
+    },
+    {
+      "type_code": "2140",
+      "short_name": "Klithede",
+      "full_name": "Kystklitter med dværgbuskvegetation (klithede)",
+      "priority_habitat": "ja",
+      "group": "Kystklitter"
+    },
+    {
+      "type_code": "2160",
+      "short_name": "Havtornklit",
+      "full_name": "Kystklitter med havtorn",
+      "priority_habitat": "nej",
+      "group": "Kystklitter"
+    },
+    {
+      "type_code": "2170",
+      "short_name": "Grårisklit",
+      "full_name": "Kystklitter med gråris",
+      "priority_habitat": "nej",
+      "group": "Kystklitter"
+    },
+    {
+      "type_code": "2180",
+      "short_name": "Skovklit",
+      "full_name": "Kystklitter med selvsåede bestande af hjemmehørende træarter",
+      "priority_habitat": "nej",
+      "group": "Kystklitter"
+    },
+    {
+      "type_code": "2190",
+      "short_name": "Klitlavning",
+      "full_name": "Fugtige klitlavninger",
+      "priority_habitat": "nej",
+      "group": "Kystklitter"
+    },
+    {
+      "type_code": "2250",
+      "short_name": "Enebærklit",
+      "full_name": "Kystklitter med enebær",
+      "priority_habitat": "ja",
+      "group": "Kystklitter"
+    },
+    {
+      "type_code": "2310",
+      "short_name": "Visse-indlandsklit",
+      "full_name": "Indlandsklitter med lyng og visse",
+      "priority_habitat": "nej",
+      "group": "Indlandsklitter"
+    },
+    {
+      "type_code": "2320",
+      "short_name": "Revling-indlandsklit",
+      "full_name": "Indlandsklitter med lyng og revling",
+      "priority_habitat": "nej",
+      "group": "Indlandsklitter"
+    },
+    {
+      "type_code": "2330",
+      "short_name": "Græs-indlandsklit",
+      "full_name": "Indlandsklitter med åbne græsarealer med sandskæg og hvene",
+      "priority_habitat": "nej",
+      "group": "Indlandsklitter"
+    },
+    {
+      "type_code": "3110",
+      "short_name": "Lobeliesø",
+      "full_name": "Kalk- og næringsfattige søer og vandhuller (lobeliesøer)",
+      "priority_habitat": "nej",
+      "group": "Vandområder"
+    },
+    {
+      "type_code": "3130",
+      "short_name": "Søbred med småurter",
+      "full_name": "Ret næringsfattige søer og vandhuller med små amfibiske planter ved bredden",
+      "priority_habitat": "nej",
+      "group": "Vandområder"
+    },
+    {
+      "type_code": "3140",
+      "short_name": "Kransnålalge-sø",
+      "full_name": "Kalkrige søer og vandhuller med kransnålalger",
+      "priority_habitat": "nej",
+      "group": "Vandområder"
+    },
+    {
+      "type_code": "3150",
+      "short_name": "Næringsrig sø",
+      "full_name": "Næringsrige søer og vandhuller med flydeplanter eller store vandaks",
+      "priority_habitat": "nej",
+      "group": "Vandområder"
+    },
+    {
+      "type_code": "3160",
+      "short_name": "Brunvandet sø",
+      "full_name": "Brunvandede søer og vandhuller",
+      "priority_habitat": "nej",
+      "group": "Vandområder"
+    },
+    {
+      "type_code": "3260",
+      "short_name": "Vandløb",
+      "full_name": "Vandløb med vandplanter",
+      "priority_habitat": "nej",
+      "group": "Vandløb"
+    },
+    {
+      "type_code": "3270",
+      "short_name": "Å-mudderbanke",
+      "full_name": "Vandløb med tidvis blottet mudder med enårige planter",
+      "priority_habitat": "nej",
+      "group": "Vandløb"
+    },
+    {
+      "type_code": "4010",
+      "short_name": "Våd hede",
+      "full_name": "Våde dværgbusksamfund med klokkelyng",
+      "priority_habitat": "nej",
+      "group": "Heder"
+    },
+    {
+      "type_code": "4030",
+      "short_name": "Tør hede",
+      "full_name": "Tørre dværgbusksamfund (heder)",
+      "priority_habitat": "nej",
+      "group": "Heder"
+    },
+    {
+      "type_code": "5130",
+      "short_name": "Enekrat",
+      "full_name": "Enekrat på heder, overdrev eller skrænter",
+      "priority_habitat": "nej",
+      "group": "Krat"
+    },
+    {
+      "type_code": "6210",
+      "short_name": "Kalkoverdrev",
+      "full_name": "Overdrev og krat på mere eller mindre kalkholdig bund (* vigtige orkidélokaliteter)",
+      "priority_habitat": "nej",
+      "group": "Overdrev"
+    },
+    {
+      "type_code": "6120",
+      "short_name": "Tørt kalksandsoverdrev",
+      "full_name": "Meget tør overdrevs- eller skræntvegetation på kalkholdigt sand",
+      "priority_habitat": "ja",
+      "group": "Overdrev"
+    },
+    {
+      "type_code": "6230",
+      "short_name": "Surt overdrev",
+      "full_name": "Artsrige overdrev eller græsheder på mere eller mindre sur bund",
+      "priority_habitat": "ja",
+      "group": "Overdrev"
+    },
+    {
+      "type_code": "6410",
+      "short_name": "Tidvis våd eng",
+      "full_name": "Tidvis våde enge på mager eller kalkrig bund, ofte med blåtop",
+      "priority_habitat": "nej",
+      "group": "Kulturskabte, våde enge"
+    },
+    {
+      "type_code": "6430",
+      "short_name": "Urtebræmme",
+      "full_name": "Bræmmer med høje urter langs vandløb eller skyggende skovbryn",
+      "priority_habitat": "nej",
+      "group": "Kulturskabte, våde enge"
+    },
+    {
+      "type_code": "7110",
+      "short_name": "Højmose",
+      "full_name": "Aktive højmoser",
+      "priority_habitat": "ja",
+      "group": "Sure moser og tørvemoser"
+    },
+    {
+      "type_code": "7120",
+      "short_name": "Nedbrudt højmose",
+      "full_name": "Nedbrudte højmoser med mulighed for naturlig gendannelse",
+      "priority_habitat": "nej",
+      "group": "Sure moser og tørvemoser"
+    },
+    {
+      "type_code": "7140",
+      "short_name": "Hængesæk",
+      "full_name": "Hængesæk og andre kærsamfund dannet flydende i vand",
+      "priority_habitat": "nej",
+      "group": "Sure moser og tørvemoser"
+    },
+    {
+      "type_code": "7150",
+      "short_name": "Tørvelavning",
+      "full_name": "Plantesamfund med næbfrø, soldug eller ulvefod på vådt sand eller blottet tørv",
+      "priority_habitat": "nej",
+      "group": "Sure moser og tørvemoser"
+    },
+    {
+      "type_code": "7210",
+      "short_name": "Avneknippemose",
+      "full_name": "Kalkrige moser og sumpe med hvas avneknippe",
+      "priority_habitat": "ja",
+      "group": "Kalkrige lavmoser"
+    },
+    {
+      "type_code": "7220",
+      "short_name": "Kildevæld",
+      "full_name": "Kilder og væld med kalkholdigt (hårdt) vand",
+      "priority_habitat": "ja",
+      "group": "Kalkrige lavmoser"
+    },
+    {
+      "type_code": "7230",
+      "short_name": "Rigkær",
+      "full_name": "Rigkær",
+      "priority_habitat": "nej",
+      "group": "Kalkrige lavmoser"
+    },
+    {
+      "type_code": "8220",
+      "short_name": "Indlandsklippe",
+      "full_name": "Indlandsklipper af kalkfattige bjergarter",
+      "priority_habitat": "nej",
+      "group": "Klippesprækker"
+    },
+    {
+      "type_code": "8230",
+      "short_name": "Indlandsklippe med pionerplanter",
+      "full_name": "Indlandsklipper af kalkfattige bjergarter med pionerplantesamfund",
+      "priority_habitat": "nej",
+      "group": "Klippesprækker"
+    },
+    {
+      "type_code": "8330",
+      "short_name": "Havgrotte",
+      "full_name": "Havgrotter, der står helt eller delvis under vand",
+      "priority_habitat": "nej",
+      "group": "Havgrotter"
+    },
+    {
+      "type_code": "9110",
+      "short_name": "Bøg på mor",
+      "full_name": "Bøgeskove på morbund uden kristtorn",
+      "priority_habitat": "nej",
+      "group": "Skove"
+    },
+    {
+      "type_code": "9120",
+      "short_name": "Bøg på mor med kristtorn",
+      "full_name": "Bøgeskove på morbund med kristtorn",
+      "priority_habitat": "nej",
+      "group": "Skove"
+    },
+    {
+      "type_code": "9130",
+      "short_name": "Bøg på muld",
+      "full_name": "Bøgeskove på muldbund",
+      "priority_habitat": "nej",
+      "group": "Skove"
+    },
+    {
+      "type_code": "9150",
+      "short_name": "Bøg på kalk",
+      "full_name": "Bøgeskove på kalkbund",
+      "priority_habitat": "nej",
+      "group": "Skove"
+    },
+    {
+      "type_code": "9160",
+      "short_name": "Ege-blandskov",
+      "full_name": "Egeskove og blandskove på mere eller mindre rig jordbund",
+      "priority_habitat": "nej",
+      "group": "Skove"
+    },
+    {
+      "type_code": "9170",
+      "short_name": "Vinteregeskov",
+      "full_name": "Vinteregeskove i østlige (subkontinentale) egne",
+      "priority_habitat": "nej",
+      "group": "Skove"
+    },
+    {
+      "type_code": "9190",
+      "short_name": "Stilkege-krat",
+      "full_name": "Stilkegeskove og -krat på mager sur bund",
+      "priority_habitat": "nej",
+      "group": "Skove"
+    },
+    {
+      "type_code": "91D0",
+      "short_name": "Skovbevokset tørvemose",
+      "full_name": "Skovbevoksede tørvemoser",
+      "priority_habitat": "ja",
+      "group": "Skove"
+    },
+    {
+      "type_code": "91E0",
+      "short_name": "Elle- og askeskov",
+      "full_name": "Elle- og askeskove ved vandløb, søer og væld",
+      "priority_habitat": "ja",
+      "group": "Skove"
+    }
+  ],
+  "meta": {
+    "title": "Danske naturtyper beskyttet af habitatdirektivet - Free Download",
+    "description": "Naturtyper i Danmark, der er beskyttet i kraft af EU's habitatdirektiv, med typenummer, autoriseret kort navn, fuldt navn i bekendtgørelse nr. 926 af 27. juni 2016 og angivelse af prioriterede naturtyper. Contains 60 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske naturtyper beskyttet af habitatdirektivet | ListBase",
+    "seo_description": "Download Danske naturtyper beskyttet af habitatdirektivet — 60 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 60 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Liste_over_danske_naturtyper_beskyttet_af_Habitatdirektivet"
+    ]
+  }
+}

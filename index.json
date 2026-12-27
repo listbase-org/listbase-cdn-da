@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-26T02:30:46.220Z",
-  "total_datasets": 610,
-  "total_records": 252179,
+  "generated": "2026-12-27T02:22:45.071Z",
+  "total_datasets": 611,
+  "total_records": 252239,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "society",
@@ -14442,6 +14442,32 @@
         "xlsx": {
           "name": "da-meteoritter_DA.xlsx",
           "size": 7090
+        }
+      }
+    },
+    {
+      "id": "da-naturtyper-habitatdirektivet",
+      "name": "Danske naturtyper beskyttet af habitatdirektivet",
+      "category": "science",
+      "record_count": 60,
+      "columns": [
+        "type_code",
+        "short_name",
+        "full_name",
+        "priority_habitat",
+        "group"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Liste_over_danske_naturtyper_beskyttet_af_Habitatdirektivet",
+      "updated": "2026-12",
+      "size": 14499,
+      "files": {
+        "csv": {
+          "name": "da-naturtyper-habitatdirektivet_DA.csv",
+          "size": 5575
+        },
+        "xlsx": {
+          "name": "da-naturtyper-habitatdirektivet_DA.xlsx",
+          "size": 9894
         }
       }
     },
