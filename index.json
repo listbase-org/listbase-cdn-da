@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-27T02:22:53.617Z",
-  "total_datasets": 612,
-  "total_records": 252365,
+  "generated": "2026-12-27T02:23:01.627Z",
+  "total_datasets": 613,
+  "total_records": 252434,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "transport",
@@ -16928,6 +16928,29 @@
         "xlsx": {
           "name": "da-hoteller_DA.xlsx",
           "size": 31987
+        }
+      }
+    },
+    {
+      "id": "da-kommuners-slogans",
+      "name": "Danske kommuners slogans",
+      "category": "tourism",
+      "record_count": 69,
+      "columns": [
+        "municipality",
+        "slogan"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Liste_over_danske_kommuners_slogans",
+      "updated": "2026-12",
+      "size": 8327,
+      "files": {
+        "csv": {
+          "name": "da-kommuners-slogans_DA.csv",
+          "size": 3510
+        },
+        "xlsx": {
+          "name": "da-kommuners-slogans_DA.xlsx",
+          "size": 8969
         }
       }
     },
