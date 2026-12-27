@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-27T02:22:45.071Z",
-  "total_datasets": 611,
-  "total_records": 252239,
+  "generated": "2026-12-27T02:22:53.617Z",
+  "total_datasets": 612,
+  "total_records": 252365,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -5833,6 +5833,30 @@
         "xlsx": {
           "name": "da-dialekter_DA.xlsx",
           "size": 7883
+        }
+      }
+    },
+    {
+      "id": "da-kasusrelikter",
+      "name": "Kasusrelikter i dansk",
+      "category": "language",
+      "record_count": 126,
+      "columns": [
+        "expression",
+        "form",
+        "preposition"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Kasusrelikter_i_dansk",
+      "updated": "2026-12",
+      "size": 14088,
+      "files": {
+        "csv": {
+          "name": "da-kasusrelikter_DA.csv",
+          "size": 3811
+        },
+        "xlsx": {
+          "name": "da-kasusrelikter_DA.xlsx",
+          "size": 9312
         }
       }
     },

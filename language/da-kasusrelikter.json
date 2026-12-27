@@ -1,0 +1,671 @@
+{
+  "id": "da-kasusrelikter",
+  "name": "Kasusrelikter i dansk",
+  "title": "Kasusrelikter i dansk",
+  "description": "Danske kasusrelikter (kasuslevn): faste udtryk, især præpositionsforbindelser, der har bevaret en gammel kasusform, opdelt i e-former, s-former og andre former.",
+  "category": "language",
+  "source": "https://da.wikipedia.org/wiki/Kasusrelikter_i_dansk",
+  "source_url": "https://da.wikipedia.org/wiki/Kasusrelikter_i_dansk",
+  "updated": "2026-12",
+  "record_count": 126,
+  "columns": [
+    {
+      "key": "expression",
+      "label": "Expression",
+      "type": "string"
+    },
+    {
+      "key": "form",
+      "label": "Form",
+      "type": "string"
+    },
+    {
+      "key": "preposition",
+      "label": "Preposition",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "expression": "ad åre",
+      "form": "E-former",
+      "preposition": "ad"
+    },
+    {
+      "expression": "af gårde",
+      "form": "E-former",
+      "preposition": "af"
+    },
+    {
+      "expression": "af huse",
+      "form": "E-former",
+      "preposition": "af"
+    },
+    {
+      "expression": "af hænde",
+      "form": "E-former",
+      "preposition": "af"
+    },
+    {
+      "expression": "af lave (dativ af lag )",
+      "form": "E-former",
+      "preposition": "af"
+    },
+    {
+      "expression": "af syne",
+      "form": "E-former",
+      "preposition": "af"
+    },
+    {
+      "expression": "for fode",
+      "form": "E-former",
+      "preposition": "for"
+    },
+    {
+      "expression": "fra borde",
+      "form": "E-former",
+      "preposition": "fra"
+    },
+    {
+      "expression": "i blinde",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i borde",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i drømme",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i (folke-)munde",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i grunde",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i gårde",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i hænde",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i (u-)lave",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i live",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i rette",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i sinde",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i smult vande",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i søvne",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i (u-)tide",
+      "form": "E-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "inden døre",
+      "form": "E-former",
+      "preposition": "inden"
+    },
+    {
+      "expression": "med (u-)rette",
+      "form": "E-former",
+      "preposition": "med"
+    },
+    {
+      "expression": "med rode",
+      "form": "E-former",
+      "preposition": "med"
+    },
+    {
+      "expression": "om dage",
+      "form": "E-former",
+      "preposition": "om"
+    },
+    {
+      "expression": "oven senge",
+      "form": "E-former",
+      "preposition": "oven"
+    },
+    {
+      "expression": "oven vande",
+      "form": "E-former",
+      "preposition": "oven"
+    },
+    {
+      "expression": "på fode",
+      "form": "E-former",
+      "preposition": "på"
+    },
+    {
+      "expression": "på færde",
+      "form": "E-former",
+      "preposition": "på"
+    },
+    {
+      "expression": "på sinde",
+      "form": "E-former",
+      "preposition": "på"
+    },
+    {
+      "expression": "på tide",
+      "form": "E-former",
+      "preposition": "på"
+    },
+    {
+      "expression": "på tinge",
+      "form": "E-former",
+      "preposition": "på"
+    },
+    {
+      "expression": "til døde",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til fulde",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til grunde",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til hobe",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til huse",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til hånde",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til live",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til orde",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til rette",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til skamme",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til stede",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til syne",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til veje",
+      "form": "E-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "uden døre",
+      "form": "E-former",
+      "preposition": "uden"
+    },
+    {
+      "expression": "under fode",
+      "form": "E-former",
+      "preposition": "under"
+    },
+    {
+      "expression": "under mulde",
+      "form": "E-former",
+      "preposition": "under"
+    },
+    {
+      "expression": "ved aftens-, midnats-, natte-, nytårs-, sommer- og vinter- tide",
+      "form": "E-former",
+      "preposition": "ved"
+    },
+    {
+      "expression": "i aftes",
+      "form": "S-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i eftermiddags",
+      "form": "S-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i formiddags",
+      "form": "S-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i mandags, tirsdags osv",
+      "form": "S-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "i morges",
+      "form": "S-former",
+      "preposition": "i"
+    },
+    {
+      "expression": "inden/uden - bords",
+      "form": "S-former",
+      "preposition": "inden-/uden-"
+    },
+    {
+      "expression": "inden/uden - bys",
+      "form": "S-former",
+      "preposition": "inden-/uden-"
+    },
+    {
+      "expression": "inden/uden - dørs",
+      "form": "S-former",
+      "preposition": "inden-/uden-"
+    },
+    {
+      "expression": "inden/uden - lands",
+      "form": "S-former",
+      "preposition": "inden-/uden-"
+    },
+    {
+      "expression": "inden/uden - skærs",
+      "form": "S-former",
+      "preposition": "inden-/uden-"
+    },
+    {
+      "expression": "inden/uden - sogns",
+      "form": "S-former",
+      "preposition": "inden-/uden-"
+    },
+    {
+      "expression": "inden/uden - rigs",
+      "form": "S-former",
+      "preposition": "inden-/uden-"
+    },
+    {
+      "expression": "inden/uden - vælts",
+      "form": "S-former",
+      "preposition": "inden-/uden-"
+    },
+    {
+      "expression": "inden/uden - tings",
+      "form": "S-former",
+      "preposition": "inden-/uden-"
+    },
+    {
+      "expression": "midt-skibs",
+      "form": "S-former",
+      "preposition": "midt-"
+    },
+    {
+      "expression": "midt-vejs",
+      "form": "S-former",
+      "preposition": "midt-"
+    },
+    {
+      "expression": "på tværs",
+      "form": "S-former",
+      "preposition": "på"
+    },
+    {
+      "expression": "til bens",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til blods",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til bords",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til bunds",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til dags",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til dels",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til doms",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til fals",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til felts",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til fjelds",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til fods",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til freds",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til gavns",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til knivs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til køjs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til lands",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til livs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til låns",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til havs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til himmels",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til måls",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til orlogs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til overs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til pægls",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til pæls",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til rors",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til råds",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til sengs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til sinds",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til skovs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til søs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til tings",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til tops",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til torvs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til tåls",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til vands",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til vejrs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til vogns",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til vægs",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til værks",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "til års",
+      "form": "S-former",
+      "preposition": "til"
+    },
+    {
+      "expression": "under-vejs",
+      "form": "S-former",
+      "preposition": "under-"
+    },
+    {
+      "expression": "alle hånde",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "allesteds nærværende",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "alle vegne",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "alskens",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "dødsens",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "fredsens",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "havsens",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "hjertens",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "højbords",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "højen mast",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "landsens",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "livsens",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "mange hånde",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "nådsens",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "stundom",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "ungersvend",
+      "form": "Andre",
+      "preposition": ""
+    },
+    {
+      "expression": "vilden sky",
+      "form": "Andre",
+      "preposition": ""
+    }
+  ],
+  "meta": {
+    "title": "Kasusrelikter i dansk - Free Download",
+    "description": "Danske kasusrelikter (kasuslevn): faste udtryk, især præpositionsforbindelser, der har bevaret en gammel kasusform, opdelt i e-former, s-former og andre former. Contains 126 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kasusrelikter i dansk | ListBase",
+    "seo_description": "Download Kasusrelikter i dansk — 126 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 126 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Kasusrelikter_i_dansk"
+    ]
+  }
+}
