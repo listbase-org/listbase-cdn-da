@@ -1,0 +1,373 @@
+{
+  "id": "da-socialministre",
+  "name": "Danmarks socialministre",
+  "title": "Danmarks socialministre",
+  "description": "Liste over Danmarks socialministre siden 1920 med parti, tiltrædelses- og afgangsdato samt de regeringer, de sad i.",
+  "category": "society",
+  "source": "https://da.wikipedia.org/wiki/Socialministre_fra_Danmark",
+  "source_url": "https://da.wikipedia.org/wiki/Socialministre_fra_Danmark",
+  "updated": "2026-12",
+  "record_count": 46,
+  "columns": [
+    {
+      "key": "minister",
+      "label": "Minister",
+      "type": "string"
+    },
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    },
+    {
+      "key": "start",
+      "label": "Start",
+      "type": "string"
+    },
+    {
+      "key": "end",
+      "label": "End",
+      "type": "string"
+    },
+    {
+      "key": "governments",
+      "label": "Governments",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "minister": "Jens Jensen",
+      "party": "Socialdemokratiet",
+      "start": "05.04.1920",
+      "end": "05.05.1920",
+      "governments": "Ministeriet M.P. Friis"
+    },
+    {
+      "minister": "Frederik Borgbjerg",
+      "party": "Socialdemokratiet",
+      "start": "23.04.1924",
+      "end": "14.12.1926",
+      "governments": "Ministeriet Thorvald Stauning I"
+    },
+    {
+      "minister": "K.K. Steincke",
+      "party": "Socialdemokratiet",
+      "start": "30.04.1929",
+      "end": "05.11.1935",
+      "governments": "Ministeriet Thorvald Stauning II"
+    },
+    {
+      "minister": "Ludvig Christensen",
+      "party": "Socialdemokratiet",
+      "start": "05.11.1935",
+      "end": "08.07.1940",
+      "governments": "Ministeriet Thorvald Stauning II"
+    },
+    {
+      "minister": "Johannes Kjærbøl",
+      "party": "Socialdemokratiet",
+      "start": "08.07.1940",
+      "end": "09.11.1942",
+      "governments": "Ministeriet Thorvald Stauning III , Regeringen Vilhelm Buhl I"
+    },
+    {
+      "minister": "Laurits Hansen",
+      "party": "Socialdemokratiet",
+      "start": "09.11.1942",
+      "end": "05.05.1945",
+      "governments": "Regeringen Scavenius"
+    },
+    {
+      "minister": "Hans Hedtoft",
+      "party": "Socialdemokratiet",
+      "start": "05.05.1945",
+      "end": "07.11.1945",
+      "governments": "Regeringen Vilhelm Buhl II"
+    },
+    {
+      "minister": "Søren P. Larsen",
+      "party": "Venstre",
+      "start": "07.11.1945",
+      "end": "24.04.1947",
+      "governments": "Regeringen Knud Kristensen"
+    },
+    {
+      "minister": "Jens Sønderup",
+      "party": "Venstre",
+      "start": "24.04.1947",
+      "end": "13.11.1947",
+      "governments": "Regeringen Knud Kristensen"
+    },
+    {
+      "minister": "Johan Strøm",
+      "party": "Socialdemokratiet",
+      "start": "13.11.1947",
+      "end": "30.10.1950",
+      "governments": "Regeringen Hans Hedtoft I"
+    },
+    {
+      "minister": "Poul Sørensen",
+      "party": "Det Konservative Folkeparti",
+      "start": "30.10.1950",
+      "end": "30.09.1953",
+      "governments": "Regeringen Erik Eriksen"
+    },
+    {
+      "minister": "Johan Strøm",
+      "party": "Socialdemokratiet",
+      "start": "30.09.1953",
+      "end": "28.05.1957",
+      "governments": "Regeringen Hans Hedtoft II , Regeringen H.C. Hansen I"
+    },
+    {
+      "minister": "Julius Bomholt",
+      "party": "Socialdemokratiet",
+      "start": "28.05.1957",
+      "end": "07.09.1961",
+      "governments": "Regeringen H.C. Hansen II , Regeringen Viggo Kampmann I & II"
+    },
+    {
+      "minister": "Kaj Bundvad",
+      "party": "Socialdemokratiet",
+      "start": "07.09.1961",
+      "end": "02.02.1968",
+      "governments": "Regeringen Viggo Kampmann II , Regeringen Jens Otto Krag I & II"
+    },
+    {
+      "minister": "Nathalie Lind",
+      "party": "Venstre",
+      "start": "02.02.1968",
+      "end": "11.10.1971",
+      "governments": "Regeringen Hilmar Baunsgaard"
+    },
+    {
+      "minister": "Eva Gredal",
+      "party": "Socialdemokratiet",
+      "start": "11.10.1971",
+      "end": "19.12.1973",
+      "governments": "Regeringen Jens Otto Krag III"
+    },
+    {
+      "minister": "Jacob Sørensen",
+      "party": "Venstre",
+      "start": "19.12.1973",
+      "end": "13.02.1975",
+      "governments": "Regeringen Poul Hartling"
+    },
+    {
+      "minister": "Eva Gredal",
+      "party": "Socialdemokratiet",
+      "start": "13.02.1975",
+      "end": "30.08.1978",
+      "governments": "Regeringen Anker Jørgensen II"
+    },
+    {
+      "minister": "Erling Jensen",
+      "party": "Socialdemokratiet",
+      "start": "30.08.1978",
+      "end": "26.10.1979",
+      "governments": "Regeringen Anker Jørgensen III"
+    },
+    {
+      "minister": "Ritt Bjerregaard",
+      "party": "Socialdemokratiet",
+      "start": "26.10.1979",
+      "end": "30.12.1981",
+      "governments": "Regeringen Anker Jørgensen IV"
+    },
+    {
+      "minister": "Bent Hansen",
+      "party": "Socialdemokratiet",
+      "start": "30.12.1981",
+      "end": "27.04.1982",
+      "governments": "Regeringen Anker Jørgensen V"
+    },
+    {
+      "minister": "Bent Rold Andersen",
+      "party": "Socialdemokratiet",
+      "start": "27.04.1982",
+      "end": "10.09.1982",
+      "governments": "Regeringen Anker Jørgensen V"
+    },
+    {
+      "minister": "Palle Simonsen",
+      "party": "Det Konservative Folkeparti",
+      "start": "10.09.1982",
+      "end": "23.07.1984",
+      "governments": "Regeringen Poul Schlüter I"
+    },
+    {
+      "minister": "Elsebeth Kock-Petersen",
+      "party": "Venstre",
+      "start": "23.07.1984",
+      "end": "12.03.1986",
+      "governments": "Regeringen Poul Schlüter I"
+    },
+    {
+      "minister": "Mimi Stilling Jakobsen",
+      "party": "Centrum-Demokraterne",
+      "start": "12.03.1986",
+      "end": "03.06.1988",
+      "governments": "Regeringen Poul Schlüter I & II"
+    },
+    {
+      "minister": "Aase Olesen",
+      "party": "Det Radikale Venstre",
+      "start": "03.06.1988",
+      "end": "18.12.1990",
+      "governments": "Regeringen Poul Schlüter III"
+    },
+    {
+      "minister": "Else Winther Andersen",
+      "party": "Venstre",
+      "start": "18.12.1990",
+      "end": "25.01.1993",
+      "governments": "Regeringen Poul Schlüter IV"
+    },
+    {
+      "minister": "Karen Jespersen",
+      "party": "Socialdemokratiet",
+      "start": "25.01.1993",
+      "end": "28.01.1994",
+      "governments": "Regeringen Poul Nyrup Rasmussen I"
+    },
+    {
+      "minister": "Bente Juncker",
+      "party": "Centrum-Demokraterne",
+      "start": "28.01.1994",
+      "end": "11.02.1994",
+      "governments": "Regeringen Poul Nyrup Rasmussen I"
+    },
+    {
+      "minister": "Yvonne Herløv Andersen",
+      "party": "Centrum-Demokraterne",
+      "start": "11.02.1994",
+      "end": "27.09.1994",
+      "governments": "Regeringen Poul Nyrup Rasmussen I"
+    },
+    {
+      "minister": "Karen Jespersen",
+      "party": "Socialdemokratiet",
+      "start": "27.09.1994",
+      "end": "23.02.2000",
+      "governments": "Regeringen Poul Nyrup Rasmussen II , III & IV"
+    },
+    {
+      "minister": "Henrik Dam Kristensen",
+      "party": "Socialdemokratiet",
+      "start": "23.02.2000",
+      "end": "27.11.2001",
+      "governments": "Regeringen Poul Nyrup Rasmussen IV"
+    },
+    {
+      "minister": "Henriette Kjær",
+      "party": "Det Konservative Folkeparti",
+      "start": "27.11.2001",
+      "end": "02.08.2004",
+      "governments": "Regeringen Anders Fogh Rasmussen I"
+    },
+    {
+      "minister": "Eva Kjer Hansen",
+      "party": "Venstre",
+      "start": "02.08.2004",
+      "end": "12.09.2007",
+      "governments": "Regeringen Anders Fogh Rasmussen I & II"
+    },
+    {
+      "minister": "Karen Jespersen",
+      "party": "Venstre",
+      "start": "12.09.2007",
+      "end": "23.11.2007",
+      "governments": "Regeringen Anders Fogh Rasmussen II"
+    },
+    {
+      "minister": "Karen Ellemann",
+      "party": "Venstre",
+      "start": "07.04.2009",
+      "end": "23.02.2010",
+      "governments": "Regeringen Lars Løkke Rasmussen I"
+    },
+    {
+      "minister": "Benedikte Kiær",
+      "party": "Det Konservative Folkeparti",
+      "start": "23.02.2010",
+      "end": "03.10.2011",
+      "governments": "Regeringen Lars Løkke Rasmussen I"
+    },
+    {
+      "minister": "Karen Hækkerup",
+      "party": "Socialdemokratiet",
+      "start": "03.10.2011",
+      "end": "09.08.2013",
+      "governments": "Regeringen Helle Thorning-Schmidt I"
+    },
+    {
+      "minister": "Annette Vilhelmsen",
+      "party": "Socialistisk Folkeparti",
+      "start": "09.08.2013",
+      "end": "03.02.2014",
+      "governments": "Regeringen Helle Thorning-Schmidt I"
+    },
+    {
+      "minister": "Manu Sareen",
+      "party": "Det Radikale Venstre",
+      "start": "03.02.2014",
+      "end": "28.06.2015",
+      "governments": "Regeringen Helle Thorning-Schmidt II"
+    },
+    {
+      "minister": "Karen Ellemann",
+      "party": "Venstre",
+      "start": "28.06.2015",
+      "end": "28.11.2016",
+      "governments": "Regeringen Lars Løkke Rasmussen II"
+    },
+    {
+      "minister": "Mai Mercado",
+      "party": "Konservative Folkeparti",
+      "start": "28.11.2016",
+      "end": "27.06.2019",
+      "governments": "Regeringen Lars Løkke Rasmussen III"
+    },
+    {
+      "minister": "Astrid Krag",
+      "party": "Socialdemokratiet",
+      "start": "27.06.2019",
+      "end": "15.12.2022",
+      "governments": "Regeringen Mette Frederiksen I"
+    },
+    {
+      "minister": "Pernille Rosenkrantz-Theil",
+      "party": "Socialdemokratiet",
+      "start": "15.12.2022",
+      "end": "29.08.2024",
+      "governments": "Regeringen Mette Frederiksen II"
+    },
+    {
+      "minister": "Sophie Hæstorp Andersen",
+      "party": "Socialdemokratiet",
+      "start": "29.08.2024",
+      "end": "03.06.2026",
+      "governments": "Regeringen Mette Frederiksen II"
+    },
+    {
+      "minister": "Monika Rubin",
+      "party": "Moderaterne",
+      "start": "03.06.2026",
+      "end": "Nuværende",
+      "governments": "Regeringen Mette Frederiksen III"
+    }
+  ],
+  "meta": {
+    "title": "Danmarks socialministre - Free Download",
+    "description": "Liste over Danmarks socialministre siden 1920 med parti, tiltrædelses- og afgangsdato samt de regeringer, de sad i. Contains 46 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danmarks socialministre | ListBase",
+    "seo_description": "Download Danmarks socialministre — 46 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 46 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Socialministre_fra_Danmark"
+    ]
+  }
+}

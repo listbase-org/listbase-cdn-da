@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-27T02:23:01.627Z",
-  "total_datasets": 613,
-  "total_records": 252434,
+  "generated": "2026-12-28T02:16:53.394Z",
+  "total_datasets": 614,
+  "total_records": 252480,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "sports",
@@ -14935,6 +14935,32 @@
         "xlsx": {
           "name": "da-skilsmisseprocent_DA.xlsx",
           "size": 7268
+        }
+      }
+    },
+    {
+      "id": "da-socialministre",
+      "name": "Danmarks socialministre",
+      "category": "society",
+      "record_count": 46,
+      "columns": [
+        "minister",
+        "party",
+        "start",
+        "end",
+        "governments"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Socialministre_fra_Danmark",
+      "updated": "2026-12",
+      "size": 10711,
+      "files": {
+        "csv": {
+          "name": "da-socialministre_DA.csv",
+          "size": 4626
+        },
+        "xlsx": {
+          "name": "da-socialministre_DA.xlsx",
+          "size": 9010
         }
       }
     },
