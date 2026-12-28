@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-28T02:17:02.175Z",
-  "total_datasets": 615,
-  "total_records": 252659,
+  "generated": "2026-12-28T02:17:11.185Z",
+  "total_datasets": 616,
+  "total_records": 252673,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "reference",
@@ -7164,6 +7164,32 @@
         "xlsx": {
           "name": "da-kvinder-blandt-kandidater-folketingsvalg-1918-2026_DA.xlsx",
           "size": 7805
+        }
+      }
+    },
+    {
+      "id": "da-overborgmestre-koebenhavn",
+      "name": "Overborgmestre i Københavns Kommune siden 1938",
+      "category": "politics",
+      "record_count": 14,
+      "columns": [
+        "number",
+        "name",
+        "party",
+        "from",
+        "to"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Borgmestre_i_Københavns_Kommune",
+      "updated": "2026-12",
+      "size": 3849,
+      "files": {
+        "csv": {
+          "name": "da-overborgmestre-koebenhavn_DA.csv",
+          "size": 1001
+        },
+        "xlsx": {
+          "name": "da-overborgmestre-koebenhavn_DA.xlsx",
+          "size": 7403
         }
       }
     },
