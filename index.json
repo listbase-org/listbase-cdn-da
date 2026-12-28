@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-28T02:16:53.394Z",
-  "total_datasets": 614,
-  "total_records": 252480,
+  "generated": "2026-12-28T02:17:02.175Z",
+  "total_datasets": 615,
+  "total_records": 252659,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "reference",
@@ -7009,6 +7009,32 @@
         "xlsx": {
           "name": "da-folketingets-partier-mandater_DA.xlsx",
           "size": 7948
+        }
+      }
+    },
+    {
+      "id": "da-folketingsmedlemmer-valgt-i-2022",
+      "name": "Folketingsmedlemmer valgt i 2022",
+      "category": "politics",
+      "record_count": 179,
+      "columns": [
+        "name",
+        "party",
+        "region",
+        "constituency",
+        "personal_votes"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Folketingsmedlemmer_valgt_i_2022",
+      "updated": "2026-12",
+      "size": 37335,
+      "files": {
+        "csv": {
+          "name": "da-folketingsmedlemmer-valgt-i-2022_DA.csv",
+          "size": 16355
+        },
+        "xlsx": {
+          "name": "da-folketingsmedlemmer-valgt-i-2022_DA.xlsx",
+          "size": 13782
         }
       }
     },

@@ -1,0 +1,1304 @@
+{
+  "id": "da-folketingsmedlemmer-valgt-i-2022",
+  "name": "Folketingsmedlemmer valgt i 2022",
+  "title": "Folketingsmedlemmer valgt i 2022",
+  "description": "Folketingsmedlemmer valgt ved folketingsvalget den 1. november 2022 med parti, landsdel, storkreds og antal personlige stemmer.",
+  "category": "politics",
+  "source": "https://da.wikipedia.org/wiki/Folketingsmedlemmer_valgt_i_2022",
+  "source_url": "https://da.wikipedia.org/wiki/Folketingsmedlemmer_valgt_i_2022",
+  "updated": "2026-12",
+  "record_count": 179,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "constituency",
+      "label": "Constituency",
+      "type": "string"
+    },
+    {
+      "key": "personal_votes",
+      "label": "Personal Votes",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Ida Auken",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "9.879"
+    },
+    {
+      "name": "Peter Hummelgaard",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "9.321"
+    },
+    {
+      "name": "Mette Reissmann",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "3.347"
+    },
+    {
+      "name": "Pernille Rosenkrantz-Theil",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "5.361"
+    },
+    {
+      "name": "Jeppe Bruus",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "4.507"
+    },
+    {
+      "name": "Morten Bødskov",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "8.489"
+    },
+    {
+      "name": "Maria Durhuus",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "2.616"
+    },
+    {
+      "name": "Kasper Sand Kjær",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "2.930"
+    },
+    {
+      "name": "Mattias Tesfaye",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "13.948"
+    },
+    {
+      "name": "Fie Hækkerup",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "5.789"
+    },
+    {
+      "name": "Henrik Møller",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "4.218"
+    },
+    {
+      "name": "Matilde Powers",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "4.221"
+    },
+    {
+      "name": "Rasmus Stoklund",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "4.647"
+    },
+    {
+      "name": "Lea Wermelin",
+      "party": "Socialdemokratiet",
+      "region": "Hovedstaden",
+      "constituency": "Bornholms Storkreds",
+      "personal_votes": "3.580"
+    },
+    {
+      "name": "Kaare Dybvad Bek",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "8.891"
+    },
+    {
+      "name": "Mette Gjerskov",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "5.244"
+    },
+    {
+      "name": "Magnus Heunicke",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "22.102"
+    },
+    {
+      "name": "Astrid Krag",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "7.872"
+    },
+    {
+      "name": "Rasmus Horn Langhoff",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "4.931"
+    },
+    {
+      "name": "Kasper Roug",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "6.278"
+    },
+    {
+      "name": "Frederik Vad",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "5.082"
+    },
+    {
+      "name": "Trine Bramsen",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "6.456"
+    },
+    {
+      "name": "Bjørn Brandenborg",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "11.167"
+    },
+    {
+      "name": "Sara Emil Baaring",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "5.247"
+    },
+    {
+      "name": "Thomas Skriver Jensen",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "3.726"
+    },
+    {
+      "name": "Dan Jørgensen",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "8.256"
+    },
+    {
+      "name": "Kim Aas",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "2.337"
+    },
+    {
+      "name": "Benny Engelbrecht",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "10.657"
+    },
+    {
+      "name": "Anders Kronborg",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "7.407"
+    },
+    {
+      "name": "Christian Rabjerg Madsen",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "7.643"
+    },
+    {
+      "name": "Jesper Petersen",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "8.701"
+    },
+    {
+      "name": "Kris Jensen Skriver",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "3.723"
+    },
+    {
+      "name": "Birgitte Vind",
+      "party": "Socialdemokratiet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "7.116"
+    },
+    {
+      "name": "Camilla Fabricius",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "4.510"
+    },
+    {
+      "name": "Leif Lahn Jensen",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "7.443"
+    },
+    {
+      "name": "Jens Joel",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "6.418"
+    },
+    {
+      "name": "Malte Larsen",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "6.313"
+    },
+    {
+      "name": "Thomas Monberg",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "5.479"
+    },
+    {
+      "name": "Nicolai Wammen",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "18.022"
+    },
+    {
+      "name": "Mogens Jensen",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "6.413"
+    },
+    {
+      "name": "Thomas Jensen",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "5.803"
+    },
+    {
+      "name": "Annette Lind",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "9.797"
+    },
+    {
+      "name": "Anne Paulin",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "6.905"
+    },
+    {
+      "name": "Mette Frederiksen",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "60.837"
+    },
+    {
+      "name": "Ane Halsboe-Jørgensen",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "5.469"
+    },
+    {
+      "name": "Per Husted",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "2.221"
+    },
+    {
+      "name": "Simon Kollerup",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "9.947"
+    },
+    {
+      "name": "Bjarne Laustsen",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "7.601"
+    },
+    {
+      "name": "Flemming Møller Mortensen",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "6.194"
+    },
+    {
+      "name": "Rasmus Prehn",
+      "party": "Socialdemokratiet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "1.899"
+    },
+    {
+      "name": "Samira Nawa",
+      "party": "Radikale Venstre",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "6.302"
+    },
+    {
+      "name": "Sofie Carsten Nielsen",
+      "party": "Radikale Venstre",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "2.467"
+    },
+    {
+      "name": "Martin Lidegaard",
+      "party": "Radikale Venstre",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "7.167"
+    },
+    {
+      "name": "Zenia Stampe",
+      "party": "Radikale Venstre",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "2.836"
+    },
+    {
+      "name": "Lotte Rod",
+      "party": "Radikale Venstre",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "2.714"
+    },
+    {
+      "name": "Katrine Robsøe",
+      "party": "Radikale Venstre",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "3.736"
+    },
+    {
+      "name": "Christian Friis Bach",
+      "party": "Radikale Venstre",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "1.489"
+    },
+    {
+      "name": "Helle Bonnesen",
+      "party": "Det Konservative Folkeparti",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "2.783"
+    },
+    {
+      "name": "Rasmus Jarlov",
+      "party": "Det Konservative Folkeparti",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "5.216"
+    },
+    {
+      "name": "Mette Abildgaard",
+      "party": "Det Konservative Folkeparti",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "6.376"
+    },
+    {
+      "name": "Brigitte Klintskov Jerkel",
+      "party": "Det Konservative Folkeparti",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "1.965"
+    },
+    {
+      "name": "Mai Mercado",
+      "party": "Det Konservative Folkeparti",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "4.426"
+    },
+    {
+      "name": "Niels Flemming Hansen",
+      "party": "Det Konservative Folkeparti",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "2.452"
+    },
+    {
+      "name": "Mona Juul",
+      "party": "Det Konservative Folkeparti",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "3.695"
+    },
+    {
+      "name": "Lise Bertelsen",
+      "party": "Det Konservative Folkeparti",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "1.894"
+    },
+    {
+      "name": "Søren Pape Poulsen",
+      "party": "Det Konservative Folkeparti",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "15.767"
+    },
+    {
+      "name": "Per Larsen",
+      "party": "Det Konservative Folkeparti",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "2.384"
+    },
+    {
+      "name": "Mette Thiesen",
+      "party": "Nye Borgerlige",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "4.357"
+    },
+    {
+      "name": "Peter Seier Christensen",
+      "party": "Nye Borgerlige",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "2.806"
+    },
+    {
+      "name": "Mikkel Bjørn",
+      "party": "Nye Borgerlige",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "888"
+    },
+    {
+      "name": "Pernille Vermund",
+      "party": "Nye Borgerlige",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "15.375"
+    },
+    {
+      "name": "Lars Boje Mathiesen",
+      "party": "Nye Borgerlige",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "11.150"
+    },
+    {
+      "name": "Kim Edberg Andersen",
+      "party": "Nye Borgerlige",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "5.218"
+    },
+    {
+      "name": "Lisbeth Bech-Nielsen",
+      "party": "Socialistisk Folkeparti",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "2.279"
+    },
+    {
+      "name": "Pia Olsen Dyhr",
+      "party": "Socialistisk Folkeparti",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "18.758"
+    },
+    {
+      "name": "Carl Valentin",
+      "party": "Socialistisk Folkeparti",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "2.631"
+    },
+    {
+      "name": "Sigurd Agersnap",
+      "party": "Socialistisk Folkeparti",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "2.857"
+    },
+    {
+      "name": "Marianne Bigum",
+      "party": "Socialistisk Folkeparti",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "2.823"
+    },
+    {
+      "name": "Anne Valentina Berthelsen",
+      "party": "Socialistisk Folkeparti",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "1.383"
+    },
+    {
+      "name": "Astrid Carøe",
+      "party": "Socialistisk Folkeparti",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "2.111"
+    },
+    {
+      "name": "Jacob Mark",
+      "party": "Socialistisk Folkeparti",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "31.235"
+    },
+    {
+      "name": "Karsten Hønge",
+      "party": "Socialistisk Folkeparti",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "5.215"
+    },
+    {
+      "name": "Karina Lorentzen Dehnhardt",
+      "party": "Socialistisk Folkeparti",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "5.139"
+    },
+    {
+      "name": "Kirsten Normann Andersen",
+      "party": "Socialistisk Folkeparti",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "8.693"
+    },
+    {
+      "name": "Sofie Lippert",
+      "party": "Socialistisk Folkeparti",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "2.338"
+    },
+    {
+      "name": "Charlotte Broman Mølbæk",
+      "party": "Socialistisk Folkeparti",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "2.982"
+    },
+    {
+      "name": "Signe Munk",
+      "party": "Socialistisk Folkeparti",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "8.032"
+    },
+    {
+      "name": "Theresa Berg Andersen",
+      "party": "Socialistisk Folkeparti",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "4.115"
+    },
+    {
+      "name": "Ole Birk Olesen",
+      "party": "Liberal Alliance",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "5.488"
+    },
+    {
+      "name": "Alexander Ryle",
+      "party": "Liberal Alliance",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "1.948"
+    },
+    {
+      "name": "Steffen Larsen",
+      "party": "Liberal Alliance",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "1.500"
+    },
+    {
+      "name": "Steffen W. Frølund",
+      "party": "Liberal Alliance",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "2.120"
+    },
+    {
+      "name": "Lars-Christian Brask",
+      "party": "Liberal Alliance",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "3.442"
+    },
+    {
+      "name": "Sandra Elisabeth Skalvig",
+      "party": "Liberal Alliance",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "854"
+    },
+    {
+      "name": "Katrine Daugaard",
+      "party": "Liberal Alliance",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "2.861"
+    },
+    {
+      "name": "Helena Artmann Andresen",
+      "party": "Liberal Alliance",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "1.143"
+    },
+    {
+      "name": "Henrik Dahl",
+      "party": "Liberal Alliance",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "5.779"
+    },
+    {
+      "name": "Louise Brown",
+      "party": "Liberal Alliance",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "1.085"
+    },
+    {
+      "name": "Jens Meilvang",
+      "party": "Liberal Alliance",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "1.642"
+    },
+    {
+      "name": "Alex Vanopslagh",
+      "party": "Liberal Alliance",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "38.284"
+    },
+    {
+      "name": "Carsten Bach",
+      "party": "Liberal Alliance",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "2.103"
+    },
+    {
+      "name": "Sólbjørg Jakobsen",
+      "party": "Liberal Alliance",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "4.421"
+    },
+    {
+      "name": "Nanna W. Gotfredsen",
+      "party": "Moderaterne",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "2.333"
+    },
+    {
+      "name": "Jon Stephensen",
+      "party": "Moderaterne",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "1.550"
+    },
+    {
+      "name": "Rasmus Lund-Nielsen",
+      "party": "Moderaterne",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "1.874"
+    },
+    {
+      "name": "Monika Rubin",
+      "party": "Moderaterne",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "3.376"
+    },
+    {
+      "name": "Jakob Engel-Schmidt",
+      "party": "Moderaterne",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "4.252"
+    },
+    {
+      "name": "Mike Villa Fonseca",
+      "party": "Moderaterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "505"
+    },
+    {
+      "name": "Charlotte Bagge Hansen",
+      "party": "Moderaterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "2.187"
+    },
+    {
+      "name": "Lars Løkke Rasmussen",
+      "party": "Moderaterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "38.439"
+    },
+    {
+      "name": "Rosa Eriksen",
+      "party": "Moderaterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "4.469"
+    },
+    {
+      "name": "Henrik Frandsen",
+      "party": "Moderaterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "6.206"
+    },
+    {
+      "name": "Mette Kierkgaard",
+      "party": "Moderaterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "2.935"
+    },
+    {
+      "name": "Tobias Grotkjær Elmstrøm",
+      "party": "Moderaterne",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "4.085"
+    },
+    {
+      "name": "Peter Have",
+      "party": "Moderaterne",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "952"
+    },
+    {
+      "name": "Karin Liltorp",
+      "party": "Moderaterne",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "3.375"
+    },
+    {
+      "name": "Jeppe Søe",
+      "party": "Moderaterne",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "2.452"
+    },
+    {
+      "name": "Kristian Klarskov",
+      "party": "Moderaterne",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "1.772"
+    },
+    {
+      "name": "Morten Messerschmidt",
+      "party": "Dansk Folkeparti",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "6.722"
+    },
+    {
+      "name": "Pia Kjærsgaard",
+      "party": "Dansk Folkeparti",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "6.084"
+    },
+    {
+      "name": "Alex Ahrendtsen",
+      "party": "Dansk Folkeparti",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "1.477"
+    },
+    {
+      "name": "Peter Kofod",
+      "party": "Dansk Folkeparti",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "3.887"
+    },
+    {
+      "name": "Nick Zimmermann",
+      "party": "Dansk Folkeparti",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "1.039"
+    },
+    {
+      "name": "Jan E. Jørgensen",
+      "party": "Venstre",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "4.270"
+    },
+    {
+      "name": "Linea Søgaard-Lidell",
+      "party": "Venstre",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "3.719"
+    },
+    {
+      "name": "Karen Ellemann",
+      "party": "Venstre",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "8.716"
+    },
+    {
+      "name": "Hans Andersen",
+      "party": "Venstre",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "4.031"
+    },
+    {
+      "name": "Sophie Løhde",
+      "party": "Venstre",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "12.210"
+    },
+    {
+      "name": "Peter Juel-Jensen",
+      "party": "Venstre",
+      "region": "Hovedstaden",
+      "constituency": "Bornholms Storkreds",
+      "personal_votes": "3.849"
+    },
+    {
+      "name": "Morten Dahlin",
+      "party": "Venstre",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "5.466"
+    },
+    {
+      "name": "Louise Schack Elholm",
+      "party": "Venstre",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "4.702"
+    },
+    {
+      "name": "Jacob Jensen",
+      "party": "Venstre",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "5.797"
+    },
+    {
+      "name": "Erling Bonnesen",
+      "party": "Venstre",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "6.489"
+    },
+    {
+      "name": "Lars Chr. Lilleholt",
+      "party": "Venstre",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "5.017"
+    },
+    {
+      "name": "Anni Matthiesen",
+      "party": "Venstre",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "9.540"
+    },
+    {
+      "name": "Christoffer Aagaard Melson",
+      "party": "Venstre",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "6.460"
+    },
+    {
+      "name": "Hans Christian Schmidt",
+      "party": "Venstre",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "5.084"
+    },
+    {
+      "name": "Jakob Ellemann-Jensen",
+      "party": "Venstre",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "20.945"
+    },
+    {
+      "name": "Michael Aastrup Jensen",
+      "party": "Venstre",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "5.795"
+    },
+    {
+      "name": "Troels Lund Poulsen",
+      "party": "Venstre",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "4.584"
+    },
+    {
+      "name": "Thomas Danielsen",
+      "party": "Venstre",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "7.568"
+    },
+    {
+      "name": "Mads Fuglede",
+      "party": "Venstre",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "6.981"
+    },
+    {
+      "name": "Søren Gade",
+      "party": "Venstre",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "17.998"
+    },
+    {
+      "name": "Marie Bjerre",
+      "party": "Venstre",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "9.744"
+    },
+    {
+      "name": "Preben Bang Henriksen",
+      "party": "Venstre",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "10.644"
+    },
+    {
+      "name": "Torsten Schack Pedersen",
+      "party": "Venstre",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "5.248"
+    },
+    {
+      "name": "Charlotte Munch",
+      "party": "Danmarksdemokraterne",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "648"
+    },
+    {
+      "name": "Marlene Harpsøe",
+      "party": "Danmarksdemokraterne",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "1.669"
+    },
+    {
+      "name": "Susie Jessen",
+      "party": "Danmarksdemokraterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "1.195"
+    },
+    {
+      "name": "Peter Skaarup",
+      "party": "Danmarksdemokraterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "7.341"
+    },
+    {
+      "name": "Jens Henrik Thulesen Dahl",
+      "party": "Danmarksdemokraterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "2.210"
+    },
+    {
+      "name": "Karina Adsbøl",
+      "party": "Danmarksdemokraterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "3.567"
+    },
+    {
+      "name": "Søren Espersen",
+      "party": "Danmarksdemokraterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "4.996"
+    },
+    {
+      "name": "Kenneth Fredslund Petersen",
+      "party": "Danmarksdemokraterne",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "782"
+    },
+    {
+      "name": "Hans Kristian Skibby",
+      "party": "Danmarksdemokraterne",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "3.112"
+    },
+    {
+      "name": "Dennis Flydtkjær",
+      "party": "Danmarksdemokraterne",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "7.501"
+    },
+    {
+      "name": "Betina Kastbjerg",
+      "party": "Danmarksdemokraterne",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Vestjyllands Storkreds",
+      "personal_votes": "2.037"
+    },
+    {
+      "name": "Lise Bech",
+      "party": "Danmarksdemokraterne",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "521"
+    },
+    {
+      "name": "Kristian Bøgsted",
+      "party": "Danmarksdemokraterne",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "480"
+    },
+    {
+      "name": "Inger Støjberg",
+      "party": "Danmarksdemokraterne",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "47.211"
+    },
+    {
+      "name": "Pelle Dragsted",
+      "party": "Enhedslisten",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "14.129"
+    },
+    {
+      "name": "Rosa Lund",
+      "party": "Enhedslisten",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "9.670"
+    },
+    {
+      "name": "Jette Gottlieb",
+      "party": "Enhedslisten",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "1.147"
+    },
+    {
+      "name": "Søren Søndergaard",
+      "party": "Enhedslisten",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Omegns Storkreds",
+      "personal_votes": "1.788"
+    },
+    {
+      "name": "Trine Pertou Mach",
+      "party": "Enhedslisten",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "1.737"
+    },
+    {
+      "name": "Victoria Velásquez",
+      "party": "Enhedslisten",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Fyns Storkreds",
+      "personal_votes": "3.416"
+    },
+    {
+      "name": "Søren Egge Rasmussen",
+      "party": "Enhedslisten",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sydjyllands Storkreds",
+      "personal_votes": "264"
+    },
+    {
+      "name": "Mai Villadsen",
+      "party": "Enhedslisten",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "10.822"
+    },
+    {
+      "name": "Peder Hvelplund",
+      "party": "Enhedslisten",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "1.978"
+    },
+    {
+      "name": "Christina Olumeko",
+      "party": "Alternativet",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "3.476"
+    },
+    {
+      "name": "Franciska Rosenkilde",
+      "party": "Alternativet",
+      "region": "Hovedstaden",
+      "constituency": "Københavns Storkreds",
+      "personal_votes": "15.699"
+    },
+    {
+      "name": "Helene Liliendahl Brydensholt",
+      "party": "Alternativet",
+      "region": "Hovedstaden",
+      "constituency": "Nordsjællands Storkreds",
+      "personal_votes": "1.183"
+    },
+    {
+      "name": "Sascha Faxe",
+      "party": "Alternativet",
+      "region": "Sjælland-Syddanmark",
+      "constituency": "Sjællands Storkreds",
+      "personal_votes": "1.129"
+    },
+    {
+      "name": "Torsten Gejl",
+      "party": "Alternativet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Østjyllands Storkreds",
+      "personal_votes": "3.444"
+    },
+    {
+      "name": "Theresa Scavenius",
+      "party": "Alternativet",
+      "region": "Midtjylland-Nordjylland",
+      "constituency": "Nordjyllands Storkreds",
+      "personal_votes": "1.081"
+    },
+    {
+      "name": "Anna Falkenberg",
+      "party": "Sambandsflokkurin",
+      "region": "Færøerne",
+      "constituency": "N/A",
+      "personal_votes": "2.973"
+    },
+    {
+      "name": "Sjúrður Skaale",
+      "party": "Javnaðarflokkurin",
+      "region": "Færøerne",
+      "constituency": "Suðurstreymoy",
+      "personal_votes": "3.804"
+    },
+    {
+      "name": "Aaja Chemnitz Driefer",
+      "party": "Inuit Ataqatigiit",
+      "region": "Grønland",
+      "constituency": "N/A",
+      "personal_votes": "4.289"
+    },
+    {
+      "name": "Aki-Matilda Høegh-Dam",
+      "party": "Siumut",
+      "region": "Grønland",
+      "constituency": "N/A",
+      "personal_votes": "6.655"
+    }
+  ],
+  "meta": {
+    "title": "Folketingsmedlemmer valgt i 2022 - Free Download",
+    "description": "Folketingsmedlemmer valgt ved folketingsvalget den 1. november 2022 med parti, landsdel, storkreds og antal personlige stemmer. Contains 179 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Folketingsmedlemmer valgt i 2022 | ListBase",
+    "seo_description": "Download Folketingsmedlemmer valgt i 2022 — 179 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 179 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Folketingsmedlemmer_valgt_i_2022"
+    ]
+  }
+}
