@@ -1,0 +1,160 @@
+{
+  "id": "da-landsdaekkende-aviser-2025",
+  "name": "Landsdækkende aviser i Danmark",
+  "title": "Landsdækkende aviser i Danmark",
+  "description": "Danske landsdækkende aviser med format, grundlæggelsesår, ejer, chefredaktør, læsertal for 2025 og politisk orientering.",
+  "category": "society",
+  "source": "https://da.wikipedia.org/wiki/Aviser_i_Danmark",
+  "source_url": "https://da.wikipedia.org/wiki/Aviser_i_Danmark",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "format",
+      "label": "Format",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "owner",
+      "label": "Owner",
+      "type": "string"
+    },
+    {
+      "key": "editor_in_chief",
+      "label": "Editor In Chief",
+      "type": "string"
+    },
+    {
+      "key": "readers_2025",
+      "label": "Readers 2025",
+      "type": "number"
+    },
+    {
+      "key": "political_orientation",
+      "label": "Political Orientation",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "title": "Politiken",
+      "format": "Omnibusavis",
+      "founded": "1884",
+      "owner": "JP/Politikens Hus",
+      "editor_in_chief": "Christian Jensen",
+      "readers_2025": "440.000",
+      "political_orientation": "Centrum-venstre"
+    },
+    {
+      "title": "Berlingske",
+      "format": "Omnibusavis",
+      "founded": "1749",
+      "owner": "Berlingske Media",
+      "editor_in_chief": "Tom Jensen og Pierre Collignon",
+      "readers_2025": "303.000",
+      "political_orientation": "Centrum-højre"
+    },
+    {
+      "title": "Jyllandsposten",
+      "format": "Omnibusavis",
+      "founded": "1871",
+      "owner": "JP/Politikens Hus",
+      "editor_in_chief": "Christina Agger",
+      "readers_2025": "308.000",
+      "political_orientation": "Centrum-højre"
+    },
+    {
+      "title": "Ekstra Bladet",
+      "format": "Tabloidavis",
+      "founded": "1904",
+      "owner": "JP/Politikens Hus",
+      "editor_in_chief": "Knud Brix",
+      "readers_2025": "235.000",
+      "political_orientation": ""
+    },
+    {
+      "title": "B.T.",
+      "format": "Digital avis",
+      "founded": "1916",
+      "owner": "Berlingske Media",
+      "editor_in_chief": "Pernille Holbøll",
+      "readers_2025": "",
+      "political_orientation": "Centrum-højre"
+    },
+    {
+      "title": "Dagbladet Børsen",
+      "format": "Nicheavis",
+      "founded": "1884",
+      "owner": "Bonnier AB/JP/Politikens Hus",
+      "editor_in_chief": "Bjarne Corydon",
+      "readers_2025": "213.000",
+      "political_orientation": "Centrum-højre"
+    },
+    {
+      "title": "Dagbladet Information",
+      "format": "Nicheavis",
+      "founded": "1945",
+      "owner": "A/S Dagbladet Information",
+      "editor_in_chief": "Rune Lykkeberg",
+      "readers_2025": "188.000",
+      "political_orientation": "Centrum-venstre"
+    },
+    {
+      "title": "Kristeligt Dagblad",
+      "format": "Nicheavis",
+      "founded": "1896",
+      "owner": "Kristeligt Dagblad A/S",
+      "editor_in_chief": "Jeppe Duvå",
+      "readers_2025": "189.000",
+      "political_orientation": "Centrum-højre"
+    },
+    {
+      "title": "Dagbladet Arbejderen",
+      "format": "Digital avis",
+      "founded": "1982",
+      "owner": "Kommunistisk Parti",
+      "editor_in_chief": "Anders Sørensen",
+      "readers_2025": "",
+      "political_orientation": "Kommunistisk"
+    },
+    {
+      "title": "Weekendavisen",
+      "format": "Broadsheet",
+      "founded": "1971",
+      "owner": "Berlingske Media",
+      "editor_in_chief": "Martin Krasnik",
+      "readers_2025": "186.000",
+      "political_orientation": "Centrum-højre"
+    },
+    {
+      "title": "Avisen Danmark",
+      "format": "Digital avis",
+      "founded": "2016",
+      "owner": "Jysk Fynske Medier",
+      "editor_in_chief": "Daniel Bach Nielsen",
+      "readers_2025": "",
+      "political_orientation": ""
+    }
+  ],
+  "meta": {
+    "title": "Landsdækkende aviser i Danmark - Free Download",
+    "description": "Danske landsdækkende aviser med format, grundlæggelsesår, ejer, chefredaktør, læsertal for 2025 og politisk orientering. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Landsdækkende aviser i Danmark | ListBase",
+    "seo_description": "Download Landsdækkende aviser i Danmark — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Aviser_i_Danmark"
+    ]
+  }
+}

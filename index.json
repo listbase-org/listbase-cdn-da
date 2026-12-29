@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-29T02:32:42.259Z",
-  "total_datasets": 617,
-  "total_records": 252703,
+  "generated": "2026-12-29T02:32:51.339Z",
+  "total_datasets": 618,
+  "total_records": 252714,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "sports",
@@ -14912,6 +14912,34 @@
         "xlsx": {
           "name": "da-kirkelige-handlinger-folkekirken_DA.xlsx",
           "size": 9182
+        }
+      }
+    },
+    {
+      "id": "da-landsdaekkende-aviser-2025",
+      "name": "Landsdækkende aviser i Danmark",
+      "category": "society",
+      "record_count": 11,
+      "columns": [
+        "title",
+        "format",
+        "founded",
+        "owner",
+        "editor_in_chief",
+        "readers_2025",
+        "political_orientation"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Aviser_i_Danmark",
+      "updated": "2026-12",
+      "size": 4714,
+      "files": {
+        "csv": {
+          "name": "da-landsdaekkende-aviser-2025_DA.csv",
+          "size": 1206
+        },
+        "xlsx": {
+          "name": "da-landsdaekkende-aviser-2025_DA.xlsx",
+          "size": 7571
         }
       }
     },
