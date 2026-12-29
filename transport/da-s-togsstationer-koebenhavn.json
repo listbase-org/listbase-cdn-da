@@ -1,0 +1,760 @@
+{
+  "id": "da-s-togsstationer-koebenhavn",
+  "name": "S-togsstationer i Københavnsområdet",
+  "title": "S-togsstationer i Københavnsområdet",
+  "description": "Stationer på det københavnske S-togsnet med bane, kommune, zone og åbningsdatoer.",
+  "category": "transport",
+  "source": "https://da.wikipedia.org/wiki/S-togsstationer",
+  "source_url": "https://da.wikipedia.org/wiki/S-togsstationer",
+  "updated": "2026-12",
+  "record_count": 88,
+  "columns": [
+    {
+      "key": "station",
+      "label": "Station",
+      "type": "string"
+    },
+    {
+      "key": "railway",
+      "label": "Railway",
+      "type": "string"
+    },
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "zones",
+      "label": "Zones",
+      "type": "string"
+    },
+    {
+      "key": "opened",
+      "label": "Opened",
+      "type": "string"
+    },
+    {
+      "key": "s_train_opened",
+      "label": "S Train Opened",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "station": "Albertslund",
+      "railway": "Høje Taastrup-banen",
+      "municipality": "Albertslund",
+      "zones": "43/54",
+      "opened": "26. maj 1963",
+      "s_train_opened": "1963"
+    },
+    {
+      "station": "Allerød",
+      "railway": "Nordbanen",
+      "municipality": "Allerød",
+      "zones": "71/82",
+      "opened": "8. juni 1864",
+      "s_train_opened": "1968"
+    },
+    {
+      "station": "Avedøre",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Hvidovre",
+      "zones": "33",
+      "opened": "1. oktober 1972",
+      "s_train_opened": "1972"
+    },
+    {
+      "station": "Bagsværd",
+      "railway": "Hareskovbanen",
+      "municipality": "Gladsaxe",
+      "zones": "41",
+      "opened": "20. april 1906",
+      "s_train_opened": "1977"
+    },
+    {
+      "station": "Ballerup",
+      "railway": "Frederikssundbanen",
+      "municipality": "Ballerup",
+      "zones": "42/53",
+      "opened": "15. juni 1879",
+      "s_train_opened": "1949"
+    },
+    {
+      "station": "Bernstorffsvej",
+      "railway": "Nordbanen",
+      "municipality": "Gentofte",
+      "zones": "30",
+      "opened": "15. maj 1936",
+      "s_train_opened": "1936"
+    },
+    {
+      "station": "Birkerød",
+      "railway": "Nordbanen",
+      "municipality": "Rudersdal",
+      "zones": "71",
+      "opened": "8. juni 1864",
+      "s_train_opened": "1968"
+    },
+    {
+      "station": "Bispebjerg",
+      "railway": "Ringbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "28. september 1996",
+      "s_train_opened": "1996"
+    },
+    {
+      "station": "Brøndby Strand",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Brøndby",
+      "zones": "44",
+      "opened": "1. oktober 1972",
+      "s_train_opened": "1972"
+    },
+    {
+      "station": "Brøndbyøster",
+      "railway": "Høje Taastrup-banen",
+      "municipality": "Brøndby",
+      "zones": "32",
+      "opened": "17. juni 1953",
+      "s_train_opened": "1953"
+    },
+    {
+      "station": "Buddinge",
+      "railway": "Hareskovbanen",
+      "municipality": "Gladsaxe",
+      "zones": "31/41",
+      "opened": "20. april 1906",
+      "s_train_opened": "1977"
+    },
+    {
+      "station": "Carlsberg",
+      "railway": "Frederikssundbanen; Høje Taastrup-banen",
+      "municipality": "København",
+      "zones": "1",
+      "opened": "3. juli 2016",
+      "s_train_opened": "2016"
+    },
+    {
+      "station": "Charlottenlund",
+      "railway": "Klampenborgbanen",
+      "municipality": "Gentofte",
+      "zones": "30/40",
+      "opened": "22. juni 1863",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Danshøj",
+      "railway": "Høje Taastrup-banen; Ringbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "8. januar 2005",
+      "s_train_opened": "2005"
+    },
+    {
+      "station": "Dybbølsbro",
+      "railway": "Frederikssundbanen; Høje Taastrup-banen; Køge Bugt-banen",
+      "municipality": "København",
+      "zones": "1",
+      "opened": "1. november 1934",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Dyssegård",
+      "railway": "Hareskovbanen",
+      "municipality": "Gentofte",
+      "zones": "2/31",
+      "opened": "22. maj 1932",
+      "s_train_opened": "1977"
+    },
+    {
+      "station": "Egedal",
+      "railway": "Frederikssundbanen",
+      "municipality": "Egedal",
+      "zones": "85",
+      "opened": "15. september 2002",
+      "s_train_opened": "2002"
+    },
+    {
+      "station": "Emdrup",
+      "railway": "Hareskovbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "25. september 1977",
+      "s_train_opened": "1977"
+    },
+    {
+      "station": "Farum",
+      "railway": "Hareskovbanen",
+      "municipality": "Furesø",
+      "zones": "62",
+      "opened": "20. april 1906",
+      "s_train_opened": "1977"
+    },
+    {
+      "station": "Favrholm",
+      "railway": "Nordbanen",
+      "municipality": "Hillerød",
+      "zones": "9",
+      "opened": "10. december 2023",
+      "s_train_opened": "2023"
+    },
+    {
+      "station": "Flintholm",
+      "railway": "Frederikssundbanen; Ringbanen",
+      "municipality": "Frederiksberg",
+      "zones": "2",
+      "opened": "24. januar 2004",
+      "s_train_opened": "2004"
+    },
+    {
+      "station": "Frederikssund",
+      "railway": "Frederikssundbanen",
+      "municipality": "Frederikssund",
+      "zones": "7",
+      "opened": "15. juni 1879",
+      "s_train_opened": "1989"
+    },
+    {
+      "station": "Friheden",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Hvidovre",
+      "zones": "33",
+      "opened": "1. oktober 1972",
+      "s_train_opened": "1972"
+    },
+    {
+      "station": "Fuglebakken",
+      "railway": "Ringbanen",
+      "municipality": "Frederiksberg",
+      "zones": "2",
+      "opened": "15. maj 1936",
+      "s_train_opened": "1936"
+    },
+    {
+      "station": "Gentofte",
+      "railway": "Nordbanen",
+      "municipality": "Gentofte",
+      "zones": "30/41",
+      "opened": "1. oktober 1863",
+      "s_train_opened": "1936"
+    },
+    {
+      "station": "Glostrup",
+      "railway": "Høje Taastrup-banen",
+      "municipality": "Glostrup",
+      "zones": "43",
+      "opened": "26. juni 1847",
+      "s_train_opened": "1953"
+    },
+    {
+      "station": "Greve",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Greve",
+      "zones": "67",
+      "opened": "30. september 1979",
+      "s_train_opened": "1979"
+    },
+    {
+      "station": "Grøndal",
+      "railway": "Ringbanen",
+      "municipality": "Frederiksberg",
+      "zones": "2",
+      "opened": "15. maj 1930",
+      "s_train_opened": "1936"
+    },
+    {
+      "station": "Hareskov",
+      "railway": "Hareskovbanen",
+      "municipality": "Furesø",
+      "zones": "41/52",
+      "opened": "20. april 1906",
+      "s_train_opened": "1977"
+    },
+    {
+      "station": "Hellerup",
+      "railway": "Klampenborgbanen; Nordbanen; Ringbanen",
+      "municipality": "Gentofte",
+      "zones": "2/30",
+      "opened": "22. juni 1863",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Herlev",
+      "railway": "Frederikssundbanen",
+      "municipality": "Herlev",
+      "zones": "31",
+      "opened": "15. juni 1879",
+      "s_train_opened": "1949"
+    },
+    {
+      "station": "Hillerød",
+      "railway": "Nordbanen",
+      "municipality": "Hillerød",
+      "zones": "9",
+      "opened": "8. juni 1864",
+      "s_train_opened": "1968"
+    },
+    {
+      "station": "Holte",
+      "railway": "Nordbanen",
+      "municipality": "Rudersdal",
+      "zones": "51/61",
+      "opened": "8. juni 1864",
+      "s_train_opened": "1936"
+    },
+    {
+      "station": "Hundige",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Greve",
+      "zones": "55/67",
+      "opened": "26. september 1976",
+      "s_train_opened": "1976"
+    },
+    {
+      "station": "Husum",
+      "railway": "Frederikssundbanen",
+      "municipality": "København",
+      "zones": "2/31",
+      "opened": "15. maj 1949",
+      "s_train_opened": "1949"
+    },
+    {
+      "station": "Hvidovre",
+      "railway": "Høje Taastrup-banen",
+      "municipality": "Hvidovre",
+      "zones": "2/32",
+      "opened": "6. oktober 1935",
+      "s_train_opened": "1953"
+    },
+    {
+      "station": "Høje Taastrup",
+      "railway": "Høje Taastrup-banen",
+      "municipality": "Høje-Taastrup",
+      "zones": "66",
+      "opened": "31. maj 1986",
+      "s_train_opened": "1986"
+    },
+    {
+      "station": "Høvelte",
+      "railway": "Nordbanen",
+      "municipality": "Allerød",
+      "zones": "71",
+      "opened": "1951",
+      "s_train_opened": "1968"
+    },
+    {
+      "station": "Ishøj",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Ishøj",
+      "zones": "55",
+      "opened": "26. september 1976",
+      "s_train_opened": "1976"
+    },
+    {
+      "station": "Islev",
+      "railway": "Frederikssundbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "15. maj 1949",
+      "s_train_opened": "1949"
+    },
+    {
+      "station": "Jersie",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Solrød",
+      "zones": "67",
+      "opened": "25. september 1983",
+      "s_train_opened": "1983"
+    },
+    {
+      "station": "Jyllingevej",
+      "railway": "Frederikssundbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "15. maj 1949",
+      "s_train_opened": "1949"
+    },
+    {
+      "station": "Jægersborg",
+      "railway": "Nordbanen",
+      "municipality": "Gentofte",
+      "zones": "41",
+      "opened": "15. maj 1936",
+      "s_train_opened": "1936"
+    },
+    {
+      "station": "Karlslunde",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Greve",
+      "zones": "67/77",
+      "opened": "30. september 1979",
+      "s_train_opened": "1979"
+    },
+    {
+      "station": "KB Hallen",
+      "railway": "Ringbanen",
+      "municipality": "Frederiksberg",
+      "zones": "2",
+      "opened": "8. januar 2005",
+      "s_train_opened": "2005"
+    },
+    {
+      "station": "Kildebakke",
+      "railway": "Hareskovbanen",
+      "municipality": "Gladsaxe",
+      "zones": "31",
+      "opened": "15. maj 1935",
+      "s_train_opened": "1977"
+    },
+    {
+      "station": "Kildedal",
+      "railway": "Frederikssundbanen",
+      "municipality": "Ballerup",
+      "zones": "63",
+      "opened": "26. november 2000",
+      "s_train_opened": "2000"
+    },
+    {
+      "station": "Klampenborg",
+      "railway": "Klampenborgbanen",
+      "municipality": "Gentofte",
+      "zones": "40",
+      "opened": "22. juni 1863",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "København H",
+      "railway": "Boulevardbanen",
+      "municipality": "København",
+      "zones": "1",
+      "opened": "1. december 1911",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "København Syd",
+      "railway": "Køge Bugt-banen; Ringbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "16. november 2006",
+      "s_train_opened": "2006"
+    },
+    {
+      "station": "Køge",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Køge",
+      "zones": "20",
+      "opened": "4. oktober 1870",
+      "s_train_opened": "1983"
+    },
+    {
+      "station": "Køge Nord",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Køge",
+      "zones": "99",
+      "opened": "31. maj 2019",
+      "s_train_opened": "2019"
+    },
+    {
+      "station": "Langgade",
+      "railway": "Frederikssundbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "23. september 1941",
+      "s_train_opened": "1941"
+    },
+    {
+      "station": "Lyngby",
+      "railway": "Nordbanen",
+      "municipality": "Lyngby-Taarbæk",
+      "zones": "41/51",
+      "opened": "1. oktober 1863",
+      "s_train_opened": "1936"
+    },
+    {
+      "station": "Malmparken",
+      "railway": "Frederikssundbanen",
+      "municipality": "Ballerup",
+      "zones": "42",
+      "opened": "27. maj 1989",
+      "s_train_opened": "1989"
+    },
+    {
+      "station": "Måløv",
+      "railway": "Frederikssundbanen",
+      "municipality": "Ballerup",
+      "zones": "53/63",
+      "opened": "15. juni 1879",
+      "s_train_opened": "1989"
+    },
+    {
+      "station": "Nordhavn",
+      "railway": "Hareskovbanen; Klampenborgbanen; Nordbanen",
+      "municipality": "København",
+      "zones": "1",
+      "opened": "15. maj 1934",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Nørrebro",
+      "railway": "Ringbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "15. maj 1930",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Nørreport",
+      "railway": "Boulevardbanen",
+      "municipality": "København",
+      "zones": "1",
+      "opened": "1. juli 1918",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Ordrup",
+      "railway": "Klampenborgbanen",
+      "municipality": "Gentofte",
+      "zones": "40",
+      "opened": "1. juli 1924",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Peter Bangs Vej",
+      "railway": "Frederikssundbanen",
+      "municipality": "Frederiksberg",
+      "zones": "2",
+      "opened": "23. september 1941",
+      "s_train_opened": "1941"
+    },
+    {
+      "station": "Ryparken",
+      "railway": "Hareskovbanen; Ringbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "1. februar 1926",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Rødovre",
+      "railway": "Høje Taastrup-banen",
+      "municipality": "Rødovre",
+      "zones": "32",
+      "opened": "24. april 1964",
+      "s_train_opened": "1964"
+    },
+    {
+      "station": "Sjælør",
+      "railway": "Køge Bugt-banen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "1. oktober 1972",
+      "s_train_opened": "1972"
+    },
+    {
+      "station": "Skovbrynet",
+      "railway": "Hareskovbanen",
+      "municipality": "Gladsaxe",
+      "zones": "41",
+      "opened": "1. oktober 1930",
+      "s_train_opened": "1977"
+    },
+    {
+      "station": "Skovlunde",
+      "railway": "Frederikssundbanen",
+      "municipality": "Ballerup",
+      "zones": "42",
+      "opened": "15. maj 1949",
+      "s_train_opened": "1949"
+    },
+    {
+      "station": "Solrød Strand",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Solrød",
+      "zones": "89",
+      "opened": "30. september 1979",
+      "s_train_opened": "1979"
+    },
+    {
+      "station": "Sorgenfri",
+      "railway": "Nordbanen",
+      "municipality": "Lyngby-Taarbæk",
+      "zones": "51",
+      "opened": "15. maj 1936",
+      "s_train_opened": "1936"
+    },
+    {
+      "station": "Stengården",
+      "railway": "Hareskovbanen",
+      "municipality": "Gladsaxe",
+      "zones": "41",
+      "opened": "15. maj 1929",
+      "s_train_opened": "1977"
+    },
+    {
+      "station": "Stenløse",
+      "railway": "Frederikssundbanen",
+      "municipality": "Egedal",
+      "zones": "74/85",
+      "opened": "18. februar 1882",
+      "s_train_opened": "1989"
+    },
+    {
+      "station": "Svanemøllen",
+      "railway": "Hareskovbanen; Klampenborgbanen; Nordbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "15. maj 1934",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Sydhavn",
+      "railway": "Køge Bugt-banen",
+      "municipality": "København",
+      "zones": "1/2",
+      "opened": "1. oktober 1972",
+      "s_train_opened": "1972"
+    },
+    {
+      "station": "Taastrup",
+      "railway": "Høje Taastrup-banen",
+      "municipality": "Høje-Taastrup",
+      "zones": "54/66",
+      "opened": "26. juni 1847",
+      "s_train_opened": "1963"
+    },
+    {
+      "station": "Valby",
+      "railway": "Frederikssundbanen; Høje Taastrup-banen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "1. december 1911",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Vallensbæk",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Vallensbæk",
+      "zones": "44/55",
+      "opened": "1. oktober 1972",
+      "s_train_opened": "1972"
+    },
+    {
+      "station": "Vangede",
+      "railway": "Hareskovbanen",
+      "municipality": "Gentofte",
+      "zones": "31",
+      "opened": "20. april 1906",
+      "s_train_opened": "1977"
+    },
+    {
+      "station": "Vanløse",
+      "railway": "Frederikssundbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "15. juni 1898",
+      "s_train_opened": "1941"
+    },
+    {
+      "station": "Veksø",
+      "railway": "Frederikssundbanen",
+      "municipality": "Egedal",
+      "zones": "63/74",
+      "opened": "17. juni 1879",
+      "s_train_opened": "1989"
+    },
+    {
+      "station": "Vesterport",
+      "railway": "Boulevardbanen",
+      "municipality": "København",
+      "zones": "1",
+      "opened": "15. maj 1934",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Vigerslev Allé",
+      "railway": "Ringbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "8. januar 2005",
+      "s_train_opened": "2005"
+    },
+    {
+      "station": "Vinge",
+      "railway": "Frederikssundsbanen",
+      "municipality": "Frederikssund",
+      "zones": "94",
+      "opened": "14. december 2020",
+      "s_train_opened": "2020"
+    },
+    {
+      "station": "Virum",
+      "railway": "Nordbanen",
+      "municipality": "Lyngby-Taarbæk",
+      "zones": "51",
+      "opened": "1. oktober 1928",
+      "s_train_opened": "1936"
+    },
+    {
+      "station": "Værløse",
+      "railway": "Hareskovbanen",
+      "municipality": "Furesø",
+      "zones": "52/62",
+      "opened": "20. april 1906",
+      "s_train_opened": "1977"
+    },
+    {
+      "station": "Ølby",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Køge",
+      "zones": "20/99",
+      "opened": "25. september 1983",
+      "s_train_opened": "1983"
+    },
+    {
+      "station": "Ølstykke",
+      "railway": "Frederikssundbanen",
+      "municipality": "Egedal",
+      "zones": "85",
+      "opened": "17. juni 1879",
+      "s_train_opened": "1989"
+    },
+    {
+      "station": "Østerport",
+      "railway": "Boulevardbanen",
+      "municipality": "København",
+      "zones": "1",
+      "opened": "2. august 1897",
+      "s_train_opened": "1934"
+    },
+    {
+      "station": "Ålholm",
+      "railway": "Ringbanen",
+      "municipality": "København",
+      "zones": "2",
+      "opened": "8. januar 2005",
+      "s_train_opened": "2005"
+    },
+    {
+      "station": "Åmarken",
+      "railway": "Køge Bugt-banen",
+      "municipality": "Hvidovre",
+      "zones": "2/33",
+      "opened": "1. oktober 1972",
+      "s_train_opened": "1972"
+    }
+  ],
+  "meta": {
+    "title": "S-togsstationer i Københavnsområdet - Free Download",
+    "description": "Stationer på det københavnske S-togsnet med bane, kommune, zone og åbningsdatoer. Contains 88 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "S-togsstationer i Københavnsområdet | ListBase",
+    "seo_description": "Download S-togsstationer i Københavnsområdet — 88 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 88 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/S-togsstationer"
+    ]
+  }
+}

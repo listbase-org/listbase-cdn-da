@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-29T02:32:51.339Z",
-  "total_datasets": 618,
-  "total_records": 252714,
+  "generated": "2026-12-29T02:32:59.821Z",
+  "total_datasets": 619,
+  "total_records": 252802,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "units",
@@ -17573,6 +17573,33 @@
         "xlsx": {
           "name": "da-radionavigationshjaelp_DA.xlsx",
           "size": 10391
+        }
+      }
+    },
+    {
+      "id": "da-s-togsstationer-koebenhavn",
+      "name": "S-togsstationer i Københavnsområdet",
+      "category": "transport",
+      "record_count": 88,
+      "columns": [
+        "station",
+        "railway",
+        "municipality",
+        "zones",
+        "opened",
+        "s_train_opened"
+      ],
+      "source": "https://da.wikipedia.org/wiki/S-togsstationer",
+      "updated": "2026-12",
+      "size": 19498,
+      "files": {
+        "csv": {
+          "name": "da-s-togsstationer-koebenhavn_DA.csv",
+          "size": 6540
+        },
+        "xlsx": {
+          "name": "da-s-togsstationer-koebenhavn_DA.xlsx",
+          "size": 10501
         }
       }
     },
