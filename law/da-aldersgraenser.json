@@ -1,0 +1,191 @@
+{
+  "id": "da-aldersgraenser",
+  "name": "Aldersgrænser i Danmark",
+  "title": "Aldersgrænser i Danmark",
+  "description": "Oversigt over aldersgrænser i Danmark for blandt andet kørekort, køb af alkohol og tobak, valgret og folkepension, som angivet i kilden.",
+  "category": "law",
+  "source": "https://da.wikipedia.org/wiki/Aldersgr%C3%A6nser_i_Danmark",
+  "source_url": "https://da.wikipedia.org/wiki/Aldersgr%C3%A6nser_i_Danmark",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "activity",
+      "label": "Activity",
+      "type": "string"
+    },
+    {
+      "key": "age",
+      "label": "Age",
+      "type": "number"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "activity": "Undervisningspligt",
+      "age": "6",
+      "note": "Fra 1. august det år, man fylder 6 år."
+    },
+    {
+      "activity": "Høring ved skilsmisse af forældre",
+      "age": "10",
+      "note": ""
+    },
+    {
+      "activity": "Arbejde i fritiden",
+      "age": "13",
+      "note": ""
+    },
+    {
+      "activity": "Kriminelle lavalder",
+      "age": "15",
+      "note": ""
+    },
+    {
+      "activity": "Seksuel lavalder",
+      "age": "15",
+      "note": ""
+    },
+    {
+      "activity": "Fultidsarbejde",
+      "age": "15-17",
+      "note": "31. juli det år, man afslutter 9. klassetrin."
+    },
+    {
+      "activity": "Kørekort til lille knallert",
+      "age": "15",
+      "note": "Undervisning må begyndes, når eleven er 14 år og 6 måneder."
+    },
+    {
+      "activity": "Køb af ikke-smertestillende håndkøbsmedicin",
+      "age": "15",
+      "note": ""
+    },
+    {
+      "activity": "Køb af spiritus med alkoholvolumen under 6 pct.",
+      "age": "16",
+      "note": ""
+    },
+    {
+      "activity": "Erhvervelse af jagttegn",
+      "age": "16",
+      "note": ""
+    },
+    {
+      "activity": "Traktorkørekort",
+      "age": "16",
+      "note": ""
+    },
+    {
+      "activity": "Bilkørekort",
+      "age": "17",
+      "note": "Der stilles krav om, at 17-årige kørekortindehavere skal køre med med en ledsager. Der stilles følgende krav til ledsageren: Minimum 30 år. Indehaver af almindeligt bilkørekort de seneste 10 år. I den periode må kørekortet ikke have været frakendt. Ledsager skal medbringe eget kørekort. Skal være i stand til at køre bilen lovligt. Ledsager skal sidde på det forreste passagersæde. 17-årige må kun køre i Danmark."
+    },
+    {
+      "activity": "Donation af blod",
+      "age": "17",
+      "note": ""
+    },
+    {
+      "activity": "Køb af spiritus med alkoholvolumen over 16,5 pct.",
+      "age": "18",
+      "note": ""
+    },
+    {
+      "activity": "Kørekort til stor knallert",
+      "age": "18",
+      "note": ""
+    },
+    {
+      "activity": "Køb af spiritus på serveringssteder",
+      "age": "18",
+      "note": ""
+    },
+    {
+      "activity": "Køb af tobak",
+      "age": "18",
+      "note": ""
+    },
+    {
+      "activity": "Køb af fyrværkeri",
+      "age": "18",
+      "note": "Personer i alderen 15 til 18 år må dog gerne købe helårsfyrværkeri som knaldhætter, knaldbånd, knaldperler, knallerter, bordbomber, trækbordbomber, stjernekastere og isfontæner."
+    },
+    {
+      "activity": "Valgret",
+      "age": "18",
+      "note": ""
+    },
+    {
+      "activity": "Modtagelse af SU",
+      "age": "18",
+      "note": "Første dag i kvartalet efter at man er fyldt 18 år"
+    },
+    {
+      "activity": "Deltagelse i en forestilling med pornografisk optræden",
+      "age": "18",
+      "note": ""
+    },
+    {
+      "activity": "Kørekort til mellemstor motorcykel",
+      "age": "20",
+      "note": ""
+    },
+    {
+      "activity": "Ansættelse som politibetjent",
+      "age": "21",
+      "note": ""
+    },
+    {
+      "activity": "Kørekort til lille bus",
+      "age": "21",
+      "note": ""
+    },
+    {
+      "activity": "Kørekort til stor lastbil",
+      "age": "21",
+      "note": ""
+    },
+    {
+      "activity": "Kørekort til stor motorcykel",
+      "age": "24",
+      "note": "22 år, hvis man har haft kørekort til mellemstor motorcykel i mindst to år"
+    },
+    {
+      "activity": "Familiesammenføring",
+      "age": "24",
+      "note": "Se 24-års-reglen"
+    },
+    {
+      "activity": "Alkoholbevilling",
+      "age": "25",
+      "note": "23 år, hvis ansøger har en afsluttet uddannelse inden for hotel- og restaurationsfaget"
+    },
+    {
+      "activity": "Fuld kontanthjælp",
+      "age": "30",
+      "note": ""
+    },
+    {
+      "activity": "Folkepension",
+      "age": "65",
+      "note": "Født efter 1.1.1954: 65,5 år, 1.7.1954: 66 år, 1.1.1955: 66,5 år, 01.07.1955: 67 år"
+    }
+  ],
+  "meta": {
+    "title": "Aldersgrænser i Danmark - Free Download",
+    "description": "Oversigt over aldersgrænser i Danmark for blandt andet kørekort, køb af alkohol og tobak, valgret og folkepension, som angivet i kilden. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Aldersgrænser i Danmark | ListBase",
+    "seo_description": "Download Aldersgrænser i Danmark — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Aldersgr%C3%A6nser_i_Danmark"
+    ]
+  }
+}

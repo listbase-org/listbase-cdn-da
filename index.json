@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-28T02:17:11.185Z",
-  "total_datasets": 616,
-  "total_records": 252673,
+  "generated": "2026-12-29T02:32:42.259Z",
+  "total_datasets": 617,
+  "total_records": 252703,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "music",
@@ -6113,6 +6113,30 @@
         "xlsx": {
           "name": "da-stednavneendelser_DA.xlsx",
           "size": 10287
+        }
+      }
+    },
+    {
+      "id": "da-aldersgraenser",
+      "name": "Aldersgrænser i Danmark",
+      "category": "law",
+      "record_count": 30,
+      "columns": [
+        "activity",
+        "age",
+        "note"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Aldersgr%C3%A6nser_i_Danmark",
+      "updated": "2026-12",
+      "size": 5417,
+      "files": {
+        "csv": {
+          "name": "da-aldersgraenser_DA.csv",
+          "size": 2188
+        },
+        "xlsx": {
+          "name": "da-aldersgraenser_DA.xlsx",
+          "size": 8172
         }
       }
     },
