@@ -1,0 +1,100 @@
+{
+  "id": "da-sendestationer",
+  "name": "Sendestationer og sendemaster i Danmark",
+  "title": "Sendestationer og sendemaster i Danmark",
+  "description": "Liste over danske sendestationer og tårne til radio, fjernsyn og telekommunikation.",
+  "category": "tech",
+  "source": "https://da.wikipedia.org/wiki/Kategori:Sendestationer_i_Danmark",
+  "source_url": "https://da.wikipedia.org/wiki/Kategori:Sendestationer_i_Danmark",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Gladsaxesenderen",
+      "description": "Gladsaxesenderen er en 220 meter høj tv-mast i Gladsaxe."
+    },
+    {
+      "name": "Hadsten-senderen",
+      "description": "Hadsten-senderen (også betegnet Lyngå-senderen) er en tv- og radiosender med mast, beliggende udenfor Lyngå, knap 7 km sydvest for Hadsten."
+    },
+    {
+      "name": "Hedensted-senderen",
+      "description": "Hedensted-senderen er en 316 meter høj gittermast fastspændt med stålbarduner ved Kragelund lidt vest for Hedensted, der anvendes til digital TV-transmission."
+    },
+    {
+      "name": "Hove-senderen",
+      "description": "Hove-senderen, også kaldet København Vest-senderen, er en dansk radio- og tv-sendemast, der blev opført i 1987 som led i etableringen af TV 2's sendenet."
+    },
+    {
+      "name": "Rangstrup-senderen",
+      "description": "Rangstrup-senderen er en TV- og radiomast i Sønderjylland, taget i brug i 1957, som Danmarks fjerde TV-sendemast (efter Gladsaxe-senderen (København), Sønder Højrup-senderen (Fyn) i 1955 og Søsterhøj-senderen (Århus) i 1956)."
+    },
+    {
+      "name": "Rø-senderen",
+      "description": "Rø-senderen er en 315,7 meter høj gittermast fastspændt med stålbarduner ca. 1,8 km nordøst for Årsballe midt på Bornholm, der anvendes til digital radio- og TV-transmission og mobilteletoni."
+    },
+    {
+      "name": "Skivesenderen",
+      "description": "Skivesenderen begyndte sin drift i 1951 som en mellembølgesender, der sendte det andet radioprogram på frekvensen 1430 kHz med en sendeeffekt på 70 kW."
+    },
+    {
+      "name": "Sorring-tårnet",
+      "description": "Sorring-tårnet er et 66 m højt radiokædetårn, beliggende ved Sorring i Silkeborg Kommune."
+    },
+    {
+      "name": "Søsterhøj-senderen",
+      "description": "Søsterhøj-senderen er et tv-tårn og en sendestation for radio- og kommunikationssignaler, der blev indviet maj 1956."
+    },
+    {
+      "name": "Tinghøjtårnet",
+      "description": "Tinghøjtårnet er et radiokædetårn, som blev bygget i 1959, for at indgå i Danmarks Radios og P&Ts nye kæde af radiokædetårne."
+    },
+    {
+      "name": "Tommerup-senderen",
+      "description": "Tommerup-senderen er en 321,3 meter høj gittermast fastspændt med stålbarduner ca. 1,5 km sydøst for Tommerup, der anvendes til mobiltelefoni og digital TV-transmission."
+    },
+    {
+      "name": "Viborg-senderen",
+      "description": "Viborg-senderen er en 316,1 meter høj gittermast fastspændt med stålbarduner nær Sparkær og ca. 10 km vest for Viborg, der anvendes til mobiltelefoni og digital TV-transmission."
+    },
+    {
+      "name": "Videbæk-senderen",
+      "description": "Videbæk-senderen er en 320,3 meter høj gittermast fastspændt med stålbarduner ca. 6,4 km nordøst for Videbæk, der anvendes til mobiltelefoni og digital TV-transmission."
+    },
+    {
+      "name": "Vordingborg-senderen",
+      "description": "Vordingborg-senderen er en 320,3 meter høj mast, der anvendes til digital TV-transmission."
+    },
+    {
+      "name": "Åbenrå-senderen",
+      "description": "Åbenrå-senderen er en 320,4 meter høj gittermast fastspændt med stålbarduner ved Kassø, 3 km nordvest for Hjordkær i Sønderjylland, der anvendes til mobiltelefoni og digital TV-transmission."
+    },
+    {
+      "name": "Årsballe-senderen",
+      "description": "Årsballe-senderen er en 175,2 meter høj mast nordøst for Årsballe på Bornholm, der oprindelig blev opført i 1955 som FM- og fjernsynssender for Danmarks Radio på Bornholm."
+    }
+  ],
+  "meta": {
+    "title": "Sendestationer og sendemaster i Danmark - Free Download",
+    "description": "Liste over danske sendestationer og tårne til radio, fjernsyn og telekommunikation. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sendestationer og sendemaster i Danmark | ListBase",
+    "seo_description": "Download Sendestationer og sendemaster i Danmark — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Kategori:Sendestationer_i_Danmark"
+    ]
+  }
+}

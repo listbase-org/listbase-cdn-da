@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-30T02:28:54.128Z",
-  "total_datasets": 620,
-  "total_records": 252861,
+  "generated": "2026-12-30T02:29:06.203Z",
+  "total_datasets": 621,
+  "total_records": 252877,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "time",
@@ -15581,6 +15581,29 @@
         "xlsx": {
           "name": "da-lande-emoji-flag_DA.xlsx",
           "size": 15474
+        }
+      }
+    },
+    {
+      "id": "da-sendestationer",
+      "name": "Sendestationer og sendemaster i Danmark",
+      "category": "tech",
+      "record_count": 16,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Kategori:Sendestationer_i_Danmark",
+      "updated": "2026-12",
+      "size": 4945,
+      "files": {
+        "csv": {
+          "name": "da-sendestationer_DA.csv",
+          "size": 2820
+        },
+        "xlsx": {
+          "name": "da-sendestationer_DA.xlsx",
+          "size": 7830
         }
       }
     },
