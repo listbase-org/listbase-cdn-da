@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-29T02:32:59.821Z",
-  "total_datasets": 619,
-  "total_records": 252802,
+  "generated": "2026-12-30T02:28:54.128Z",
+  "total_datasets": 620,
+  "total_records": 252861,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "history",
@@ -5122,6 +5122,29 @@
         "xlsx": {
           "name": "da-sundhedsministre_DA.xlsx",
           "size": 7917
+        }
+      }
+    },
+    {
+      "id": "da-sundhedsvaesenets-institutioner-og-begreber",
+      "name": "Institutioner, fag og begreber i det danske sundhedsvæsen",
+      "category": "health",
+      "record_count": 59,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Kategori:Sundhedsvæsen_i_Danmark",
+      "updated": "2026-12",
+      "size": 15008,
+      "files": {
+        "csv": {
+          "name": "da-sundhedsvaesenets-institutioner-og-begreber_DA.csv",
+          "size": 10612
+        },
+        "xlsx": {
+          "name": "da-sundhedsvaesenets-institutioner-og-begreber_DA.xlsx",
+          "size": 11264
         }
       }
     },
