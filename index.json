@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-31T02:21:23.808Z",
-  "total_datasets": 623,
-  "total_records": 253017,
+  "generated": "2026-12-31T02:21:35.384Z",
+  "total_datasets": 624,
+  "total_records": 253034,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "entertainment",
@@ -2292,6 +2292,33 @@
         "xlsx": {
           "name": "da-hoejskolekursister-aarlig_DA.xlsx",
           "size": 7202
+        }
+      }
+    },
+    {
+      "id": "da-karakterskalaer",
+      "name": "Danske karakterskalaer",
+      "category": "education",
+      "record_count": 17,
+      "columns": [
+        "grading_scale",
+        "grade",
+        "description",
+        "expected_share",
+        "equivalent_grade",
+        "equivalent_scale"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Karakter_%28bed%C3%B8mmelse%29",
+      "updated": "2026-12",
+      "size": 5864,
+      "files": {
+        "csv": {
+          "name": "da-karakterskalaer_DA.csv",
+          "size": 1656
+        },
+        "xlsx": {
+          "name": "da-karakterskalaer_DA.xlsx",
+          "size": 7576
         }
       }
     },

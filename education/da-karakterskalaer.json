@@ -1,0 +1,192 @@
+{
+  "id": "da-karakterskalaer",
+  "name": "Danske karakterskalaer",
+  "title": "Danske karakterskalaer",
+  "description": "Den danske 7-trinsskala og den tidligere 13-skala med beskrivelser og tilsvarende karakterer.",
+  "category": "education",
+  "source": "https://da.wikipedia.org/wiki/Karakter_%28bed%C3%B8mmelse%29",
+  "source_url": "https://da.wikipedia.org/wiki/Karakter_%28bed%C3%B8mmelse%29",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "grading_scale",
+      "label": "Grading Scale",
+      "type": "string"
+    },
+    {
+      "key": "grade",
+      "label": "Grade",
+      "type": "number"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "expected_share",
+      "label": "Expected Share",
+      "type": "string"
+    },
+    {
+      "key": "equivalent_grade",
+      "label": "Equivalent Grade",
+      "type": "string"
+    },
+    {
+      "key": "equivalent_scale",
+      "label": "Equivalent Scale",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "grading_scale": "7-trinsskalaen",
+      "grade": "12",
+      "description": "Gives for den fremragende præstation",
+      "expected_share": "10%",
+      "equivalent_grade": "A",
+      "equivalent_scale": "ECTS"
+    },
+    {
+      "grading_scale": "7-trinsskalaen",
+      "grade": "10",
+      "description": "Gives for den fortrinlige præstation",
+      "expected_share": "25%",
+      "equivalent_grade": "B",
+      "equivalent_scale": "ECTS"
+    },
+    {
+      "grading_scale": "7-trinsskalaen",
+      "grade": "7",
+      "description": "Gives for den gode præstation",
+      "expected_share": "30%",
+      "equivalent_grade": "C",
+      "equivalent_scale": "ECTS"
+    },
+    {
+      "grading_scale": "7-trinsskalaen",
+      "grade": "4",
+      "description": "Gives for den jævne præstation",
+      "expected_share": "25%",
+      "equivalent_grade": "D",
+      "equivalent_scale": "ECTS"
+    },
+    {
+      "grading_scale": "7-trinsskalaen",
+      "grade": "02",
+      "description": "Gives for den tilstrækkelige præstation",
+      "expected_share": "10%",
+      "equivalent_grade": "E",
+      "equivalent_scale": "ECTS"
+    },
+    {
+      "grading_scale": "7-trinsskalaen",
+      "grade": "00",
+      "description": "Gives for den utilstrækkelige præstation",
+      "expected_share": "--",
+      "equivalent_grade": "Fx",
+      "equivalent_scale": "ECTS"
+    },
+    {
+      "grading_scale": "7-trinsskalaen",
+      "grade": "-3",
+      "description": "Gives for den helt uacceptable præstation",
+      "expected_share": "--",
+      "equivalent_grade": "F",
+      "equivalent_scale": "ECTS"
+    },
+    {
+      "grading_scale": "13-skalaen",
+      "grade": "13",
+      "description": "For den usædvanlig selvstændige og udmærkede præstation",
+      "expected_share": "1%",
+      "equivalent_grade": "12",
+      "equivalent_scale": "7-trinsskalaen"
+    },
+    {
+      "grading_scale": "13-skalaen",
+      "grade": "11",
+      "description": "For den udmærkede og selvstændige præstation",
+      "expected_share": "5%",
+      "equivalent_grade": "12",
+      "equivalent_scale": "7-trinsskalaen"
+    },
+    {
+      "grading_scale": "13-skalaen",
+      "grade": "10",
+      "description": "For den udmærkede, men noget rutineprægede præstation",
+      "expected_share": "10%",
+      "equivalent_grade": "10",
+      "equivalent_scale": "7-trinsskalaen"
+    },
+    {
+      "grading_scale": "13-skalaen",
+      "grade": "9",
+      "description": "For den gode præstation, der ligger lidt over middel",
+      "expected_share": "20%",
+      "equivalent_grade": "7",
+      "equivalent_scale": "7-trinsskalaen"
+    },
+    {
+      "grading_scale": "13-skalaen",
+      "grade": "8",
+      "description": "For den middelgode præstation",
+      "expected_share": "27%",
+      "equivalent_grade": "7",
+      "equivalent_scale": "7-trinsskalaen"
+    },
+    {
+      "grading_scale": "13-skalaen",
+      "grade": "7",
+      "description": "For den ret jævne præstation, der ligger lidt under middel",
+      "expected_share": "20%",
+      "equivalent_grade": "4",
+      "equivalent_scale": "7-trinsskalaen"
+    },
+    {
+      "grading_scale": "13-skalaen",
+      "grade": "6",
+      "description": "For den noget usikre, men nogenlunde tilfredsstillende præstation",
+      "expected_share": "10%",
+      "equivalent_grade": "02",
+      "equivalent_scale": "7-trinsskalaen"
+    },
+    {
+      "grading_scale": "13-skalaen",
+      "grade": "5",
+      "description": "For den usikre og ikke tilfredsstillende præstation",
+      "expected_share": "5%",
+      "equivalent_grade": "00",
+      "equivalent_scale": "7-trinsskalaen"
+    },
+    {
+      "grading_scale": "13-skalaen",
+      "grade": "03",
+      "description": "For den meget usikre, meget mangelfulde og utilfredsstillende præstation",
+      "expected_share": "3%",
+      "equivalent_grade": "00",
+      "equivalent_scale": "7-trinsskalaen"
+    },
+    {
+      "grading_scale": "13-skalaen",
+      "grade": "00",
+      "description": "For den helt uantagelige præstation",
+      "expected_share": "1%",
+      "equivalent_grade": "-3",
+      "equivalent_scale": "7-trinsskalaen"
+    }
+  ],
+  "meta": {
+    "title": "Danske karakterskalaer - Free Download",
+    "description": "Den danske 7-trinsskala og den tidligere 13-skala med beskrivelser og tilsvarende karakterer. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske karakterskalaer | ListBase",
+    "seo_description": "Download Danske karakterskalaer — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Karakter_%28bed%C3%B8mmelse%29"
+    ]
+  }
+}
