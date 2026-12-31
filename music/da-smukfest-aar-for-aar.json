@@ -1,0 +1,440 @@
+{
+  "id": "da-smukfest-aar-for-aar",
+  "name": "Smukfest år for år",
+  "title": "Smukfest år for år",
+  "description": "Oversigt over Smukfest i Skanderborg med datoer, gæstetal, hovednavne og billetpriser siden 1980.",
+  "category": "music",
+  "source": "https://da.wikipedia.org/wiki/Smukfest",
+  "source_url": "https://da.wikipedia.org/wiki/Smukfest",
+  "updated": "2026-12",
+  "record_count": 48,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "number"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "dates",
+      "label": "Dates",
+      "type": "string"
+    },
+    {
+      "key": "guests_including_volunteers",
+      "label": "Guests Including Volunteers",
+      "type": "number"
+    },
+    {
+      "key": "headliners",
+      "label": "Headliners",
+      "type": "string"
+    },
+    {
+      "key": "ticket_price",
+      "label": "Ticket Price",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edition": "1",
+      "year": "1980",
+      "dates": "5. juni",
+      "guests_including_volunteers": "1.000",
+      "headliners": "Luna, Spam Band, Cozie og Bocachio, Thunderbirds, Sabrock, Freche Bande",
+      "ticket_price": "Gratis"
+    },
+    {
+      "edition": "2",
+      "year": "1981",
+      "dates": "15. august",
+      "guests_including_volunteers": "1.800",
+      "headliners": "TV-2, UBLABU, Sneakers, Joila, Luna, Marble Arch, Doc, Humbug, Canape, Trash Band, Argos",
+      "ticket_price": "Forsalg: 50 kr. Døren: 75 kr."
+    },
+    {
+      "edition": "3",
+      "year": "1982",
+      "dates": "13. - 14. august",
+      "guests_including_volunteers": "4.000",
+      "headliners": "Anne Linnet Band, Björn Afzelius & Globetrotters, Tøsedrengene, Paul Banks, Stig Møller, UBLABU, Bogart, Xtravaganza, Freche Bande",
+      "ticket_price": "Forsalg: 110 r. Døren: 140 kr."
+    },
+    {
+      "edition": "4",
+      "year": "1983",
+      "dates": "19. - 21. august",
+      "guests_including_volunteers": "3.600",
+      "headliners": "Mainsqueeze, Super Sonic Seasick Band, Sneakers, Björn Afzelius & Globetrotters, Maria Bergman Band, C. V. Jørgensen, Frede Fup, Luna, Poul Dissing & Peter Thorup",
+      "ticket_price": "205 kr."
+    },
+    {
+      "edition": "5",
+      "year": "1984",
+      "dates": "10. - 12. august",
+      "guests_including_volunteers": "4.950",
+      "headliners": "Sally Oldfield Band, Gnags, Mainsqeeze, Kangaroo, Halberg-Larsen",
+      "ticket_price": "250 kr."
+    },
+    {
+      "edition": "6",
+      "year": "1985",
+      "dates": "9. - 11. august",
+      "guests_including_volunteers": "7.800",
+      "headliners": "Rory Gallagher, Tøsedrengene, TV-2, Dr. Feelgood, Björn Afzelius & Globetrotters, Maria Bergman Band, Sebastian, Jukka Tolonen Band, Henning Stærk Band, Felix De Luxe",
+      "ticket_price": "280 kr."
+    },
+    {
+      "edition": "7",
+      "year": "1986",
+      "dates": "8. - 10. august",
+      "guests_including_volunteers": "6.200",
+      "headliners": "Status Quo, Bo Diddley and Mainsqueeze, Hueg Masekela with Kalahari, Sanne Salomonsen Band, Sebastian med Band, Thomas Helmig Brothers, Runrig, News",
+      "ticket_price": "325 kr."
+    },
+    {
+      "edition": "8",
+      "year": "1987",
+      "dates": "7. - 9. august",
+      "guests_including_volunteers": "6.500",
+      "headliners": "Southside Johnny & The Jukes, Silly, The Men They Couldn't Hang",
+      "ticket_price": "425 kr."
+    },
+    {
+      "edition": "9",
+      "year": "1988",
+      "dates": "12. - 14. august",
+      "guests_including_volunteers": "8.300",
+      "headliners": "Meat Loaf, Gnags, Ten Years After, Imperiet, Boogie Brothers, Runrig, Sanne Salomonsen Band, News, NO. 55",
+      "ticket_price": "425 kr."
+    },
+    {
+      "edition": "10",
+      "year": "1989",
+      "dates": "10. - 13. august",
+      "guests_including_volunteers": "11.600",
+      "headliners": "Duran Duran, Big Country, TV-2, Lars H.U.G",
+      "ticket_price": "490 kr."
+    },
+    {
+      "edition": "11",
+      "year": "1990",
+      "dates": "10. - 12. august",
+      "guests_including_volunteers": "13.500",
+      "headliners": "Gary Moore, Steve Harley & Cockney Rebel, Uriah Heep, Walter Trout, Joan Jett & The Blackhearts, Silly, Björn Afzelius",
+      "ticket_price": ""
+    },
+    {
+      "edition": "12",
+      "year": "1991",
+      "dates": "9. - 11. august",
+      "guests_including_volunteers": "14.400",
+      "headliners": "The Kinks, Ian Gillian, Kid Creole & The Coconuts, Nazareth, Anne Linnet Band",
+      "ticket_price": ""
+    },
+    {
+      "edition": "13",
+      "year": "1992",
+      "dates": "7. - 9. august",
+      "guests_including_volunteers": "15.000",
+      "headliners": "James Brown, Status Quo, Manfred Mann & His Earthband",
+      "ticket_price": ""
+    },
+    {
+      "edition": "14",
+      "year": "1993",
+      "dates": "6. - 8. august",
+      "guests_including_volunteers": "12.800",
+      "headliners": "Tower Of Power, 10CC, Inner Circle, Lisa Nilsson, Electric Light Orchestra",
+      "ticket_price": "575 kr."
+    },
+    {
+      "edition": "15",
+      "year": "1994",
+      "dates": "12. - 14. august",
+      "guests_including_volunteers": "15.000",
+      "headliners": "Scorpions, Midnight Oil, Jethro Tull, Nils Lofgren, Runrig, Bob Geldorf And The Happy Clubsters, Gnags, Angelique Kidjo, Clawfinger, Big Light, Stakka Bo, Bachman-Turner Overdrive",
+      "ticket_price": ""
+    },
+    {
+      "edition": "16",
+      "year": "1995",
+      "dates": "11. - 13. august",
+      "guests_including_volunteers": "23.500",
+      "headliners": "Joe Cocker, D-A-D, Status Quo, Georgia Satellites, Procol Harum, Inner Circle, Atomic Swing, Jeff Healey Band, Gianna Nanini, Andrew Strong, Slade, Lisa Nilsson, Sator",
+      "ticket_price": ""
+    },
+    {
+      "edition": "17",
+      "year": "1996",
+      "dates": "9. - 11. august",
+      "guests_including_volunteers": "28.000",
+      "headliners": "Coolio, Stone Roses, Paul Young, Ritchie Blackmores Rainbow, Little Feat",
+      "ticket_price": "625 kr."
+    },
+    {
+      "edition": "18",
+      "year": "1997",
+      "dates": "8. - 10. august",
+      "guests_including_volunteers": "20.000",
+      "headliners": "Simple Minds, Therapy?, BB King, Status Quo, Aqua, Fools Garden",
+      "ticket_price": "680 kr."
+    },
+    {
+      "edition": "19",
+      "year": "1998",
+      "dates": "6. - 9. august",
+      "guests_including_volunteers": "20.000",
+      "headliners": "Björk, Run DMC, Green Day, Deep Blue Something, Ringo Starr and his AllStar band",
+      "ticket_price": "745 kr."
+    },
+    {
+      "edition": "20",
+      "year": "1999",
+      "dates": "5. - 8. august",
+      "guests_including_volunteers": "24.500",
+      "headliners": "The Cardigans, John Hiatt, David Lee Roth, Gary Moore, Del Amitri, 666, Crash Test Dummies, D-A-D, Drömhus, Jeff Healy Band, Nik Kershaw, Cartoons, Lars Lilholt Band",
+      "ticket_price": "800 kr."
+    },
+    {
+      "edition": "21",
+      "year": "2000",
+      "dates": "8. - 13. august",
+      "guests_including_volunteers": "30.000",
+      "headliners": "Oasis, Beck, Bloodhound Gang, Bad Religion, Eiffel 65, The Cranberries, D-A-D, Rickie Lee Jones, The Brand New Heavies",
+      "ticket_price": "775 kr."
+    },
+    {
+      "edition": "22",
+      "year": "2001",
+      "dates": "8. - 12. august",
+      "guests_including_volunteers": "30.000",
+      "headliners": "Texas, Deep Purple, a-ha, UB40, Wheatus, Ash, TV-2, Eagle Eye Cherry, Sort Sol, Morcheeba, Chumbawamba, Clawfinger, Big Fat Snake, Briskeby",
+      "ticket_price": "800 kr."
+    },
+    {
+      "edition": "23",
+      "year": "2002",
+      "dates": "7. - 11. august",
+      "guests_including_volunteers": "30.000",
+      "headliners": "Suede, Faithless, Stereo MC's, D-A-D, Elvis Costello, Supergrass, Gary Moore, Rollins Band",
+      "ticket_price": "875 kr."
+    },
+    {
+      "edition": "24",
+      "year": "2003",
+      "dates": "6. - 10. august",
+      "guests_including_volunteers": "32.000",
+      "headliners": "ZZ Top, Simply Red, t.A.T.u, Melanie C, Robert Plant, The Rasmus, Moby, D-A-D, Saybia, TV-2",
+      "ticket_price": "1.075 kr."
+    },
+    {
+      "edition": "25",
+      "year": "2004",
+      "dates": "3. - 8. august",
+      "guests_including_volunteers": "40.000",
+      "headliners": "Pink, Pet Shop Boys, Bloodhound Gang, Sugababes, D-A-D, Kaizers Orchestra, The Crash, TV-2, Big Fat Snake, Tue West",
+      "ticket_price": "1.195 kr."
+    },
+    {
+      "edition": "26",
+      "year": "2005",
+      "dates": "9. - 14. august",
+      "guests_including_volunteers": "40.000",
+      "headliners": "Anastacia, Faithless, The Prodigy, Texas, Joss Stone, Nephew, Alice Cooper, Saga, Good Charlotte, Beth Hart, Mercury Rev, Mew, Kim Larsen, Kashmir, Chantz, Thomas Helmig, Saybia, Nik & Jay, Apocalyptica, Walter Trout",
+      "ticket_price": ""
+    },
+    {
+      "edition": "27",
+      "year": "2006",
+      "dates": "9. - 13. august",
+      "guests_including_volunteers": "40.000",
+      "headliners": "Jamiroquai, The Darkness, Gawin DeGraw, Beck, Motörhead, Beth Hart, Toto, The Presidents Of The United States Of America, Daniel Powter",
+      "ticket_price": "1.450 kr."
+    },
+    {
+      "edition": "28",
+      "year": "2007",
+      "dates": "8. - 12. august",
+      "guests_including_volunteers": "40.000",
+      "headliners": "Peter Gabriel, Snoop Dogg, Razorlight, Sinéad O'Connor, Gavin DeGraw, Within Temptation, Status Quo, Nephew",
+      "ticket_price": ""
+    },
+    {
+      "edition": "29",
+      "year": "2008",
+      "dates": "6. - 10. august",
+      "guests_including_volunteers": "44.100",
+      "headliners": "Eric Clapton, Lenny Kravitz, Katie Melua, Franz Ferdinand, Kaiser Cheifs, Nightwish",
+      "ticket_price": ""
+    },
+    {
+      "edition": "30",
+      "year": "2009",
+      "dates": "5. - 9. august",
+      "guests_including_volunteers": "48.000",
+      "headliners": "Kylie Minogue, The Streets, Fat Boy Slim, Editors, Danmarks Smukkeste Koncert vol 2",
+      "ticket_price": "1.700 kr."
+    },
+    {
+      "edition": "31",
+      "year": "2010",
+      "dates": "4. - 8. august",
+      "guests_including_volunteers": "50.000",
+      "headliners": "Suede, Placebo, Roxette, Faithless, Volbeat, The Heavy, Amy Macdonald, Kent, Dizzy Mizz Lizzy",
+      "ticket_price": "1.800 kr."
+    },
+    {
+      "edition": "32",
+      "year": "2011",
+      "dates": "8. - 14. august",
+      "guests_including_volunteers": "50.000",
+      "headliners": "Pendulum, Ozzy Osbourne, The National, Robyn, Tom Jones",
+      "ticket_price": ""
+    },
+    {
+      "edition": "33",
+      "year": "2012",
+      "dates": "5. - 12. august",
+      "guests_including_volunteers": "50.000",
+      "headliners": "David Guetta, Alesso, Bryan Adams, Blur, Mike Snow, Kent, Mike & The Mechanics, White Lies, Ice Cube, Toto",
+      "ticket_price": "1.950 kr."
+    },
+    {
+      "edition": "34",
+      "year": "2013",
+      "dates": "4. - 11. august",
+      "guests_including_volunteers": "55.000",
+      "headliners": "Prince, Avicii, L.O.C, Alabama Shakes, MC Hammer, Kings of Leon",
+      "ticket_price": "1.950 kr."
+    },
+    {
+      "edition": "35",
+      "year": "2014",
+      "dates": "3. - 10. august",
+      "guests_including_volunteers": "52.000",
+      "headliners": "50 Cent, Pet Shop Boys, Skrillex, Deadmau5, D-A-D",
+      "ticket_price": "1.995 kr."
+    },
+    {
+      "edition": "36",
+      "year": "2015",
+      "dates": "2. - 9. august",
+      "guests_including_volunteers": "50.000",
+      "headliners": "Tiësto, L.O.C, Hardwell, Lenny Kravitz, Avicii, Chic ft. Nile Rodgers, Róisín Murphy, Beck, Future Islands, Dizzy Mizz Lizzy",
+      "ticket_price": "1.995 kr."
+    },
+    {
+      "edition": "37",
+      "year": "2016",
+      "dates": "31. juli - 7. august",
+      "guests_including_volunteers": "50.000",
+      "headliners": "Rihanna, Martin Garrix, Kygo, Sia, Sting, Axwell & Ingrosso, Maceo Parker, TV-2 & special guests",
+      "ticket_price": ""
+    },
+    {
+      "edition": "38",
+      "year": "2017",
+      "dates": "6. - 13. august",
+      "guests_including_volunteers": "50.000",
+      "headliners": "Jamiroquai, Mark Ronson, L.O.C, Major Lazer, Clean Bandit, Status Quo, Kiesza, DJ Snake, Ellie Goulding, White Lies, Anne-Marie, Alesso, Zara Larsson",
+      "ticket_price": "2.395 kr."
+    },
+    {
+      "edition": "39",
+      "year": "2018",
+      "dates": "5. - 12. august",
+      "guests_including_volunteers": "55.000",
+      "headliners": "Britney Spears, Shawn Mendes, Deadmau5, Post Malone, Kendrick Lamar, Rasmus Seebach",
+      "ticket_price": "2.695 kr."
+    },
+    {
+      "edition": "40",
+      "year": "2019",
+      "dates": "4. - 11. august",
+      "guests_including_volunteers": "55.000",
+      "headliners": "Robbie Williams, Smukkoncerten III, Calvin Harris, Thirty Seconds to Mars, Stormzy, Suede, Years & Years, Ziggy Marley, Martin Garrix, Liam Gallagher, Clean Bandit",
+      "ticket_price": "2.695 kr."
+    },
+    {
+      "edition": "41",
+      "year": "2020",
+      "dates": "2. - 9. august",
+      "guests_including_volunteers": "55.000 (aflyst)",
+      "headliners": "Volbeat, Iggy Pop, Lisa Stansfield, Herbie Hancock",
+      "ticket_price": "2.695 kr."
+    },
+    {
+      "edition": "42",
+      "year": "2021",
+      "dates": "1. - 8. august",
+      "guests_including_volunteers": "58.000 (aflyst)",
+      "headliners": "Gorillaz, Kygo, Lionel Richie, Kraftwerk, Slipknot, Herbie Hancock",
+      "ticket_price": "2.995 kr."
+    },
+    {
+      "edition": "43",
+      "year": "2022",
+      "dates": "31. juli - 7. august",
+      "guests_including_volunteers": "58.000",
+      "headliners": "Justin Bieber, Limp Bizkit, Kraftwerk, Kygo, Nile Rodgers & Chic, Herbie Hancock, Made In Denmark, Rick Astley, Gorillaz, Melanie C",
+      "ticket_price": "2.995 kr."
+    },
+    {
+      "edition": "44",
+      "year": "2023",
+      "dates": "30. juli - 6. august",
+      "guests_including_volunteers": "60.000",
+      "headliners": "Imagine Dragons, Megadeth, Sean Paul, David Guetta, Jason Derulo, Rag'n'Bone Man, Suede, Ava Max, Christina Aquilera",
+      "ticket_price": "3.295 kr."
+    },
+    {
+      "edition": "45",
+      "year": "2024",
+      "dates": "4. - 11. august",
+      "guests_including_volunteers": "60.000",
+      "headliners": "Burna Boy, Sam Smith, Icona Pop, Faithless, Hardwell, Zara Larsson, Example, Deep Purple, Dean Lewis, Diana Ross, The Darkness, The Prodigy, Stærke Stemmer",
+      "ticket_price": "3.495 kr."
+    },
+    {
+      "edition": "46",
+      "year": "2025",
+      "dates": "3. - 10. august",
+      "guests_including_volunteers": "60.000",
+      "headliners": "50 Cent, Gloria Gaynor, Will Smith, Martin Garrix, Shawn Mendes, Texas, Iggy Pop, Clean Bandit",
+      "ticket_price": "3.695 kr."
+    },
+    {
+      "edition": "47",
+      "year": "2026",
+      "dates": "2. - 9. august",
+      "guests_including_volunteers": "60.000",
+      "headliners": "Lewis Capaldi, Robbie Williams, Dave, Macklemore, Melanie C, MORTEN, Tom Odell",
+      "ticket_price": "3.695 kr."
+    },
+    {
+      "edition": "48",
+      "year": "2027",
+      "dates": "1. - 8. august",
+      "guests_including_volunteers": "",
+      "headliners": "Pitbull, Central Cee",
+      "ticket_price": "3.895 kr."
+    }
+  ],
+  "meta": {
+    "title": "Smukfest år for år - Free Download",
+    "description": "Oversigt over Smukfest i Skanderborg med datoer, gæstetal, hovednavne og billetpriser siden 1980. Contains 48 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Smukfest år for år | ListBase",
+    "seo_description": "Download Smukfest år for år — 48 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 48 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Smukfest"
+    ]
+  }
+}
