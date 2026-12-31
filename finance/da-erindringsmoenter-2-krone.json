@@ -1,0 +1,96 @@
+{
+  "id": "da-erindringsmoenter-2-krone",
+  "name": "Danske erindringsmønter på 2 kroner (1888–1958)",
+  "title": "Danske erindringsmønter på 2 kroner (1888–1958)",
+  "description": "Danske 2-kroners erindringsmønter med anledning og produktionstal.",
+  "category": "finance",
+  "source": "https://da.wikipedia.org/wiki/2-krone",
+  "source_url": "https://da.wikipedia.org/wiki/2-krone",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "occasion",
+      "label": "Occasion",
+      "type": "string"
+    },
+    {
+      "key": "mintage",
+      "label": "Mintage",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1888",
+      "occasion": "Christian 9.s 25-års regeringsjubilæum",
+      "mintage": "101.253"
+    },
+    {
+      "year": "1892",
+      "occasion": "Christian 9. og Dronning Louises guldbryllup",
+      "mintage": "101.322"
+    },
+    {
+      "year": "1903",
+      "occasion": "Christian 9.s 40-års regeringsjubilæum",
+      "mintage": "103.392"
+    },
+    {
+      "year": "1906",
+      "occasion": "Tronskiftet Christian 9. til Frederik 8.",
+      "mintage": "150.774"
+    },
+    {
+      "year": "1912",
+      "occasion": "Tronskiftet Frederik 8. til Christian 10.",
+      "mintage": "101.917"
+    },
+    {
+      "year": "1923",
+      "occasion": "Christian 10. og Dronning Alexandrines sølvbryllup",
+      "mintage": "203.357"
+    },
+    {
+      "year": "1930",
+      "occasion": "Christian 10.s 60-års fødselsdag",
+      "mintage": "302.640"
+    },
+    {
+      "year": "1937",
+      "occasion": "Christian 10.s 25-års regeringsjubilæum",
+      "mintage": "208.699"
+    },
+    {
+      "year": "1945",
+      "occasion": "Christian 10.s 75-års fødselsdag",
+      "mintage": "156.642"
+    },
+    {
+      "year": "1953",
+      "occasion": "Grønlandsindsamlingen",
+      "mintage": "151.710"
+    },
+    {
+      "year": "1958",
+      "occasion": "Prinsesse Margrethes 18-års fødselsdag",
+      "mintage": "301.426"
+    }
+  ],
+  "meta": {
+    "title": "Danske erindringsmønter på 2 kroner (1888–1958) - Free Download",
+    "description": "Danske 2-kroners erindringsmønter med anledning og produktionstal. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske erindringsmønter på 2 kroner (1888–1958) | ListBase",
+    "seo_description": "Download Danske erindringsmønter på 2 kroner (1888–1958) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/2-krone"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-31T02:21:35.384Z",
-  "total_datasets": 624,
-  "total_records": 253034,
+  "generated": "2026-12-31T02:22:12.464Z",
+  "total_datasets": 625,
+  "total_records": 253045,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "food",
@@ -3409,6 +3409,30 @@
         "xlsx": {
           "name": "da-ejendomspriser-efter-landsdel-2025_DA.xlsx",
           "size": 7688
+        }
+      }
+    },
+    {
+      "id": "da-erindringsmoenter-2-krone",
+      "name": "Danske erindringsmønter på 2 kroner (1888–1958)",
+      "category": "finance",
+      "record_count": 11,
+      "columns": [
+        "year",
+        "occasion",
+        "mintage"
+      ],
+      "source": "https://da.wikipedia.org/wiki/2-krone",
+      "updated": "2026-12",
+      "size": 2757,
+      "files": {
+        "csv": {
+          "name": "da-erindringsmoenter-2-krone_DA.csv",
+          "size": 677
+        },
+        "xlsx": {
+          "name": "da-erindringsmoenter-2-krone_DA.xlsx",
+          "size": 7165
         }
       }
     },
