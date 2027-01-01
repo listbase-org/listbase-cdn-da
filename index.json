@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2027-01-01T02:18:17.967Z",
-  "total_datasets": 626,
-  "total_records": 253072,
+  "generated": "2027-01-01T02:18:26.775Z",
+  "total_datasets": 627,
+  "total_records": 253093,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "education",
@@ -1991,6 +1991,30 @@
         "xlsx": {
           "name": "da-huslejeindeks-efter-region-og-boligtype_DA.xlsx",
           "size": 7227
+        }
+      }
+    },
+    {
+      "id": "da-kommuner-laveste-hoejeste-kommuneskat",
+      "name": "Danske kommuner med laveste og højeste kommuneskat",
+      "category": "economy",
+      "record_count": 21,
+      "columns": [
+        "municipality",
+        "municipal_tax",
+        "group"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Kommuneskat",
+      "updated": "2027-01",
+      "size": 4715,
+      "files": {
+        "csv": {
+          "name": "da-kommuner-laveste-hoejeste-kommuneskat_DA.csv",
+          "size": 1613
+        },
+        "xlsx": {
+          "name": "da-kommuner-laveste-hoejeste-kommuneskat_DA.xlsx",
+          "size": 7276
         }
       }
     },

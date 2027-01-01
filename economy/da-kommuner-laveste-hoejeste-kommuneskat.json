@@ -1,0 +1,146 @@
+{
+  "id": "da-kommuner-laveste-hoejeste-kommuneskat",
+  "name": "Danske kommuner med laveste og højeste kommuneskat",
+  "title": "Danske kommuner med laveste og højeste kommuneskat",
+  "description": "Kommuneskatteprocenter i de danske kommuner, som Wikipedia fremhæver med henholdsvis de laveste og de højeste skattesatser.",
+  "category": "economy",
+  "source": "https://da.wikipedia.org/wiki/Kommuneskat",
+  "source_url": "https://da.wikipedia.org/wiki/Kommuneskat",
+  "updated": "2027-01",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "municipal_tax",
+      "label": "Municipal Tax",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "municipality": "Vejle",
+      "municipal_tax": "23,40 %",
+      "group": "De 10 kommuner med laveste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "København",
+      "municipal_tax": "23,50 %",
+      "group": "De 10 kommuner med laveste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Rudersdal",
+      "municipal_tax": "23,52 %",
+      "group": "De 10 kommuner med laveste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Gladsaxe",
+      "municipal_tax": "23,60 %",
+      "group": "De 10 kommuner med laveste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Herlev",
+      "municipal_tax": "23,70 %",
+      "group": "De 10 kommuner med laveste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Hørsholm",
+      "municipal_tax": "23,70 %",
+      "group": "De 10 kommuner med laveste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Billund",
+      "municipal_tax": "24,00 %",
+      "group": "De 10 kommuner med laveste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Tårnby",
+      "municipal_tax": "24,10 %",
+      "group": "De 10 kommuner med laveste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Kalundborg",
+      "municipal_tax": "24,2 %",
+      "group": "De 10 kommuner med laveste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Gentofte",
+      "municipal_tax": "24,24 %",
+      "group": "De 10 kommuner med laveste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Brønderslev",
+      "municipal_tax": "26,30 %",
+      "group": "De 11 kommuner med højeste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Haderslev",
+      "municipal_tax": "26,30 %",
+      "group": "De 11 kommuner med højeste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Langeland",
+      "municipal_tax": "26,30 %",
+      "group": "De 11 kommuner med højeste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Lolland",
+      "municipal_tax": "26,30 %",
+      "group": "De 11 kommuner med højeste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Læsø",
+      "municipal_tax": "26,30 %",
+      "group": "De 11 kommuner med højeste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Nyborg",
+      "municipal_tax": "26,30 %",
+      "group": "De 11 kommuner med højeste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Odsherred",
+      "municipal_tax": "26,30 %",
+      "group": "De 11 kommuner med højeste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Sorø",
+      "municipal_tax": "26,30 %",
+      "group": "De 11 kommuner med højeste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Svendborg",
+      "municipal_tax": "26,30 %",
+      "group": "De 11 kommuner med højeste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Vesthimmerland",
+      "municipal_tax": "26,30 %",
+      "group": "De 11 kommuner med højeste skatteprocent i Danmark"
+    },
+    {
+      "municipality": "Vordingborg",
+      "municipal_tax": "26,30 %",
+      "group": "De 11 kommuner med højeste skatteprocent i Danmark"
+    }
+  ],
+  "meta": {
+    "title": "Danske kommuner med laveste og højeste kommuneskat - Free Download",
+    "description": "Kommuneskatteprocenter i de danske kommuner, som Wikipedia fremhæver med henholdsvis de laveste og de højeste skattesatser. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske kommuner med laveste og højeste kommuneskat | ListBase",
+    "seo_description": "Download Danske kommuner med laveste og højeste kommuneskat — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Kommuneskat"
+    ]
+  }
+}
