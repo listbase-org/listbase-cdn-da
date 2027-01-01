@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2027-01-01T02:18:26.775Z",
-  "total_datasets": 627,
-  "total_records": 253093,
+  "generated": "2027-01-01T02:18:35.350Z",
+  "total_datasets": 628,
+  "total_records": 253112,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "finance",
@@ -3291,6 +3291,29 @@
         "xlsx": {
           "name": "da-pesticidsalg-landbruget-aarlig_DA.xlsx",
           "size": 8639
+        }
+      }
+    },
+    {
+      "id": "da-primaer-energiproduktion-2023",
+      "name": "Danmarks primære energiproduktion efter energitype (2023)",
+      "category": "environment",
+      "record_count": 19,
+      "columns": [
+        "energy_type",
+        "share_percent"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Energi_i_Danmark",
+      "updated": "2027-01",
+      "size": 3059,
+      "files": {
+        "csv": {
+          "name": "da-primaer-energiproduktion-2023_DA.csv",
+          "size": 415
+        },
+        "xlsx": {
+          "name": "da-primaer-energiproduktion-2023_DA.xlsx",
+          "size": 7110
         }
       }
     },

@@ -1,0 +1,112 @@
+{
+  "id": "da-primaer-energiproduktion-2023",
+  "name": "Danmarks primære energiproduktion efter energitype (2023)",
+  "title": "Danmarks primære energiproduktion efter energitype (2023)",
+  "description": "Fordelingen af Danmarks primære energiproduktion i 2023 på fossile brændsler, affald og vedvarende energikilder. Nogle rækker er delmængder af andre energityper.",
+  "category": "environment",
+  "source": "https://da.wikipedia.org/wiki/Energi_i_Danmark",
+  "source_url": "https://da.wikipedia.org/wiki/Energi_i_Danmark",
+  "updated": "2027-01",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "energy_type",
+      "label": "Energy Type",
+      "type": "string"
+    },
+    {
+      "key": "share_percent",
+      "label": "Share Percent",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "energy_type": "Energiproduktion i alt",
+      "share_percent": 100
+    },
+    {
+      "energy_type": "Råolie",
+      "share_percent": 30.4
+    },
+    {
+      "energy_type": "Naturgas",
+      "share_percent": 11.8
+    },
+    {
+      "energy_type": "Ikke bionedbrydeligt affald",
+      "share_percent": 3.7
+    },
+    {
+      "energy_type": "Vedvarende energi",
+      "share_percent": 54.1
+    },
+    {
+      "energy_type": "Solenergi",
+      "share_percent": 3.7
+    },
+    {
+      "energy_type": "Vindkraft",
+      "share_percent": 16.9
+    },
+    {
+      "energy_type": "Vandkraft",
+      "share_percent": 0
+    },
+    {
+      "energy_type": "Geotermi",
+      "share_percent": 0
+    },
+    {
+      "energy_type": "Biomasse",
+      "share_percent": 20.5
+    },
+    {
+      "energy_type": "Halm",
+      "share_percent": 5.3
+    },
+    {
+      "energy_type": "Skovflis",
+      "share_percent": 5.1
+    },
+    {
+      "energy_type": "Brænde",
+      "share_percent": 3.4
+    },
+    {
+      "energy_type": "Træpiller",
+      "share_percent": 0.5
+    },
+    {
+      "energy_type": "Træaffald",
+      "share_percent": 1.7
+    },
+    {
+      "energy_type": "Bionedbrydeligt affald",
+      "share_percent": 4.5
+    },
+    {
+      "energy_type": "Bioolie",
+      "share_percent": 0
+    },
+    {
+      "energy_type": "Biogas",
+      "share_percent": 7.7
+    },
+    {
+      "energy_type": "Omgivelsesvarme",
+      "share_percent": 5.3
+    }
+  ],
+  "meta": {
+    "title": "Danmarks primære energiproduktion efter energitype (2023) - Free Download",
+    "description": "Fordelingen af Danmarks primære energiproduktion i 2023 på fossile brændsler, affald og vedvarende energikilder. Nogle rækker er delmængder af andre energityper. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danmarks primære energiproduktion efter energitype (2023) | ListBase",
+    "seo_description": "Download Danmarks primære energiproduktion efter energitype (2023) — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Energi_i_Danmark"
+    ]
+  }
+}
