@@ -1,0 +1,368 @@
+{
+  "id": "da-tivoli-faste-forlystelser",
+  "name": "Tivolis faste forlystelser",
+  "title": "Tivolis faste forlystelser",
+  "description": "Oversigt over faste forlystelser i Tivoli i København med tekniske oplysninger, producent og opførelsesår.",
+  "category": "tourism",
+  "source": "https://da.wikipedia.org/wiki/Tivoli",
+  "source_url": "https://da.wikipedia.org/wiki/Tivoli",
+  "updated": "2027-01",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "speed",
+      "label": "Speed",
+      "type": "string"
+    },
+    {
+      "key": "g_force",
+      "label": "G Force",
+      "type": "string"
+    },
+    {
+      "key": "height",
+      "label": "Height",
+      "type": "string"
+    },
+    {
+      "key": "ride_duration",
+      "label": "Ride Duration",
+      "type": "string"
+    },
+    {
+      "key": "number_of_cars",
+      "label": "Number Of Cars",
+      "type": "number"
+    },
+    {
+      "key": "manufacturer",
+      "label": "Manufacturer",
+      "type": "string"
+    },
+    {
+      "key": "built_year",
+      "label": "Built Year",
+      "type": "number"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Aquila",
+      "speed": "",
+      "g_force": "Op til 4G",
+      "height": "",
+      "ride_duration": "",
+      "number_of_cars": "",
+      "manufacturer": "Zamperla",
+      "built_year": "2013",
+      "notes": ""
+    },
+    {
+      "name": "Ballongyngen",
+      "speed": "10 km/t",
+      "g_force": "",
+      "height": "18,7 m",
+      "ride_duration": "4-5 min",
+      "number_of_cars": "6",
+      "manufacturer": "",
+      "built_year": "1943",
+      "notes": ""
+    },
+    {
+      "name": "Den flyvende Kuffert",
+      "speed": "2,5–3 km/t",
+      "g_force": "",
+      "height": "13 m",
+      "ride_duration": "7,35 min",
+      "number_of_cars": "47",
+      "manufacturer": "Mack rides",
+      "built_year": "1993",
+      "notes": "Antal scener: 32"
+    },
+    {
+      "name": "Den lille Drage",
+      "speed": "",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "3 min",
+      "number_of_cars": "8",
+      "manufacturer": "Chance Manuefacturing CO. Inc.",
+      "built_year": "2013",
+      "notes": "Ombygget fra Den lille flyver"
+    },
+    {
+      "name": "Det Gyldne Tårn",
+      "speed": "",
+      "g_force": "1,5 G",
+      "height": "63 m",
+      "ride_duration": "",
+      "number_of_cars": "",
+      "manufacturer": "S&S Worldwide, Inc.",
+      "built_year": "1999",
+      "notes": ""
+    },
+    {
+      "name": "Dragebådene",
+      "speed": "",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "",
+      "number_of_cars": "16",
+      "manufacturer": "Ellehammer",
+      "built_year": "2000",
+      "notes": "Hed tidligere Bådene"
+    },
+    {
+      "name": "Fatamorgana",
+      "speed": "",
+      "g_force": "2,5 G",
+      "height": "45 m",
+      "ride_duration": "3 min",
+      "number_of_cars": "",
+      "manufacturer": "Huss Park Attractions",
+      "built_year": "2016",
+      "notes": "Fatamorgana erstattede Dragen."
+    },
+    {
+      "name": "Dyrekarrusellen",
+      "speed": "",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "3 min",
+      "number_of_cars": "9",
+      "manufacturer": "",
+      "built_year": "1920",
+      "notes": "Dyrene er fra omkring 1895"
+    },
+    {
+      "name": "Dæmonen",
+      "speed": "op til 77 km/t",
+      "g_force": "+4 G",
+      "height": "28 m",
+      "ride_duration": "1:46 min",
+      "number_of_cars": "2",
+      "manufacturer": "Bolliger & Mabillard",
+      "built_year": "2004",
+      "notes": ""
+    },
+    {
+      "name": "Fyrtårnet",
+      "speed": "",
+      "g_force": "",
+      "height": "4 m",
+      "ride_duration": "3 min",
+      "number_of_cars": "6",
+      "manufacturer": "Zamperla",
+      "built_year": "2010",
+      "notes": ""
+    },
+    {
+      "name": "Galejen",
+      "speed": "45 km/t",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "1,45 min",
+      "number_of_cars": "20",
+      "manufacturer": "",
+      "built_year": "1937",
+      "notes": ""
+    },
+    {
+      "name": "Himmelskibet",
+      "speed": "3 m/s",
+      "g_force": "",
+      "height": "80 m",
+      "ride_duration": "",
+      "number_of_cars": "",
+      "manufacturer": "Funtime",
+      "built_year": "2006",
+      "notes": ""
+    },
+    {
+      "name": "Kamelen",
+      "speed": "26 km/t",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "",
+      "number_of_cars": "1",
+      "manufacturer": "Zierer Karussell- und Fahrzeugbau",
+      "built_year": "2019",
+      "notes": "Kamelen erstattede Karavanen."
+    },
+    {
+      "name": "Linie 8",
+      "speed": "10 km/t",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "7-10 min",
+      "number_of_cars": "",
+      "manufacturer": "B&M",
+      "built_year": "1969",
+      "notes": ""
+    },
+    {
+      "name": "Minen",
+      "speed": "",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "4 min",
+      "number_of_cars": "",
+      "manufacturer": "Mack rides",
+      "built_year": "2003",
+      "notes": "Hed tidligere Baljerne."
+    },
+    {
+      "name": "Monsunen",
+      "speed": "",
+      "g_force": "+4,2G",
+      "height": "12 m",
+      "ride_duration": "3 min",
+      "number_of_cars": "",
+      "manufacturer": "Zierer Karussell- und Fahrzeugbau",
+      "built_year": "2001",
+      "notes": ""
+    },
+    {
+      "name": "Astronomen",
+      "speed": "15 km/t",
+      "g_force": "",
+      "height": "5,95 m",
+      "ride_duration": "",
+      "number_of_cars": "12",
+      "manufacturer": "Zierer Karussell- und Fahrzeugbau",
+      "built_year": "2007",
+      "notes": "Hed tidligere Nautilus"
+    },
+    {
+      "name": "Mælkevejen",
+      "speed": "",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "",
+      "number_of_cars": "10",
+      "manufacturer": "Mack rides",
+      "built_year": "2019",
+      "notes": "Mælkevejen erstattede Odin Expressen."
+    },
+    {
+      "name": "Pandaen",
+      "speed": "",
+      "g_force": "",
+      "height": "5,5 m",
+      "ride_duration": "",
+      "number_of_cars": "1",
+      "manufacturer": "S&S Worldwide, Inc.",
+      "built_year": "2000",
+      "notes": ""
+    },
+    {
+      "name": "Radiobilerne",
+      "speed": "10 km/t",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "3 min",
+      "number_of_cars": "18",
+      "manufacturer": "I.E. Park",
+      "built_year": "1964",
+      "notes": ""
+    },
+    {
+      "name": "Rutschebanen",
+      "speed": "60 km/t",
+      "g_force": "",
+      "height": "12,6 m",
+      "ride_duration": "2,15 min",
+      "number_of_cars": "5",
+      "manufacturer": "Valdemar Lebech",
+      "built_year": "1914",
+      "notes": "Op til 3 togsæt kører ad gangen."
+    },
+    {
+      "name": "Skærsilden",
+      "speed": "",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "",
+      "number_of_cars": "",
+      "manufacturer": "",
+      "built_year": "1952",
+      "notes": ""
+    },
+    {
+      "name": "TikTak",
+      "speed": "",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "3 min",
+      "number_of_cars": "20",
+      "manufacturer": "Mondial - World of Rides",
+      "built_year": "2018",
+      "notes": "TikTak erstattede den gamle Snurretop."
+    },
+    {
+      "name": "Stjernetårnet",
+      "speed": "",
+      "g_force": "",
+      "height": "12 m",
+      "ride_duration": "3 min",
+      "number_of_cars": "",
+      "manufacturer": "Zamperla",
+      "built_year": "2013",
+      "notes": ""
+    },
+    {
+      "name": "Tempeltårnet",
+      "speed": "",
+      "g_force": "",
+      "height": "9 m",
+      "ride_duration": "",
+      "number_of_cars": "",
+      "manufacturer": "Heege OD",
+      "built_year": "2000",
+      "notes": ""
+    },
+    {
+      "name": "Veteranbilerne",
+      "speed": "6 km/t",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "",
+      "number_of_cars": "11-12",
+      "manufacturer": "",
+      "built_year": "1959",
+      "notes": ""
+    },
+    {
+      "name": "Villa Vandetta",
+      "speed": "",
+      "g_force": "",
+      "height": "",
+      "ride_duration": "",
+      "number_of_cars": "",
+      "manufacturer": "",
+      "built_year": "",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Tivolis faste forlystelser - Free Download",
+    "description": "Oversigt over faste forlystelser i Tivoli i København med tekniske oplysninger, producent og opførelsesår. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tivolis faste forlystelser | ListBase",
+    "seo_description": "Download Tivolis faste forlystelser — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Tivoli"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2026-12-31T02:22:12.464Z",
-  "total_datasets": 625,
-  "total_records": 253045,
+  "generated": "2027-01-01T02:18:17.967Z",
+  "total_datasets": 626,
+  "total_records": 253072,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "transport",
@@ -17334,6 +17334,36 @@
         "xlsx": {
           "name": "da-overnatninger-lystbaadehavne-efter-landsdel-2025_DA.xlsx",
           "size": 7487
+        }
+      }
+    },
+    {
+      "id": "da-tivoli-faste-forlystelser",
+      "name": "Tivolis faste forlystelser",
+      "category": "tourism",
+      "record_count": 27,
+      "columns": [
+        "name",
+        "speed",
+        "g_force",
+        "height",
+        "ride_duration",
+        "number_of_cars",
+        "manufacturer",
+        "built_year",
+        "notes"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Tivoli",
+      "updated": "2027-01",
+      "size": 9019,
+      "files": {
+        "csv": {
+          "name": "da-tivoli-faste-forlystelser_DA.csv",
+          "size": 2167
+        },
+        "xlsx": {
+          "name": "da-tivoli-faste-forlystelser_DA.xlsx",
+          "size": 8688
         }
       }
     },
