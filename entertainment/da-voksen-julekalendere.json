@@ -1,0 +1,303 @@
+{
+  "id": "da-voksen-julekalendere",
+  "name": "Danske voksen-julekalendere på TV 2 og DR2",
+  "title": "Danske voksen-julekalendere på TV 2 og DR2",
+  "description": "Oversigt over danske julekalenderserier for voksne på TV 2 og DR2 med årstal, medvirkende og beskrivelse.",
+  "category": "entertainment",
+  "source": "https://da.wikipedia.org/wiki/Voksen-julekalender",
+  "source_url": "https://da.wikipedia.org/wiki/Voksen-julekalender",
+  "updated": "2027-01",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "channel",
+      "label": "Channel",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "cast",
+      "label": "Cast",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "channel": "TV 2",
+      "year": "1990",
+      "title": "Jul i den gamle trædemølle",
+      "cast": "Peter Schrøder; Søs Egelind; Poul Glargaard; Kirsten Lehfeldt; James Price",
+      "description": "Kalenderen handler om Flemming og Berit og deres forgæves forsøg på at få økonomien, julen og livet til at hænge sammen"
+    },
+    {
+      "channel": "TV 2",
+      "year": "1991",
+      "title": "The Julekalender",
+      "cast": "Viggo Sommer; Uffe Rørbæk Madsen; Carsten Knudsen; Poul Bundgaard; Bent Mejding; Ole Aaby",
+      "description": "Serien handler om de tre nisser Fritz, Hansi og Günther, som har fået til opgave at finde nøglen til 'the playdåse', der er trænger til at blive trukket op. Formår de ikke dette, vil overnissen Gammel Nok, hvis livskraft findes i denne spilledåse, udånde."
+    },
+    {
+      "channel": "TV 2",
+      "year": "1993",
+      "title": "Andersens julehemmelighed",
+      "cast": "Niels Olsen; Søren Hauch-Fausbøll; Søren Østergaard; Torben Zeller; Claus Bue",
+      "description": "Julekalenderen handler om Julemand 39, som ikke har gjort sit job ordentligt. Derfor skal han op til julemandseksamen igen. Hvis han dumper, bliver han degraderet til nisse. Hans eksamensopgave bliver, at skulle få en familie, der ikke længere holder jul, til at holde jul."
+    },
+    {
+      "channel": "TV 2",
+      "year": "1994",
+      "title": "The Julekalender",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 1991"
+    },
+    {
+      "channel": "TV 2",
+      "year": "1995",
+      "title": "Juletestamentet",
+      "cast": "Niels Anders Thorn; Lotte Andersen; Morten Hauch-Fausbøll; Paprika Steen; Timm Vladimir; Sidse Babett Knudsen; Lars Brygmann; Preben Harris; Pauli Ryberg",
+      "description": "De tre brødre Martin, Hubert og Svend har mistet deres far og mødes den 1. december i en hytte, der ligger langt fra lands lov og ret, for at høre deres fars testamente. Arven vil kun blive udbetalt, hvis de tilbringer de 24 dage op til jul sammen i denne hytte, hvilket går hen og bliver en kamp uden lige med masser af intriger, da brødrene ikke kan fordrage hinanden."
+    },
+    {
+      "channel": "TV 2",
+      "year": "1996",
+      "title": "Jul i den gamle trædemølle",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 1990"
+    },
+    {
+      "channel": "TV 2",
+      "year": "1997",
+      "title": "Gufol Mysteriet",
+      "cast": "Claus Ryskjær; Trine Appel; Henrik Lykkegaard; Kristian Halken; Thomas Eje; Kjeld Nørgaard; Jess Ingerslev; Helle Virkner m.fl.",
+      "description": "Station 2's eksistens er truet. Hvis ikke betjentene finder og opklarer en stor og betydningsfuld sag inden d. 24. december, bliver stationen lukket."
+    },
+    {
+      "channel": "TV 2",
+      "year": "1998",
+      "title": "Andersens julehemmelighed",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 1993"
+    },
+    {
+      "channel": "TV 2",
+      "year": "1999",
+      "title": "Juletestamentet",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 1995"
+    },
+    {
+      "channel": "TV 2",
+      "year": "2001",
+      "title": "Canal Wild Card",
+      "cast": "Viggo Sommer; Uffe Rørbæk Madsen; Carsten Knudsen",
+      "description": "Den lokale TV-station \"Kanal firkanten\" har vundet en konkurrence, som kulturministeren har udskrevet blandt alle lokal TV-stationer i Danmark, om et TV Wild Card, der giver TV-stationen rettighederne til at sende direkte fjernsyn hver dag i december måned til hele landet. De begynder derfor sendingen pr. 1. december under navnet \"Canal Wild Card\", som de forkorter \"CWC\"."
+    },
+    {
+      "channel": "TV 2",
+      "year": "2003",
+      "title": "CWC World",
+      "cast": "Viggo Sommer; Uffe Rørbæk Madsen; Carsten Knudsen",
+      "description": "Finn Nissen og Regnar Worm er nu kommet i rigtige showomgivelser, med et live band og stort publikum, som de ofte gør brug af ved afstemninger om små og store spørgsmål."
+    },
+    {
+      "channel": "TV 2",
+      "year": "2004",
+      "title": "Station 7-9-13",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse af Gufol-mysteriet fra 1997"
+    },
+    {
+      "channel": "TV 2",
+      "year": "2005",
+      "title": "CWC World",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 2003"
+    },
+    {
+      "channel": "TV 2",
+      "year": "2008",
+      "title": "The Julekalender",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 1991"
+    },
+    {
+      "channel": "TV 2",
+      "year": "2009",
+      "title": "Jul i den gamle trædemølle",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 1990"
+    },
+    {
+      "channel": "TV 2",
+      "year": "2010",
+      "title": "The Julekalender",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 1991"
+    },
+    {
+      "channel": "TV 2",
+      "year": "2011",
+      "title": "The Julekalender",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 1991"
+    },
+    {
+      "channel": "TV 2",
+      "year": "2012",
+      "title": "The Julekalender",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 1991"
+    },
+    {
+      "channel": "TV 2",
+      "year": "2013",
+      "title": "The Julekalender",
+      "cast": "Se tidligere",
+      "description": "Genudsenselse fra 1991"
+    },
+    {
+      "channel": "TV 2",
+      "year": "2016",
+      "title": "Andersens Julehemmelighed",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 1993"
+    },
+    {
+      "channel": "TV 2",
+      "year": "2017",
+      "title": "The Julekalender",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 1991"
+    },
+    {
+      "channel": "DR2",
+      "year": "2001",
+      "title": "Jul i Hjemmeværnet",
+      "cast": "Anders Johansen; Warny Mandrup; Kristian Holm Joensen; Steen Svare; Mette Horn; Kristian Halken; Claus Flygare m.fl.",
+      "description": "Den regelrette Poul-Erik står i spidsen for Frederiksvad i Hjemmeværnskompagni, da maskerede mænd toner frem på skærmen med trusler mod den gode danske jul. Ingen tager truslen alvorligt, undtagen Poul-Erik, vennen Torben, bogormen Flemming og muskelbundtet Knalle."
+    },
+    {
+      "channel": "DR2",
+      "year": "2003",
+      "title": "Jul på Vesterbro",
+      "cast": "Anders Matthesen",
+      "description": "Julen har bragt velsignet bud - bare ikke til Stewart Stardust. Nogen har saboteret motoren på hans pølsevogn, og det er på det værst tænkelige tidspunkt. Danny er nemlig lige blevet prøveløsladt, og socialforvalteren Arne kræver, at nogen kan forsørge ham - ellers ryger han tilbage i spjældet"
+    },
+    {
+      "channel": "DR2",
+      "year": "2004",
+      "title": "Jul i den gamle kolbøttefabrik",
+      "cast": "",
+      "description": "Genudsendelse af Jul på Vesterbro fra 2003, samt klip fra Team Easy On"
+    },
+    {
+      "channel": "DR2",
+      "year": "2005",
+      "title": "Omars jul",
+      "cast": "Omar Marzouk; Mick Øgendahl; Jonas Schmidt; Zlatko Buric; Claus Hjort Frederiksen",
+      "description": "DR2's adventskalender undersøger, om en nu statsløs julemand kan nå at få opholds- og arbejdstilladelse i Danmark inden d. 24. december"
+    },
+    {
+      "channel": "DR2",
+      "year": "2006",
+      "title": "Jul i verdensrummet",
+      "cast": "Jacob Riising; Jonas Schmidt; Rasmus Bjerg; Yasmine Garbi; Mick Øgendahl m.fl.",
+      "description": "Serien udspiller sig på den fiktive rumstation Christian d. 4 (CHR-04) drevet af DASA (Danish Astro Science Administration). Serien starter da elektrikeren Mark Henriksen vinder en uges ophold på rumstationen."
+    },
+    {
+      "channel": "DR2",
+      "year": "2007",
+      "title": "Yallahrup Færgeby",
+      "cast": "Özlem Saglanmak; Hadi Ka-Koush; Esben Pretzmann; Annevig Schelde Ebbe m.fl.",
+      "description": "Yallahrup Færgeby er i sit visuelle udtryk en parodi på DR1s klassiske dukkejulekalender Jullerup Færgeby fra 1974 - men sat ind i en ny og tidssvarende kontekst, der blandt andet afspejler nutidens multikulturelle Danmark"
+    },
+    {
+      "channel": "DR2",
+      "year": "2009",
+      "title": "Jul på Vesterbro",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 2003"
+    },
+    {
+      "channel": "DR2",
+      "year": "2010",
+      "title": "Steno og Stilling",
+      "cast": "Torben Steno; Ken André Stilling",
+      "description": "Historierne bag forskellige monumenter på danske torve og pladser."
+    },
+    {
+      "channel": "DR2",
+      "year": "2010",
+      "title": "Bertelsen på Caminoen",
+      "cast": "Mikael Bertelsen",
+      "description": "Mikael Bertelsen på 400 km pilgrimsvandring på Caminoen i Spanien."
+    },
+    {
+      "channel": "DR2",
+      "year": "2011",
+      "title": "Hjælp, det er jul!",
+      "cast": "Mette Horn; Thomas Bo Larsen; Lisbeth Wulff; Sebastian Dorset m.fl.",
+      "description": "En julekalender der omhandler hvor svært det er at holde et ægteskab ved lige, når konen er juleglad, og manden hader alt ved julen."
+    },
+    {
+      "channel": "DR2",
+      "year": "2012",
+      "title": "Jul i kommunen",
+      "cast": "Lars Ranthe; Troels Malling; Mathilde Norholt; Brian Lykke; Petrine Agger m.fl.",
+      "description": ""
+    },
+    {
+      "channel": "DR2",
+      "year": "2013",
+      "title": "Jul på Vesterbro",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 2003"
+    },
+    {
+      "channel": "DR2",
+      "year": "2014",
+      "title": "Yallahrup Færgeby",
+      "cast": "Se tidligere",
+      "description": "Genudsendelse fra 2007"
+    },
+    {
+      "channel": "DR2",
+      "year": "2016",
+      "title": "Rytteriets Jul",
+      "cast": "",
+      "description": ""
+    },
+    {
+      "channel": "DR2",
+      "year": "2017",
+      "title": "Laban en juletragedie",
+      "cast": "Peter Frödin; Martin Høgsted; Marie Askehave; Søren Fauli; Kristian Halken; Ann Hjort; Bodil Jørgensen; Jan Linnebjerg m.fl.",
+      "description": "Adventsjulekalender i fire afsnit."
+    }
+  ],
+  "meta": {
+    "title": "Danske voksen-julekalendere på TV 2 og DR2 - Free Download",
+    "description": "Oversigt over danske julekalenderserier for voksne på TV 2 og DR2 med årstal, medvirkende og beskrivelse. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danske voksen-julekalendere på TV 2 og DR2 | ListBase",
+    "seo_description": "Download Danske voksen-julekalendere på TV 2 og DR2 — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Voksen-julekalender"
+    ]
+  }
+}
