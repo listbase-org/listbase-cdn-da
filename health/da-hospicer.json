@@ -1,0 +1,136 @@
+{
+  "id": "da-hospicer",
+  "name": "Hospicer i Danmark – antal pladser og region",
+  "title": "Hospicer i Danmark – antal pladser og region",
+  "description": "Oversigt over danske hospicer med antal pladser og den region, de ligger i.",
+  "category": "health",
+  "source": "https://da.wikipedia.org/wiki/Hospice",
+  "source_url": "https://da.wikipedia.org/wiki/Hospice",
+  "updated": "2027-01",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "places",
+      "label": "Places",
+      "type": "number"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Arresødal Hospice",
+      "places": "12",
+      "region": "Region Hovedstaden"
+    },
+    {
+      "name": "Diakonissestiftelsens Hospice",
+      "places": "16",
+      "region": "Region Hovedstaden"
+    },
+    {
+      "name": "Hospice Søndergård",
+      "places": "16",
+      "region": "Region Hovedstaden"
+    },
+    {
+      "name": "Sankt Lukas Stiftelsens Hospice",
+      "places": "24",
+      "region": "Region Hovedstaden"
+    },
+    {
+      "name": "Anker Fjord Hospice",
+      "places": "12",
+      "region": "Region Midtjylland"
+    },
+    {
+      "name": "Gudenå Hospice",
+      "places": "11",
+      "region": "Region Midtjylland"
+    },
+    {
+      "name": "Hospice Djursland",
+      "places": "15",
+      "region": "Region Midtjylland"
+    },
+    {
+      "name": "Hospice Limfjord",
+      "places": "12",
+      "region": "Region Midtjylland"
+    },
+    {
+      "name": "Hospice Søholm",
+      "places": "15",
+      "region": "Region Midtjylland"
+    },
+    {
+      "name": "Hospice Vangen",
+      "places": "15",
+      "region": "Region Nordjylland"
+    },
+    {
+      "name": "Hospice Vendsyssel",
+      "places": "9",
+      "region": "Region Nordjylland"
+    },
+    {
+      "name": "Hospice Sjælland",
+      "places": "16",
+      "region": "Region Sjælland"
+    },
+    {
+      "name": "Hospicegården Filadelfia",
+      "places": "12",
+      "region": "Region Sjælland"
+    },
+    {
+      "name": "Svanevig Hospice",
+      "places": "14",
+      "region": "Region Sjælland"
+    },
+    {
+      "name": "Hospice Fyn",
+      "places": "12",
+      "region": "Region Syddanmark"
+    },
+    {
+      "name": "Hospice Sønderjylland",
+      "places": "12",
+      "region": "Region Syddanmark"
+    },
+    {
+      "name": "Hospice Sydfyn",
+      "places": "12",
+      "region": "Region Syddanmark"
+    },
+    {
+      "name": "Hospice Sydvestjylland",
+      "places": "12",
+      "region": "Region Syddanmark"
+    },
+    {
+      "name": "Sct. Maria Hospice",
+      "places": "12",
+      "region": "Region Syddanmark"
+    }
+  ],
+  "meta": {
+    "title": "Hospicer i Danmark – antal pladser og region - Free Download",
+    "description": "Oversigt over danske hospicer med antal pladser og den region, de ligger i. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hospicer i Danmark – antal pladser og region | ListBase",
+    "seo_description": "Download Hospicer i Danmark – antal pladser og region — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/Hospice"
+    ]
+  }
+}

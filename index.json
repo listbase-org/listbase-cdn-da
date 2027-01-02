@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2027-01-01T02:18:35.350Z",
-  "total_datasets": 628,
-  "total_records": 253112,
+  "generated": "2027-01-02T02:15:53.032Z",
+  "total_datasets": 629,
+  "total_records": 253131,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "history",
@@ -5018,6 +5018,30 @@
         "xlsx": {
           "name": "da-enkelt-og-flerfoedsler-1850-2025_DA.xlsx",
           "size": 10888
+        }
+      }
+    },
+    {
+      "id": "da-hospicer",
+      "name": "Hospicer i Danmark – antal pladser og region",
+      "category": "health",
+      "record_count": 19,
+      "columns": [
+        "name",
+        "places",
+        "region"
+      ],
+      "source": "https://da.wikipedia.org/wiki/Hospice",
+      "updated": "2027-01",
+      "size": 3428,
+      "files": {
+        "csv": {
+          "name": "da-hospicer_DA.csv",
+          "size": 923
+        },
+        "xlsx": {
+          "name": "da-hospicer_DA.xlsx",
+          "size": 7228
         }
       }
     },
