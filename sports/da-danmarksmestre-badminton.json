@@ -1,0 +1,979 @@
+{
+  "id": "da-danmarksmestre-badminton",
+  "name": "Danmarksmestre i badminton efter sæson",
+  "title": "Danmarksmestre i badminton efter sæson",
+  "description": "Vindere af de danske mesterskaber i badminton i single, double og mixed double med spillested.",
+  "category": "sports",
+  "source": "https://da.wikipedia.org/wiki/DM_i_badminton",
+  "source_url": "https://da.wikipedia.org/wiki/DM_i_badminton",
+  "updated": "2027-01",
+  "record_count": 102,
+  "columns": [
+    {
+      "key": "season",
+      "label": "Season",
+      "type": "string"
+    },
+    {
+      "key": "mens_singles",
+      "label": "Mens Singles",
+      "type": "string"
+    },
+    {
+      "key": "womens_singles",
+      "label": "Womens Singles",
+      "type": "string"
+    },
+    {
+      "key": "mens_doubles",
+      "label": "Mens Doubles",
+      "type": "string"
+    },
+    {
+      "key": "womens_doubles",
+      "label": "Womens Doubles",
+      "type": "string"
+    },
+    {
+      "key": "mixed_doubles",
+      "label": "Mixed Doubles",
+      "type": "string"
+    },
+    {
+      "key": "venue",
+      "label": "Venue",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "season": "1930-31",
+      "mens_singles": "Kaj Andersen (1); København",
+      "womens_singles": "Ruth Frederiksen (1); Skovshoved",
+      "mens_doubles": "Sejlit Raaskou (1); Sven Strømann (1); Skovshoved",
+      "womens_doubles": "Gerda Frederiksen (1); Ruth Frederiksen (1); Skovshoved",
+      "mixed_doubles": "Aksel Hansen (1); Bodil Clausen (1); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1931-32",
+      "mens_singles": "Sven Strømann (1); Skovshoved",
+      "womens_singles": "Ruth Frederiksen (2); Skovshoved",
+      "mens_doubles": "Sejlit Raaskou (2); Sven Strømann (2); Skovshoved",
+      "womens_doubles": "Gerda Frederiksen (2); Ruth Frederiksen (2); Skovshoved",
+      "mixed_doubles": "Sejlit Raaskou (1); Gerda Frederiksen (1); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1932-33",
+      "mens_singles": "Kaj Andersen (2); København",
+      "womens_singles": "Ruth Frederiksen (3); Skovshoved",
+      "mens_doubles": "Sejlit Raaskou (3); Sven Strømann (3); Skovshoved",
+      "womens_doubles": "Gerda Frederiksen (3); Ruth Frederiksen (3); Skovshoved",
+      "mixed_doubles": "Sven Strømann (1); Ruth Frederiksen (1); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1933-34",
+      "mens_singles": "Svend Strømann (2); Skovshoved",
+      "womens_singles": "Ruth Frederiksen (4); Skovshoved",
+      "mens_doubles": "Axel Hansen (1); Sven Strømann (4); Skovshoved",
+      "womens_doubles": "Gerda Frederiksen (4); Ruth Frederiksen (4); Skovshoved",
+      "mixed_doubles": "Sven Strømann (2); Ruth Frederiksen (2); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1934-35",
+      "mens_singles": "Poul Vagn Nielsen (1); Gentofte",
+      "womens_singles": "Ruth Frederiksen (5); Skovshoved",
+      "mens_doubles": "Axel Hansen (2); Sven Strømann (5); Skovshoved",
+      "womens_doubles": "Gerda Frederiksen (5); Ruth Frederiksen (5); Skovshoved",
+      "mixed_doubles": "Sven Strømann (3); Ruth Frederiksen (3); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1935-36",
+      "mens_singles": "Poul Vagn Nielsen (2); Gentofte",
+      "womens_singles": "Ruth Frederiksen (6); Skovshoved",
+      "mens_doubles": "Eric Kirchoff (1); Poul Vagn Nielsen (1); Gentofte",
+      "womens_doubles": "Bodil Strømann (1); Skovshoved; Tonny Olsen (1); Gentofte",
+      "mixed_doubles": "Poul Vagn Nielsen (1); Tonny Olsen (1); Gentofte",
+      "venue": "København"
+    },
+    {
+      "season": "1936-37",
+      "mens_singles": "Erik Kirchhoff (1); Gentofte",
+      "womens_singles": "Ruth Frederiksen (7); Skovshoved",
+      "mens_doubles": "Tage Madsen (1); Carl Frøhlke (1); Skovshoved",
+      "womens_doubles": "Gerda Frederiksen (6); Ruth Dalsgaard (6); Skovshoved",
+      "mixed_doubles": "Aksel Hansen (2); Ruth Dalsgaard (4); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1937-38",
+      "mens_singles": "Tage Madsen (1); Skovshoved",
+      "womens_singles": "Tonny Olsen (1); Gentofte",
+      "mens_doubles": "Tage Madsen (2); Carl Frøhlke (2); Skovshoved",
+      "womens_doubles": "Bodil Rise (1); Tonny Olsen (2); Gentofte",
+      "mixed_doubles": "Tage Madsen (1); Bodil Strømann (2); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1938-39",
+      "mens_singles": "Conny Jepsen (1); Skovshoved",
+      "womens_singles": "Tonny Olsen (2); Gentofte",
+      "mens_doubles": "Gunnar Holm (1); Niels Kjerns (1); Skovshoved",
+      "womens_doubles": "Bodil Rise (2); Tonny Olsen (3); Gentofte",
+      "mixed_doubles": "Tage Madsen (2); Ruth Dalsgaard (5); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1939-40",
+      "mens_singles": "Tage Madsen (2); Skovshoved",
+      "womens_singles": "Tonny Olsen (3); Gentofte",
+      "mens_doubles": "Tage Madsen (3); Carl Frøhlke (3); Skovshoved",
+      "womens_doubles": "Bodil Duus (3); Tonny Olsen (4); Gentofte",
+      "mixed_doubles": "Tage Madsen (3); Ruth Dalsgaard (6); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1940-41",
+      "mens_singles": "Conny Jepsen (2); Skovshoved",
+      "womens_singles": "Agnete Friis (1); Odense",
+      "mens_doubles": "Tage Madsen (4); Carl Frøhlke (4); Skovshoved",
+      "womens_doubles": "Agnete Friis (1); Odense; Jytte Thayssen (1); Skovshoved",
+      "mixed_doubles": "Jan Schmidt (1); Jytte Thayssen (1); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1941-42",
+      "mens_singles": "Tage Madsen (3); Skovshoved",
+      "womens_singles": "Tonny Olsen (4); Gentofte",
+      "mens_doubles": "Tage Madsen (5); Carl Frøhlke (5); Skovshoved",
+      "womens_doubles": "Ruth Dalsgaard (7); Jytte Thayssen (2); Skovshoved",
+      "mixed_doubles": "Tage Madsen (4); Ruth Dalsgaard (7); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1942-43",
+      "mens_singles": "Tage Madsen (4); Skovshoved",
+      "womens_singles": "Tonny Olsen (5); Gentofte",
+      "mens_doubles": "Jesper Bie (1); København BK; Børge Frederiksen (1); Skovshoved",
+      "womens_doubles": "Agnete Friis (2); Odense; Tonny Olsen (5); Gentofte",
+      "mixed_doubles": "Jan Schmidt (2); Jytte Thayssen (2); Skovshoved",
+      "venue": "København"
+    },
+    {
+      "season": "1943-44",
+      "mens_singles": "Tage Madsen (5); Skovshoved",
+      "womens_singles": "Agnete Friis (2); Amager",
+      "mens_doubles": "Tage Madsen (6); Carl Frøhlke (6); Skovshoved",
+      "womens_doubles": "Marie Ussing (1); Jytte Thayssen (3); Skovshoved",
+      "mixed_doubles": "Jan Schmidt (3); Jytte Thayssen (3); Skovshoved",
+      "venue": "Idrætshuset,; København"
+    },
+    {
+      "season": "1944-45",
+      "mens_singles": "Tage Madsen (6); Skovshoved",
+      "womens_singles": "Tonny Olsen (6); Gentofte",
+      "mens_doubles": "Tage Madsen (7); Carl Frøhlke (7); Skovshoved",
+      "womens_doubles": "Marie Ussing (2); Jytte Thayssen (4); Skovshoved",
+      "mixed_doubles": "Jan Schmidt (4); Jytte Thayssen (4); Skovshoved",
+      "venue": "Idrætshuset,; København"
+    },
+    {
+      "season": "1945-46",
+      "mens_singles": "Tage Madsen (7); Skovshoved",
+      "womens_singles": "Tonny Olsen (7); Gentofte",
+      "mens_doubles": "Jørn Skaarup (1); Preben Dabelsteen (1); Nykøbing F.",
+      "womens_doubles": "Agnete Friis (3); Tonny Olsen (6); Gentofte",
+      "mixed_doubles": "Tage Madsen (5); Skovshoved; Kirsten Thorndahl (1); Amager",
+      "venue": "København"
+    },
+    {
+      "season": "1946-47",
+      "mens_singles": "Jørn Skaarup (1); Nykøbing F.",
+      "womens_singles": "Kirsten Thorndahl (1); Amager",
+      "mens_doubles": "Jørn Skaarup (2); Nykøbing F.; Preben Dabelsteen (2); Frederiksberg",
+      "womens_doubles": "Agnete Friis (4); Tonny Ahm (7); Gentofte",
+      "mixed_doubles": "Poul Holm (1); Aase Schiøtt Jacobsen (1); Gentofte",
+      "venue": "København"
+    },
+    {
+      "season": "1947-48",
+      "mens_singles": "Jørn Skaarup (2); Frederiksberg",
+      "womens_singles": "Tonny Ahm (8); Gentofte",
+      "mens_doubles": "Jørn Skaarup (3); Preben Dabelsteen (3); København",
+      "womens_doubles": "Agnete Friis (5); Tonny Ahm (8); Gentofte",
+      "mixed_doubles": "Jørn Skaarup (1); København; Tonny Ahm (2); Gentofte",
+      "venue": "København"
+    },
+    {
+      "season": "1948-49",
+      "mens_singles": "Poul Holm (1); Gentofte",
+      "womens_singles": "Tonny Ahm (9); Gentofte",
+      "mens_doubles": "Tage Madsen (8); Børge Frederiksen (2); Skovshoved",
+      "womens_doubles": "Kirsten Thorndahl (1); Amager; Aase Svendsen (1); København",
+      "mixed_doubles": "Tage Madsen (6); Skovshoved; Kirsten Thorndahl (2); Amager",
+      "venue": "Idrætshuset,; København"
+    },
+    {
+      "season": "1949-50",
+      "mens_singles": "Jørn Skaarup (3); København",
+      "womens_singles": "Tonny Ahm (10); Gentofte",
+      "mens_doubles": "Ib Olesen (1); København; John Nygaard (1); Amager",
+      "womens_doubles": "Agnete Friis (6); Birgit Rostgaard Frøhne (1); Gentofte",
+      "mixed_doubles": "Poul Holm (2); Tonny Ahm (3); Gentofte",
+      "venue": "København"
+    },
+    {
+      "season": "1950-51",
+      "mens_singles": "Poul Holm (2); Gentofte",
+      "womens_singles": "Kirsten Thorndahl (2); Amager",
+      "mens_doubles": "Jørn Skaarup (4); Preben Dabelsteen (4); København",
+      "womens_doubles": "Aase Schiøtt Jacobsen (1); Tonny Ahm (9); Gentofte",
+      "mixed_doubles": "Arve Lossmann (1); Kirsten Thorndahl (3); Amager",
+      "venue": "Odense"
+    },
+    {
+      "season": "1951-52",
+      "mens_singles": "Poul Holm (3); Gentofte",
+      "womens_singles": "Tonny Ahm (11); Gentofte",
+      "mens_doubles": "Poul Holm (1); Ole Jensen (1); Gentofte",
+      "womens_doubles": "Jytte Kjems (5); Marie Ussing (3); Skovshoved",
+      "mixed_doubles": "Poul Holm (3); Tonny Ahm (4); Gentofte",
+      "venue": "København"
+    },
+    {
+      "season": "1952-53",
+      "mens_singles": "Poul Holm (4); Gentofte",
+      "womens_singles": "Aase Schiøtt Jacobsen (1)",
+      "mens_doubles": "Poul Holm (2); Ole Jensen (2); Gentofte",
+      "womens_doubles": "Agnete Friis (7); Birgit Schultz-Pedersen (2); Gentofte",
+      "mixed_doubles": "Jørgen Hammergaard Hansen (1); Anni Jørgensen (1); København",
+      "venue": "KBK's hal,; København"
+    },
+    {
+      "season": "1953-54",
+      "mens_singles": "Jørn Skaarup (4); København",
+      "womens_singles": "Aase Schiøtt Jacobsen (2)",
+      "mens_doubles": "Poul Holm (3); Ole Jensen (3); Gentofte",
+      "womens_doubles": "Agnete Friis (8); Gitte Schultz-Pedersen (3); Gentofte",
+      "mixed_doubles": "Finn Kobberø (1); Inge Birgit Anker Hansen (1); København",
+      "venue": "København"
+    },
+    {
+      "season": "1954-55",
+      "mens_singles": "Finn Kobberø (1); København",
+      "womens_singles": "Inger Kjærsgaard (1)",
+      "mens_doubles": "Finn Kobberø (1); Jørgen Hammergaard Hansen (1); København",
+      "womens_doubles": "Aase Winther (2); Anni Jørgensen (1); København",
+      "mixed_doubles": "Poul-Erik Nielsen (1); Skovshoved; Kirsten Thorndahl (4); Amager",
+      "venue": "København"
+    },
+    {
+      "season": "1955-56",
+      "mens_singles": "Palle Granlund (1); Amager",
+      "womens_singles": "Tonny Petersen (1); Amager",
+      "mens_doubles": "Jørn Skaarup (5); Preben Dabelsteen (5); København",
+      "womens_doubles": "Aase Winther (3); Inge Birgit Anker Hansen (1); København",
+      "mixed_doubles": "Jørn Skaarup (2); Anni Jørgensen (2); København",
+      "venue": "København"
+    },
+    {
+      "season": "1956-57",
+      "mens_singles": "Finn Kobberø (2); København",
+      "womens_singles": "Tonny Ahm (12); Gentofte",
+      "mens_doubles": "Finn Kobberø (2); Jørgen Hammergaard Hansen (2); København",
+      "womens_doubles": "Kirsten Thorndahl (2); Amager; Anni Hammergaard Hansen (1); København",
+      "mixed_doubles": "Finn Kobberø (2); Lis Hagen Olsen (1); København",
+      "venue": "KBK's hal,; København"
+    },
+    {
+      "season": "1957-58",
+      "mens_singles": "Finn Kobberø (3); København",
+      "womens_singles": "Hanne Jensen (1); København",
+      "mens_doubles": "Finn Kobberø (3); Jørgen Hammergaard Hansen (3); København",
+      "womens_doubles": "Agnete Friis (9); Birte Kristiansen (1); Gentofte",
+      "mixed_doubles": "Finn Kobberø (3); Lis Hagen Olsen (2); København",
+      "venue": "København"
+    },
+    {
+      "season": "1958-59",
+      "mens_singles": "Knud Aage Nielsen (1); Nykøbing F",
+      "womens_singles": "Inger Kjærgaard (2); Odense",
+      "mens_doubles": "Finn Kobberø (4); Bent Albertsen (1); København",
+      "womens_doubles": "Kirsten Thorndahl (3); Amager; Hanne Jensen (1); København",
+      "mixed_doubles": "Poul-Erik Nielsen (2); Skovshoved; Inge Birgit Anker Hansen (2); KBK",
+      "venue": "København"
+    },
+    {
+      "season": "1959-60",
+      "mens_singles": "Finn Kobberø (4); København",
+      "womens_singles": "Tonny Holst-Christensen (2); Amager",
+      "mens_doubles": "Finn Kobberø (5); Bent Albertsen (2); København",
+      "womens_doubles": "Aase Winther (4); Inge Birgit Anker Hansen (2); København",
+      "mixed_doubles": "Finn Kobberø (4); København; Kirsten Thorndahl (5); Amager",
+      "venue": "Odense"
+    },
+    {
+      "season": "1960-61",
+      "mens_singles": "Erland Kops (1); København",
+      "womens_singles": "Hanne Jensen (2); København",
+      "mens_doubles": "Erland Kops (1); København; Poul-Erik Nielsen (1); Skovshoved",
+      "womens_doubles": "Kirsten Thorndahl (4); Amager; Hanne Jensen (2); København",
+      "mixed_doubles": "Poul-Erik Nielsen (3); Skovshoved; Inge Birgit Anker Hansen (3); København",
+      "venue": "København"
+    },
+    {
+      "season": "1961-62",
+      "mens_singles": "Erland Kops (2); København",
+      "womens_singles": "Karin Jørgensen (1); København",
+      "mens_doubles": "Finn Kobberø (6); Jørgen Hammergaard Hansen (4); København",
+      "womens_doubles": "Karin Jørgensen (1); Ulla Rasmussen (1); København",
+      "mixed_doubles": "Finn Kobberø (5); København; Kirsten Thorndahl (6); Valby",
+      "venue": "København"
+    },
+    {
+      "season": "1962-63",
+      "mens_singles": "Henning Borch (1); Amager",
+      "womens_singles": "Ulla Rasmussen (1); København",
+      "mens_doubles": "Finn Kobberø (7); Jørgen Hammergaard Hansen (5); København",
+      "womens_doubles": "Karin Jørgensen (2); Ulla Rasmussen (2); København",
+      "mixed_doubles": "Finn Kobberø (6); Anne Flindt (1); København",
+      "venue": "København"
+    },
+    {
+      "season": "1963-64",
+      "mens_singles": "Erland Kops (3); København",
+      "womens_singles": "Pernille Mølgaard Hansen (1); Gentofte",
+      "mens_doubles": "Finn Kobberø (8); Jørgen Hammergaard Hansen (6); København",
+      "womens_doubles": "Karin Jørgensen (3); Ulla Rasmussen (3); København",
+      "mixed_doubles": "Finn Kobberø (7); Ulla Rasmussen (1); København",
+      "venue": "København"
+    },
+    {
+      "season": "1964-65",
+      "mens_singles": "Erland Kops (4); København",
+      "womens_singles": "Ulla Rasmussen (2); København",
+      "mens_doubles": "Erland Kops (2); København; Carsten Morild (1); Triton Aalborg",
+      "womens_doubles": "Karin Jørgensen (4); Ulla Rasmussen (4); København",
+      "mixed_doubles": "Finn Kobberø (8); Ulla Rasmussen (2); København",
+      "venue": "København"
+    },
+    {
+      "season": "1965-66",
+      "mens_singles": "Svend Pri (1); Amager",
+      "womens_singles": "Lizbeth von Barnekow (1); Charlottenlund",
+      "mens_doubles": "Finn Kobberø (9); Jørgen Hammergaard Hansen (7); København",
+      "womens_doubles": "Karin Jørgensen (5); Ulla Strand (5); København",
+      "mixed_doubles": "Finn Kobberø (9); Ulla Strand (3); København",
+      "venue": "København"
+    },
+    {
+      "season": "1966-67",
+      "mens_singles": "Erland Kops (5); København",
+      "womens_singles": "Lonny Funch (1); Skovshoved",
+      "mens_doubles": "Henning Borch (1); Jørgen Mortensen (1); Amager",
+      "womens_doubles": "Marianne Svensson (1); Ulla Strand (6); København",
+      "mixed_doubles": "Per Walsøe (1); Pernille Mølgaard Hansen (1); Gentofte",
+      "venue": "København"
+    },
+    {
+      "season": "1967-68",
+      "mens_singles": "Svend Pri (2); Amager",
+      "womens_singles": "Ulla Strand (3); København BK",
+      "mens_doubles": "Erland Kops (3); København BK; Henning Borch (2); Amager",
+      "womens_doubles": "Anne Flindt (1); Bente Flindt Sørensen (1); Gentofte",
+      "mixed_doubles": "Svend Pri (1); Amager; Ulla Strand (4); København",
+      "venue": "København"
+    },
+    {
+      "season": "1968-69",
+      "mens_singles": "Svend Pri (3); Amager",
+      "womens_singles": "Imre Rietveld Nielsen (1); Skovshoved",
+      "mens_doubles": "Erland Kops (4); København BK; Henning Borch (3); Amager",
+      "womens_doubles": "Karin Jørgensen (6); København; Lizbeth von Barnekow (1); Charlottenlund",
+      "mixed_doubles": "Per Walsøe (2); Pernille Mølgaard Hansen (2); Gentofte",
+      "venue": "København"
+    },
+    {
+      "season": "1969-70",
+      "mens_singles": "Svend Pri (4); Amager",
+      "womens_singles": "Imre Rietveld Nielsen (2); Nykøbing F.",
+      "mens_doubles": "Svend Pri (1); Amager; Per Walsøe (1); Gentofte",
+      "womens_doubles": "Karin Jørgensen (7); Ulla Strand (7); København",
+      "mixed_doubles": "Per Walsøe (3); Pernille Mølgaard Hansen (3); Gentofte",
+      "venue": "Gedser"
+    },
+    {
+      "season": "1970-71",
+      "mens_singles": "Jørgen Mortensen (1); Amager",
+      "womens_singles": "Lizbeth von Barnekow (2); Charlottenlund",
+      "mens_doubles": "Svend Pri (2); Amager; Per Walsøe (2); Gentofte",
+      "womens_doubles": "Karin Jørgensen (8); Ulla Strand (8); København",
+      "mixed_doubles": "Svend Pri (2); Amager; Ulla Strand (5); København",
+      "venue": "København"
+    },
+    {
+      "season": "1971-72",
+      "mens_singles": "Svend Pri (5); Amager",
+      "womens_singles": "Lene Køppen (1); Valby",
+      "mens_doubles": "Poul Petersen (1); Østerbro; Per Walsøe (3); Gentofte",
+      "womens_doubles": "Pernille Kaagaard (1); Anne Flindt (2); Gentofte",
+      "mixed_doubles": "Svend Pri (3); Amager; Ulla Strand (6); København",
+      "venue": "København"
+    },
+    {
+      "season": "1972-73",
+      "mens_singles": "Svend Pri (6); Amager",
+      "womens_singles": "Lene Køppen (2); Valby",
+      "mens_doubles": "Svend Pri (3); Amager; Poul Petersen (2); Østerbro",
+      "womens_doubles": "Ulla Strand (9); København; Lene Køppen (1); Valby",
+      "mixed_doubles": "Svend Pri (4); Amager; Ulla Strand (7); København",
+      "venue": "København"
+    },
+    {
+      "season": "1973-74",
+      "mens_singles": "Svend Pri (7); Søllerød-Nærum IK",
+      "womens_singles": "Lene Køppen (3); Valby",
+      "mens_doubles": "Svend Pri (4); Søllerød-Nærum IK; Poul Petersen (3); Østerbro",
+      "womens_doubles": "Pernille Kaagaard (2); Gentofte; Ulla Strand (10); København",
+      "mixed_doubles": "Elo Hansen (1); Ulla Strand (8); København",
+      "venue": "København"
+    },
+    {
+      "season": "1974-75",
+      "mens_singles": "Svend Pri (8); Søllerød-Nærum",
+      "womens_singles": "Lene Køppen (4); Gentofte",
+      "mens_doubles": "Elo Hansen (1); Flemming Delfs (1); København",
+      "womens_doubles": "Lene Køppen (2); Gentofte; Inge Borgstrøm (1); Ringsted",
+      "mixed_doubles": "Steen Skovgaard (1); Pernille Kaagaard (4); Gentofte",
+      "venue": "København"
+    },
+    {
+      "season": "1975-76",
+      "mens_singles": "Flemming Delfs (1); Værløse",
+      "womens_singles": "Lene Køppen (5); Gentofte",
+      "mens_doubles": "Elo Hansen (2); Hvidovre; Flemming Delfs (2); Værløse",
+      "womens_doubles": "Lene Køppen (3); Gentofte; Inge Borgstrøm (2); Ringsted",
+      "mixed_doubles": "Steen Skovgaard (2); Pernille Kaagaard (5); Gentofte",
+      "venue": "København"
+    },
+    {
+      "season": "1976-77",
+      "mens_singles": "Flemming Delfs (2); Værløse",
+      "womens_singles": "Lene Køppen (6); Gentofte",
+      "mens_doubles": "Steen Skovgaard (1); Gentofte; Svend Pri (5); Søllerød-Nærum",
+      "womens_doubles": "Lene Køppen (4); Gentofte; Lonny Bostofte (1); Nykøbing F",
+      "mixed_doubles": "Steen Skovgaard (3); Lene Køppen (1); Gentofte",
+      "venue": "København"
+    },
+    {
+      "season": "1977-78",
+      "mens_singles": "Morten Frost (1); Gentofte",
+      "womens_singles": "Lene Køppen (7); Gentofte",
+      "mens_doubles": "Steen Skovgaard (2); Gentofte; Flemming Delfs (3); Værløse",
+      "womens_doubles": "Pia Nielsen (1); Inge Borgstrøm (3); Køge",
+      "mixed_doubles": "Steen Skovgaard (4); Lene Køppen (2); Gentofte",
+      "venue": "?"
+    },
+    {
+      "season": "1978-79",
+      "mens_singles": "Morten Frost (2); Gentofte",
+      "womens_singles": "Lene Køppen (8); Gentofte",
+      "mens_doubles": "Mogens Neergaard (1); Kenneth Larsen (1); Triton Aalborg",
+      "womens_doubles": "Lene Køppen (5); Susanne Berg (1); Gentofte",
+      "mixed_doubles": "Steen Skovgaard (5); Lene Køppen (3); Gentofte",
+      "venue": "København"
+    },
+    {
+      "season": "1979-80; Amatør",
+      "mens_singles": "Jesper Helledie (1); Hvidovre",
+      "womens_singles": "Agnethe Juul (1); Højbjerg",
+      "mens_doubles": "Jesper Helledie (1); Jan Hammergaard Hansen (1); Hvidovre",
+      "womens_doubles": "Lonny Bostofte (2); Skovshoved; Inge Borgstrøm (4); Ringsted",
+      "mixed_doubles": "Jesper Helledie (1); Hvidovre; Inge Borgstrøm (1); Ringsted",
+      "venue": "?"
+    },
+    {
+      "season": "1979-80; Åben",
+      "mens_singles": "Morten Frost (3); Gentofte",
+      "womens_singles": "Lene Køppen (9); Gentofte",
+      "mens_doubles": "Steen Fladberg (1); Køge; Morten Frost (1); Gentofte",
+      "womens_doubles": "Lene Køppen (6); Anne Skovgaard (1); Gentofte",
+      "mixed_doubles": "Steen Fladberg (1); Lene Køppen (4); Gentofte",
+      "venue": "Aarhus"
+    },
+    {
+      "season": "1980-81; Amatør",
+      "mens_singles": "Gert Helsholt (1); Søllerød-Nærum IK",
+      "womens_singles": "Rikke V. Sørensen (1); København",
+      "mens_doubles": "Jan Hammergaard Hansen (2); Hvidovre; Kenneth Larsen (2); Triton",
+      "womens_doubles": "Dorte Kjær (1); Greve Strand; Nettie Nielsen (1); Hvidovre",
+      "mixed_doubles": "Jan Hammergaard Hansen (1); Helle Guldborg (1); Hvidovre",
+      "venue": "?"
+    },
+    {
+      "season": "1980-81; Åben",
+      "mens_singles": "Flemming Delfs (3); Greve Strand",
+      "womens_singles": "Lene Køppen (10); Gentofte",
+      "mens_doubles": "Steen Skovgaard (3); Gentofte; Flemming Delfs (4); Greve Strand",
+      "womens_doubles": "Lene Køppen (7); Anne Skovgaard (2); Gentofte",
+      "mixed_doubles": "Steen Skovgaard (6); Anne Skovgaard (1); Gentofte",
+      "venue": "?"
+    },
+    {
+      "season": "1981-82; Amatør",
+      "mens_singles": "Jens Peter Nierhoff (1); Triton Aalborg",
+      "womens_singles": "Kirsten Larsen (1); Gentofte",
+      "mens_doubles": "Jens Peter Nierhoff (1); Triton Aalborg; Jesper Helledie (2); Hvidovre",
+      "womens_doubles": "Annette Bernth (1); Lise Kissmeyer (1); Hvidovre",
+      "mixed_doubles": "Steen Fladberg (2); Pia Nielsen (1); Køge",
+      "venue": "?"
+    },
+    {
+      "season": "1981-82; Åben",
+      "mens_singles": "Morten Frost (4); Gentofte",
+      "womens_singles": "Lene Køppen (11); Gentofte",
+      "mens_doubles": "Steen Fladberg (2); Køge; Morten Frost (2); Gentofte",
+      "womens_doubles": "Lene Køppen (8); Anne Skovgaard (3); Gentofte",
+      "mixed_doubles": "Steen Skovgaard (7); Anne Skovgaard (2); Gentofte",
+      "venue": "?"
+    },
+    {
+      "season": "1982-83; Amatør",
+      "mens_singles": "Steen Beier (1); Esbjerg",
+      "womens_singles": "Kirsten Larsen (2); Gentofte",
+      "mens_doubles": "Jens Peter Nierhoff (2); Gentofte; Jesper Helledie (3); Hvidovre",
+      "womens_doubles": "Nettie Nielsen (2); Hvidovre; Dorte Kjær (2); Greve Strand",
+      "mixed_doubles": "Steen Skovgaard (8); Anne Skovgaard (3); Gentofte",
+      "venue": "Højbjerg"
+    },
+    {
+      "season": "1982-83; Åben",
+      "mens_singles": "Morten Frost (5); Gentofte",
+      "womens_singles": "Lene Køppen (12); Gentofte",
+      "mens_doubles": "Steen Skovgaard (4); Jens Peter Nierhoff (3); Gentofte",
+      "womens_doubles": "Nettie Nielsen (3); Hvidovre; Dorte Kjær (3); Greve Strand",
+      "mixed_doubles": "Steen Skovgaard (9); Anne Skovgaard (4); Gentofte",
+      "venue": "Karlslunde"
+    },
+    {
+      "season": "1983-84; Amatør",
+      "mens_singles": "Ib Frederiksen (1); Højbjerg",
+      "womens_singles": "Agnethe Juul (2); Højbjerg",
+      "mens_doubles": "Michael Kjeldsen (1); Gentofte; Mark Christiansen (1); Triton Aalborg",
+      "womens_doubles": "Liselotte Göttsche (1); Herning; Grete Mogensen (1); Esbjerg",
+      "mixed_doubles": "Mark Christiansen (1); Triton Aalborg; Hanne Adsbøl (1); Lyngby BK",
+      "venue": "Nykøbing Falster"
+    },
+    {
+      "season": "1983-84; Åben",
+      "mens_singles": "Morten Frost (6); Gentofte",
+      "womens_singles": "Kirsten Larsen (3); Gentofte",
+      "mens_doubles": "Jens Peter Nierhoff (4); Morten Frost (3); Gentofte",
+      "womens_doubles": "Hanne Adsbøl (1); Lyngby; Kirsten Larsen (1); Gentofte",
+      "mixed_doubles": "Morten Frost (1); Ulla-Britt Frost (1); Gentofte",
+      "venue": "Hundested"
+    },
+    {
+      "season": "1984-85; Amatør",
+      "mens_singles": "Poul-Erik Høyer Larsen (1); Helsinge",
+      "womens_singles": "Charlotte Hattens (1); Gentofte",
+      "mens_doubles": "Torben Carlsen (1); Mark Christiansen (2); Triton Aalborg",
+      "womens_doubles": "Liselotte Göttsche (2); Herning; Grete Mogensen (2); Esbjerg",
+      "mixed_doubles": "Ib Frederiksen (1); Gitte Paulsen (1); Triton Aalborg",
+      "venue": "Rønne"
+    },
+    {
+      "season": "1984-85; Åben",
+      "mens_singles": "Torben Carlsen (1); Triton Aalborg",
+      "womens_singles": "Lisbet Stuer-Lauridsen (1); Gentofte",
+      "mens_doubles": "Michael Kjeldsen (2); Gentofte; Mark Christiansen (3); Triton Aalborg",
+      "womens_doubles": "Nettie Nielsen (4); Hvidovre; Dorte Kjær (4); Greve Strand",
+      "mixed_doubles": "Steen Fladberg (3); Køge; Gitte Paulsen (2); Triton Aalborg",
+      "venue": "Karlslunde"
+    },
+    {
+      "season": "1985-86; Amatør",
+      "mens_singles": "Poul-Erik Høyer Larsen (2); Gentofte",
+      "womens_singles": "Charlotte Hattens (2); Gentofte",
+      "mens_doubles": "Nils Skeby (1); Triton Aalborg; Jan Hammergaard Hansen (3); Hvidovre",
+      "womens_doubles": "Lotte Olsen (1); Greve Strand BK; Nettie Nielsen (5); Hvidovre",
+      "mixed_doubles": "Peter Buch (1); Lillerød; Hanne Adsbøl (2); Gentofte",
+      "venue": "Kastrup - Magleby"
+    },
+    {
+      "season": "1985-86; Åben",
+      "mens_singles": "Ib Frederiksen (2); Gentofte",
+      "womens_singles": "Kirsten Larsen (4); Gentofte",
+      "mens_doubles": "Michael Kjeldsen (3); Gentofte; Mark Christiansen (4); Triton Aalborg",
+      "womens_doubles": "Nettie Nielsen (6); Hvidovre; Dorte Kjær (5); Greve Strand",
+      "mixed_doubles": "Steen Fladberg (4); Køge; Gitte Paulsen (3); Triton Aalborg",
+      "venue": "Kerteminde"
+    },
+    {
+      "season": "1986-87; Amatør",
+      "mens_singles": "Claus Thomsen (1); Gentofte",
+      "womens_singles": "Pernille Nedergaard (1); Gentofte",
+      "mens_doubles": "Max Gandrup (1); Thomas Lund (1); Herning BK",
+      "womens_doubles": "Grete Mogensen (3); Højbjerg; Gitte Paulsen (1); Triton Aalborg",
+      "mixed_doubles": "Jan Paulsen (1); Gitte Paulsen (4); Triton Aalborg",
+      "venue": "Lillerød"
+    },
+    {
+      "season": "1986-87; Åben",
+      "mens_singles": "Morten Frost (7); Gentofte",
+      "womens_singles": "Kirsten Larsen (5); Gentofte",
+      "mens_doubles": "Jan Paulsen (1); Triton Aalborg; Steen Fladberg (3); Køge",
+      "womens_doubles": "Nettie Nielsen (7); Hvidovre; Dorte Kjær (6); Greve Strand",
+      "mixed_doubles": "Steen Fladberg (5); Køge; Gitte Paulsen (5); Triton Aalborg",
+      "venue": "?"
+    },
+    {
+      "season": "1987-88",
+      "mens_singles": "Michael Kjeldsen (1); Triton Aalborg",
+      "womens_singles": "Kirsten Larsen (6); Køge",
+      "mens_doubles": "Michael Kjeldsen (4); Triton Aalborg; Jens Peter Nierhoff (5); Hvidovre",
+      "womens_doubles": "Dorte Kjær (7); Greve Strand BK; Nettie Nielsen (8); Hvidovre",
+      "mixed_doubles": "Mark Christiansen (2); Marian Christiansen (1); Triton Aalborg",
+      "venue": "Skagen"
+    },
+    {
+      "season": "1988-89",
+      "mens_singles": "Poul-Erik Høyer Larsen (3); Gentofte",
+      "womens_singles": "Kirsten Larsen (7); Køge",
+      "mens_doubles": "Michael Kjeldsen (5); Skovshoved; Mark Christiansen (5); Triton Aalborg",
+      "womens_doubles": "Anne Mette Bille (1); Skovshoved; Lotte Olsen (2); KMB",
+      "mixed_doubles": "Henrik Svarrer (1); Hvidovre; Dorte Kjær (1); Greve Strand",
+      "venue": "Nykøbing Falster"
+    },
+    {
+      "season": "1989-90",
+      "mens_singles": "Morten Frost (8); Nykøbing S.",
+      "womens_singles": "Charlotte Hattens (3); Gentofte",
+      "mens_doubles": "Jens Peter Nierhoff (6); Hvidovre; Jon Holst-Christensen (1); Lillerød",
+      "womens_doubles": "Nettie Nielsen (9); Hvidovre; Dorte Kjær (8); Greve Strand",
+      "mixed_doubles": "Thomas Lund (1); KMB; Pernille Dupont (1); Gentofte",
+      "venue": "Helsingør"
+    },
+    {
+      "season": "1990-91",
+      "mens_singles": "Morten Frost (9); Nykøbing S",
+      "womens_singles": "Camilla Martin (1); Højbjerg",
+      "mens_doubles": "Jon Holst-Christensen (2); Lillerød; Thomas Lund (2); KMB",
+      "womens_doubles": "Dorte Kjær (9); Greve Strand; Lotte Olsen (3); KMB",
+      "mixed_doubles": "Jon Holst-Christensen (1); Lillerød; Grete Mogensen (1); Herning BK",
+      "venue": "Aalborg"
+    },
+    {
+      "season": "1991-92",
+      "mens_singles": "Thomas Stuer-Lauridsen (1); Gentofte",
+      "womens_singles": "Camilla Martin (2); Højbjerg",
+      "mens_doubles": "Jon Holst-Christensen (3); Lillerød; Thomas Lund (3); KMB",
+      "womens_doubles": "Pernille Dupont (1); Gentofte; Grete Mogensen (4); Herning",
+      "mixed_doubles": "Thomas Lund (2); KMB; Pernille Dupont (2); Gentofte",
+      "venue": "Silkeborg"
+    },
+    {
+      "season": "1992-93",
+      "mens_singles": "Thomas Stuer-Lauridsen (2); Gentofte",
+      "womens_singles": "Camilla Martin (3); Højbjerg",
+      "mens_doubles": "Jon Holst-Christensen (4); Lillerød; Thomas Lund (4); KMB",
+      "womens_doubles": "Grete Mogensen (5); Herning; Lisbet Stuer-Lauridsen (1); Lillerød",
+      "mixed_doubles": "Thomas Lund (3); KMB; Marlene Thomsen (1); Skovshoved",
+      "venue": "Middelfart"
+    },
+    {
+      "season": "1993-94",
+      "mens_singles": "Thomas Stuer-Lauridsen (3); Gentofte",
+      "womens_singles": "Camilla Martin (4); Højbjerg",
+      "mens_doubles": "Jon Holst-Christensen (5); Lillerød; Michael Søgaard (1); KMB",
+      "womens_doubles": "Lisbet Stuer-Lauridsen (2); Lillerød; Lotte Olsen (4); KMB",
+      "mixed_doubles": "Jon Holst-Christensen (2); Lillerød; Rikke Olsen (1); KMB",
+      "venue": "Rødby"
+    },
+    {
+      "season": "1994-95",
+      "mens_singles": "Poul-Erik Høyer Larsen (4); Lillerød",
+      "womens_singles": "Camilla Martin (5); Højbjerg",
+      "mens_doubles": "Jon Holst-Christensen (6); Lillerød; Thomas Lund (5); KMB",
+      "womens_doubles": "Helene Kirkegaard (1); Lillerød; Rikke Olsen (1); KMB",
+      "mixed_doubles": "Jon Holst-Christensen (3); Lillerød; Rikke Olsen (2); KMB",
+      "venue": "Vejle"
+    },
+    {
+      "season": "1995-96",
+      "mens_singles": "Poul-Erik Høyer Larsen (5); Lillerød",
+      "womens_singles": "Camilla Martin (6); Højbjerg",
+      "mens_doubles": "Jon Holst-Christensen (7); Lillerød; Thomas Lund (6); KMB",
+      "womens_doubles": "Lisbet Stuer-Lauridsen (3); Gentofte; Marlene Thomsen (1); Skovshoved",
+      "mixed_doubles": "Thomas Stavngaard (1); Ann Jørgensen (1); Lillerød",
+      "venue": "Svendborg"
+    },
+    {
+      "season": "1996-97",
+      "mens_singles": "Peter Rasmussen (1); Hillerød",
+      "womens_singles": "Camilla Martin (7); Gentofte",
+      "mens_doubles": "Jon Holst-Christensen (8); Lillerød; Michael Søgaard (2); KMB",
+      "womens_doubles": "Lisbet Stuer-Lauridsen (4); Gentofte; Marlene Thomsen (2); Skovshoved",
+      "mixed_doubles": "Thomas Stavngaard (2); Ann Jørgensen (2); Lillerød",
+      "venue": "Højbjerg"
+    },
+    {
+      "season": "1997-98",
+      "mens_singles": "Poul-Erik Høyer Larsen (6); Lillerød",
+      "womens_singles": "Camilla Martin (8); Gentofte",
+      "mens_doubles": "Jon Holst-Christensen (9); Lillerød; Michael Søgaard (3); KMB",
+      "womens_doubles": "Rikke Olsen (2); KMB; Marlene Thomsen (3); Skovshoved",
+      "mixed_doubles": "Michael Søgaard (1); Rikke Olsen (3); KMB",
+      "venue": "Vejen"
+    },
+    {
+      "season": "1998-99",
+      "mens_singles": "Peter Rasmussen (2); Hillerød",
+      "womens_singles": "Camilla Martin (9); Gentofte",
+      "mens_doubles": "Jens Eriksen (1); Jesper Larsen (1); Hvidovre",
+      "womens_doubles": "Mette Schjoldager (1); Hvidovre; Ann-Lou Jørgensen (1); KMB",
+      "mixed_doubles": "Michael Søgaard (2); Rikke Olsen (4); KMB",
+      "venue": "Roskilde"
+    },
+    {
+      "season": "1999-2000",
+      "mens_singles": "Peter Gade (1); Gentofte",
+      "womens_singles": "Camilla Martin (10); Gentofte",
+      "mens_doubles": "Jim Laugesen (1); Gentofte; Michael Søgaard (4); KMB",
+      "womens_doubles": "Helene Kirkegaard (2); Lillerød; Rikke Olsen (3); KMB",
+      "mixed_doubles": "Michael Søgaard (3); Rikke Olsen (5); KMB",
+      "venue": "Højbjerg"
+    },
+    {
+      "season": "2000-01",
+      "mens_singles": "Peter Gade (2); Gentofte",
+      "womens_singles": "Camilla Martin (11); Gentofte",
+      "mens_doubles": "Jens Eriksen (2); Jesper Larsen (2); Hvidovre",
+      "womens_doubles": "Helene Kirkegaard (3); Lillerød; Rikke Olsen (4); KMB",
+      "mixed_doubles": "Michael Søgaard (4); Rikke Olsen (6); KMB",
+      "venue": "Fredericia"
+    },
+    {
+      "season": "2001-02",
+      "mens_singles": "Peter Gade (3); Gentofte",
+      "womens_singles": "Camilla Martin (12); Gentofte",
+      "mens_doubles": "Jens Eriksen (3); Hvidovre; Martin Lundgaard (1); Værløse",
+      "womens_doubles": "Jane F. Bramsen (1); Ann-Lou Jørgensen (2); KMB",
+      "mixed_doubles": "Michael Søgaard (5); Rikke Olsen (7); KMB",
+      "venue": "Haderslev"
+    },
+    {
+      "season": "2002-03",
+      "mens_singles": "Peter Gade (4); Gentofte",
+      "womens_singles": "Camilla Martin (13); Værløse",
+      "mens_doubles": "Jim Laugesen (2); Gentofte; Michael Søgaard (5); KMB",
+      "womens_doubles": "Rikke Olsen (5); Ann-Lou Jørgensen (3); KMB",
+      "mixed_doubles": "Jens Eriksen (1); Mette Schjoldager (1); Hvidovre",
+      "venue": "Svendborg"
+    },
+    {
+      "season": "2003-04",
+      "mens_singles": "Kenneth Jonassen (1); Greve",
+      "womens_singles": "Tine Rasmussen (1); KMB",
+      "mens_doubles": "Lars Paaske (1); KBK; Jonas Rasmussen (1); KMB",
+      "womens_doubles": "Rikke Olsen (6); Ann-Lou Jørgensen (4); KMB",
+      "mixed_doubles": "Jens Eriksen (2); Mette Schjoldager (2); Hvidovre",
+      "venue": "Aalborg"
+    },
+    {
+      "season": "2004-05",
+      "mens_singles": "Peter Gade (5); Gentofte",
+      "womens_singles": "Tine Rasmussen (2); KMB",
+      "mens_doubles": "Jens Eriksen (4); Hvidovre; Martin Lundgaard (2); Værløse",
+      "womens_doubles": "Rikke Olsen (7); KMB; Mette Schjoldager (2); Hvidovre",
+      "mixed_doubles": "Thomas Laybourn (1); Kamilla Rytter Juhl (1); Værløse",
+      "venue": "Odense"
+    },
+    {
+      "season": "2005-06",
+      "mens_singles": "Peter Gade (6); Højbjerg",
+      "womens_singles": "Tine Rasmussen (3); KMB",
+      "mens_doubles": "Jens Eriksen (5); Hvidovre; Martin Lundgaard (3); Værløse",
+      "womens_doubles": "Britta Andersen (1); Mette Schjoldager (3); Hvidovre",
+      "mixed_doubles": "Jens Eriksen (3); Mette Schjoldager (3); Hvidovre",
+      "venue": "Vejen"
+    },
+    {
+      "season": "2006-07",
+      "mens_singles": "Peter Gade (7); Højbjerg",
+      "womens_singles": "Tine Rasmussen (4); KMB",
+      "mens_doubles": "Lars Paaske (2); Greve; Jonas Rasmussen (2); KMB",
+      "womens_doubles": "Christinna Pedersen (1); Frederikshavn; Mie Schjøtt-Kristensen (1); Hillerød",
+      "mixed_doubles": "Jens Eriksen (4); Hvidovre; Helle Nielsen (1); KMB",
+      "venue": "Esbjerg"
+    },
+    {
+      "season": "2007-08",
+      "mens_singles": "Kenneth Jonassen (2); Greve",
+      "womens_singles": "Tine Rasmussen (5); Værløse",
+      "mens_doubles": "Mathias Boe (1); Skælskør; Carsten Mogensen (1); KMB",
+      "womens_doubles": "Helene Kirkegaard (4); Skælskør; Mette van Dalm (1); Frederikshavn",
+      "mixed_doubles": "Joachim Fischer (1); Ann-Lou Jørgensen (1); KMB",
+      "venue": "Frederikshavn"
+    },
+    {
+      "season": "2008-09",
+      "mens_singles": "Peter Høeg Gade (8); Skælskør-Slagelse",
+      "womens_singles": "Tine Rasmussen (6); Værløse",
+      "mens_doubles": "Mathias Boe (2); Skælskør; Carsten Mogensen (2); KMB",
+      "womens_doubles": "Kamilla Rytter Juhl (1); Værløse; Lena Frier Kristiansen (1); Aarhus Elite",
+      "mixed_doubles": "Thomas Laybourn (2); KMB; Kamilla Rytter Juhl (2); Værløse",
+      "venue": "Randers"
+    },
+    {
+      "season": "2009-10",
+      "mens_singles": "Peter Høeg Gade (9); Skælskør-Slagelse",
+      "womens_singles": "Tine Rasmussen (7); Værløse",
+      "mens_doubles": "Mathias Boe (3); Skælskør; Carsten Mogensen (3); Greve",
+      "womens_doubles": "Helle Nielsen (1); KMB; Marie Røpke (1); Gentofte",
+      "mixed_doubles": "Mikkel Delbo Larsen (1); Gentofte; Mette Schjoldager (4); Skovshoved",
+      "venue": "Slagelse"
+    },
+    {
+      "season": "2010-11",
+      "mens_singles": "Peter Høeg Gade (10); Skælskør-Slagelse",
+      "womens_singles": "Tine Baun (8); Værløse",
+      "mens_doubles": "Mads Conrad-Petersen (1); Aarhus AB; Jonas Rasmussen (3); Vendsyssel Elite",
+      "womens_doubles": "Marie Røpke (2); Gentofte; Line Kruse (1); Viby J.",
+      "mixed_doubles": "Mads Pieler Kolding (1); Værløse; Maria Helsbøl (1); Værløse",
+      "venue": "Randers"
+    },
+    {
+      "season": "2011-12",
+      "mens_singles": "Jan Ø. Jørgensen (1); Skovshoved",
+      "womens_singles": "Tine Baun (9); Værløse",
+      "mens_doubles": "Mads Conrad-Petersen (2); Odense; Jonas Rasmussen (4); Greve",
+      "womens_doubles": "Line Kruse (2); Marie Røpke (3); Gentofte",
+      "mixed_doubles": "Anders Skaarup Rasmussen (1); Højbjerg; Sara Thygesen (1); Odense",
+      "venue": "Frederiksberg-Hallerne,; Frederiksberg"
+    },
+    {
+      "season": "2012-13",
+      "mens_singles": "Jan Ø. Jørgensen (2); Skovshoved",
+      "womens_singles": "Tine Baun (10); Værløse",
+      "mens_doubles": "Mads Conrad-Petersen (3); Skovshoved; Rasmus Bonde (1); Aarhus AB",
+      "womens_doubles": "Kamilla Rytter Juhl (2); Christinna Pedersen (2); Greve",
+      "mixed_doubles": "Christinna Pedersen (1); Greve; Rasmus Bonde (1); Aarhus AB",
+      "venue": "Vejen Idrætscenter,; Vejen"
+    },
+    {
+      "season": "2013-14",
+      "mens_singles": "Viktor Axelsen (1); Odense",
+      "womens_singles": "Mia Blichfeldt (1); Solrød Strand",
+      "mens_doubles": "Mads Conrad-Petersen (4); Mads Pieler Kolding (1); Skovshoved",
+      "womens_doubles": "Line Kruse (3); Marie Røpke (4); Gentofte",
+      "mixed_doubles": "Mads Conrad-Petersen (1); Julie Houmann (1); Skovshoved",
+      "venue": "Magion,; Grindsted"
+    },
+    {
+      "season": "2014-15",
+      "mens_singles": "Jan Ø. Jørgensen (3); Skovshoved",
+      "womens_singles": "Line Kjærsfeldt (1); Værløse",
+      "mens_doubles": "Mathias Boe (4); Odense; Carsten Mogensen (4); Skovshoved",
+      "womens_doubles": "Christinna Pedersen (3); Kamilla Rytter Juhl (3); Greve",
+      "mixed_doubles": "Kamilla Rytter Juhl (3); Greve; Mads Pieler Kolding (2); Skælskør",
+      "venue": "Frederiksberg-Hallerne,; Frederiksberg"
+    },
+    {
+      "season": "2015-16",
+      "mens_singles": "Rasmus Fladberg (1); Solrød Strand",
+      "womens_singles": "Line Kjærsfeldt (2); Værløse",
+      "mens_doubles": "Mathias Boe (5); Odense OBK; Carsten Mogensen (5); Skovshoved",
+      "womens_doubles": "Christinna Pedersen (4); Kamilla Rytter Juhl (4); Skovshoved",
+      "mixed_doubles": "Christinna Pedersen (2); Joachim Fischer Nielsen (2); Skovshoved",
+      "venue": "Aarhus Stadionhal,; Aarhus"
+    },
+    {
+      "season": "2016-17",
+      "mens_singles": "Anders Antonsen (1); Aarhus AB",
+      "womens_singles": "Mette Poulsen (1); Skælskør",
+      "mens_doubles": "Rasmus Fladberg (1); Solrød Strand; Frederik Colberg (1); Gentofte",
+      "womens_doubles": "Sara Thygesen (1); Maiken Fruergaard Sørensen (1); Odense OBK",
+      "mixed_doubles": "Sara Thygesen (2); Odense OBK; Mathias Christiansen (1); Greve",
+      "venue": "Aarhus Stadionhal,; Aarhus"
+    },
+    {
+      "season": "2017-18",
+      "mens_singles": "Anders Antonsen (2); Aarhus AB",
+      "womens_singles": "Mette Poulsen (2); Skovshoved",
+      "mens_doubles": "Anders Skaarup Rasmussen (1); Højbjerg; Kim Astrup Sørensen (1); Skælskør",
+      "womens_doubles": "Sara Thygesen (2); Skovshoved; Maiken Fruergaard Sørensen (2); Solrød Strand",
+      "mixed_doubles": "Sara Thygesen (3); Skovshoved; Niclas Nøhr (1); Solrød Strand",
+      "venue": "Ceres Arena,; Aarhus"
+    },
+    {
+      "season": "2018-19",
+      "mens_singles": "Anders Antonsen (3); Aarhus AB",
+      "womens_singles": "Line Kjærsfeldt (3); Skælskør",
+      "mens_doubles": "Mathias Bay-Smidt (1); Højbjerg; Lasse Mølhede (1); Solrød Strand",
+      "womens_doubles": "Julie Finne-Ipsen (1); Værløse; Claudia Paredes (1); Skovshoved",
+      "mixed_doubles": "Rikke Søby Hansen (1); Greve; Mathias Bay-Smidt (1); Højbjerg",
+      "venue": "Ceres Arena,; Aarhus"
+    },
+    {
+      "season": "2019-20",
+      "mens_singles": "Viktor Axelsen (2); Skovshoved",
+      "womens_singles": "Line Christophersen (1); Gentofte",
+      "mens_doubles": "Anders Skaarup (2); Højbjerg/ViaBiler; Kim Astrup (2); Team Skælskør-Slagelse",
+      "womens_doubles": "Sara Thygesen (3); Skovshoved; Maiken Fruergaard Sørensen (3); Solrød Strand",
+      "mixed_doubles": "Sara Thygesen (4); Skovshoved; Niclas Nøhr (2); Solrød Strand",
+      "venue": "Ceres Arena,; Aarhus"
+    },
+    {
+      "season": "2020-21",
+      "mens_singles": "Victor Svendsen (1); Vendsyssel",
+      "womens_singles": "Line Christophersen (2); Gentofte",
+      "mens_doubles": "Anders Skaarup (3); Kim Astrup (3); Højbjerg/ViaBiler",
+      "womens_doubles": "Sara Thygesen (4); Maiken Fruergaard (4); Odense OBK",
+      "mixed_doubles": "Amalie Magelund (1); Team Skælskør-Slagelse; Niclas Nøhr (3); Vendsyssel",
+      "venue": "Blue Water Dokken,; Esbjerg"
+    },
+    {
+      "season": "2021-22",
+      "mens_singles": "Anders Antonsen (4); Aarhus AB",
+      "womens_singles": "Line Christophersen (3); Gentofte",
+      "mens_doubles": "Anders Skaarup (4); Kim Astrup (4); Højbjerg/ViaBiler",
+      "womens_doubles": "Freja Ravn (1); Amalie Magelund (1); Team Skælskør-Slagelse",
+      "mixed_doubles": "Amalie Magelund (2); Team Skælskør-Slagelse; Mathias Thyrri (1); Værløse",
+      "venue": "Blue Water Dokken,; Esbjerg"
+    },
+    {
+      "season": "2022-23",
+      "mens_singles": "Hans-Kristian Solberg Vittinghus",
+      "womens_singles": "Line Christophersen",
+      "mens_doubles": "Frederik Søgaard/Rasmus Kjær",
+      "womens_doubles": "Sara Thygesen/Maiken Fruergaard",
+      "mixed_doubles": "Mathias Christiansen/Sara Thygesen",
+      "venue": "Blue Water Dokken,; Esbjerg"
+    },
+    {
+      "season": "2023-24",
+      "mens_singles": "Rasmus Gemke",
+      "womens_singles": "Line Christophersen",
+      "mens_doubles": "Jesper Toft/Andreas Søndergaard",
+      "womens_doubles": "Sara Thygesen/Maiken Fruergaard",
+      "mixed_doubles": "Jesper Toft/Clara Graversen",
+      "venue": "Sydjysk Sparrekasse Skansen, Sønderborg"
+    }
+  ],
+  "meta": {
+    "title": "Danmarksmestre i badminton efter sæson - Free Download",
+    "description": "Vindere af de danske mesterskaber i badminton i single, double og mixed double med spillested. Contains 102 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danmarksmestre i badminton efter sæson | ListBase",
+    "seo_description": "Download Danmarksmestre i badminton efter sæson — 102 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 102 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://da.wikipedia.org/wiki/DM_i_badminton"
+    ]
+  }
+}

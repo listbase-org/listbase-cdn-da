@@ -1,8 +1,8 @@
 {
   "lang": "da",
-  "generated": "2027-01-02T02:15:53.032Z",
-  "total_datasets": 629,
-  "total_records": 253131,
+  "generated": "2027-01-02T02:16:01.643Z",
+  "total_datasets": 630,
+  "total_records": 253233,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tech",
@@ -15336,6 +15336,34 @@
         "xlsx": {
           "name": "da-aarets-talenter-herrefodbold_DA.xlsx",
           "size": 11149
+        }
+      }
+    },
+    {
+      "id": "da-danmarksmestre-badminton",
+      "name": "Danmarksmestre i badminton efter sæson",
+      "category": "sports",
+      "record_count": 102,
+      "columns": [
+        "season",
+        "mens_singles",
+        "womens_singles",
+        "mens_doubles",
+        "womens_doubles",
+        "mixed_doubles",
+        "venue"
+      ],
+      "source": "https://da.wikipedia.org/wiki/DM_i_badminton",
+      "updated": "2027-01",
+      "size": 45374,
+      "files": {
+        "csv": {
+          "name": "da-danmarksmestre-badminton_DA.csv",
+          "size": 26818
+        },
+        "xlsx": {
+          "name": "da-danmarksmestre-badminton_DA.xlsx",
+          "size": 15478
         }
       }
     },
